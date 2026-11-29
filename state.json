@@ -1647,7 +1647,19 @@
   "tag:google.com,2013:googlealerts/feed:4885004865439230995",
   "url:somosjujuy.com.ar/jujuy/emitieron-una-alerta-amarilla-tormentas-fuertes-gran-parte-provincia-n127888",
   "tag:google.com,2013:googlealerts/feed:10425094429783478525",
-  "url:quepasajujuy.com.ar/jujuy/fue-a-la-escuela-y-desparecio-desesperada-bu"
+  "url:quepasajujuy.com.ar/jujuy/fue-a-la-escuela-y-desparecio-desesperada-bu",
+  "tag:google.com,2013:googlealerts/feed:10854683707966158080",
+  "url:prensamercosur.org/2026/11/28/kicillof-aventaja-a-milei-por-cinco-puntos-y-encuentra-en-jujuy-un-peronismo-que-todavia-debe-construir-una-alternativa",
+  "tag:google.com,2013:googlealerts/feed:7169264352256721089",
+  "url:eltribunodejujuy.com/informacion-general/2026-11-29-0-39-0-jujuy-se-vistio-de-orgullo-para-celebrar-la-diversidad",
+  "tag:google.com,2013:googlealerts/feed:7904354207528227897",
+  "url:eltribunodejujuy.com/nota/2026-11-29-0-54-0-rentas-en-tu-barrio",
+  "tag:google.com,2013:googlealerts/feed:9266822579413185123",
+  "url:eltribunodejujuy.com/municipios/2026-11-29-0-59-0-no-estamos-en-condiciones-de-hablar-de-un-viceintendente",
+  "tag:google.com,2013:googlealerts/feed:15655401049889295856",
+  "url:eltribunodejujuy.com/nota/2026-11-29-0-0-0-estar-presentes-en-todas-las-provincias",
+  "tag:google.com,2013:googlealerts/feed:12354514541099431859",
+  "url:eltribunodejujuy.com/nota/2026-11-29-0-0-0-alberto-bernis-estuvo-presente-en-la-apertura-del-hotel-amerian-jujuy"
  ],
  "pendientes": {
   "a89a382273": {
@@ -11895,6 +11907,135 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-11-28-0-10-0-hay-que-poner-las-juventudes-en-el-centro-y-en-la-agenda"
+  },
+  "c5516d1bd8": {
+   "nota": {
+    "titulo": "Kicillof lidera a Milei por cinco puntos y busca alianzas en Jujuy",
+    "bajada": "Una encuesta de QSocial muestra al gobernador de Buenos Aires con 45% frente a 40% de Milei, y destaca su reciente encuentro con Carlos Sadir y el acto en Palpalá.",
+    "cuerpo": "La encuesta nacional de QSocial, realizada en octubre con 4.000 encuestados en línea, ubica a Axel Kicillof con 45% y a Javier Milei con 40% en un balotaje hipotético, lo que representa una ventaja de cinco puntos para el candidato peronista.\n\nEn Jujuy, Kicillof firmó el 30 de octubre un acuerdo de cooperación con el gobernador Carlos Sadir, abarcando áreas como trabajo, producción y modernización, y luego se reunió con el intendente de Palpalá, Rubén Eduardo Rivarola, para liderar un acto en el club Altos Hornos Zapla con presencia de dirigentes sindicales y políticos de distintas localidades.\n\nEl evento mostró que el gobernador cuenta con interlocutores y capacidad de convocatoria, aunque quedaron fuera del acto liderazgos como Carolina Moisés, Guillermo Snopek y Leila Chaher, lo que evidencia que el peronismo jujeño aún debe consolidar una alternativa provincial.\n\nLa interna del PJ en la elección del 6 de diciembre enfrentará a la bancada liderada por Rubén Armando Rivarola y a la corriente Generación Valiente, que promueve a Carlos de Aparici, mientras afiliados y juventudes discuten propuestas sobre empleo, infraestructura y desarrollo fronterizo.\n\nSegún la encuesta, la proporción de electores indecisos disminuyó del 27% al 15% entre febrero y octubre, lo que otorga a Kicillof un campo amplio para ampliar su armado federal, aunque el potencial de crecimiento en Jujuy sigue sin estar definido.",
+    "seccion": "politica",
+    "copy_facebook": "Kicillof supera a Milei por cinco puntos en la encuesta de QSocial y fortalece su presencia en Jujuy con un acuerdo con Sadir y un acto en Palpalá. Descubrí más sobre la estrategia peronista y los retos internos del PJ. 📊🤝",
+    "copy_instagram": "Kicillof lidera a Milei por 5 pts en encuesta nacional.\nAcuerdo con Sadir y acto en Palpalá amplían su red.\nEl PJ jujeño sigue buscando una alternativa común. 🚀🗳️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Kicillof",
+     "#Milei",
+     "#PJ",
+     "#Elecciones2024"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://prensamercosur.org/2026/11/28/kicillof-aventaja-a-milei-por-cinco-puntos-y-encuentra-en-jujuy-un-peronismo-que-todavia-debe-construir-una-alternativa/"
+  },
+  "d0f87ed257": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy se vistió de orgullo en la Marcha del Orgullo 2026",
+    "bajada": "La capital jujeña celebró la diversidad con música, arte y reclamos de igualdad.",
+    "cuerpo": "San Salvador de Jujuy vivió una jornada de orgullo donde las calles céntricas se convirtieron en escenario de celebración, visibilidad y reivindicación de derechos, con decenas de personas de distintas edades y colectivos participando, según El Tribuno de Jujuy.\n\nLos puestos artísticos y decorativos animaron la Glorieta, mientras Orlando Martín, integrante de la organización de la marcha, destacó el lema 'ante el odio, nuestro orgullo es resistencia' y la necesidad de seguir pidiendo igualdad de derechos, según la entrevista realizada por el medio.\n\nParalelamente, se realizó una jornada de prevención de salud sexual en la plaza Belgrano, con testeos gratuitos de VIH y sífilis, y la marcha incluyó reclamos de justicia por el caso de Miguel Ángel Coria, cuyo juicio oral está previsto para el 13 de enero en Bolivia.",
+    "seccion": "sociedad",
+    "copy_facebook": "San Salvador de Jujuy se llenó de colores y música en la Marcha del Orgullo 🌈. La comunidad reivindicó derechos y recordó el caso de Miguel Ángel Coria. Conocé más detalles en el artículo.",
+    "copy_instagram": "🎉 Orgullo en las calles de San Salvador de Jujuy\n🎨 Arte, música y banderas por la diversidad\n✊ Reclamos por igualdad y justicia para Miguel Ángel Coria",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Orgullo",
+     "#Diversidad",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se indica la cantidad exacta de participantes",
+     "No se especifican otros nombres de organizadores aparte de Orlando Martín"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-11-29-0-39-0-jujuy-se-vistio-de-orgullo-para-celebrar-la-diversidad"
+  },
+  "de10b606b2": {
+   "nota": {
+    "titulo": "Municipalidad de Jujuy lanza programa Rentas en tu Barrio",
+    "bajada": "El municipio capitalino inicia mañana una ronda de atención para acercar los servicios de Rentas a los vecinos de la ciudad.",
+    "cuerpo": "La Municipalidad de la capital jujeña pondrá en marcha mañana el programa Rentas en tu Barrio, una iniciativa que busca acercar los servicios y la información del área impositiva a los vecinos de distintos sectores de la ciudad.\n\nLa directora general de Rentas, Marcela Gómez, explicó que el objetivo es fortalecer la cercanía con la comunidad y facilitar el acceso a la información municipal, ofreciendo informes, respondiendo consultas y dando a conocer los beneficios disponibles.\n\nEl programa atenderá mañana de 9 a 12 hs en AP5, Lote 24, Remanente 1, y el próximo jueves, en el mismo horario, en Manzana 2 Lote 1 del barrio El Obrero.",
+    "seccion": "sociedad",
+    "copy_facebook": "Mañana la Municipalidad de Jujuy comienza el programa Rentas en tu Barrio para acercar información impositiva a los vecinos. Se atenderá en AP5, Lote 24, Remanente 1 de 9 a 12 hs y luego en barrio El Obrero. Conocé los detalles aquí 📋🔎",
+    "copy_instagram": "📍 Programa Rentas en tu Barrio arranca mañana en Jujuy.\n🕘 De 9 a 12 hs en AP5, Lote 24, Remanente 1.\n📚 Información sobre impuestos y beneficios.\n➡️ El jueves, mismo horario, en El Obrero.",
+    "hashtags": [
+     "#Jujuy",
+     "#Municipalidad",
+     "#Rentas",
+     "#ElObrero",
+     "#AP5",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Fecha exacta del inicio (mañana) no está especificada en el artículo",
+     "Confirmar si el programa se extenderá a otros barrios además de los citados"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-11-29-0-54-0-rentas-en-tu-barrio"
+  },
+  "6463f6faed": {
+   "nota": {
+    "titulo": "Intendenta de Maimará descarta avanzar con la figura de viceintendente",
+    "bajada": "Según El Tribuno de Jujuy, la intendenta Susana Prieto considera que aún no existen las condiciones para crear el cargo de viceintendente y pide reforzar la coordinación entre Ejecutivo y Legislativo.",
+    "cuerpo": "Maimará, en el noroeste de Jujuy, está viviendo un debate institucional sobre la posible incorporación de la figura del viceintendente. La intendenta Susana Prieto, consultada por El Tribuno de Jujuy, indicó que el tema “todavía debe analizarse” y que el municipio necesita primero “ordenar la casa” fortaleciendo la relación entre los poderes ejecutivo y legislativo.\n\nPrieto también habló del proyecto de coparticipación municipal, señalando que la municipalidad ya envió sus inquietudes a los organismos correspondientes para garantizar la previsibilidad salarial de los empleados municipales. Aseguró que, aunque los servicios se siguen prestando, el crecimiento poblacional genera nuevas demandas que requieren recursos adicionales.\n\nFinalmente, la intendenta resaltó la importancia del trabajo conjunto con los municipios de la Quebrada, describiendo una agenda de apoyo mutuo y una relación de diálogo con el gobierno provincial que permite recibir acompañamiento financiero cuando es necesario.",
+    "seccion": "politica",
+    "copy_facebook": "La intendenta de Maimará, Susana Prieto, dijo que aún no hay condiciones para crear el cargo de viceintendente y llamó a reforzar la coordinación entre Ejecutivo y Legislativo. Además, recordó la necesidad de garantizar salarios municipales mediante la coparticipación. Lee la nota completa aquí 📖🗣️",
+    "copy_instagram": "🤝 La intendenta de Maimará pide fortalecer la cooperación entre Ejecutivo y Legislativo.\n💼 Se busca garantizar salarios municipales con la coparticipación.\n📍 El debate sigue en la provincia.",
+    "hashtags": [
+     "#Jujuy",
+     "#Maimará",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Política"
+    ],
+    "verificar": [
+     "Faltan datos sobre el calendario de la próxima discusión legislativa sobre el viceintendente"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/municipios/2026-11-29-0-59-0-no-estamos-en-condiciones-de-hablar-de-un-viceintendente"
+  },
+  "4f19a3b67b": {
+   "nota": {
+    "titulo": "Amérian Hotels abre su hotel 24 en Jujuy junto a Grupo Villanueva",
+    "bajada": "La cadena hotelera Amérian inauguró su establecimiento número 24 en la provincia de Jujuy, en colaboración con la familia Villanueva.",
+    "cuerpo": "Jujuy se suma a la red de Amérian Hotels con la apertura de su vigésimo cuarto establecimiento, una operación realizada de la mano del Grupo Villanueva. La empresa destacó el orgullo de estar presente en la provincia y el acompañamiento desde la fase inicial de construcción.\n\nSegún el propio portavoce de la cadena, Amérian es la mayor cadena hotelera con capitales argentinos y busca estar presente en todas las provincias del país. El proyecto contempla que al menos una de sus cuatro marcas opere en cada jurisdicción, y en aquellas donde ya tiene una fuerte presencia se evalúan nuevas oportunidades de expansión.\n\nEl crecimiento de la compañía se apoya en una política de recursos humanos y capacitación constante, gestionada a través de su academia interna. Especialistas de áreas como marketing, calidad y operaciones imparten entrenamiento permanente para reforzar la atención al cliente y la gestión de los hoteles.",
+    "seccion": "economia",
+    "copy_facebook": "Amérian Hotels celebra la apertura de su 24° hotel en Jujuy, en alianza con Grupo Villanueva. La cadena avanza en su objetivo de estar presente en todas las provincias argentinas. Conocé más en el artículo 👉",
+    "copy_instagram": "🏨 Amérian llega a Jujuy con su hotel 24\n🤝 Asociación con Grupo Villanueva\n🚀 Expansión a todo el país",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Amérian",
+     "#GrupoVillanueva",
+     "#LaManchaDigital",
+     "#Turismo",
+     "#Economía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-11-29-0-0-0-estar-presentes-en-todas-las-provincias"
+  },
+  "a111b5b176": {
+   "nota": {
+    "titulo": "Inauguración del Hotel Amérian Jujuy con presencia del vicegobernador",
+    "bajada": "El vicegobernador Alberto Bernis participó en la apertura del Hotel Amérian Jujuy, un proyecto privado que suma 60 empleos y refuerza el turismo provincial.",
+    "cuerpo": "La ceremonia tuvo lugar en la ciudad de San Salvador de Jujuy, donde se dio inicio al nuevo Hotel Amérian Jujuy, una inversión del sector privado que se suma a la oferta hotelera provincial.\n\nParticiparon el vicegobernador Alberto Bernis, el gobernador Carlos Sadir, el intendente Raúl Jorge y representantes de Amérian Hotels y del Grupo Villanueva, entre otros invitados. El evento incluyó un flashmob, una presentación musical y la tradicional cinta de corte.\n\nBernis resaltó la confianza que la inversión privada muestra en el potencial turístico de Jujuy, mientras que el Grupo Villanueva informó la generación de 60 puestos de trabajo y el compromiso de ofrecer un servicio de calidad.",
+    "seccion": "economia",
+    "copy_facebook": "El vicegobernador Alberto Bernis estuvo presente en la apertura del Hotel Amérian Jujuy, una apuesta del sector privado al turismo provincial. La obra generó 60 puestos de trabajo y refuerza la actividad económica de la región. 🎉🏨",
+    "copy_instagram": "🛎️ Inauguraron el Hotel Amérian en San Salvador de Jujuy.\nVicegobernador Bernis destacó la inversión privada.\n60 nuevos empleos para la provincia.\nTurismo en crecimiento. 🌄",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#HotelAmérian",
+     "#Turismo",
+     "#LaManchaDigital",
+     "#Economía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-11-29-0-0-0-alberto-bernis-estuvo-presente-en-la-apertura-del-hotel-amerian-jujuy"
   }
  },
  "offset": 914301833,
@@ -12011,12 +12152,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "buscan dar final hacia jujuy paso perico primer talleres todo zapla",
-  "jujuy pedido recuperaron secuestro tenia tribuno vehiculo",
-  "interceptan jujuy pedidos secuestro tribuno vehiculos",
-  "agredio colegio joven jujuy pareja salidad tribuno",
-  "acusado asesinar detienen joven jujuy primo propio tribuno",
-  "choco control efectivo eludio jujuy muerte provoco tribuno",
   "acerca ciudadana informacion jujuy participacion tribuno vecinos",
   "aplicar desafios jujuy juvenil nuevo penal regimen tribuno",
   "celular detenidos dos hombres jujuy sustraer telefono tribuno",
@@ -12410,7 +12545,13 @@
   "alerta amarilla jujuy ledesma palpala pasa pedro puna san todo viene",
   "calles completamente destruidas jujuy momento obras palpala",
   "alerta amarilla emitieron fuertes gran jujuy parte provincia somos tormentas",
-  "adolescente busqueda desesperada desparecio escuela jujena jujuy pasa"
+  "adolescente busqueda desesperada desparecio escuela jujena jujuy pasa",
+  "aventaja cinco encuentra jujuy kicillof milei peronismo puntos todavia",
+  "celebrar diversidad jujuy orgullo vistio",
+  "barrio jujuy rentas tribuno",
+  "condiciones estamos hablar jujuy tribuno viceintendente",
+  "estar jujuy presentes provincias todas tribuno",
+  "alberto amerian apertura bernis estuvo hotel jujuy presente"
  ],
  "cola_redes": [],
  "manuales": {
