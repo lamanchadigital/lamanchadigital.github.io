@@ -1645,7 +1645,9 @@
   "tag:google.com,2013:googlealerts/feed:4312378560942063495",
   "url:jujuyalmomento.com/palpala/palpala-obras-y-calles-completamente-destruidas-n210399",
   "tag:google.com,2013:googlealerts/feed:4885004865439230995",
-  "url:somosjujuy.com.ar/jujuy/emitieron-una-alerta-amarilla-tormentas-fuertes-gran-parte-provincia-n127888"
+  "url:somosjujuy.com.ar/jujuy/emitieron-una-alerta-amarilla-tormentas-fuertes-gran-parte-provincia-n127888",
+  "tag:google.com,2013:googlealerts/feed:10425094429783478525",
+  "url:quepasajujuy.com.ar/jujuy/fue-a-la-escuela-y-desparecio-desesperada-bu"
  ],
  "pendientes": {
   "a89a382273": {
@@ -11893,6 +11895,29 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-11-28-0-10-0-hay-que-poner-las-juventudes-en-el-centro-y-en-la-agenda"
+  },
+  "0bff122d11": {
+   "nota": {
+    "titulo": "Desapareció una adolescente de 16 años en San Salvador de Jujuy",
+    "bajada": "Una chica de 16 años desapareció el viernes 27 de noviembre mientras iba a la escuela, y el CINDAC solicita ayuda para encontrarla.",
+    "cuerpo": "Según Que Pasa Jujuy, la joven Jimena Florencia Coro, de 16 años, no ha sido vista desde el viernes 27 de noviembre, día en que se dirigía a la escuela. La denuncia se realizó al día siguiente y el Comité Interinstitucional de Actuación en Casos de Desaparición de Mujeres, Niñas y Personas de la Diversidad (CINDAC) pidió colaboración para ubicarla.\n\nJimena vive en el barrio Punta Diamante, en San Salvador de Jujuy, y se describe como una adolescente de 1,60 m, contextura media y delgada, tez trigueña, pelo largo, lacio y negro, y ojos marrones oscuros.\n\nEn el momento de su última aparición llevaba el uniforme escolar: camisa blanca, corbata verde, pantalón y zapatos negros, buzo gris y mochila negra.\n\nEl llamado a la comunidad invita a quien tenga información a comunicarse al 911 o a los teléfonos 388‑6828607 y 388‑6860239, o acercarse a la comisaría más cercana para colaborar con la búsqueda.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una adolescente de 16 años desapareció al dirigirse a la escuela en San Salvador de Jujuy. El CINDAC pide colaboración para localizarla. 🙏📞",
+    "copy_instagram": "⚠️ Adolescente de 16 años desaparecida.\n🗓️ La última vez vista el 27/11 en su uniforme.\n📍 Vive en Punta Diamante, Jujuy.\n📞 Si sabés algo, llamá al 911 o a los números indicados.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Desaparición",
+     "#CINDAC",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": [
+     "No se conoce el lugar donde se encuentra la menor",
+     "Falta confirmar si la desaparición fue forzada o voluntaria"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/fue-a-la-escuela-y-desparecio-desesperada-bu/"
   }
  },
  "offset": 914301832,
@@ -12009,7 +12034,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "gas jujuy momento natural palpala piden policial presencia tipas vecinos",
   "buscan dar final hacia jujuy paso perico primer talleres todo zapla",
   "jujuy pedido recuperaron secuestro tenia tribuno vehiculo",
   "interceptan jujuy pedidos secuestro tribuno vehiculos",
@@ -12408,7 +12432,8 @@
   "agenda centro jujuy juventudes poner tribuno",
   "alerta amarilla jujuy ledesma palpala pasa pedro puna san todo viene",
   "calles completamente destruidas jujuy momento obras palpala",
-  "alerta amarilla emitieron fuertes gran jujuy parte provincia somos tormentas"
+  "alerta amarilla emitieron fuertes gran jujuy parte provincia somos tormentas",
+  "adolescente busqueda desesperada desparecio escuela jujena jujuy pasa"
  ],
  "cola_redes": [],
  "manuales": {
