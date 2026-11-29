@@ -11976,33 +11976,9 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/nota/2026-11-29-0-54-0-rentas-en-tu-barrio"
-  },
-  "58a454c9b1": {
-   "nota": {
-    "titulo": "Jujuy celebra su 19ª Marcha del Orgullo desde la plaza Belgrano",
-    "bajada": "La 19ª Marcha del Orgullo LGTBIQ+ reunió a organizaciones, activistas y vecinos en la plaza Belgrano, combinando cultura, salud y reclamos de derechos.",
-    "cuerpo": "La jornada comenzó a las 16 hs en la plaza Belgrano y, a partir de las 19, la marcha siguió por las calles del centro, bajo el lema “Ante el odio, nuestro orgullo es la resistencia”.\n\nSe alternaron espectáculos en vivo, talleres culturales y espacios de promoción de la salud, además de homenajes a referentes de la comunidad por su trayectoria.\n\nLos organizadores presentaron varias demandas: una ley provincial contra la discriminación, la incorporación de Jujuy al cupo laboral travesti‑trans, políticas habitacionales, la aplicación plena de la Educación Sexual Integral y la garantía de derechos para niños, niñas y adolescentes trans y no binarios.\n\nEn el marco de la salud, se ofrecieron pruebas de VIH y sífilis, distribución de preservativos e información preventiva con la participación de ONG locales.\n\nLa Comisión Organizadora de la Marcha del Orgullo de Jujuy (Comojujuy) mantuvo la convocatoria abierta a toda la comunidad y anunció la tradicional recorrida por el centro de la ciudad, según la fuente.",
-    "seccion": "sociedad",
-    "copy_facebook": "La 19ª Marcha del Orgullo se vivió en la plaza Belgrano con música, actividades de salud y pedidos de derechos. Organizada por Comojujuy, la jornada incluyó pruebas de VIH y reconocimientos a activistas. 🌈✊",
-    "copy_instagram": "🎉 La 19ª Marcha del Orgullo iluminó la plaza Belgrano.\nCultura, salud y reclamos de igualdad en una sola jornada.\nTesteo de VIH y sífilis disponible para todos.\n#OrgulloJujuy",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#OrgulloLGTBIQ",
-     "#Comojujuy",
-     "#Diversidad",
-     "#DerechosHumanos"
-    ],
-    "verificar": [
-     "Falta la fecha exacta del evento.",
-     "No se indican cifras de asistencia."
-    ]
-   },
-   "fuente": "https://www.quepasajujuy.com.ar/jujuy/jujuy-vive-una-nueva-marcha-del-orgullo-desde-plaza-belgrano/"
   }
  },
- "offset": 914301839,
+ "offset": 914301841,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12070,7 +12046,7 @@
   "assets/fondos/policiales/policía.jpg": 3,
   "assets/fondos/politica/politica1.jpg": 3,
   "assets/fondos/sociedad/calle2.jpg": 2,
-  "assets/fondos/sociedad/escuela.jpg": 4,
+  "assets/fondos/sociedad/escuela.jpg": 5,
   "assets/fondos/politica/politica2.jpg": 3,
   "assets/fondos/politica/politica9.jpg": 3,
   "assets/fondos/sociedad/calle.jpg": 4,
@@ -12517,7 +12493,26 @@
   "alberto amerian apertura bernis estuvo hotel jujuy presente",
   "belgrano jujuy marcha nueva orgullo plaza vive"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy celebra su 19ª Marcha del Orgullo desde la plaza Belgrano",
+   "url": "https://lamanchadigital.github.io/2026/11/29/jujuy-celebra-su-19a-marcha-del-orgullo-desde-la-plaza-belgr-d5b3.html",
+   "imagen": "/assets/placas/2026-11-29-jujuy-celebra-su-19a-marcha-del-orgullo-desde-la-plaza-belgr-d5b3.jpg",
+   "copy_facebook": "La 19ª Marcha del Orgullo se vivió en la plaza Belgrano con música, actividades de salud y pedidos de derechos. Organizada por Comojujuy, la jornada incluyó pruebas de VIH y reconocimientos a activistas. 🌈✊",
+   "copy_instagram": "🎉 La 19ª Marcha del Orgullo iluminó la plaza Belgrano.\nCultura, salud y reclamos de igualdad en una sola jornada.\nTesteo de VIH y sífilis disponible para todos.\n#OrgulloJujuy",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#OrgulloLGTBIQ",
+    "#Comojujuy",
+    "#Diversidad",
+    "#DerechosHumanos"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
