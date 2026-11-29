@@ -1667,7 +1667,9 @@
   "tag:google.com,2013:googlealerts/feed:961275722694081718",
   "url:jujuyaldia.com.ar/2026/11/29/jujuy-rige-una-alerta-amarilla-por-tormentas-en-varias-localidades-y-zonas-de-montana",
   "tag:google.com,2013:googlealerts/feed:16415426828258638923",
-  "url:ascensodelinterior.com.ar/noticias/37056/mir-los-partidos-del-torneo-regional-en-vivo"
+  "url:ascensodelinterior.com.ar/noticias/37056/mir-los-partidos-del-torneo-regional-en-vivo",
+  "tag:google.com,2013:googlealerts/feed:11545440075145029816",
+  "url:sansalvadordejujuy.gob.ar/guerreros-del-gran-jujuy-mas-de-80-pugilistas-participaron-del-primer-torneo-de-boxeo-amateur-y-mayores"
  ],
  "pendientes": {
   "a89a382273": {
@@ -11982,6 +11984,29 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/nota/2026-11-29-0-54-0-rentas-en-tu-barrio"
+  },
+  "28527537b6": {
+   "nota": {
+    "titulo": "Más de 80 pugilistas compiten en el primer torneo “Guerreros del Gran Jujuy”",
+    "bajada": "El municipio de San Salvador de Jujuy abrió la jornada inaugural del certamen intermunicipal en el Multiespacio Santa Rita, con la presencia del intendente y la participación de atletas de seis localidades.",
+    "cuerpo": "Con la presencia del intendente Raúl “Chuli” Jorge, la Municipalidad de San Salvador de Jujuy dio inicio al Torneo de Boxeo Amateur y Mayores “Guerreros del Gran Jujuy” en el Multiespacio Santa Rita, congregando a más de 80 pugilistas infantiles y adultos de la capital, Perico, El Carmen, San Antonio, Monterrico y Palpalá.\n\nEl certamen, articulado con la Asociación Mundial de Boxeo (WBA), contó con exhibiciones de boxeo infantil sin contacto, diez categorías masculinas para mayores y cuatro categorías femeninas, ofreciendo una propuesta de integración deportiva a nivel metropolitano.\n\nEl intendente destacó el valor social del evento y la intención de unir a los municipios del Gran Jujuy mediante el deporte, mientras que el secretario de Desarrollo Humano, Gustavo Muro, subrayó la convocatoria amplia y el potencial del boxeo como herramienta de inclusión y prevención. La concejal y ex campeona mundial Brenda “Pumita” Carabajal resaltó el éxito de la convocatoria y la creación de la Comisión Municipal de Boxeo para proteger a los atletas.\n\nFederico Dotti, entrenador de la Escuela Municipal de Boxeo, informó que la inscripción superó las expectativas para una primera edición y señaló que el torneo servirá como base para futuros selectivos que representen al Gran Jujuy. (Según la Municipalidad de San Salvador de Jujuy)",
+    "seccion": "deportes",
+    "copy_facebook": "El primer torneo “Guerreros del Gran Jujuy” reunió a más de 80 niños y adultos del Gran Jujuy en el Multiespacio Santa Rita. Una iniciativa del municipio y la WBA que busca integrar a barrios y familias. 🥊👊",
+    "copy_instagram": "🏆 Más de 80 pugilistas debutaron en el torneo intermunicipal.\n🤝 El evento unió a atletas de San Salvador, Perico, El Carmen, San Antonio, Monterrico y Palpalá.\n¡El boxeo como herramienta de inclusión y encuentro familiar!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Boxeo",
+     "#Deporte",
+     "#GranJujuy",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": [
+     "Confirmar número exacto de participantes adultos e infantiles"
+    ]
+   },
+   "fuente": "https://www.sansalvadordejujuy.gob.ar/guerreros-del-gran-jujuy-mas-de-80-pugilistas-participaron-del-primer-torneo-de-boxeo-amateur-y-mayores/"
   }
  },
  "offset": 914301844,
@@ -12098,7 +12123,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "acero edicion festival jujuy momento nueva palpala vivira",
   "ante argentinos jujuy leon mensaje milei nos papa pasa reunir tiene xiv",
   "abandono basurales blanco crecen denuncian jujuy momento rio vecinos",
   "banderas barrio buscan jujuy mayo momento palpala politicas unir",
@@ -12497,7 +12521,8 @@
   "belgrano jujuy marcha nueva orgullo plaza vive",
   "canos endurecer escape jujuy molestos momento multas palpala piden ruidos",
   "alerta amarilla jujuy localidades montana rige tormentas varias zonas",
-  "ascenso interior mira partidos regional torneo vivo"
+  "ascenso interior mira partidos regional torneo vivo",
+  "boxeo gran guerreros jujuy participaron primer pugilistas torneo"
  ],
  "cola_redes": [],
  "manuales": {
