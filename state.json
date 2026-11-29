@@ -11994,12 +11994,12 @@
   "assets/fondos/sociedad/images (4).jpg": 5,
   "assets/fondos/deportes/images (1).jpg": 3,
   "assets/fondos/sociedad/images.jpg": 5,
-  "assets/fondos/resumen/1764872970097.webp": 8,
+  "assets/fondos/resumen/1764872970097.webp": 9,
   "assets/fondos/sociedad/images (1).jpg": 4,
   "assets/fondos/sociedad/images (5).jpg": 5,
   "assets/fondos/sociedad/images (7).jpg": 4,
   "assets/fondos/policiales/images (1).jpg": 4,
-  "assets/fondos/resumen/images.jpg": 9,
+  "assets/fondos/resumen/images.jpg": 10,
   "assets/fondos/policiales/images (2).jpg": 4,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 9,
   "assets/fondos/deportes/images (7).jpg": 2,
@@ -12541,7 +12541,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261129": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 29 de noviembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/11/29/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-11-29-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: domingo 29 de noviembre\n\n• Desapareció una adolescente de 16 años en San Salvador de Jujuy\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: domingo 29 de noviembre\n\n• Desapareció una adolescente de 16 años en San Salvador de Jujuy\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-11-28"
+ "resumen_redes": "2026-11-29"
 }
