@@ -12239,25 +12239,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/jornada/jornada-prevencion-del-vih-estudiantes-secundarios-palpala-n210595"
   },
-  "acb7acdda6": {
-   "nota": {
-    "titulo": "Alerta amarilla por tormentas en Jujuy se extiende hasta el miércoles 2",
-    "bajada": "El Servicio Meteorológico Nacional mantiene la alerta amarilla con tormentas fuertes para los Valles, Yungas y la Quebrada de Humahuaca hasta el 2 de diciembre, según Que Pasa Jujuy.",
-    "cuerpo": "El Servicio Meteorológico Nacional (SMN) prorrogó la alerta amarilla por tormentas fuertes hasta el miércoles 2 de diciembre, cubriendo los Valles, las Yungas y parte de la Quebrada de Humahuaca.\n\nSegún el SMN, se esperan lluvias aisladas pero intensas, con acumulados de 20 a 40 mm que pueden superar ese rango en algunos puntos, granizo ocasional, rayos frecuentes y ráfagas de viento.\n\nLos horarios de mayor riesgo son: lunes 30 y martes 1, tormentas se esperan en la noche para localidades como El Carmen, Ledesma, Palpalá, San Antonio, San Pedro, Santa Bárbara, Valle Grande y zonas bajas de Doctor Manuel Belgrano y Tilcara; el martes también incluye zonas montañosas de Doctor Manuel Belgrano, Humahuaca, Tilcara y Tumbaya; el miércoles 2 la mayor actividad se prevé en la mañana para las mismas áreas.\n\nSe recomienda no salir sin necesidad, asegurar objetos sueltos, evitar refugiarse bajo árboles o postes, no transitar por calles anegadas y desconectar aparatos eléctricos ante la presencia de rayos; en caso de emergencia, llamar al 911.",
-    "seccion": "sociedad",
-    "copy_facebook": "⚠️ El SMN mantiene la alerta amarilla por tormentas en Jujuy hasta el miércoles 2. Se esperan lluvias intensas, granizo y ráfagas en Valles, Yungas y la Quebrada. Consultá los horarios por zona y tomá precauciones.",
-    "copy_instagram": "🚨 Alerta amarilla en Jujuy hasta el 2/12\nTormentas fuertes en Valles, Yungas y Quebrada\nRevisá horarios por zona y cuidá tu seguridad\n#Jujuy",
-    "hashtags": [
-     "#Jujuy",
-     "#Palpalá",
-     "#LaManchaDigital",
-     "#Tormentas",
-     "#AlertaAmarilla"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.quepasajujuy.com.ar/jujuy/alerta-amarilla-por-tormentas-hasta-el-miercoles-en-jujuy-zonas-y-horarios-dia-por-dia/"
-  },
   "228f693594": {
    "nota": {
     "titulo": "Zapla se clasifica a la final por el ascenso al Federal A",
@@ -12277,29 +12258,9 @@
     "verificar": []
    },
    "fuente": "https://www.jujuyalmomento.com/torneo-regional-amateur/zapla-esta-la-final-el-ascenso-al-federal-a-n210568"
-  },
-  "812fe4c913": {
-   "nota": {
-    "titulo": "Alerta amarilla por fuertes tormentas se extiende hasta el miércoles en Jujuy",
-    "bajada": "El Servicio Meteorológico Nacional mantuvo la alerta amarilla para Valles, Yungas y parte de la Quebrada de Humahuaca hasta el 2 de diciembre.",
-    "cuerpo": "El Servicio Meteorológico Nacional extendió la alerta amarilla por fuertes tormentas hasta el miércoles 2 de diciembre, según la información publicada en SomosJujuy.\n\nLa zona afectada incluye Valles, Yungas y parte de la Quebrada de Humahuaca; el lunes 30 de noviembre la alerta abarca localidades como El Carmen, Ledesma, Palpalá, San Antonio, San Pedro, Santa Bárbara, Valle Grande y zonas bajas de Doctor Manuel Belgrano y Tilcara, con precipitaciones esperadas en la noche.\n\nEl martes 1 de diciembre la alerta se mantiene en los mismos municipios y se añaden zonas montañosas de Doctor Manuel Belgrano, Humahuaca, Tilcara y Tumbaya, con lluvias previstas también en la noche. El miércoles 2 de diciembre se espera que las tormentas lleguen durante la mañana.\n\nSe advierten lluvias y tormentas aisladas, a veces fuertes, con posible granizo, actividad eléctrica frecuente y ráfagas intensas. Se recomienda evitar salir, asegurar objetos, cerrar puertas y ventanas, y desconectar electrodomésticos si el agua entra.",
-    "seccion": "sociedad",
-    "copy_facebook": "Se mantendrá la alerta amarilla por fuertes tormentas en gran parte de Jujuy hasta el miércoles 2 de diciembre. Se esperan lluvias intensas, granizo y ráfagas fuertes, con acumulados de 20 a 40 mm. Consultá la información completa y las recomendaciones en nuestro sitio. 🌧️⚡",
-    "copy_instagram": "⚠️ Alerta amarilla extendida hasta el 2/12.\nLluvias intensas y tormentas en Valles, Yungas y Humahuaca.\nSeguí las recomendaciones y mantenete seguro.\nMás info en el link de la bio. 🌧️",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Alertas",
-     "#Tormentas",
-     "#Clima"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.somosjujuy.com.ar/jujuy/extendieron-alerta-amarilla-fuertes-tormentas-miercoles-jujuy-conoce-zona-alcanzadas-n127948"
   }
  },
- "offset": 914301859,
+ "offset": 914301863,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12331,7 +12292,7 @@
   "assets/fondos/sociedad/plaza.jpg": 5,
   "assets/fondos/economia/economía1.jpg": 5,
   "assets/fondos/deportes/deportes1.jpg": 2,
-  "assets/fondos/sociedad/autos5.jpg": 4,
+  "assets/fondos/sociedad/autos5.jpg": 5,
   "assets/fondos/cultura/musica1.jpg": 3,
   "assets/fondos/cultura/cultura3.jpg": 2,
   "assets/fondos/policiales/policia4.jpg": 3,
@@ -12370,7 +12331,7 @@
   "assets/fondos/sociedad/escuela.jpg": 5,
   "assets/fondos/politica/politica2.jpg": 4,
   "assets/fondos/politica/politica9.jpg": 3,
-  "assets/fondos/sociedad/calle.jpg": 4,
+  "assets/fondos/sociedad/calle.jpg": 5,
   "assets/fondos/deportes/deportes3.jpg": 3,
   "assets/fondos/deportes/deportes5.jpg": 3,
   "assets/fondos/deportes/deportes4.jpg": 3,
@@ -12814,7 +12775,41 @@
   "ascenso federal final jujuy momento zapla",
   "alerta amarilla extendieron fuertes jujuy miercoles tormentas"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Alerta amarilla por tormentas en Jujuy se extiende hasta el miércoles 2",
+   "url": "https://lamanchadigital.github.io/2026/11/30/alerta-amarilla-por-tormentas-en-jujuy-se-extiende-hasta-el-7043.html",
+   "imagen": "/assets/placas/2026-11-30-alerta-amarilla-por-tormentas-en-jujuy-se-extiende-hasta-el-7043.jpg",
+   "copy_facebook": "⚠️ El SMN mantiene la alerta amarilla por tormentas en Jujuy hasta el miércoles 2. Se esperan lluvias intensas, granizo y ráfagas en Valles, Yungas y la Quebrada. Consultá los horarios por zona y tomá precauciones.",
+   "copy_instagram": "🚨 Alerta amarilla en Jujuy hasta el 2/12\nTormentas fuertes en Valles, Yungas y Quebrada\nRevisá horarios por zona y cuidá tu seguridad\n#Jujuy",
+   "hashtags": [
+    "#Jujuy",
+    "#Palpalá",
+    "#LaManchaDigital",
+    "#Tormentas",
+    "#AlertaAmarilla"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Alerta amarilla por fuertes tormentas se extiende hasta el miércoles en Jujuy",
+   "url": "https://lamanchadigital.github.io/2026/11/30/alerta-amarilla-por-fuertes-tormentas-se-extiende-hasta-el-m-7dab.html",
+   "imagen": "/assets/placas/2026-11-30-alerta-amarilla-por-fuertes-tormentas-se-extiende-hasta-el-m-7dab.jpg",
+   "copy_facebook": "Se mantendrá la alerta amarilla por fuertes tormentas en gran parte de Jujuy hasta el miércoles 2 de diciembre. Se esperan lluvias intensas, granizo y ráfagas fuertes, con acumulados de 20 a 40 mm. Consultá la información completa y las recomendaciones en nuestro sitio. 🌧️⚡",
+   "copy_instagram": "⚠️ Alerta amarilla extendida hasta el 2/12.\nLluvias intensas y tormentas en Valles, Yungas y Humahuaca.\nSeguí las recomendaciones y mantenete seguro.\nMás info en el link de la bio. 🌧️",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Alertas",
+    "#Tormentas",
+    "#Clima"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
