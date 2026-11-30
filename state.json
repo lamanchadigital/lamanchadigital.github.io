@@ -12738,7 +12738,8 @@
     "#PartidoPopular"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   },
   {
    "titulo": "Cuyaya superó a Lavalle en penales y avanza a la cuarta fase del Metropolitano",
@@ -12756,7 +12757,8 @@
     "#TodoJujuy"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   },
   {
    "titulo": "Entregan retrato de Güemes a la escuela N° 66 de El Talar",
@@ -12773,7 +12775,8 @@
     "#cultura"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   },
   {
    "titulo": "Un jujeño encuentra su nuevo hogar en Valencia, España",
@@ -12790,7 +12793,8 @@
     "#Sociedad"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   },
   {
    "titulo": "Jujuy asume la Comisión de Jurado de Enjuiciamiento del Fofecma",
@@ -12807,7 +12811,8 @@
     "#Argentina"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   }
  ],
  "manuales": {
