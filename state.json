@@ -12328,34 +12328,9 @@
     "verificar": []
    },
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399"
-  },
-  "2c8c2795a5": {
-   "nota": {
-    "titulo": "Policía recuperó una moto con pedido de secuestro en Palpalá",
-    "bajada": "En un control vehicular nocturno, la policía de Palpalá interceptó una motocicleta con una orden de secuestro vigente y la trasladó a la comisaría.",
-    "cuerpo": "Durante la noche del domingo, efectivos de la Policía de Palpalá realizaron un control vehicular en la intersección de Av. África y calle Saavedra.\n\nAl intentar evadir el operativo, el motociclista fue detenido. La consulta al sistema SIFCOP reveló que la moto tenía un pedido de secuestro vehicular activo.\n\nPor ello, tanto el conductor como el vehículo fueron llevados a la dependencia policial, donde se iniciaron las actuaciones correspondientes.\n\nLa medida forma parte de los esfuerzos de la autoridad local para combatir la recuperación de vehículos sustraídos.",
-    "seccion": "policiales",
-    "copy_facebook": "🚔 La policía de Palpalá detuvo una moto con pedido de secuestro durante un control nocturno. El conductor y el vehículo fueron trasladados a la comisaría para iniciar las diligencias. Conocé más detalles en el link.",
-    "copy_instagram": "🚨 Control nocturno en Palpalá\n🚲 Moto interceptada con secuestro vigente\nConductor y vehículo llevados a comisaría\nSeguimos la seguridad en la ciudad",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Seguridad",
-     "#Moto",
-     "#SIFCOP"
-    ],
-    "verificar": [
-     "Confirmar la fecha exacta del operativo",
-     "Verificar si se registraron lesiones o daños",
-     "Indicar la unidad policial que realizó el control"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/policiales/2026-11-30-12-9-0-palpala-recuperan-una-moto-con-pedido-de-secuestro"
   }
  },
- "offset": 914301863,
+ "offset": 914301865,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12437,7 +12412,7 @@
   "assets/fondos/cultura/images (1).jpg": 2,
   "assets/fondos/deportes/images (2).jpg": 3,
   "assets/fondos/cultura/images (7).jpg": 1,
-  "assets/fondos/policiales/images (3).jpg": 4,
+  "assets/fondos/policiales/images (3).jpg": 5,
   "assets/fondos/policiales/images.jpg": 4,
   "assets/fondos/policiales/images (5).jpg": 4,
   "assets/fondos/sociedad/images (6).jpg": 5,
@@ -12870,7 +12845,26 @@
   "anegamientos ejecuto granizo limpieza operativo palpala temporal",
   "jujuy moto palpala pedido recuperan secuestro tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Policía recuperó una moto con pedido de secuestro en Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/11/30/policia-recupero-una-moto-con-pedido-de-secuestro-en-palpala-0285.html",
+   "imagen": "/assets/placas/2026-11-30-policia-recupero-una-moto-con-pedido-de-secuestro-en-palpala-0285.jpg",
+   "copy_facebook": "🚔 La policía de Palpalá detuvo una moto con pedido de secuestro durante un control nocturno. El conductor y el vehículo fueron trasladados a la comisaría para iniciar las diligencias. Conocé más detalles en el link.",
+   "copy_instagram": "🚨 Control nocturno en Palpalá\n🚲 Moto interceptada con secuestro vigente\nConductor y vehículo llevados a comisaría\nSeguimos la seguridad en la ciudad",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Seguridad",
+    "#Moto",
+    "#SIFCOP"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
