@@ -1689,7 +1689,19 @@
   "tag:google.com,2013:googlealerts/feed:11879599388779906494",
   "url:eltribunodejujuy.com/judiciales/2026-11-29-19-43-0-dos-hombres-alcoholizados-chocaron-contra-una-casa",
   "tag:google.com,2013:googlealerts/feed:4728632414727186726",
-  "url:eltribuno.com/salta/2026-11-29-15-45-0-furor-por-nadie-dice-nada-en-salta-para-los-fans-supero-las-expectativas"
+  "url:eltribuno.com/salta/2026-11-29-15-45-0-furor-por-nadie-dice-nada-en-salta-para-los-fans-supero-las-expectativas",
+  "tag:google.com,2013:googlealerts/feed:4359388326216576580",
+  "url:soloascenso.com.ar/notas/concepcion-fc-tucuman-altos-hornos-zapla/altos-hornos-zapla-gano-por-penales-y-suena-con-el-ascenso/234801",
+  "tag:google.com,2013:googlealerts/feed:10051890109169192864",
+  "url:somosjujuy.com.ar/politica/javier-milei-celebro-resultado-elecciones-espana-gano-libertad-perdio-socialismo-n127943/amp",
+  "tag:google.com,2013:googlealerts/feed:523373091912552572",
+  "url:todojujuy.com/cuyaya-elimino-lavalle-penales-y-avanzo-la-cuarta-fase-del-torneo-metropolitano-n299520",
+  "tag:google.com,2013:googlealerts/feed:13001200474026403358",
+  "url:eltribunodejujuy.com/municipios/2026-11-30-0-38-0-entregaron-un-retrato-de-guemes-a-escuela-de-el-talar",
+  "tag:google.com,2013:googlealerts/feed:9862663651852363855",
+  "url:eltribunodejujuy.com/informacion-general/2026-11-30-0-33-0-se-enamoro-de-valencia-donde-las-sierras-besan-el-mar",
+  "tag:google.com,2013:googlealerts/feed:12939712921029614960",
+  "url:eltribunodejujuy.com/informacion-general/2026-11-30-0-32-0-jujuy-a-cargo-de-la-comision-de-jurado-de-enjuiciamiento"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12170,6 +12182,142 @@
     ]
    },
    "fuente": "https://www.eltribuno.com/salta/2026-11-29-15-45-0-furor-por-nadie-dice-nada-en-salta-para-los-fans-supero-las-expectativas"
+  },
+  "c98125cc09": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla se consagró en penales y persigue el ascenso al Federal A",
+    "bajada": "El Merengue de Palpalá superó a Concepción FC en la ida y, tras perder 2-1 en Tucumán, se impuso 5-4 en la tanda de penales, asegurando la clasificación a la final nacional del Torneo Regional Federal Amateur.",
+    "cuerpo": "Altos Hornos Zapla logró una clasificación histórica en el Torneo Regional Federal Amateur, convirtiéndose en finalista de la definición nacional para el ascenso al Federal A.\n\nEn la serie contra Concepción FC de Tucumán, el Merengue se impuso en el primer partido, pero perdió 2-1 en la vuelta disputada en territorio tucumano, con goles de Estrada y Romano para el local y un tanto de Serrano para Zapla, dejando el marcador global 2-2.\n\nLa definición se resolvió en la tanda de penales, donde Zapla mostró mayor efectividad y se quedó con la victoria 5-4, desatando la fiesta de su gente.\n\nCon ese triunfo, Altos Hornos Zapla se coronó campeón de la Región Norte y garantizó su lugar en la final nacional, manteniendo vivo su objetivo de volver al Torneo Federal A, según Solo Ascenso.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla volvió a brillar y se clasificó a la final nacional tras ganar en penales ⚽️. Un paso importante para volver al Federal A. Lee la nota completa.",
+    "copy_instagram": "Altos Hornos Zapla se consagró en penales 💪\nClasificó a la final nacional del Regional Amateur\nSueña con regresar al Federal A\nSegún Solo Ascenso",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#TorneoRegional",
+     "#Fútbol",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del partido de vuelta",
+     "Verificar si hubo algún otro gol en la primera partida de la serie"
+    ]
+   },
+   "fuente": "https://www.soloascenso.com.ar/notas/concepcion-fc-tucuman-altos-hornos-zapla/altos-hornos-zapla-gano-por-penales-y-suena-con-el-ascenso/234801"
+  },
+  "2b9be84b63": {
+   "nota": {
+    "titulo": "Milei felicita al PP por victoria en elecciones de España",
+    "bajada": "El presidente argentino celebró en X el triunfo del Partido Popular y el avance de Vox en España.",
+    "cuerpo": "San Salvador de Jujuy, 30 abr 2024 – El presidente Javier Milei utilizó su cuenta de X para felicitar al Partido Popular tras su amplio triunfo en las elecciones generales de España, describiendo el resultado como “ganó la libertad, perdió el socialismo”.\n\nMilei también elogió a Alberto Núñez Feijóo y a su amigo Santiago Abascal, señalando que la coalición entre PP y Vox permitiría poner fin a casi una década de gobiernos socialistas y “abrazar las ideas de la libertad”. Según Somos Jujuy, el PP obtuvo más de 130 escaños y podría formar gobierno con Vox.\n\nEl presidente reiteró su postura crítica hacia el socialismo de Pedro Sánchez y expresó su entusiasmo por lo que denominó “el fin de la decadencia” en España.",
+    "seccion": "politica",
+    "copy_facebook": "Milei celebra desde Argentina la victoria del PP en España 🇪🇸. El presidente elogió la caída del socialismo y el futuro de Vox. Lee la nota completa. 👍",
+    "copy_instagram": "Milei celebra la victoria del PP en España.\n“Ganó la libertad, perdió el socialismo”.\nDesde Jujuy felicita a Feijóo y a Vox. 🙌🇪🇸",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Política",
+     "#España",
+     "#Milei",
+     "#PartidoPopular"
+    ],
+    "verificar": [
+     "No se indican cifras exactas de la participación electoral en España"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/politica/javier-milei-celebro-resultado-elecciones-espana-gano-libertad-perdio-socialismo-n127943/amp"
+  },
+  "036f313649": {
+   "nota": {
+    "titulo": "Cuyaya superó a Lavalle en penales y avanza a la cuarta fase del Metropolitano",
+    "bajada": "Cuyaya venció a Lavalle en la tanda de penales (3-0) tras empatar 2-2, y aseguró su pase a la cuarta fase del Torneo Metropolitano de la Liga Jujeña.",
+    "cuerpo": "El duelo se disputó en la provincia de Jujuy dentro del Torneo Metropolitano de la Liga Jujeña.\n\nLos equipos terminaron igualados 2-2 en los 90 minutos; Zapana y Mealla anotaron para Lavalle, mientras que Luciano Jerez y Pablo Barro marcaron para Cuyaya.\n\nEn la definición por penales, el arquero de Cuyaya, Ezequiel Arjona, conocido como \"el Manco\", detuvo los tres tiros de Lavalle y Cuyaya convirtió los suyos, logrando un 3-0 en la tanda y el pase a la cuarta fase.",
+    "seccion": "deportes",
+    "copy_facebook": "Cuyaya superó a Lavalle en penales y avanza en el Metropolitano ⚽. El partido terminó 2‑2 y el arquero \"el Manco\" fue clave. 👉 Leer más en TodoJujuy.",
+    "copy_instagram": "Cuyaya ganó en penales a Lavalle.\n⚽️ Empate 2‑2, luego 3‑0 en la tanda.\n🙌 Avanzamos a la cuarta fase.",
+    "hashtags": [
+     "#Jujuy",
+     "#LigaJujeña",
+     "#Deportes",
+     "#Cuyaya",
+     "#Lavalle",
+     "#TorneoMetropolitano",
+     "#TodoJujuy"
+    ],
+    "verificar": [
+     "Localidad exacta del partido no especificada en la fuente"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/cuyaya-elimino-lavalle-penales-y-avanzo-la-cuarta-fase-del-torneo-metropolitano-n299520"
+  },
+  "6f7389fea5": {
+   "nota": {
+    "titulo": "Entregan retrato de Güemes a la escuela N° 66 de El Talar",
+    "bajada": "La asociación civil La Gauchita donó una obra del general Martín Miguel de Güemes a la escuela N° 66 de El Talar, según informó El Tribuno de Jujuy.",
+    "cuerpo": "En el distrito de El Talar, en la provincia de Jujuy, la escuela N° 66 recibió un retrato del general Martín Miguel de Güemes.\n\nLa entrega se realizó con la presencia de la presidenta de La Gauchita, Silvia Yapura, la secretaria del establecimiento, Victoria Judit Mendoza, docentes, alumnos e integrantes de la agrupación Gauchos de Güemes de Salta. Yapura explicó que la obra había sido cedida por la Agrupación Tradicionalista “Gauchos de Güemes”.\n\nSegún la directora Mendoza, la comunidad educativa recibió la donación con entusiasmo, ya que la escuela no contaba con una iconografía tan destacada del prójimo héroe de la Independencia. (Según El Tribuno de Jujuy)",
+    "seccion": "cultura",
+    "copy_facebook": "La escuela N° 66 de El Talar recibió un retrato del héroe de la Independencia, donado por la asociación La Gauchita. Los niños y docentes lo recibieron con entusiasmo. 📸✨ Lee la nota completa en nuestro sitio.",
+    "copy_instagram": "📚 La escuela N° 66 de El Talar ahora cuenta con un retrato de Güemes.\n👩‍🏫 La comunidad educativa lo recibió con gran entusiasmo.\nUna donación de La Gauchita que celebra la historia de Jujuy.",
+    "hashtags": [
+     "#ElTalar",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Güemes",
+     "#Escuela66",
+     "#cultura"
+    ],
+    "verificar": [
+     "Falta la fecha exacta de la entrega del retrato"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/municipios/2026-11-30-0-38-0-entregaron-un-retrato-de-guemes-a-escuela-de-el-talar"
+  },
+  "37b9893dcb": {
+   "nota": {
+    "titulo": "Un jujeño encuentra su nuevo hogar en Valencia, España",
+    "bajada": "José María Serapio, originario de Jujuy, decidió emigrar con su familia y hoy vive en Valencia, donde trabaja en mantenimiento de máquinas y descubre la cultura local.",
+    "cuerpo": "San Salvador de Jujuy, la capital provincial, es el lugar de origen de José María Serapio, quien hace tres años decidió dejar la región y buscar nuevas oportunidades.\n\nJunto a su esposa e hijos, viajó primero a Italia y después se estableció en Valencia, España, donde trabaja como técnico de reparación y mantenimiento en la empresa Codere. La adaptación incluyó aprender el horario, el valenciano y distintas costumbres gastronómicas.\n\nEl jujeño destaca la diversidad de sabores locales y la convivencia con niños de distintas nacionalidades, al tiempo que sigue transmitiendo la historia argentina a sus hijos.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un jujeño dejó San Salvador de Jujuy y hoy vive en Valencia, donde trabaja con máquinas de Codere. Conoce cómo la familia se adaptó al nuevo ritmo y a la gastronomía española. 🌍✈️",
+    "copy_instagram": "De Jujuy a Valencia 🇦🇷➡️🇪🇸\nTrabajo en mantenimiento de máquinas\nDescubriendo sabores y costumbres\n¡Una nueva vida en tierras valencianas!",
+    "hashtags": [
+     "#Jujuy",
+     "#Valencia",
+     "#España",
+     "#Migrantes",
+     "#LaManchaDigital",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Falta precisar la ciudad exacta de origen dentro de la provincia de Jujuy",
+     "No se indica la edad exacta de los hijos de José María Serapio"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-11-30-0-33-0-se-enamoro-de-valencia-donde-las-sierras-besan-el-mar"
+  },
+  "d44008a000": {
+   "nota": {
+    "titulo": "Jujuy asume la Comisión de Jurado de Enjuiciamiento del Fofecma",
+    "bajada": "El vicepresidente de la Suprema Corte de Justicia de la provincia fue designado para liderar la nueva comisión en el marco de las Jornadas Nacionales del Foro Federal.",
+    "cuerpo": "En la provincia de Jujuy, el vicepresidente de la Suprema Corte de Justicia y presidente del Consejo de la Magistratura, Mariano Miranda, participó en las 43° Jornadas Nacionales del Foro Federal de Consejos de la Magistratura y Jurados de Enjuiciamiento (Fofecma) en Buenos Aires, donde se decidió que Jujuy asumirá la responsabilidad de la Comisión de Jurado de Enjuiciamiento del organismo.\n\nDurante la asamblea general ordinaria se definieron también las nuevas autoridades del Fofecma, con la presidencia a cargo de Entre Ríos y otras vicepresidencias. La secretaria de Primera Instancia del Juzgado Ambiental, Mercedes Florencia Zamorano, expuso sobre la especialización judicial, y se debatió la transparencia, la independencia y los criterios éticos en la selección de magistrados.",
+    "seccion": "politica",
+    "copy_facebook": "Mariano Miranda, vicepresidente de la Suprema Corte de Jujuy, anunció que la provincia asumirá la Comisión de Jurado de Enjuiciamiento del Fofecma. La medida busca fortalecer la selección y el enjuiciamiento de magistrados a nivel federal. 🔎 Lee la nota completa.",
+    "copy_instagram": "🔎 Jujuy asumirá la Comisión de Jurado de Enjuiciamiento del Fofecma.\n🤝 Se reforzará la transparencia y la independencia en la selección de magistrados.",
+    "hashtags": [
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Justicia",
+     "#Magistratura",
+     "#Fofecma",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta de la asamblea general ordinaria del Fofecma",
+     "Identificar quién será el presidente de la Comisión de Jurado de Enjuiciamiento"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-11-30-0-32-0-jujuy-a-cargo-de-la-comision-de-jurado-de-enjuiciamiento"
   }
  },
  "offset": 914301849,
@@ -12286,12 +12434,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "alternativas juridicas promover ramales tribuno",
-  "almirante ante dificil jujuy paradela partido tribuno",
-  "dijo donde ganarle jujuy martos quien sea tribuno",
-  "detenido efectivos intento jujuy moto robar tribuno",
-  "botin domicilio jujuy millonario sustrajeron tribuno",
-  "boliche crimen detenidos hombre jujuy salida tribuno",
   "derechos discapacidad mediante palpala personas pidieron streaming",
   "controles fondo gratis haran jujuy ojo palpala salud salvador san visual",
   "agresiones comunicados contra delegacion denuncian palpala talleres violencia",
@@ -12685,7 +12827,13 @@
   "altos ascenso federal finalista hornos jujuy paso quedo todo zapla",
   "altos ascenso concepcion interior jujuy tucuman zapla",
   "alcoholizados casa chocaron contra dos hombres jujuy tribuno",
-  "dice expectativas fans furor nada nadie salta supero tribuno"
+  "dice expectativas fans furor nada nadie salta supero tribuno",
+  "altos ascenso gano hornos penales suena zapla",
+  "celebro elecciones espana gano javier jujuy libertad milei resultado somos",
+  "avanzo cuarta cuyaya elimino fase lavalle metropolitano penales torneo",
+  "entregaron escuela guemes jujuy retrato talar tribuno",
+  "besan donde enamoro jujuy mar sierras tribuno valencia",
+  "cargo comision enjuiciamiento jujuy jurado"
  ],
  "cola_redes": [],
  "manuales": {
