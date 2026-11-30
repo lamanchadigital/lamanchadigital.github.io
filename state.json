@@ -1711,7 +1711,15 @@
   "tag:google.com,2013:googlealerts/feed:1457195156128372549",
   "url:jujuyalmomento.com/torneo-regional-amateur/zapla-esta-la-final-el-ascenso-al-federal-a-n210568",
   "tag:google.com,2013:googlealerts/feed:8145033088119369568",
-  "url:somosjujuy.com.ar/jujuy/extendieron-alerta-amarilla-fuertes-tormentas-miercoles-jujuy-conoce-zona-alcanzadas-n127948"
+  "url:somosjujuy.com.ar/jujuy/extendieron-alerta-amarilla-fuertes-tormentas-miercoles-jujuy-conoce-zona-alcanzadas-n127948",
+  "tag:google.com,2013:googlealerts/feed:8869922337928631084",
+  "url:todojujuy.com/movil-sanitario-jujuy-cronograma-diciembre-fechas-lugares-y-horarios-n299575",
+  "tag:google.com,2013:googlealerts/feed:1798927243848139383",
+  "url:lavozdejujuy.com/grilla-2/zapla-dio-el-golpe-en-tucuman-y-quedo-a-un-partido-del-ascenso-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:6994706402768249752",
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399",
+  "tag:google.com,2013:googlealerts/feed:163280053119563087",
+  "url:eltribunodejujuy.com/policiales/2026-11-30-12-9-0-palpala-recuperan-una-moto-con-pedido-de-secuestro"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12258,6 +12266,93 @@
     "verificar": []
    },
    "fuente": "https://www.jujuyalmomento.com/torneo-regional-amateur/zapla-esta-la-final-el-ascenso-al-federal-a-n210568"
+  },
+  "f830fab97f": {
+   "nota": {
+    "titulo": "Móvil Sanitario de Jujuy: fechas y lugares para diciembre",
+    "bajada": "El Ministerio de Salud anunció que el Móvil Sanitario atenderá en Palpalá, Alto Comedero y Los Alisos del 9 al 16 de diciembre, de 8 a 13 hs, con múltiples especialidades.",
+    "cuerpo": "Según el Ministerio de Salud de Jujuy, el Móvil Sanitario continuará su agenda de atención territorial en diciembre, llevando consultas médicas y servicios de prevención a distintas localidades de la provincia.\n\nLas jornadas están programadas de 8 a 13 hs en tres fechas: miércoles 9 de diciembre en el barrio Las Tipas (Palpalá); domingo 13 de diciembre en el Centro Cultural Túpac, barrio Alto Comedero, en San Salvador de Jujuy; y miércoles 16 de diciembre en Los Alisos, departamento San Antonio.\n\nEn cada jornada el vehículo ofrece especialidades como medicina clínica, pediatría, cardiología, odontología, oftalmología, ginecología, psicología y trabajo social, además de servicios de salud sexual y reproductiva, pruebas de VIH, sífilis y toma de PAP, entre otros.\n\nLa disponibilidad de cada prestación puede variar según la organización de la jornada, pero el objetivo es acercar la atención médica a los vecinos cerca de sus hogares, como parte del programa provincial de atención territorial.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Móvil Sanitario llega a Palpalá, Alto Comedero y Los Alisos en diciembre para brindar consultas y prevención 🩺. Conocé fechas, horarios y especialidades en la nota completa.",
+    "copy_instagram": "🗓️ 9, 13 y 16 de diciembre, de 8 a 13 hs.\n📍 Palpalá, Alto Comedero y Los Alisos.\n👩‍⚕️ Consultas de pediatría, cardiología, odontología y más.\n¡Acercamos la salud a tu barrio!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Salud",
+     "#MóvilSanitario",
+     "#TodoJujuy",
+     "#AtenciónTerritorial"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/movil-sanitario-jujuy-cronograma-diciembre-fechas-lugares-y-horarios-n299575"
+  },
+  "8d4b852769": {
+   "nota": {
+    "titulo": "Zapla avanza a la final regional y está a un partido del ascenso al Federal A",
+    "bajada": "Zapla ganó en la tanda de penales y se quedó a un partido de subir al Federal A.",
+    "cuerpo": "En el partido de vuelta disputado en Tucumán, Zapla perdió 2 a 1, pero la victoria obtenida en Palpalá dejó el global 2 a 2. Según La Voz de Jujuy, la serie se definió en los penales, donde el conjunto jujeño se impuso 5 a 4.\n\nEl gol de la clasificación provocó la fiesta de jugadores y hinchas, que celebraron en la cancha. La definición desde los doce pasos puso a prueba el carácter del Merengue.\n\nEste triunfo le permite a Zapla quedarse con la final de la Región Norte y estar a un encuentro del ascenso al Federal A, acercando el sueño de volver a una competición nacional.\n\nEl próximo compromiso será la final contra el ganador de la otra región; una victoria garantizará el pase a la categoría superior.",
+    "seccion": "deportes",
+    "copy_facebook": "⚽️ Zapla superó la serie contra Concepción FC y, tras una definición en los penales, quedó a un partido del ascenso al Federal A. 🎉 El Merengue celebra una clasificación histórica para Palpalá. Lee la nota completa.",
+    "copy_instagram": "⚽️ Zapla ganó en penales y avanza a la final regional.\n🎉 Un paso más cerca del Federal A para Palpalá.\nPróximo reto: el decisivo choque por el ascenso.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Tucumán",
+     "#Zapla",
+     "#FederalA",
+     "#Fútbol",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta la fecha exacta del partido"
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/zapla-dio-el-golpe-en-tucuman-y-quedo-a-un-partido-del-ascenso-al-federal-a"
+  },
+  "adb2af3b69": {
+   "nota": {
+    "titulo": "Palpalá intensifica limpieza tras tormenta de granizo y anegamientos",
+    "bajada": "La municipalidad puso en marcha un operativo para limpiar desagües, despejar cauces y reparar el alumbrado, buscando normalizar los servicios tras la tormenta.",
+    "cuerpo": "Después de la fuerte tormenta de viento, lluvia y granizo que azotó Palpalá, la municipalidad activó un operativo para limpiar desagües, despejar cauces y reparar el alumbrado público, con el objetivo de normalizar los servicios y reducir riesgos ante nuevas precipitaciones.\n\nSe registraron anegamientos en campos deportivos y acumulación de agua en varias bocas de tormenta, producto del caudal que proviene de Alto Comedero. Según la autoridad municipal, no se evacuó a familias.\n\nEl intendente Rubén Eduardo Rivarola advirtió sobre el uso político de la emergencia y reiteró la necesidad de que los vecinos no arrojen basura, escombros ni restos de poda en los cauces, para evitar obstrucciones.\n\nEl secretario de Servicios y Transporte, Martín Campos, señaló que las mayores complicaciones se dieron en el arroyo Huaico Chico, en la zona de Santa Bárbara y en la calle África, entre otros puntos. Las cuadrillas continúan removiendo residuos y trabajando con la Dirección Provincial de Recursos Hídricos y la empresa Ejesa en la reposición de postes.\n\nSe mantiene la coordinación con la provincia para gestionar obras de infraestructura, en un contexto de baja recaudación municipal, y se pide a la comunidad colaborar para prevenir futuros desbordes.",
+    "seccion": "sociedad",
+    "copy_facebook": "Palpalá activó un operativo de limpieza tras la fuerte tormenta que dejó anegamientos en varios barrios. Se están despejando cauces y reparando postes para evitar nuevos problemas. 🚧🌧️",
+    "copy_instagram": "Operativo de limpieza en marcha tras la tormenta 🌧️\nDesagües y cauces libres, alumbrado reparado\nVecinos, eviten arrojar residuos 🚫\nSeguimos trabajando por la seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Tormenta",
+     "#LimpiezaMunicipal"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399"
+  },
+  "2c8c2795a5": {
+   "nota": {
+    "titulo": "Policía recuperó una moto con pedido de secuestro en Palpalá",
+    "bajada": "En un control vehicular nocturno, la policía de Palpalá interceptó una motocicleta con una orden de secuestro vigente y la trasladó a la comisaría.",
+    "cuerpo": "Durante la noche del domingo, efectivos de la Policía de Palpalá realizaron un control vehicular en la intersección de Av. África y calle Saavedra.\n\nAl intentar evadir el operativo, el motociclista fue detenido. La consulta al sistema SIFCOP reveló que la moto tenía un pedido de secuestro vehicular activo.\n\nPor ello, tanto el conductor como el vehículo fueron llevados a la dependencia policial, donde se iniciaron las actuaciones correspondientes.\n\nLa medida forma parte de los esfuerzos de la autoridad local para combatir la recuperación de vehículos sustraídos.",
+    "seccion": "policiales",
+    "copy_facebook": "🚔 La policía de Palpalá detuvo una moto con pedido de secuestro durante un control nocturno. El conductor y el vehículo fueron trasladados a la comisaría para iniciar las diligencias. Conocé más detalles en el link.",
+    "copy_instagram": "🚨 Control nocturno en Palpalá\n🚲 Moto interceptada con secuestro vigente\nConductor y vehículo llevados a comisaría\nSeguimos la seguridad en la ciudad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Seguridad",
+     "#Moto",
+     "#SIFCOP"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del operativo",
+     "Verificar si se registraron lesiones o daños",
+     "Indicar la unidad policial que realizó el control"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-11-30-12-9-0-palpala-recuperan-una-moto-con-pedido-de-secuestro"
   }
  },
  "offset": 914301863,
@@ -12374,10 +12469,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "choco conductor contra dos guardarrail hospital palpala perdio ruedas termino",
-  "barrio diario gestion gracias julio mejora panorama seguridad vecinal",
-  "agredida expareja jujuy mato mujer punalada tribuno",
-  "despedida efectivo fallecido incidente jujuy sentida tribuno vial",
   "asesinado casa hombre jujuy puerta tribuno",
   "centro gestiono jujuy mayor policia presencia tribuno vecinal",
   "cerca colectivo exterminal incendio jujuy omnibus tribuno",
@@ -12773,7 +12864,11 @@
   "estudiantes jornada jujuy momento palpala prevencion secundarios vih",
   "alerta amarilla dia horarios jujuy miercoles tormentas zonas",
   "ascenso federal final jujuy momento zapla",
-  "alerta amarilla extendieron fuertes jujuy miercoles tormentas"
+  "alerta amarilla extendieron fuertes jujuy miercoles tormentas",
+  "cronograma diciembre fechas horarios jujuy lugares movil sanitario",
+  "ascenso dio federal golpe jujuy partido quedo tucuman voz zapla",
+  "anegamientos ejecuto granizo limpieza operativo palpala temporal",
+  "jujuy moto palpala pedido recuperan secuestro tribuno"
  ],
  "cola_redes": [],
  "manuales": {
