@@ -12216,25 +12216,6 @@
    },
    "fuente": "https://www.soloascenso.com.ar/notas/concepcion-fc-tucuman-altos-hornos-zapla/altos-hornos-zapla-gano-por-penales-y-suena-con-el-ascenso/234801"
   },
-  "3e19e4cf05": {
-   "nota": {
-    "titulo": "El Móvil Sanitario continuará en diciembre tras más de 300 atenciones",
-    "bajada": "El equipo itinerante del Ministerio de Salud llevará su agenda a Palpalá, Alto Comedero y Los Alisos durante diciembre, ofreciendo consultas y pruebas gratuitas.",
-    "cuerpo": "Según el portal Las 24 Horas de Jujuy, el Móvil Sanitario “Salud cerca para cuidarte” del Ministerio de Salud de la provincia recorre barrios y sectores de la capital y del interior para promover la salud y la prevención.\n\nEn la jornada del 29 de noviembre en el barrio Nueva Ciudad de Perico se registraron 30 atenciones en cardiología, 24 en pediatría, 52 en oftalmología, entre otras, sumando más de 300 consultas en el sector B5 y el barrio Bajo Éxodo de Alto Comedero.\n\nPara diciembre se programaron tres fechas: el miércoles 9 en Las Tipas (Palpalá), el domingo 13 en el Centro Cultural Tupac (Alto Comedero) y el miércoles 16 en Los Alisos (San Antonio), todas de 8 a 13 horas.\n\nEn cada jornada se ofrecen consultas de medicina clínica, pediatría, cardiología, odontología, oftalmología, ginecología, psicología y trabajo social, además de servicios como colocación de DIU e implantes, control prenatal, pruebas de VPH, VIH, sífilis, turnos para mamografías y vacunación antirrábica.",
-    "seccion": "sociedad",
-    "copy_facebook": "El Móvil Sanitario de Jujuy vuelve a la calle: más de 300 atenciones y una agenda para diciembre en Palpalá, Alto Comedero y Los Alisos. 🙌 Aprovechá consultas, pruebas y vacunas gratuitas. Leé la nota completa.",
-    "copy_instagram": "🚑 El Móvil Sanitario vuelve en diciembre.\nAtenciones gratuitas en Palpalá, Alto Comedero y Los Alisos.\nConsulta, vacunas y pruebas sin costo.\n¡Cuidá tu salud! 🌟",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#SaludCerca",
-     "#MóvilSanitario"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://las24horasdejujuy.com.ar/el-movil-sanitario-brindo-mas-de-300-atenciones-y-anuncio-su-cronograma-de-diciembre/"
-  },
   "2969da900a": {
    "nota": {
     "titulo": "Jornada en Palpalá busca prevenir VIH y otras ITS entre estudiantes secundarios",
@@ -12318,7 +12299,7 @@
    "fuente": "https://www.somosjujuy.com.ar/jujuy/extendieron-alerta-amarilla-fuertes-tormentas-miercoles-jujuy-conoce-zona-alcanzadas-n127948"
   }
  },
- "offset": 914301858,
+ "offset": 914301859,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12410,7 +12391,7 @@
   "assets/fondos/deportes/images (3).jpg": 3,
   "assets/fondos/deportes/images.jpg": 3,
   "assets/fondos/deportes/images (4).jpg": 3,
-  "assets/fondos/sociedad/images (3).jpg": 4,
+  "assets/fondos/sociedad/images (3).jpg": 5,
   "assets/fondos/sociedad/images (2).jpg": 5,
   "assets/fondos/sociedad/images (4).jpg": 5,
   "assets/fondos/deportes/images (1).jpg": 3,
@@ -12833,7 +12814,24 @@
   "ascenso federal final jujuy momento zapla",
   "alerta amarilla extendieron fuertes jujuy miercoles tormentas"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El Móvil Sanitario continuará en diciembre tras más de 300 atenciones",
+   "url": "https://lamanchadigital.github.io/2026/11/30/el-movil-sanitario-continuara-en-diciembre-tras-mas-de-300-a-ce6c.html",
+   "imagen": "/assets/placas/2026-11-30-el-movil-sanitario-continuara-en-diciembre-tras-mas-de-300-a-ce6c.jpg",
+   "copy_facebook": "El Móvil Sanitario de Jujuy vuelve a la calle: más de 300 atenciones y una agenda para diciembre en Palpalá, Alto Comedero y Los Alisos. 🙌 Aprovechá consultas, pruebas y vacunas gratuitas. Leé la nota completa.",
+   "copy_instagram": "🚑 El Móvil Sanitario vuelve en diciembre.\nAtenciones gratuitas en Palpalá, Alto Comedero y Los Alisos.\nConsulta, vacunas y pruebas sin costo.\n¡Cuidá tu salud! 🌟",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#SaludCerca",
+    "#MóvilSanitario"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
