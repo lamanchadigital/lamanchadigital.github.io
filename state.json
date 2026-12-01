@@ -12439,29 +12439,6 @@
    },
    "fuente": "https://www.eltribuno.com/salta/2026-12-1-0-0-0-snopek-recusacion-rechazada-y-cuatro-anos-de-casta-judicial"
   },
-  "f115927684": {
-   "nota": {
-    "titulo": "Vecino solicita a la Banca 9 que fondos nacionales vuelvan a Palpalá",
-    "bajada": "Un vecino de Palpalá pidió a la Banca 9 que el Estado devuelva los impuestos de combustible para financiar obras locales, según informó Jujuy Al Momento.",
-    "cuerpo": "El vecino Churquina presentó ante la Banca 9 una solicitud para que los concejales impulsen una declaración que exija a la Nación la devolución de los recursos recaudados por el impuesto al combustible, con el objetivo de financiar obras de caminos, infraestructura hídrica y viviendas. Según Jujuy Al Momento.\n\nAdemás, pidió que el reclamo sea remitido a la Legislatura jujeña, al Ejecutivo provincial y a los legisladores nacionales, argumentando que cada habitante paga impuesto que no se traduce en obras locales.\n\nEn un segundo punto, el vecino presentó un proyecto de resolución que busca una reparación histórica para Palpalá, señalando que en los últimos treinta años no se asignaron partidas suficientes para ampliar salud, educación y seguridad.\n\nChurquina destacó que la ciudad sigue usando edificios de la época de Altos Hornos Zapla, cuando la población era de unos 10.000 habitantes, mientras hoy supera los 70.000, lo que deja a la Unidad Regional 8 sin sede propia y a la policía con recursos limitados para atender problemas como ruidos de motocicletas.",
-    "seccion": "sociedad",
-    "copy_facebook": "Un vecino de Palpalá solicita a la Banca 9 la devolución de los fondos del impuesto al combustible para financiar obras locales. Propone elevar el reclamo a la Legislatura provincial y a los representantes nacionales. 🔍📢",
-    "copy_instagram": "Vecino pide a la Banca 9 que la Nación devuelva fondos de combustible. 🚧\nObras de caminos, agua y viviendas están en la agenda.\nPalpalá lleva 30 años sin inversión suficiente.\n#Palpalá #Jujuy",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Sociedad",
-     "#Infraestructura",
-     "#DerechosCiudadanos"
-    ],
-    "verificar": [
-     "Confirmar a qué se refiere la \"Banca 9\" en el contexto municipal",
-     "Verificar si existe documento oficial del proyecto de resolución presentado por el vecino"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/fondos/vecino-pidio-la-banca-9-reclamar-que-fondos-nacionales-lleguen-palpala-n210653"
-  },
   "d38126bf0b": {
    "nota": {
     "titulo": "Jujuy impulsa la detección gratuita de VIH y sífilis en Palpalá y Perico",
@@ -12507,7 +12484,7 @@
    "fuente": "https://www.jujuyalmomento.com/atenciones/atenciones-sanitarias-gratuitas-el-cronograma-el-inicio-diciembre-n210633/amp"
   }
  },
- "offset": 914301881,
+ "offset": 914301882,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12517,7 +12494,7 @@
   "assets/fondos/deportes/estadio4.jpg": 1,
   "assets/fondos/politica/politica4.jpg": 4,
   "assets/fondos/deportes/cancha2.jpg": 1,
-  "assets/fondos/sociedad/calle4.jpg": 5,
+  "assets/fondos/sociedad/calle4.jpg": 6,
   "assets/fondos/economia/economía.jpg": 5,
   "assets/fondos/policiales/oscuro2.jpg": 3,
   "assets/fondos/sociedad/bus1.jpg": 1,
@@ -13022,7 +12999,25 @@
   "concientiza gratuitos jujuy realizan test vih",
   "atenciones cronograma diciembre gratuitas inicio sanitarias"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Vecino solicita a la Banca 9 que fondos nacionales vuelvan a Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/01/vecino-solicita-a-la-banca-9-que-fondos-nacionales-vuelvan-a-f943.html",
+   "imagen": "/assets/placas/2026-12-01-vecino-solicita-a-la-banca-9-que-fondos-nacionales-vuelvan-a-f943.jpg",
+   "copy_facebook": "Un vecino de Palpalá solicita a la Banca 9 la devolución de los fondos del impuesto al combustible para financiar obras locales. Propone elevar el reclamo a la Legislatura provincial y a los representantes nacionales. 🔍📢",
+   "copy_instagram": "Vecino pide a la Banca 9 que la Nación devuelva fondos de combustible. 🚧\nObras de caminos, agua y viviendas están en la agenda.\nPalpalá lleva 30 años sin inversión suficiente.\n#Palpalá #Jujuy",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Sociedad",
+    "#Infraestructura",
+    "#DerechosCiudadanos"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
