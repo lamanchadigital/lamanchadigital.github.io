@@ -12330,7 +12330,7 @@
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399"
   }
  },
- "offset": 914301867,
+ "offset": 914301869,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12845,7 +12845,27 @@
   "anegamientos ejecuto granizo limpieza operativo palpala temporal",
   "jujuy moto palpala pedido recuperan secuestro tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO",
+   "tipo": "manual",
+   "url": "https://lamanchadigital.github.io/2026/12/01/la-uzuneta-y-atenas-se-juegan-el-pase-a-semifinales-en-un-te-bbc5.html",
+   "imagenes": [
+    "/assets/fotos/2026-12-01-la-uzuneta-y-atenas-se-juegan-el-pase-a-semifinales-en-un-te-bbc5-1.jpg"
+   ],
+   "imagen_ig": "/assets/fotos/2026-12-01-la-uzuneta-y-atenas-se-juegan-el-pase-a-semifinales-en-un-te-bbc5-ig.jpg",
+   "copy_facebook": "LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO\n\nLa emoción de los cuartos de final de la Asociación de Básquet de Palpalá tendrá un nuevo capítulo con el enfrentamiento entre La Uzuneta y Atenas, que deberán definir en un tercer encuentro quién continúa en carrera por el título.\n\nLa serie llega igualada luego de dos partidos intensos. En el primer compromiso, La Uzuneta consiguió quedarse con la victoria y tomó ventaja en la llave. Sin embargo, Atenas logró recuperarse en el partido de vuelta, se impuso en el marcador y estiró la definición a un tercer encuentro.\n\nAhora, ambos equipos volverán a verse las caras en un duelo decisivo, donde no habrá margen de error: el ganador conseguirá el pase a las semifinales y continuará en la pelea por el campeonato.\n\nEl encuentro se disputará en el Estadio Olímpico de Palpalá, desde las 21:30 horas, en una noche que promete intensidad, emoción y mucho básquet.\n\nLa Uzuneta y Atenas, frente a frente por un lugar entre los cuatro mejores del torneo.\n¡Todo se define en la cancha!",
+   "copy_instagram": "LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO\n\nLa emoción de los cuartos de final de la Asociación de Básquet de Palpalá tendrá un nuevo capítulo con el enfrentamiento entre La Uzuneta y Atenas, que deberán definir en un tercer encuentro quién continúa en carrera por el título.\n\nLa serie llega igualada luego de dos partidos intensos. En el primer compromiso, La Uzuneta consiguió quedarse con la victoria y tomó ventaja en la llave. Sin embargo, Atenas logró recuperarse en el partido de vuelta, se impuso en el marcador y estiró la definición a un tercer encuentro.\n\nAhora, ambos equipos volverán a verse las caras en un duelo decisivo, donde no habrá margen de error: el ganador conseguirá el pase a las semifinales y continuará en la pelea por el campeonato.\n\nEl encuentro se disputará en el Estadio Olímpico de Palpalá, desde las 21:30 horas, en una noche que promete intensidad, emoción y mucho básquet.\n\nLa Uzuneta y Atenas, frente a frente por un lugar entre los cuatro mejores del torneo.\n¡Todo se define en la cancha!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Sociedad",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -12853,15 +12873,6 @@
    "seccion": "deportes",
    "fotos": [],
    "video": "BAACAgEAAxkBAAIEjWr6SbA0G3TmVK8sLnK3rf9oEV2TAAKlCAAC6c7ZRyJ2cZ-M38AdPQQ"
-  },
-  "a8403fce": {
-   "titulo": "LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO",
-   "cuerpo": "La emoción de los cuartos de final de la Asociación de Básquet de Palpalá tendrá un nuevo capítulo con el enfrentamiento entre La Uzuneta y Atenas, que deberán definir en un tercer encuentro quién continúa en carrera por el título.\n\nLa serie llega igualada luego de dos partidos intensos. En el primer compromiso, La Uzuneta consiguió quedarse con la victoria y tomó ventaja en la llave. Sin embargo, Atenas logró recuperarse en el partido de vuelta, se impuso en el marcador y estiró la definición a un tercer encuentro.\n\nAhora, ambos equipos volverán a verse las caras en un duelo decisivo, donde no habrá margen de error: el ganador conseguirá el pase a las semifinales y continuará en la pelea por el campeonato.\n\nEl encuentro se disputará en el Estadio Olímpico de Palpalá, desde las 21:30 horas, en una noche que promete intensidad, emoción y mucho básquet.\n\nLa Uzuneta y Atenas, frente a frente por un lugar entre los cuatro mejores del torneo.\n¡Todo se define en la cancha!",
-   "seccion": "sociedad",
-   "fotos": [
-    "AgACAgEAAxkBAAIH6msOPRHAazfQycBlnJCyRtFRtCr3AAIRDWsblpJ5REvFtsb0r-LtAQADAgADeQADPQQ"
-   ],
-   "video": ""
   }
  },
  "pendientes_redes": {
