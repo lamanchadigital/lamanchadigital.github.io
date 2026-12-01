@@ -12391,48 +12391,6 @@
    },
    "fuente": "https://elexpresodejujuy.com.ar/contenido/22398/movil-sanitario-brindo-mas-de-300-atenciones-en-toda-la-provincia"
   },
-  "a15d6e6a76": {
-   "nota": {
-    "titulo": "Conductor de Ford EcoSport pierde control y cae a un canal en la Ruta 66",
-    "bajada": "Un conductor quedó atrapado tras caer a un canal en la ruta 66; fue rescatado y trasladado al Hospital Pablo Soria.",
-    "cuerpo": "El accidente se registró ayer, aproximadamente a las 7:30, en un tramo de la ruta nacional Nº 66, a la altura de la pasarela que cruza la carretera cerca de la terminal, en la provincia de Jujuy. Según los efectivos, el conductor de un Ford EcoSport circulaba en sentido sur‑norte y, por motivos que aún se investigan, perdió el control del vehículo y terminó inmerso en un canal.\n\nEl automovilista quedó atrapado dentro del rodado; los efectivos de la Seccional 32° del barrio Malvinas Argentinas lo rescataron rápidamente y lo trasladaron a la guardia del Hospital Pablo Soria. La fiscalía solicitó la consigna policial del vehículo y las imágenes de las cámaras de seguridad del Centro de Monitoreo para esclarecer las causas del siniestro.",
-    "seccion": "policiales",
-    "copy_facebook": "Un conductor de un Ford EcoSport perdió el control y cayó a un canal en la Ruta 66 a la altura de la pasarela de la terminal. Los efectivos de la Seccional 32° lo rescataron y lo trasladaron al Hospital Pablo Soria. Leé la nota completa. 🚓",
-    "copy_instagram": "🚗 Conductor de Ford EcoSport se salió de la ruta y cayó a un canal.\n⏰ Ocurrió alrededor de las 7:30 en la Ruta 66, pasarela de la terminal.\n👮‍♂️ La policía lo rescató y lo llevó al Hospital Pablo Soria.\n🔎 Se investiga la causa del accidente.",
-    "hashtags": [
-     "#Jujuy",
-     "#Ruta66",
-     "#Policiales",
-     "#LaManchaDigital",
-     "#PabloSoria",
-     "#MalvinasArgentinas"
-    ],
-    "verificar": [
-     "Causas del siniestro todavía bajo investigación",
-     "Identidad del conductor no se menciona"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-1-0-0-0-conductor-cayo-a-un-canal"
-  },
-  "7207f49fb2": {
-   "nota": {
-    "titulo": "Jujuy registra fin de semana sin víctimas mortales en las rutas",
-    "bajada": "Por primera vez desde octubre, la provincia no registró fallecimientos por accidentes viales durante el último fin de semana, según informó la policía.",
-    "cuerpo": "La provincia de Jujuy vivió un fin de semana sin muertes por accidentes de tránsito, un hecho que no se veía desde los días 17 y 18 de octubre, según informó el suboficial principal Luis Martínez en entrevista para El Tribuno y el informe policial citado por Diario Panorama Movil.\n\nEn los cinco fines de semana anteriores se contabilizaron ocho víctimas fatales, entre los que destacan un motociclista de 32 años que perdió la vida en la ruta nacional N° 34, a la altura de Palo Blanco, y un adolescente de 15 años que falleció en la ruta 9, en Villa Jardín de Reyes.\n\nLa Policía de Jujuy señaló que ha reforzado los controles de alcoholemia en puntos estratégicos, como la provincial 1 y las nacionales 9 y 66, y ha intensificado la intervención contra conductores peligrosos, con multas y sanciones destinadas a mejorar la seguridad vial en la provincia.",
-    "seccion": "sociedad",
-    "copy_facebook": "Jujuy vivió un fin de semana sin víctimas mortales en sus rutas 🚗💙. La ausencia de fallecimientos, la primera desde octubre, se confirmó con el informe policial. Conocé más detalles en el artículo.",
-    "copy_instagram": "✅ Fin de semana sin muertes en rutas de Jujuy\n🚦 La provincia rompe la tendencia de fatalidades desde octubre\n👮‍♂️ Controles de alcoholemia y sanciones se intensifican",
-    "hashtags": [
-     "#Jujuy",
-     "#Rutas",
-     "#SeguridadVial",
-     "#LaManchaDigital",
-     "#Argentina"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.diariopanorama.com/noticia/574745/jujuy-celebra-fin-semana-sin-accidentes-fatales-rutas"
-  },
   "1c0d45fc9c": {
    "nota": {
     "titulo": "Diputados discuten proyecto de biocombustibles para acelerar reformas electorales",
@@ -12476,7 +12434,7 @@
    "fuente": "https://www.eltribuno.com/salta/2026-12-1-0-0-0-snopek-recusacion-rechazada-y-cuatro-anos-de-casta-judicial"
   }
  },
- "offset": 914301873,
+ "offset": 914301881,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 4,
@@ -12559,7 +12517,7 @@
   "assets/fondos/deportes/images (2).jpg": 3,
   "assets/fondos/cultura/images (7).jpg": 1,
   "assets/fondos/policiales/images (3).jpg": 5,
-  "assets/fondos/policiales/images.jpg": 4,
+  "assets/fondos/policiales/images.jpg": 5,
   "assets/fondos/policiales/images (5).jpg": 4,
   "assets/fondos/sociedad/images (6).jpg": 5,
   "assets/fondos/policiales/images (4).jpg": 5,
@@ -12570,7 +12528,7 @@
   "assets/fondos/deportes/images (4).jpg": 3,
   "assets/fondos/sociedad/images (3).jpg": 5,
   "assets/fondos/sociedad/images (2).jpg": 5,
-  "assets/fondos/sociedad/images (4).jpg": 5,
+  "assets/fondos/sociedad/images (4).jpg": 6,
   "assets/fondos/deportes/images (1).jpg": 3,
   "assets/fondos/sociedad/images.jpg": 5,
   "assets/fondos/resumen/1764872970097.webp": 10,
@@ -12991,7 +12949,41 @@
   "apuran biocombustibles debate diputados proyecto tribuno",
   "anos casta cuatro judicial rechazada recusacion snopek tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy registra fin de semana sin víctimas mortales en las rutas",
+   "url": "https://lamanchadigital.github.io/2026/12/01/jujuy-registra-fin-de-semana-sin-victimas-mortales-en-las-ru-a81f.html",
+   "imagen": "/assets/placas/2026-12-01-jujuy-registra-fin-de-semana-sin-victimas-mortales-en-las-ru-a81f.jpg",
+   "copy_facebook": "Jujuy vivió un fin de semana sin víctimas mortales en sus rutas 🚗💙. La ausencia de fallecimientos, la primera desde octubre, se confirmó con el informe policial. Conocé más detalles en el artículo.",
+   "copy_instagram": "✅ Fin de semana sin muertes en rutas de Jujuy\n🚦 La provincia rompe la tendencia de fatalidades desde octubre\n👮‍♂️ Controles de alcoholemia y sanciones se intensifican",
+   "hashtags": [
+    "#Jujuy",
+    "#Rutas",
+    "#SeguridadVial",
+    "#LaManchaDigital",
+    "#Argentina"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Conductor de Ford EcoSport pierde control y cae a un canal en la Ruta 66",
+   "url": "https://lamanchadigital.github.io/2026/12/01/conductor-de-ford-ecosport-pierde-control-y-cae-a-un-canal-e-1ca1.html",
+   "imagen": "/assets/placas/2026-12-01-conductor-de-ford-ecosport-pierde-control-y-cae-a-un-canal-e-1ca1.jpg",
+   "copy_facebook": "Un conductor de un Ford EcoSport perdió el control y cayó a un canal en la Ruta 66 a la altura de la pasarela de la terminal. Los efectivos de la Seccional 32° lo rescataron y lo trasladaron al Hospital Pablo Soria. Leé la nota completa. 🚓",
+   "copy_instagram": "🚗 Conductor de Ford EcoSport se salió de la ruta y cayó a un canal.\n⏰ Ocurrió alrededor de las 7:30 en la Ruta 66, pasarela de la terminal.\n👮‍♂️ La policía lo rescató y lo llevó al Hospital Pablo Soria.\n🔎 Se investiga la causa del accidente.",
+   "hashtags": [
+    "#Jujuy",
+    "#Ruta66",
+    "#Policiales",
+    "#LaManchaDigital",
+    "#PabloSoria",
+    "#MalvinasArgentinas"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
