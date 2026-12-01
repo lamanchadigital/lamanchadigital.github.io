@@ -1719,7 +1719,25 @@
   "tag:google.com,2013:googlealerts/feed:6994706402768249752",
   "url:noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399",
   "tag:google.com,2013:googlealerts/feed:163280053119563087",
-  "url:eltribunodejujuy.com/policiales/2026-11-30-12-9-0-palpala-recuperan-una-moto-con-pedido-de-secuestro"
+  "url:eltribunodejujuy.com/policiales/2026-11-30-12-9-0-palpala-recuperan-una-moto-con-pedido-de-secuestro",
+  "tag:google.com,2013:googlealerts/feed:2680966219479662034",
+  "url:nuevodiariodesalta.com.ar/zapla-a-un-paso-de-ser-rival-de-juventud-unida-de-gualeguaychu",
+  "tag:google.com,2013:googlealerts/feed:10887585474181480668",
+  "url:lavozdejujuy.com/jujuy/tormentas-en-camino-mantienen-la-alerta-amarilla-durante-tres-dias-consecutivos-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:168916688571815993",
+  "url:elexpresodejujuy.com.ar/contenido/22398/movil-sanitario-brindo-mas-de-300-atenciones-en-toda-la-provincia",
+  "tag:google.com,2013:googlealerts/feed:6748413662746295985",
+  "url:jujuyalmomento.com/controles/intensifican-controles-palpala-jovenes-que-hacen-piruetas-y-ruidos-molestos-moto-n210625/amp",
+  "tag:google.com,2013:googlealerts/feed:9509315895326391731",
+  "url:eltribunodejujuy.com/municipios/2026-12-1-0-36-0-festejo-patronal-en-el-fuerte",
+  "tag:google.com,2013:googlealerts/feed:13563247468288299077",
+  "url:eltribunodejujuy.com/policiales/2026-12-1-0-0-0-conductor-cayo-a-un-canal",
+  "tag:google.com,2013:googlealerts/feed:14615333086738097150",
+  "url:diariopanorama.com/noticia/574745/jujuy-celebra-fin-semana-sin-accidentes-fatales-rutas",
+  "tag:google.com,2013:googlealerts/feed:9362397627124917565",
+  "url:eltribuno.com/nacionales/2026-12-1-0-0-0-proyecto-de-biocombustibles-apuran-el-debate-en-diputados",
+  "tag:google.com,2013:googlealerts/feed:17567086101615953460",
+  "url:eltribuno.com/salta/2026-12-1-0-0-0-snopek-recusacion-rechazada-y-cuatro-anos-de-casta-judicial"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12328,6 +12346,201 @@
     "verificar": []
    },
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-ejecuto-un-operativo-de-limpieza-tras-el-temporal-con-granizo-y-anegamientos-201346399"
+  },
+  "64b25ff93e": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla a un paso del ascenso al Torneo Federal A 2027",
+    "bajada": "El club de Palpalá se consagró campeón de la Región Norte del Torneo Federal Regional Amateur 2026 y, tras vencer a Concepción FC en penales, espera conocer a su próximo rival para pelear el ascenso a la Federal A 2027.",
+    "cuerpo": "Altos Hornos Zapla se alzó como campeón de la Región Norte del Torneo Federal Regional Amateur 2026, tras derrotar a Concepción Futbol Club en una definición por penales (5‑4) luego de perder 2‑1 en el tiempo reglamentario.\n\nCon el triunfo, el plantel dirigido por Martín Martos quedó a la espera de saber quién será su próximo rival para disputar el ascenso al Torneo Federal A 2027.\n\nEntre los posibles oponentes están el ganador de la Región Centro, que se decidirá entre Villa Cubas de Catamarca y General Paz Juniors de Córdoba, así como los campeones de las regiones Litoral Sur (Juventud Unida de Gualeguaychú) y Cuyo (Sport Club Pacífico).",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla se coronó campeón de la Región Norte y quedó a un paso del ascenso al Torneo Federal A 2027. Tras ganar a Concepción FC en penales, el equipo de Palpalá esperará a su próximo rival. 🏆⚽️",
+    "copy_instagram": "Zapla, campeón de la Región Norte 2026.\nVenció a Concepción FC en penales (5‑4).\nAhora aguarda al rival que definirá el ascenso a Federal A 2027.\n¡Seguimos la historia! ⚽️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#AltosHornosZapla",
+     "#TorneoFederalA",
+     "#JuventudUnida",
+     "#SportClubPacífico"
+    ],
+    "verificar": [
+     "Confirmar cuál será el próximo rival de Altos Hornos Zapla en la fase final del ascenso"
+    ]
+   },
+   "fuente": "https://nuevodiariodesalta.com.ar/zapla-a-un-paso-de-ser-rival-de-juventud-unida-de-gualeguaychu/"
+  },
+  "f538c7bf5a": {
+   "nota": {
+    "titulo": "Tormentas mantienen alerta amarilla en Jujuy por tres días consecutivos",
+    "bajada": "La alerta amarilla se extiende del 30 de noviembre al 2 de diciembre para varias localidades de la provincia, con lluvias intensas, granizo y vientos fuertes.",
+    "cuerpo": "Según La Voz de Jujuy, la alerta amarilla por lluvias y tormentas se mantendrá en la provincia desde la noche del lunes 30 de noviembre hasta la mañana del miércoles 2 de diciembre, abarcando localidades como El Carmen, Ledesma, Palpalá, San Antonio, San Pedro, Santa Bárbara y Valle Grande, así como zonas bajas y montañosas de Doctor Manuel Belgrano, Humahuaca, Tilcara y Tumbaya.\n\nEl pronóstico indica precipitaciones principalmente nocturnas el 30 y el 1 de diciembre, y en las primeras horas de la mañana del 2. Se esperan acumulados de 20 a 40 mm, con posibilidad de lluvias intensas, granizo, descargas eléctricas frecuentes y ráfagas de viento.\n\nLa Defensa Civil recomienda evitar salir, no sacar la basura, limpiar desagües, desconectar electrodomésticos si entra agua, cerrar puertas y ventanas, asegurar objetos que puedan ser arrastrados y buscar refugio inmediato en un edificio o vehículo cerrado.\n\nEn caso de emergencias, los números de contacto son la línea gratuita 103, los teléfonos fijos 388‑4223272 y 388‑4231368, y el WhatsApp 388‑4459916.",
+    "seccion": "sociedad",
+    "copy_facebook": "⚠️ La alerta amarilla por tormentas seguirá activa en Jujuy hasta el 2 de diciembre. Conocer las recomendaciones y números de emergencia ayuda a proteger tu hogar. Lee la nota completa.",
+    "copy_instagram": "⚡️ Alerta amarilla por tormentas en Jujuy\n⛈️ Lluvias intensas y granizo previstos\n👀 Seguí las recomendaciones de la Defensa Civil\n📞 Tenés los contactos de emergencia",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Tormentas",
+     "#AlertaAmarilla",
+     "#LaManchaDigital",
+     "#DefensaCivil"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.lavozdejujuy.com/jujuy/tormentas-en-camino-mantienen-la-alerta-amarilla-durante-tres-dias-consecutivos-en-jujuy"
+  },
+  "054e718133": {
+   "nota": {
+    "titulo": "Móvil sanitario realizó más de 300 atenciones en Jujuy este mes",
+    "bajada": "El equipo “Salud cerca para cuidarte” llevó a cabo consultas, pruebas y vacunación en barrios de la capital y del interior, superando las 300 atenciones.",
+    "cuerpo": "Con el objetivo de reforzar la promoción de la salud y la prevención, el Móvil Sanitario “Salud cerca para cuidarte” recorre barrios y sectores de la capital y del interior, facilitando consultas, turnos protegidos y otros servicios públicos.\n\nEn cada jornada el equipo brinda atención de medicina clínica, pediatría, cardiología, odontología, oftalmología, ginecología, psicología y trabajo social, además de servicios como colocación y extracción de DIU e implantes, controles prenatales, planificación familiar, toma de PAP, pruebas de VPH, test de VIH y sífilis, turnos para mamografías y vacunación antirrábica.\n\nEl domingo 29 de noviembre, la jornada en el barrio Nueva Ciudad de Perico registró 30 atenciones en cardiología, 24 en pediatría, 52 en oftalmología, 28 en medicina clínica, 34 en nutrición, 14 en odontología, 10 en trabajo social, 22 en ginecología y 18 en obstetricia, junto a 22 ecografías, 31 testeos y 39 consultas de call center, 23 turnos y 19 vacunas antirrábicas.\n\nPrevio a esa fecha el Móvil Sanitario ya había superado las 300 atenciones en el sector B5 y en el barrio Bajo Éxodo de Alto Comedero. En diciembre continuará su recorrido: miércoles 9 en Las Tipas (Palpalá), domingo 13 en el Centro Cultural Túpac (Alto Comedero, San Salvador de Jujuy) y miércoles 16 en Los Alisos (San Antonio).",
+    "seccion": "sociedad",
+    "copy_facebook": "El Móvil Sanitario “Salud cerca para cuidarte” ya superó las 300 atenciones en la provincia, ofreciendo consultas y pruebas en varios barrios. Conoce los números de la última jornada y dónde lo podrás encontrar en diciembre. 👉📍",
+    "copy_instagram": "Más de 300 atenciones en Jujuy 🚑\nCardiología, pediatría y más en Perico 🩺\nPróximas visitas: Las Tipas, Alto Comedero y Los Alisos.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Salud",
+     "#MóvilSanitario"
+    ],
+    "verificar": [
+     "No se indica la cifra exacta total de atenciones, solo “más de 300”."
+    ]
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22398/movil-sanitario-brindo-mas-de-300-atenciones-en-toda-la-provincia"
+  },
+  "f53b5329f8": {
+   "nota": {
+    "titulo": "Intensifican controles en Palpalá contra jóvenes que hacen piruetas en moto",
+    "bajada": "Entre viernes y domingo la policía, seguridad vial y la municipalidad decomisaron 42 motos y detectaron a dos conductores bajo los efectos del alcohol tras operativos nocturnos contra maniobras peligrosas.",
+    "cuerpo": "La presencia de jóvenes que ejecutan piruetas y generan ruidos molestos en la vía pública impulsó a las autoridades a reforzar los operativos nocturnos en Palpalá. Según informó la Unidad Regional N° 8 y la cobertura de Jujuy al Momento, los controles se realizaron entre el viernes y el domingo.\n\nParticiparon efectivos de la policía, personal de Seguridad Vial, agentes de Tránsito de la municipalidad y operadores del 911, que emplearon drones para localizar y disolver concentraciones de motociclistas en varios barrios. Además de la verificación de la documentación, se fiscalizó el cumplimiento de la ordenanza municipal que prohíbe caños de escape adulterados.\n\nComo resultado, se secuestraron 42 motocicletas, las cuales quedaron a disposición del Juzgado Contravencional. Los propietarios deberán abonar la multa correspondiente y, en caso de poseer escapes no reglamentarios, el municipio los retirará antes de autorizar la devolución. En los controles de alcoholemia se registraron dos actas positivas, aplicándose el secuestro preventivo de los vehículos y las sanciones previstas.\n\nLas autoridades reiteraron que los operativos continuarán reforzándose durante los fines de semana para reducir el riesgo de siniestros y responder a los reclamos de los vecinos que sufren la molestia del ruido nocturno.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía intensificó los controles nocturnos en Palpalá para frenar las piruetas en moto y el ruido que molestan a los vecinos. Se secuestraron 42 motos y se detectaron dos conductores bajo alcohol. 🚓🛵 Lee la nota completa.",
+    "copy_instagram": "🚨 Operativos nocturnos en Palpalá contra maniobras peligrosas en moto.\n🛑 42 motocicletas fueron decomisadas y dos conductores dieron positivo al alcohol.\n👮‍♂️ Se usaron drones y coordinación entre policía, seguridad vial y la municipalidad.\n⚖️ Los dueños podrán recuperar sus motos pagando la multa correspondiente.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#SeguridadVial",
+     "#Moto",
+     "#ControlVial"
+    ],
+    "verificar": [
+     "Monto exacto de las multas a pagar por los propietarios",
+     "Detalle de la normativa municipal sobre caños de escape antirreglamentarios",
+     "Identidad y edad de los conductores detectados con alcoholemia positiva"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/controles/intensifican-controles-palpala-jovenes-que-hacen-piruetas-y-ruidos-molestos-moto-n210625/amp"
+  },
+  "2944eefa43": {
+   "nota": {
+    "titulo": "Celebración patronal de Santa Bárbara reúne a El Fuerte",
+    "bajada": "La comunidad de El Fuerte vivirá una jornada de actos religiosos y culturales en honor a su patrona, según El Tribuno de Jujuy.",
+    "cuerpo": "El Fuerte, en la provincia de Jujuy, prepara una serie de actividades para honrar a su patrona, la Virgen de Santa Bárbara, con la participación de la comunidad y autoridades municipales.\n\nA las 18:30 se iniciará la novena en la plaza central, seguida el viernes a las 10:00 de la Santa Misa presidida por el obispo Daniel Fernández y con la participación del padre Miguel Arcángel Méndez. La procesión comenzará a las 11:00 y, al mediodía, la comisionada municipal Carolina López encabezará el acto protocolar e inaugurará el Plan integral de mejoramiento vial y prevención hídrica. La jornada continuará con una puesta cultural a partir de las 14:30, destrezas criollas a las 16:00, serenata criolla a las 21:00 en la plaza y baile popular a las 22:00.\n\nEl programa combina momentos litúrgicos, como la novena y la procesión, con expresiones tradicionales de la zona de las Yungas, reforzando la identidad cultural del poblado.",
+    "seccion": "cultura",
+    "copy_facebook": "En El Fuerte se celebrará la patrona Santa Bárbara con misa, procesión y actividades culturales. No te pierdas los detalles del programa y el lanzamiento del plan vial. 🙏✨",
+    "copy_instagram": "✨ Festividad patronal en El Fuerte\n🕊️ Novena, misa y procesión por Santa Bárbara\n🎶 Serenata criolla y baile popular\n#LaManchaDigital",
+    "hashtags": [
+     "#ElFuerte",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SantaBárbara",
+     "#Patronal"
+    ],
+    "verificar": [
+     "Faltar la fecha exacta del viernes de la celebración",
+     "Confirmar si la serenata será a las 21:00 en la plaza central según la convocatoria"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-1-0-36-0-festejo-patronal-en-el-fuerte"
+  },
+  "a15d6e6a76": {
+   "nota": {
+    "titulo": "Conductor de Ford EcoSport pierde control y cae a un canal en la Ruta 66",
+    "bajada": "Un conductor quedó atrapado tras caer a un canal en la ruta 66; fue rescatado y trasladado al Hospital Pablo Soria.",
+    "cuerpo": "El accidente se registró ayer, aproximadamente a las 7:30, en un tramo de la ruta nacional Nº 66, a la altura de la pasarela que cruza la carretera cerca de la terminal, en la provincia de Jujuy. Según los efectivos, el conductor de un Ford EcoSport circulaba en sentido sur‑norte y, por motivos que aún se investigan, perdió el control del vehículo y terminó inmerso en un canal.\n\nEl automovilista quedó atrapado dentro del rodado; los efectivos de la Seccional 32° del barrio Malvinas Argentinas lo rescataron rápidamente y lo trasladaron a la guardia del Hospital Pablo Soria. La fiscalía solicitó la consigna policial del vehículo y las imágenes de las cámaras de seguridad del Centro de Monitoreo para esclarecer las causas del siniestro.",
+    "seccion": "policiales",
+    "copy_facebook": "Un conductor de un Ford EcoSport perdió el control y cayó a un canal en la Ruta 66 a la altura de la pasarela de la terminal. Los efectivos de la Seccional 32° lo rescataron y lo trasladaron al Hospital Pablo Soria. Leé la nota completa. 🚓",
+    "copy_instagram": "🚗 Conductor de Ford EcoSport se salió de la ruta y cayó a un canal.\n⏰ Ocurrió alrededor de las 7:30 en la Ruta 66, pasarela de la terminal.\n👮‍♂️ La policía lo rescató y lo llevó al Hospital Pablo Soria.\n🔎 Se investiga la causa del accidente.",
+    "hashtags": [
+     "#Jujuy",
+     "#Ruta66",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#PabloSoria",
+     "#MalvinasArgentinas"
+    ],
+    "verificar": [
+     "Causas del siniestro todavía bajo investigación",
+     "Identidad del conductor no se menciona"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-1-0-0-0-conductor-cayo-a-un-canal"
+  },
+  "7207f49fb2": {
+   "nota": {
+    "titulo": "Jujuy registra fin de semana sin víctimas mortales en las rutas",
+    "bajada": "Por primera vez desde octubre, la provincia no registró fallecimientos por accidentes viales durante el último fin de semana, según informó la policía.",
+    "cuerpo": "La provincia de Jujuy vivió un fin de semana sin muertes por accidentes de tránsito, un hecho que no se veía desde los días 17 y 18 de octubre, según informó el suboficial principal Luis Martínez en entrevista para El Tribuno y el informe policial citado por Diario Panorama Movil.\n\nEn los cinco fines de semana anteriores se contabilizaron ocho víctimas fatales, entre los que destacan un motociclista de 32 años que perdió la vida en la ruta nacional N° 34, a la altura de Palo Blanco, y un adolescente de 15 años que falleció en la ruta 9, en Villa Jardín de Reyes.\n\nLa Policía de Jujuy señaló que ha reforzado los controles de alcoholemia en puntos estratégicos, como la provincial 1 y las nacionales 9 y 66, y ha intensificado la intervención contra conductores peligrosos, con multas y sanciones destinadas a mejorar la seguridad vial en la provincia.",
+    "seccion": "sociedad",
+    "copy_facebook": "Jujuy vivió un fin de semana sin víctimas mortales en sus rutas 🚗💙. La ausencia de fallecimientos, la primera desde octubre, se confirmó con el informe policial. Conocé más detalles en el artículo.",
+    "copy_instagram": "✅ Fin de semana sin muertes en rutas de Jujuy\n🚦 La provincia rompe la tendencia de fatalidades desde octubre\n👮‍♂️ Controles de alcoholemia y sanciones se intensifican",
+    "hashtags": [
+     "#Jujuy",
+     "#Rutas",
+     "#SeguridadVial",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.diariopanorama.com/noticia/574745/jujuy-celebra-fin-semana-sin-accidentes-fatales-rutas"
+  },
+  "1c0d45fc9c": {
+   "nota": {
+    "titulo": "Diputados discuten proyecto de biocombustibles para acelerar reformas electorales",
+    "bajada": "El oficialismo busca adelantar el debate del proyecto aprobado por el Senado para obtener apoyos clave en la reforma electoral.",
+    "cuerpo": "En la provincia de Jujuy, el diputado Carlos Sadir se suma a la negociación que incluye a representantes de Córdoba y Santa Fe para acelerar la discusión del proyecto de biocombustibles en el Congreso.\n\nEl texto plantea subir progresivamente los cortes obligatorios de bioetanol del 12 % al 15 % y de biodiésel del 7 % al 10 % a partir de un año de sanción, mientras reduce la participación de las pymes productoras. El PRO, la UCR y el MID expresan preocupación por el impacto en esas empresas, y el diputado Eduardo Falcone pide garantías para el empleo.\n\nEl oficialismo convocó al plenario de las comisiones de Presupuesto, Agricultura y Ganadería e Industria para mañana a las 15 hs, con la intención de emitir dictamen y llevar la iniciativa al recinto el 16 de diciembre, en medio de la búsqueda de votos de legisladores de Tucumán, Salta y otras provincias.",
+    "seccion": "politica",
+    "copy_facebook": "El Congreso argentino avanza con un proyecto de biocombustibles que podría influir en la reforma electoral. Diputados de Jujuy, Córdoba y Santa Fe piden acelerar su discusión. 👉📈",
+    "copy_instagram": "💡 Proyecto de biocombustibles en debate\n🗳️ Busca impulsar la reforma electoral\n🤝 Se negocian apoyos de varios bloques",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Política",
+     "#Biocombustibles",
+     "#ReformaElectoral"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.eltribuno.com/nacionales/2026-12-1-0-0-0-proyecto-de-biocombustibles-apuran-el-debate-en-diputados"
+  },
+  "bd8be69742": {
+   "nota": {
+    "titulo": "Rechazan la recusación contra el fiscal Snopek y se reabren etapas judiciales en Jujuy",
+    "bajada": "La jueza María Victoria Montoya Quiroga desestimó la última solicitud de apartamiento del fiscal, manteniendo abierto el proceso que lleva más de cuatro años.",
+    "cuerpo": "En San Salvador de Jujuy, en el barrio Grand Bourg, la causa contra el fiscal federal Francisco Snopek sigue sin resolverse. La investigación, iniciada en mayo de 2022 tras denuncias de amenazas y supuesta agresión en su domicilio, incluye imputaciones por lesiones leves agravadas, violencia de género y otros delitos, según la fiscal penal María Luján Sodero.\n\nEl viernes pasado la magistrada María Victoria Montoya Quiroga rechazó la última recusación presentada por Snopek, quien alegaba falta de imparcialidad. La jueza consideró que la objeción se basó en apreciaciones subjetivas y no en una causal legal, por lo que ordenó a la Oficina de Gestión del Fuero que realice el sorteo de un juez o jueza para continuar el proceso.\n\nEl rechazo deja pendiente una nulidad planteada por Snopek y la fijación de una fecha de juicio, mientras que otras decisiones anteriores, como la nulidad de la audiencia de pruebas en octubre, siguen influyendo en el avance del caso.",
+    "seccion": "policiales",
+    "copy_facebook": "La jueza María Victoria Montoya Quiroga desestimó la última recusación del fiscal Francisco Snopek, manteniendo activo el proceso judicial en Jujuy. La causa, que lleva más de cuatro años, sigue sin una fecha de juicio. 📄🔍 Leer la nota completa.",
+    "copy_instagram": "🗂️ La jueza Montoya Quiroga rechazó la recusación de Snopek.\nEl caso sigue en Jujuy sin fecha de juicio.\nSe ordenó sortear un juez para continuar.\n#Justicia",
+    "hashtags": [
+     "#Jujuy",
+     "#Snopek",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Justicia",
+     "#Derecho"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del viernes en que se dictó la decisión de rechazo de la recusación.",
+     "Verificar si ya se realizó el sorteo del juez o jueza y cuál es el estado de la nulidad planteada por Snopek."
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-1-0-0-0-snopek-recusacion-rechazada-y-cuatro-anos-de-casta-judicial"
   }
  },
  "offset": 914301870,
@@ -12444,15 +12657,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "asesinado casa hombre jujuy puerta tribuno",
-  "centro gestiono jujuy mayor policia presencia tribuno vecinal",
-  "cerca colectivo exterminal incendio jujuy omnibus tribuno",
-  "armella inmediata jujuy normalizacion pide",
-  "edicion florece jujuy sexta",
-  "274 atenciones concretaron jujuy pozos santuario tres tribuno",
-  "caida comercio consumo golpea jujeno jujuy tribuno",
-  "accidentes amarillas estrellas homenaje jujuy realizaran transito victimas",
-  "acuerdo cuotas deuda jujuy salarial salta siderurgica uom zapla",
   "abordar clave jornada jujuy momento palpala problematicas tendra",
   "basquet deporte educacion escolar femenino fortalece jornada palpala",
   "000 340 avala bono gobierno paritarias perdieron trabajadores",
@@ -12843,7 +13047,16 @@
   "cronograma diciembre fechas horarios jujuy lugares movil sanitario",
   "ascenso dio federal golpe jujuy partido quedo tucuman voz zapla",
   "anegamientos ejecuto granizo limpieza operativo palpala temporal",
-  "jujuy moto palpala pedido recuperan secuestro tribuno"
+  "jujuy moto palpala pedido recuperan secuestro tribuno",
+  "diario gualeguaychu juventud nuevo paso rival salta unida zapla",
+  "alerta amarilla camino consecutivos dias durante jujuy mantienen tormentas tres",
+  "300 atenciones brindo movil provincia sanitario toda",
+  "controles hacen intensifican jovenes molestos moto palpala piruetas ruidos",
+  "festejo fuerte jujuy patronal tribuno",
+  "canal cayo conductor jujuy tribuno",
+  "accidentes celebra diario fatales fin jujuy movil panorama rutas semana",
+  "apuran biocombustibles debate diputados proyecto tribuno",
+  "anos casta cuatro judicial rechazada recusacion snopek tribuno"
  ],
  "cola_redes": [],
  "manuales": {
