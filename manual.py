@@ -8,26 +8,33 @@ SECCIONES = {
     'sociedad': 'Sociedad', 'politica': 'Política', 'policiales': 'Policiales',
     'deportes': 'Deportes', 'cultura': 'Cultura', 'economia': 'Economía',
 }
-DESTINO_POR_DEFECTO = 'sitio'
+DESTINO_POR_DEFECTO = 'redes'
 ETIQUETAS = {'redes': '📣 Solo redes', 'sitio': '🌐 Solo sitio', 'ambos': '📣🌐 Redes y sitio'}
 CODIGOS = {'redes': 'mr', 'sitio': 'ms', 'ambos': 'ma'}
 DESTINOS = {'mr': 'redes', 'ms': 'sitio', 'ma': 'ambos', 'mp': DESTINO_POR_DEFECTO}
 MAX_VIDEO = 20 * 1024 * 1024
 DIAS_FOTOS = 180
 DIAS_VIDEOS = 90
+ESPERA_MINUTOS = 60
 AYUDA = NL.join([
     '📝 Cómo publicar una nota propia',
     '',
-    'No hace falta escribir /ayuda cada vez: mandá directamente la foto o el video con el texto.',
+    'No hace falta escribir /ayuda cada vez.',
     '',
-    '1) Mandame una o varias FOTOS (como foto, no como archivo) o un VIDEO (hasta 20 MB), con el texto en el pie de foto.',
-    '2) Primera línea: el título. Después, el texto. Dejá una línea en blanco entre párrafos.',
-    '3) En la vista previa elegís dónde sale: solo redes, solo sitio o los dos.',
-    '4) También podés escribir una línea con #redes, #sitio o #ambos.',
-    '5) Sección para el sitio (opcional): #sociedad #politica #policiales #deportes #cultura #economia.',
-    '6) Para publicar sin vista previa, poné un ! al principio del título.',
-    '7) Para algo solo de texto, escribí /nota y a continuación el título y el texto.',
+    'FORMA 1 (notas largas):',
+    '1) Mandame las FOTOS o el VIDEO (hasta 20 MB) sin escribir nada.',
+    '2) Después mandame el texto en un mensaje aparte: primera línea el título y después el contenido.',
+    '',
+    'FORMA 2 (notas cortas):',
+    'Mandame la foto o el video con el texto en el pie de foto (hasta 1024 caracteres).',
+    '',
+    'SOLO TEXTO: escribí /nota y a continuación el título y el texto.',
+    '',
+    'Opcional en el texto: #redes, #sitio o #ambos para elegir el destino; #sociedad #politica #policiales #deportes #cultura #economia para la sección del sitio; y un ! al principio del título para publicar sin vista previa.',
 ])
+PISTA = ('Recibí tu texto, pero no tengo fotos ni videos esperando. '
+         'Para publicar solo texto, empezá el mensaje con /nota. '
+         'Si querés usar fotos, mandalas primero y después el texto.')
 
 
 def zona():
@@ -212,7 +219,7 @@ def publicar(e, b, tg, chat, sitio, crear_placa, destino):
     tg('sendMessage', chat_id=chat, text=texto)
 
 
-def atender_grupo(e, msgs, tg, chat, sitio, crear_placa):
+def extraer(msgs):
     texto = ''
     fotos = []
     video = None
@@ -224,19 +231,31 @@ def atender_grupo(e, msgs, tg, chat, sitio, crear_placa):
             fotos.append(m['photo'][-1]['file_id'])
         if m.get('video'):
             video = m['video']
-    if not fotos and not video:
-        primero = (msgs[0].get('text') or '').strip()
-        bajo = primero.lower()
-        if bajo in ('/start', '/ayuda', '/help'):
-            tg('sendMessage', chat_id=chat, text=AYUDA)
-            return
-        if not bajo.startswith('/nota'):
-            return
-        texto = primero[5:].strip()
+    return texto, fotos, video
+
+
+def pedir_texto(e, fotos, video, tg, chat):
+    esp = e.setdefault('media_espera', {'fotos': [], 'video': '', 'video_tam': 0, 'ts': 0})
+    esp['fotos'] = (esp['fotos'] + fotos)[:10]
+    if video:
+        esp['video'] = video['file_id']
+        esp['video_tam'] = video.get('file_size', 0)
+    esp['ts'] = time.time()
+    partes = []
+    if esp['fotos']:
+        partes.append(str(len(esp['fotos'])) + ' foto(s)')
+    if esp['video']:
+        partes.append('1 video')
+    tg('sendMessage', chat_id=chat,
+       text='📎 Recibí ' + ' y '.join(partes) + '. Ahora mandame el texto en un mensaje aparte: '
+            'primera línea el título y después el contenido. Lo espero durante ' + str(ESPERA_MINUTOS) + ' minutos.')
+
+
+def nota_desde(e, texto, fotos, video, tg, chat, sitio, crear_placa):
     datos = interpretar(texto)
     if not datos:
         tg('sendMessage', chat_id=chat,
-           text='Falta el texto. Enviá la foto o el video con un pie de foto: primera línea el título y después el contenido.')
+           text='Falta el texto. La primera línea es el título y después va el contenido.')
         return
     if video and video.get('file_size', 0) > MAX_VIDEO:
         tg('sendMessage', chat_id=chat,
@@ -287,6 +306,38 @@ def atender_grupo(e, msgs, tg, chat, sitio, crear_placa):
     elif video:
         tg('sendVideo', chat_id=chat, video=video['file_id'], caption=datos['titulo'][:200])
     tg('sendMessage', chat_id=chat, text=vista[:4000], reply_markup={'inline_keyboard': filas})
+
+
+def atender_grupo(e, msgs, tg, chat, sitio, crear_placa):
+    texto, fotos, video = extraer(msgs)
+    if fotos or video:
+        if texto:
+            e.pop('media_espera', None)
+            nota_desde(e, texto, fotos, video, tg, chat, sitio, crear_placa)
+        else:
+            pedir_texto(e, fotos, video, tg, chat)
+        return
+    primero = (texto or '').strip()
+    bajo = primero.lower()
+    if bajo in ('/start', '/ayuda', '/help'):
+        tg('sendMessage', chat_id=chat, text=AYUDA)
+        return
+    if bajo.startswith('/nota'):
+        nota_desde(e, primero[5:].strip(), [], None, tg, chat, sitio, crear_placa)
+        return
+    if primero.startswith('/') or not primero:
+        return
+    esp = e.get('media_espera')
+    if esp and time.time() - esp.get('ts', 0) < ESPERA_MINUTOS * 60:
+        video = None
+        if esp.get('video'):
+            video = {'file_id': esp['video'], 'file_size': esp.get('video_tam', 0)}
+        fotos = list(esp.get('fotos', []))
+        del e['media_espera']
+        nota_desde(e, primero, fotos, video, tg, chat, sitio, crear_placa)
+        return
+    e.pop('media_espera', None)
+    tg('sendMessage', chat_id=chat, text=PISTA)
 
 
 def mensajes(e, ups, tg, chat, sitio, crear_placa):
