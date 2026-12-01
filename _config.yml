@@ -60,3 +60,4 @@ defaults:
       path: ''
     values:
       locale: es_AR
+      google_analytics: G-6816K9ESJV
