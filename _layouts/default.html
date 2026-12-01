@@ -17,21 +17,20 @@
     .clima-enlace{font-size:12px;color:#5F6B76}
     .clima-enlace a{text-decoration:underline}
   </style>
-  {% if site.google_analytics and site.google_analytics != '' %}
+    {% if site.google_analytics and site.google_analytics != '' %}
   <script>
     (function () {
       try {
         if (location.search.indexOf('sin-medicion') > -1) { localStorage.setItem('sin_medicion', '1'); }
         if (localStorage.getItem('sin_medicion') === '1') { return; }
       } catch (e) {}
-      var s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}';
-      document.head.appendChild(s);
       window.dataLayer = window.dataLayer || [];
       window.gtag = function () { dataLayer.push(arguments); };
       gtag('js', new Date());
-      gtag('config', '{{ site.google_analytics }}');
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id={{ site.google_analytics }}';
+      document.head.appendChild(s);
     })();
   </script>
   {% endif %}
