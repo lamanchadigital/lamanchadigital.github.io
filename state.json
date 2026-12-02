@@ -12625,29 +12625,9 @@
     ]
    },
    "fuente": "https://www.eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios"
-  },
-  "eca57e31f2": {
-   "nota": {
-    "titulo": "Buscan padrinos para la cartita navideña de casi 100 niños en Palpalá",
-    "bajada": "La comunidad de Palpalá se moviliza para cumplir los deseos de alrededor de 80 cartas y completar las 90‑100 solicitudes antes del almuerzo navideño del 23 de diciembre.",
-    "cuerpo": "La iniciativa, liderada por Susana Bejarano, convoca a vecinos y organizaciones a apadrinar las cartitas que los niños de familias vulnerables entregan cada año.\n\nHasta ahora se recibieron unas 80 cartas; los pedidos se centran en ropa para la noche de Nochebuena, calzado, pelotas, útiles y mochilas para el próximo ciclo lectivo.\n\nLa entrega de los regalos y un almuerzo comunitario están programados para el miércoles 23 de diciembre al mediodía, en el comedor del barrio Las Tipas.\n\nQuienes quieran apadrinar una carta o aportar alimentos para el almuerzo pueden acercarse al comedor (Manzana 17, Lote 9) o llamar al 388‑469‑1580.",
-    "seccion": "sociedad",
-    "copy_facebook": "Los niños de Palpalá necesitan tu ayuda para cumplir sus deseos navideños. Apadriná una cartita o doná alimentos para el almuerzo del 23/12 🎄🤝 ¡Sumate y leé más!",
-    "copy_instagram": "✉️ Cartitas navideñas de casi 100 niños\n🤲 Buscamos padrinos y donaciones de alimentos\n📅 Entrega y almuerzo el 23 de diciembre\n📍 Punto de encuentro: barrio Las Tipas",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Navidad",
-     "#Solidaridad",
-     "#Comunidad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/buscan-padrinos-la-cartita-navidena-100-ninos-palpala-n210718"
   }
  },
- "offset": 914301921,
+ "offset": 914301922,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -12740,7 +12720,7 @@
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
   "assets/fondos/sociedad/images (3).jpg": 6,
-  "assets/fondos/sociedad/images (2).jpg": 5,
+  "assets/fondos/sociedad/images (2).jpg": 6,
   "assets/fondos/sociedad/images (4).jpg": 6,
   "assets/fondos/deportes/images (1).jpg": 3,
   "assets/fondos/sociedad/images.jpg": 6,
@@ -13162,7 +13142,25 @@
   "25n contra jornada mujeres palpala prevenir realizo violencia",
   "100 buscan cartita jujuy momento navidena ninos padrinos palpala"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Buscan padrinos para la cartita navideña de casi 100 niños en Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/02/buscan-padrinos-para-la-cartita-navidena-de-casi-100-ninos-e-bd1a.html",
+   "imagen": "/assets/placas/2026-12-02-buscan-padrinos-para-la-cartita-navidena-de-casi-100-ninos-e-bd1a.jpg",
+   "copy_facebook": "Los niños de Palpalá necesitan tu ayuda para cumplir sus deseos navideños. Apadriná una cartita o doná alimentos para el almuerzo del 23/12 🎄🤝 ¡Sumate y leé más!",
+   "copy_instagram": "✉️ Cartitas navideñas de casi 100 niños\n🤲 Buscamos padrinos y donaciones de alimentos\n📅 Entrega y almuerzo el 23 de diciembre\n📍 Punto de encuentro: barrio Las Tipas",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Navidad",
+    "#Solidaridad",
+    "#Comunidad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
