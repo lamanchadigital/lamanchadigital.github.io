@@ -1753,7 +1753,27 @@
   "tag:google.com,2013:googlealerts/feed:8925285537588358833",
   "url:noticiasd.com/argentina/jujuy/palpala/mas-de-100-alumnos-mostraron-sus-proyectos-en-la-expo-educativa-de-palpala-201346566",
   "tag:google.com,2013:googlealerts/feed:2495620025415834604",
-  "url:las24horasdejujuy.com.ar/palpala-amenazaron-a-sus-victimas-con-un-arma-blanca-para-robarles-los-celulares-y-terminaron-demorados"
+  "url:las24horasdejujuy.com.ar/palpala-amenazaron-a-sus-victimas-con-un-arma-blanca-para-robarles-los-celulares-y-terminaron-demorados",
+  "tag:google.com,2013:googlealerts/feed:14770145548051045751",
+  "url:las24horasdejujuy.com.ar/palpala-secuestraron-37-motocicletas-durante-controles-preventivos",
+  "tag:google.com,2013:googlealerts/feed:18041873936739171680",
+  "url:somosjujuy.com.ar/policiales/narcotrafico-jujuy-realizaron-21-procedimientos-ultimas-semanas-detuvieron-20-personas-n128031",
+  "tag:google.com,2013:googlealerts/feed:18307274546912951326",
+  "url:paginacentral.com.ar/salud/el-movil-sanitario-supero-las-300-atenciones-y-confirmo-nuevos-operativos-para-diciembre/amp",
+  "tag:google.com,2013:googlealerts/feed:6959515682211398846",
+  "url:jujuyaldia.com.ar/2026/12/01/jujuy-intento-escapar-de-un-control-y-descubrieron-que-la-moto-tenia-pedido-de-secuestro",
+  "tag:google.com,2013:googlealerts/feed:2458298156908509490",
+  "url:salud.jujuy.gob.ar/2026/12/01/el-sistema-publico-de-salud-asegura-medicacion-a-las-personas-que-viven-con-vih-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:3137138649029836729",
+  "url:todojujuy.com/deportes/hernan-pellerano-dejo-ser-el-tecnico-gimnasia-jujuy-n299645",
+  "tag:google.com,2013:googlealerts/feed:8049136314452280459",
+  "url:diariopanorama.com/noticia/574855/accidente-ruta-provincial-n-56-jujuy-deja-conductor-ileso",
+  "tag:google.com,2013:googlealerts/feed:351701608920466769",
+  "url:eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios",
+  "tag:google.com,2013:googlealerts/feed:216386695641933464",
+  "url:eltribunodejujuy.com/municipios/2026-12-2-0-31-0-verdurazo-de-feriantes",
+  "tag:google.com,2013:googlealerts/feed:8563847033843230056",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-2-0-32-0-comparsas-rechazan-altos-costos-en-servicios-de-provincia"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12448,6 +12468,231 @@
     ]
    },
    "fuente": "https://www.eltribuno.com/salta/2026-12-1-0-0-0-snopek-recusacion-rechazada-y-cuatro-anos-de-casta-judicial"
+  },
+  "e0e7f844ab": {
+   "nota": {
+    "titulo": "Secuestraron 37 motos en controles preventivos en Palpalá",
+    "bajada": "Durante el fin de semana la Unidad Regional 8 confiscó 37 motocicletas y levantó dos actas contravencionales en Palpalá.",
+    "cuerpo": "Los efectivos de la Unidad Regional 8 realizaron operativos de control vehicular en varios sectores de Palpalá durante el fin de semana, con el objetivo de reforzar la seguridad y vigilar el cumplimiento de la normativa de tránsito.\n\nEl balance oficial indica que se incautaron 37 motocicletas, se levantaron dos actas de infracción contravencional y una persona fue demorada por ebriedad escandalosa.\n\nParticiparon también integrantes del Centro de Gestión para la Seguridad Ciudadana, Unidades Especiales, Seguridad Vial y personal de la Dirección de Tránsito municipal, apoyados por un dron del Sistema de Emergencias 911.\n\nSegún las autoridades, este tipo de operativos coordinados busca prevenir delitos y reducir situaciones de riesgo en la ciudad siderúrgica.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá retuvo 37 motocicletas en un operativo de control vehicular este fin de semana 🚔. Además se registraron dos actas y una detención por ebriedad escandalosa. Leé más en nuestro sitio.",
+    "copy_instagram": "🚨 37 motos incautadas en Palpalá\n👮‍♂️ Dos actas y una detención por ebriedad\nControl de tránsito para reforzar la seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Seguridad",
+     "#Tránsito",
+     "#Policía"
+    ],
+    "verificar": [
+     "No se especifican los sectores exactos donde se realizaron los controles",
+     "No se indica el criterio para el secuestro de las motocicletas",
+     "Falta información sobre la identificación de los propietarios de las motos incautadas"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-secuestraron-37-motocicletas-durante-controles-preventivos/"
+  },
+  "380dc9871f": {
+   "nota": {
+    "titulo": "21 operativos contra el narcotráfico en Jujuy dejaron 20 detenidos",
+    "bajada": "En la última semana de noviembre la Dirección General de Narcotráfico y la Agencia Provincial de Delitos Complejos realizaron 21 acciones que resultaron en la incautación de cocaína, cannabis y 20 personas detenidas.",
+    "cuerpo": "Según el informe oficial del Ministerio de Seguridad de Jujuy, la Dirección General de Narcotráfico y la Agencia Provincial de Delitos Complejos llevaron a cabo 21 procedimientos contra el narcotráfico entre el 20 y el 26 de noviembre, con la participación del Ministerio Público de la Acusación.\n\nLos operativos permitieron la incautación de 299,35 g de clorhidrato de cocaína (equivalente a 1.498 dosis), 542,07 g de cannabis sativa (2.715 dosis) y seis plantines de marihuana de 31 g, además de celulares, balanzas, un automóvil y una motocicleta.\n\nSe registraron 10 actuaciones con personal uniformado, 4 en espacios públicos, 3 allanamientos en presuntas bocas de expendio y 4 en el Servicio Penitenciario, distribuidos en la capital (7), San Pedro (6), Monterrico (2), Perico (2), Palpalá (2), Alto Comedero (1) y Libertador (1).\n\nComo consecuencia, 20 personas fueron demoradas o detenidas por presuntas infracciones a la Ley Nacional N.º 23.737, según destacó el Ministerio de Seguridad el trabajo preventivo e investigativo de las brigadas de narcotráfico y la Agencia Provincial de Delitos Complejos.",
+    "seccion": "policiales",
+    "copy_facebook": "La Dirección General de Narcotráfico y la Agencia Provincial de Delitos Complejos realizaron 21 operativos entre el 20 y el 26 de noviembre, incautando más de 300 g de cocaína y 540 g de cannabis. Como resultado, 20 personas fueron detenidas. 🕵️‍♂️📦",
+    "copy_instagram": "21 operativos contra el narcotráfico en Jujuy 🚔\nSe incautaron 299 g de cocaína y 542 g de cannabis\n20 personas quedaron detenidas\nTrabajo conjunto de la policía y la Agencia Provincial de Delitos Complejos 🌿",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Narcotráfico",
+     "#Seguridad",
+     "#LaManchaDigital",
+     "#Policiales"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/policiales/narcotrafico-jujuy-realizaron-21-procedimientos-ultimas-semanas-detuvieron-20-personas-n128031"
+  },
+  "6b4c3af16f": {
+   "nota": {
+    "titulo": "Más de 300 atenciones del Móvil Sanitario y nuevos operativos en diciembre",
+    "bajada": "El Ministerio de Salud de Jujuy informó que el Móvil Sanitario superó las 300 atenciones y anunció tres jornadas para diciembre en Palpalá, Alto Comedero y Los Alisos.",
+    "cuerpo": "El Ministerio de Salud de Jujuy informó que el Móvil Sanitario, bajo la campaña “Salud cerca para cuidarte”, alcanzó más de 300 atenciones en los últimos operativos territoriales, con el objetivo de acercar consultas y prevención a la población (según la fuente).\n\nEn el domingo 29 de noviembre, en el barrio Nueva Ciudad de Perico, se realizaron 30 atenciones de cardiología, 24 de pediatría, 52 de oftalmología, 28 de medicina clínica, 34 de nutrición, 14 de odontología, 10 de trabajo social, 22 de ginecología y 18 de obstetricia, además de 22 ecografías, 31 testeos y 19 vacunas antirrábicas.\n\nEstas prestaciones se suman a las realizadas previamente en el sector B5 y el barrio Bajo Éxodo de Alto Comedero, donde el equipo brindó también consultas de psicología, planificación familiar y gestión de turnos para mamografías.\n\nPara diciembre, el programa anunció tres nuevas jornadas de 8 a 13 hs: el miércoles 9 en Las Tipas (Palpalá), el domingo 13 en el Centro Cultural Túpac (Alto Comedero) y el miércoles 16 en Los Alisos (San Antonio). Los vecinos podrán acceder a múltiples especialidades sin desplazarse a otros centros.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Móvil Sanitario del Ministerio de Salud de Jujuy ya superó las 300 atenciones y seguirá en diciembre con tres nuevas jornadas 🏥🚐. Conoce los barrios que se beneficiarán y los servicios que ofrecen. Lee la nota completa.",
+    "copy_instagram": "🚐 El Móvil Sanitario supera 300 atenciones.\n🏥 Próximas jornadas: Palpalá, Alto Comedero y Los Alisos.\n✅ Consultas, estudios y vacunación al alcance de la comunidad.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Salud",
+     "#MóvilSanitario",
+     "#Atenciones"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.paginacentral.com.ar/salud/el-movil-sanitario-supero-las-300-atenciones-y-confirmo-nuevos-operativos-para-diciembre/amp/"
+  },
+  "5a2cd89144": {
+   "nota": {
+    "titulo": "Intentan evadir control y descubren pedido de secuestro en la moto",
+    "bajada": "Un motociclista que intentó eludir un control vehicular en Palpalá fue detenido al constatarse que su moto tenía un pedido de secuestro vigente, según Jujuy al día.",
+    "cuerpo": "El domingo por la noche, efectivos policiales realizaron un control vehicular en la zona de la avenida África y la calle Saavedra, en Palpalá, Jujuy. Un motociclista intentó evadir la inspección y fue interceptado.\n\nAl consultar el Sistema Federal de Comunicaciones Policiales (SIFCOP), los agentes verificaron que la motocicleta tenía un pedido de secuestro vigente.\n\nAnte este hallazgo, el conductor y el vehículo fueron trasladados a la dependencia policial, donde se iniciaron las actuaciones correspondientes.\n\nHasta el momento, la información disponible no detalla la identidad del conductor ni los antecedentes del pedido de secuestro.",
+    "seccion": "policiales",
+    "copy_facebook": "Un motociclista intentó huir de un control en Palpalá y la policía detectó que su moto tenía un pedido de secuestro vigente. El conductor fue trasladado a la comisaría para los trámites correspondientes. 📍🔎 Lee la nota completa.",
+    "copy_instagram": "🚨 Control vehicular en Palpalá\n🏍️ Moto con pedido de secuestro activo\n👮‍♂️ Conductor detenido y llevado a la comisaría\n📖 Más información en nuestro sitio",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad",
+     "#ControlVehicular"
+    ],
+    "verificar": [
+     "Identidad del conductor del motociclista",
+     "Motivo y origen del pedido de secuestro registrado",
+     "Resultado final de las actuaciones policiales (detención formal o liberación)"
+    ]
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/01/jujuy-intento-escapar-de-un-control-y-descubrieron-que-la-moto-tenia-pedido-de-secuestro/"
+  },
+  "3ab1581ba7": {
+   "nota": {
+    "titulo": "Jujuy asegura acceso a testeo y tratamiento para personas con VIH",
+    "bajada": "El Ministerio de Salud de Jujuy informa que 1.725 personas reciben testeo, diagnóstico y medicación antirretroviral de forma gratuita en la red pública.",
+    "cuerpo": "En el marco del Día Mundial del VIH, el Ministerio de Salud de Jujuy recuerda que sus equipos facilitan de manera permanente testeo rápido, diagnóstico temprano y tratamiento gratuito para la población.\n\nHasta la fecha, 1.725 personas son atendidas por el sistema público; la Nación y la provincia suministran los insumos necesarios para el testeo de VIH y sífilis, así como la medicación antirretroviral que permite una mejor calidad de vida.\n\nEl protocolo incluye un seguimiento estricto de seis meses, con chequeos periódicos y control de carga viral; al mantener el tratamiento, la persona no transmite el virus y recupera la capacidad inmunológica.\n\nBajo la consigna “Seamos la generación que ponga fin al VIH”, la jornada 2026 busca reforzar la promoción y prevención con actividades abiertas a la comunidad en todo el territorio provincial, según la página del Ministerio de Salud de Jujuy.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Ministerio de Salud de Jujuy anunció que 1.725 personas ya están recibiendo testeo y tratamiento gratuito contra el VIH. Con seguimiento estricto, el virus puede quedar indetectable y no transmitirse. 📊💙 Lee la nota completa.",
+    "copy_instagram": "👩‍⚕️ Testeo rápido y gratuito en 44 centros de Jujuy.\n💊 Tratamiento antirretroviral sin costo para 1.725 personas.\n🏥 Seguimiento clínico y control de carga viral.\n#FinAlVIH",
+    "hashtags": [
+     "#Jujuy",
+     "#SaludPublica",
+     "#VIH",
+     "#TesteoGratis",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Falta el número exacto de pruebas realizadas durante la campaña, ya que el texto queda truncado.",
+     "No se detallan las actividades específicas programadas bajo la consigna “Seamos la generación que ponga fin al VIH”."
+    ]
+   },
+   "fuente": "https://salud.jujuy.gob.ar/2026/12/01/el-sistema-publico-de-salud-asegura-medicacion-a-las-personas-que-viven-con-vih-en-jujuy/"
+  },
+  "0275f15b7c": {
+   "nota": {
+    "titulo": "Hernán Pellerano se desvincula de Gimnasia de Jujuy",
+    "bajada": "El club confirmó que el entrenador ya no continuará al frente del plantel profesional.",
+    "cuerpo": "En la provincia de Jujuy, el club Gimnasia de Jujuy informó que Hernán Pellerano dejó de ser su director técnico.\n\nSegún la institución, ambas partes acordaron de mutuo consenso no renovar el vínculo contractual, poniendo fin a la etapa del entrenador. La dirigencia ya está evaluando alternativas para definir al nuevo DT de la temporada 2027.\n\nEn un comunicado oficial, el club agradeció el profesionalismo y la dedicación de Pellerano y su cuerpo técnico, y les deseó éxitos en sus próximos desafíos.",
+    "seccion": "deportes",
+    "copy_facebook": "Gimnasia de Jujuy anunció la salida de Hernán Pellerano como director técnico. El club agradeció su labor y ya busca a su sucesor. 🏟️⚽",
+    "copy_instagram": "🚨 Cambio en la dirección técnica de #GimnasiaDeJujuy\nEl club confirmó que Hernán Pellerano ya no seguirá al mando\nSe busca nuevo entrenador para la temporada 2027\n#Deportes #Jujuy",
+    "hashtags": [
+     "#GimnasiaDeJujuy",
+     "#Jujuy",
+     "#Deportes",
+     "#Fútbol",
+     "#TodoJujuy",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se detallan los motivos de la separación de Pellerano",
+     "No se anunciaron los nombres de posibles reemplazos"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/deportes/hernan-pellerano-dejo-ser-el-tecnico-gimnasia-jujuy-n299645"
+  },
+  "33a77250b7": {
+   "nota": {
+    "titulo": "Accidente en la ruta 56 deja al conductor ileso y genera reclamos de vecinos",
+    "bajada": "Un automovilista perdió el control de su Fiat Siena en la ruta provincial N° 56, entre Alto La Viña y Higuerillas, y quedó ileso mientras los vecinos denuncian problemas de iluminación y anchura de banquinas.",
+    "cuerpo": "El suceso se registró en la ruta provincial N° 56, en el tramo que une los barrios Alto La Viña y Higuerillas, en la noche del domingo alrededor de las 22 hs.\n\nSegún el Diario Panorama, el conductor, que viajaba solo, perdió el control al intentar girar a la derecha creyendo que había un camino de tierra, y el vehículo quedó detenido al borde de un barranco, sin que se produjeran lesiones. La policía y seguridad vial intervinieron, retiraron el automóvil con una retroexcavadora y mantuvieron el tránsito interrumpido unos treinta minutos.\n\nLos vecinos de la zona manifestaron su preocupación por la escasa iluminación y las banquinas estrechas, recordando otro accidente ocurrido tres semanas antes en el mismo punto. Exigen mejoras en la infraestructura para evitar futuros incidentes.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un auto quedó a punto de caer en la ruta 56 entre Alto La Viña y Higuerillas, pero el conductor salió ileso. Los vecinos piden mejor iluminación y banquinas más amplias. 🛣️🚧",
+    "copy_instagram": "🚗 Un Fiat Siena perdió el control en la ruta 56 y quedó al borde de un barranco.\n👀 El conductor no resultó herido, pero la comunidad reclama mejor señalización.\n⚠️ Vecinos exigen iluminación y banquinas más seguras.",
+    "hashtags": [
+     "#Jujuy",
+     "#Ruta56",
+     "#SeguridadVial",
+     "#AltoLaViña",
+     "#Higuerillas",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Fecha exacta del accidente (solo se indica domingo por la noche)",
+     "Identidad del conductor"
+    ]
+   },
+   "fuente": "https://www.diariopanorama.com/noticia/574855/accidente-ruta-provincial-n-56-jujuy-deja-conductor-ileso"
+  },
+  "aa96f7eb19": {
+   "nota": {
+    "titulo": "Embajadores vuelve a los escenarios con recital en el Museo del Instrumento",
+    "bajada": "Después de un año y tres meses, el cuarteto salteño se presentará este 2 de diciembre en el Museo del Instrumento.",
+    "cuerpo": "El cuarteto Embajadores, proveniente de Salta, ofrecerá su recital este miércoles 2 de diciembre a partir de las 21:30 en el Museo del Instrumento (Vicente López 359). La puesta en escena contará con la participación del compositor Roberto Ternán, Federico Maldonado (Ahyre), el Bagual de San Pedro de Jujuy y el joven cantautor Agustín Orlando.\n\nTras una ausencia de más de un año por problemas personales, los cuatro músicos –Marcelo \"Guata\" Rodríguez, Juan Carlos Díaz Cuello, Ramiro Daniel Moreno y Néstor Rodolfo Villalba– retoman la actividad con el objetivo de recuperar el tiempo perdido y reencontrarse con su público. Cada integrante aporta una trayectoria diversa en la escena musical regional, lo que enriquece el repertorio del cuarteto.\n\nEl concierto marca el inicio de una nueva etapa para Embajadores, que busca reforzar su vínculo con el público a través de sus canciones y seguir construyendo su legado dentro del ámbito cultural de la región.",
+    "seccion": "cultura",
+    "copy_facebook": "Embajadores regresa al escenario con un recital este miércoles en el Museo del Instrumento de Salta. Compartirán su repertorio junto a invitados como Roberto Ternán y el Bagual. 🎶✨",
+    "copy_instagram": "🎤 Embajadores vuelve al escenario\n📍 Museo del Instrumento, Salta\n🗓 2 de dic, 21:30\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Salta",
+     "#Jujuy",
+     "#Cultura",
+     "#Música",
+     "#LaManchaDigital",
+     "#Embajadores",
+     "#Recital"
+    ],
+    "verificar": [
+     "Confirmar que el horario del recital (21:30) se mantenga sin cambios",
+     "Verificar la lista completa de invitados oficiales"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios"
+  },
+  "8b031ec5f4": {
+   "nota": {
+    "titulo": "Feriantes de Perico regalan frutas en San Salvador de Jujuy para protestar por desalojo",
+    "bajada": "Los comerciantes de la cooperativa frutihortícola de Perico realizaron un \"verdurazo\" en la plaza Belgrano, entregando alimentos y denunciando una orden de desalojo municipal que amenaza a 320 socios.",
+    "cuerpo": "Comerciantes y productores de la Cooperativa de Feriantes Frutihortícolas Mayoristas del Norte, con sede en Perico, organizaron ayer un \"verdurazo\" en la plaza Belgrano de San Salvador de Jujuy, donde entregaron frutas y verduras a los vecinos, según El Tribuno de Jujuy.\n\nLa medida forma parte de una protesta para visibilizar el conflicto con la municipalidad y solicitar la intervención del gobierno provincial frente a una orden de desalojo del predio donde operan. El presidente de la cooperativa, Carlos Mamaní, indica que la disputa se originó por una deuda acumulada de $680 millones en alquiler desde 2017 y que ofrecieron $180 millones al contado para regularizar los últimos dos años sin recibir respuesta. Advierte que la orden de desalojo podría dejar sin actividad a 320 socios y 600 puestos de trabajo.\n\nMamaní también señaló que el mercado funciona como un concentrador con controles diarios de inocuidad y trazabilidad a cargo del Senasa, pero la falta de habilitación municipal impide la emisión del Documento de Tránsito Vegetal (DTV), lo que dificultaría la compra y venta de frutas de otras provincias y podría generar desabastecimiento y aumento de precios.",
+    "seccion": "economia",
+    "copy_facebook": "Los feriantes de Perico organizaron un \"verdurazo\" en la plaza Belgrano, entregando frutas y verduras mientras protestan contra una orden de desalojo. La medida busca presionar a la municipalidad y al gobierno provincial. 🍎🚜 Lee la nota completa.",
+    "copy_instagram": "Feriantes de Perico regalan frutas en la plaza Belgrano.\nProtestan por una orden de desalojo que amenaza a 320 socios.\nEl conflicto gira en torno a una deuda de $680 millones.\n🍎🚜",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Perico",
+     "#Feriantes",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-2-0-31-0-verdurazo-de-feriantes"
+  },
+  "081e4dab17": {
+   "nota": {
+    "titulo": "Comparsas de la Quebrada de Humahuaca reclaman reducción de costos provinciales",
+    "bajada": "Organizadores de carnaval y fiestas tradicionales piden al gobierno provincial rebajar los aranceles de seguridad y bomberos.",
+    "cuerpo": "En la Quebrada de Humahuaca, en la localidad de Humahuaca, las comparsas y agrupaciones que organizan el carnaval y las fiestas del Alborozo Humahuaqueño alertaron que los elevados costos de los servicios de seguridad y de bomberos amenazan la realización de los eventos.\n\nAnte la situación, solicitaron a la intendenta Karina Paniagua que intervenga y presentaron notas al diputado provincial Alberto Bernis, al ejecutivo provincial y al ministro de Seguridad Carlos Gil Urquiola, pidiendo reducción, bonificación o subsidio de los costos policiales, la exención de aranceles de inspecciones de bomberos y la simplificación de los trámites administrativos. También solicitaron una evaluación de tarifas diferenciadas y una coordinación conjunta entre el Ministerio de Seguridad, la Policía provincial, la Dirección de Bomberos y la municipalidad.\n\nSegún El Tribuno de Jujuy, el municipio de Humahuaca ya otorga exenciones y beneficios tributarios, pero las exigencias de la provincia siguen representando una carga para las comunidades organizadoras.",
+    "seccion": "cultura",
+    "copy_facebook": "Las comparsas de Humahuaca denuncian que los costos de seguridad y bomberos ponen en riesgo el Carnaval 2027. Piden al gobierno provincial bonificaciones y trámites simplificados. 🙏📣 Lee la nota completa.",
+    "copy_instagram": "📍 Humahuaca, Quebrada de Humahuaca\n🔧 Comparsas exigen rebajar tarifas de seguridad y bomberos\n🤝 Piden coordinación provincial y municipal",
+    "hashtags": [
+     "#Humahuaca",
+     "#Jujuy",
+     "#Cultura",
+     "#Carnaval2027",
+     "#LaManchaDigital",
+     "#AlborozoHumahuaqueño"
+    ],
+    "verificar": [
+     "Confirmar los montos exactos de los aranceles y subsidios solicitados",
+     "Esperar la respuesta oficial del Ministerio de Seguridad y del Ejecutivo provincial",
+     "Verificar si la municipalidad cuenta con exenciones tributarias específicas para estas actividades"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-2-0-32-0-comparsas-rechazan-altos-costos-en-servicios-de-provincia"
   }
  },
  "offset": 914301895,
@@ -12564,16 +12809,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "cabeza detenidos dispararon dos joven jujuy tribuno",
-  "agredieron detuvieron jujuy motociclista tribuno",
-  "apunalarlo descubierto intento jujuy robaba sereno tribuno",
-  "imputado incidente jujuy piden preso tribuno vial",
-  "estado fraude inicia juicio jujuy provincial supuesto tribuno",
-  "choco conducia contramano jujuy motociclista tribuno",
-  "armadas contra fuerzas gobierno iran jujuy medida rechazo tribuno",
-  "bachi cultura eleccion estudiantil paisana realizo revalorizando",
-  "educacion escuela expo invitan jujuy palpala recorrer somos tecnica",
-  "amarillas estrellas homenaje palpala realizara siniestros viales victimas",
   "alimentacion cuidado educacion fortalece jardines palpala salud saludable",
   "antonio ejesa mejoras palpala programadas realizara san servicio viernes",
   "acero celebra festival jujuy palpala sabado tribuno viernes",
@@ -12963,7 +13198,17 @@
   "2026 jujuy mil realizaron testeos vih",
   "amenazaron amigos celulares demorados grupo palpala robaron tres",
   "100 alumnos educativa expo mostraron noticias palpala proyectos",
-  "amenazaron arma blanca celulares palpala robarles victimas"
+  "amenazaron arma blanca celulares palpala robarles victimas",
+  "controles durante horas jujuy motocicletas palpala preventivos secuestraron",
+  "detuvieron jujuy personas procedimientos realizaron semanas somos ultimas",
+  "300 atenciones confirmo diciembre movil nuevos operativos sanitario supero",
+  "control descubrieron escapar intento jujuy moto pedido secuestro tenia",
+  "asegura jujuy medicacion personas publico salud sistema vih viven",
+  "dejo gimnasia hernan jujuy pellerano tecnico",
+  "accidente conductor deja diario ileso jujuy panorama provincial ruta",
+  "combina conjunto embajadores escenarios experiencia salteno talento",
+  "feriantes jujuy tribuno verdurazo",
+  "altos comparsas costos jujuy provincia rechazan servicios tribuno"
  ],
  "cola_redes": [],
  "manuales": {
