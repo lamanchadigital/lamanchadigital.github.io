@@ -12722,7 +12722,7 @@
   "assets/fondos/sociedad/images (4).jpg": 6,
   "assets/fondos/deportes/images (1).jpg": 3,
   "assets/fondos/sociedad/images.jpg": 6,
-  "assets/fondos/resumen/1764872970097.webp": 10,
+  "assets/fondos/resumen/1764872970097.webp": 12,
   "assets/fondos/sociedad/images (1).jpg": 6,
   "assets/fondos/sociedad/images (5).jpg": 5,
   "assets/fondos/sociedad/images (7).jpg": 6,
@@ -13371,7 +13371,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261202": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 2 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/02/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-02-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: miércoles 2 de diciembre\n\n• Accidente en la ruta 56 deja al conductor ileso y genera reclamos de vecinos\n• Amplio respaldo peronista a la Lista N° 2 “Celeste y Blanca” en las Yungas\n• Comisario de la Policía de Salta resultó herido con arma blanca en Cerrillos\n• Comparsas de la Quebrada de Humahuaca reclaman reducción de costos provinciales\n• El DT Hernán Pellerano no seguirá al frente de Gimnasia de Jujuy\n• El Móvil Sanitario supera 300 atenciones en Perico y Alto Comedero y anuncia agenda de diciembre\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: miércoles 2 de diciembre\n\n• Accidente en la ruta 56 deja al conductor ileso y genera reclamos de vecinos\n• Amplio respaldo peronista a la Lista N° 2 “Celeste y Blanca” en las Yungas\n• Comisario de la Policía de Salta resultó herido con arma blanca en Cerrillos\n• Comparsas de la Quebrada de Humahuaca reclaman reducción de costos provinciales\n• El DT Hernán Pellerano no seguirá al frente de Gimnasia de Jujuy\n• El Móvil Sanitario supera 300 atenciones en Perico y Alto Comedero y anuncia agenda de diciembre\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-01"
+ "resumen_redes": "2026-12-02"
 }
