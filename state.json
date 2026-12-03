@@ -1805,7 +1805,17 @@
   "tag:google.com,2013:googlealerts/feed:10249527621636194196",
   "url:eltribunodejujuy.com/informacion-general/2026-12-2-23-53-0-las-internas-del-pj-de-jujuy-no-estan-suspendidas",
   "tag:google.com,2013:googlealerts/feed:7633944820593733926",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-2-23-56-0-luz-y-fuerza-amenaza-con-un-paro-y-movilizacion"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-2-23-56-0-luz-y-fuerza-amenaza-con-un-paro-y-movilizacion",
+  "tag:google.com,2013:googlealerts/feed:9339992324550287563",
+  "url:quepasasalta.com.ar/policiales/incendio-vivienda-zona-sur-salta-pericias",
+  "tag:google.com,2013:googlealerts/feed:15413024148412089309",
+  "url:examedia.com.ar/portada/post/88352563",
+  "tag:google.com,2013:googlealerts/feed:9991601686222123110",
+  "url:eltribuno.com/salta/2026-12-3-0-0-0-bioceanico-reclaman-obras",
+  "tag:google.com,2013:googlealerts/feed:16704300094074257195",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-3-0-0-0-en-la-escuela-de-minas-rinden-750-aspirantes",
+  "tag:google.com,2013:googlealerts/feed:5566741694640278732",
+  "url:eltribunodejujuy.com/policiales/2026-12-3-0-0-0-apedreo-la-casa-de-su-expareja-y-derribo-la-puerta-a-patadas"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12658,6 +12668,117 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-3-0-9-0-retiro-de-bienestar-para-volver-a-lo-esencial-del-ser"
+  },
+  "7d81d7c57c": {
+   "nota": {
+    "titulo": "Incendio en el barrio El Tribuno de Salta dejó una mujer herida",
+    "bajada": "Pericias indican que el fuego se originó cuando brasas incandescentes tocaron materiales combustibles cerca de un horno de ladrillos.",
+    "cuerpo": "El siniestro se registró en una vivienda del barrio El Tribuno, zona sur de la ciudad de Salta, en las inmediaciones de las calles Diario La Mañana y La Gaceta, y dejó a una mujer lesionada.\n\nTras la alerta al 911, la Policía de la Comisaría Primera y varias dotaciones de bomberos, entre ellos los Voluntarios Martín Miguel de Güemes y Martín Albarracín, acudieron al lugar, evacuaron a los ocupantes y combatieron las llamas.\n\nLas pericias realizadas confirmaron que el incendio se inició de forma accidental por contacto de brasas con materiales inflamables cerca de un horno de ladrillos; el operativo permitió extinguir el fuego y retirar los escombros.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer resultó herida en un incendio en el barrio El Tribuno de Salta. Los bomberos y la policía lograron controlar el fuego y evacuar a los residentes. Conocé más detalles en nuestro sitio web. 🔥🧑‍🚒",
+    "copy_instagram": "Incendio en El Tribuno (Salta) dejó una mujer herida.\nBomberos y policía actuaron rápido.\nSe determinó que fue un accidente por brasas.\nSeguí la nota completa. 🔥👩‍🚒",
+    "hashtags": [
+     "#Salta",
+     "#ElTribuno",
+     "#Incendio",
+     "#Bomberos",
+     "#Policiales"
+    ],
+    "verificar": [
+     "Confirmar si el hecho ocurrió en Salta o en alguna localidad de Jujuy",
+     "Verificar número exacto de lesionados y si hubo más víctimas"
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/policiales/incendio-vivienda-zona-sur-salta-pericias/"
+  },
+  "0c206963e1": {
+   "nota": {
+    "titulo": "Senado acelera debate del Presupuesto 2027 y acuerdo comercial con EE.UU",
+    "bajada": "En la semana de sesiones extraordinarias, el Senado discute el Presupuesto 2027 y el tratado de alianza estratégica con Estados Unidos.",
+    "cuerpo": "Desde la ciudad de San Salvador de Jujuy, la población sigue de cerca la agenda del Senado nacional, donde se abren dos debates clave: el Presupuesto 2027 y la Ley de Fortalecimiento de la Alianza Estratégica República Argentina‑Estados Unidos.\n\nEn la comisión de Hacienda se analizó la ley de gastos aprobada por Diputados, que mantiene el superávit fiscal como eje y proyecta un crecimiento del PBI del 4 %, inflación del 18 % y un dólar oficial de $1.847,60 para diciembre de 2025. El proyecto incluye una partida de $7,3 billones para universidades, aunque los rectores reclaman $11 billones.\n\nPor la tarde, Relaciones Exteriores trató el acuerdo que abriría aranceles preferenciales a 1.675 productos argentinos y eliminaría aranceles en 221 ítems, además de reducir al 2 % los de 20 posiciones. El texto también plantea elevar la protección de la propiedad intelectual y acelerar la concesión de patentes.",
+    "seccion": "politica",
+    "copy_facebook": "El Senado argentino avanza con el Presupuesto 2027 y un nuevo acuerdo comercial con EE.UU. 📊 Descubrí los principales puntos y su impacto. Leé la nota completa.",
+    "copy_instagram": "🗣️ Senado debate Presupuesto 2027\n🔹 Crecimiento del PBI y ajustes fiscales\n🔹 Acuerdo comercial con EE.UU y aranceles preferenciales\n#Jujuy #Argentina",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Senado",
+     "#Presupuesto2027",
+     "#EEUU",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar si la cobertura del debate del Senado se transmite o se sigue desde San Salvador de Jujuy."
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88352563"
+  },
+  "3be05fe414": {
+   "nota": {
+    "titulo": "Entidades del norte salteño piden un Plan Maestro para el corredor Bioceánico",
+    "bajada": "La Mesa Integradora Regional solicita definir prioridades y plazos de obras viales para evitar retrasos en el tramo salteño del corredor.",
+    "cuerpo": "El avance del Corredor Bioceánico ha generado inquietud en el norte de la provincia de Salta, donde las entidades locales advierten que la ausencia de un orden de ejecución y de plazos definidos podría retrasar el tramo regional.\n\nLa Mesa Integradora Regional del Corredor, liderada por Víctor Caleb Rivero, reunió a instituciones empresarias y organizaciones intermedias y planteó como prioridades la Ruta Nacional 34, la pavimentación de unos 27 km de tierra en la Ruta Provincial 54, el puente internacional Misión La Paz‑Pozo Hondo y una intervención en el puente sobre el río Bermejo, cuya interrupción aislaría al norte de Salta.\n\nSegún El Tribuno, la propuesta de un Plan Maestro, elaborada tras encuentros en Brasil, Jujuy y Antofagasta, busca integrar esas obras con estudios técnicos y oportunidades productivas para presentar la iniciativa a las autoridades provinciales y a los organismos financiadores, con la finalidad de mejorar la logística de la agroindustria, la forestación, la citricultura y los hidrocarburos de la zona.",
+    "seccion": "economia",
+    "copy_facebook": "Entidades del norte de Salta reclaman un plan maestro para el corredor Bioceánico 🚧. Sin una agenda clara, las obras podrían retrasarse y afectar la producción local. Conocé más en el artículo completo.",
+    "copy_instagram": "🔹 La Mesa Integradora del Bioceánico pide prioridades definidas.\n🔹 Ruta 34, puente Bermejo y 27 km de pavimento están en la lista.\n🔹 Buscan impulsar la industria y abrir mercados a Brasil, Paraguay y Chile.\n🔹 Esperan presentar el plan a autoridades y financiadores.",
+    "hashtags": [
+     "#Salta",
+     "#Jujuy",
+     "#Bioceánico",
+     "#Infraestructura",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Faltan datos sobre los organismos que financiarían las obras",
+     "No se indican fechas concretas de inicio o finalización de los proyectos"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-3-0-0-0-bioceanico-reclaman-obras"
+  },
+  "9d0f9463ea": {
+   "nota": {
+    "titulo": "750 aspirantes rinden examen de ingreso en la Escuela de Minas de San Salvador",
+    "bajada": "Mañana, alrededor de 750 estudiantes de 7.º grado se presentarán a los exámenes de Lengua y Matemática en la sede de San Salvador, con resultados previstos para el 21 de diciembre.",
+    "cuerpo": "En la sede San Salvador de la Escuela de Minas \"Doctor Horacio Carrillo\", ubicada en la avenida Italia e Ítalo Palanca, se espera la presencia de unos 750 egresados de 7.º grado que, a las 7:45, rendirán la prueba de Lengua y, después, la de Matemática, con un receso de 15 minutos entre ambas.\n\nLa coordinadora del Ciclo Básico, María Laura Corregidor, recordó la importancia de la puntualidad, la presentación del DNI y el cumplimiento de las indicaciones enviadas por correo, incluido el número de comisión asignado. Simultáneamente, se realizará el mismo examen en las sedes de Yuto, Palma Sola y La Quiaca.\n\nLos resultados se publicarán el lunes 21 de diciembre en cada sede. La inscripción definitiva se realizará presencialmente entre el 15 y el 19 de febrero de 2027, presentando la documentación requerida (constancia de finalización de 7.º grado, acta de nacimiento, certificado de buena salud, ficha médica y foto digital).",
+    "seccion": "sociedad",
+    "copy_facebook": "Mañana 750 jóvenes de 7.º grado rinden el examen de ingreso a la Escuela de Minas en San Salvador 🏫. El proceso incluye pruebas de Lengua y Matemática y los resultados se publicarán el 21 de diciembre. Más información en el enlace.",
+    "copy_instagram": "📚 750 aspirantes rinden el examen en San Salvador.\n🕘 Inicio a las 7:45 con Lengua y luego Matemática.\nResultados el 21/12. #EscuelaDeMinas",
+    "hashtags": [
+     "#Jujuy",
+     "#EscuelaDeMinas",
+     "#Educación",
+     "#SanSalvador",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar el número exacto de vacantes disponibles en las sedes de Yuto, Palma Sola y La Quiaca"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-3-0-0-0-en-la-escuela-de-minas-rinden-750-aspirantes"
+  },
+  "74863c838f": {
+   "nota": {
+    "titulo": "Hombre en estado de ebriedad destroza casa de su expareja en Aeroclub",
+    "bajada": "Según el Tribuno de Jujuy, un hombre de 37 años irrumpió en el domicilio de su expareja, provocando destrozos y destruyó su celular.",
+    "cuerpo": "El martes, alrededor de las 0:30, en el asentamiento Aeroclub, barrio capital de la provincia, un hombre de 37 años ingresó en estado de ebriedad al domicilio de su expareja, una mujer de 35 años, y arrojó una mesa y sillas, dañando el interior.\n\nTras ser expulsado, lanzó piedras y trozos de madera contra las ventanas y, con patadas, derribó la puerta para volver a entrar, donde le arrebató el celular y lo estrelló contra el suelo.\n\nVecinos alertaron a la policía, que acudió al lugar, tomó declaración a la víctima y detuvo al agresor, llevándolo a la Seccional 46° a disposición de la Justicia; la mujer formalizó la denuncia.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre ebrio destrozó la casa de su expareja en Aeroclub, lanzando piedras y pateando la puerta antes de apoderarse de su celular. La policía lo detuvo y lo trasladó a la Seccional 46°. Leé más en el artículo completo. 🔎🚔",
+    "copy_instagram": "🚨 Hombre ebrio irrumpió y destrozó casa de su expareja en Aeroclub.\n⚖️ Fue detenido y puesto a disposición judicial.\n📱 Le arrebató y destruyó el celular de la víctima.\n🔎 Más info en el link en bio.",
+    "hashtags": [
+     "#Jujuy",
+     "#Aeroclub",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#ViolenciaDoméstica",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar la hora exacta del incidente (0.30)",
+     "Verificar si existen testigos adicionales que aporten detalles"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-3-0-0-0-apedreo-la-casa-de-su-expareja-y-derribo-la-puerta-a-patadas"
   }
  },
  "offset": 914301932,
@@ -12774,11 +12895,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "antonio anuncian cortes energia mantenimiento palpala san tareas",
-  "antonio electrica energia interrupcion palpala programada san viernes",
-  "amistoso ante argentina canal jujuy transmitira uruguay viernes",
-  "ceguera controles diabetes gallardo hospital jornada prevenir",
-  "alerta amarilla calor doble extremo jujuy tormentas",
   "acero amplia artistica cartelera entrada festival jujuy libre voz vuelve",
   "habitos infancia infantes jardines palpala primera promueven saludables",
   "destaco durante educacion formacion libertario potencial sadir tecnica visita",
@@ -13173,7 +13289,12 @@
   "diputados expuso industrias jujuy situacion tribuno zapla",
   "arrancan cuartos final hoy jujuy partidos tribuno",
   "estan internas jujuy suspendidas",
-  "amenaza fuerza jujuy luz movilizacion paro tribuno"
+  "amenaza fuerza jujuy luz movilizacion paro tribuno",
+  "ahora habria herida incendio mujer originado pasa resulto revelaron salta",
+  "acelera acuerdo comercial digital informe presupuesto senado",
+  "bioceanico obras reclaman tribuno",
+  "750 aspirantes escuela jujuy minas rinden tribuno",
+  "apedreo casa derribo expareja jujuy patadas puerta tribuno"
  ],
  "cola_redes": [],
  "manuales": {
