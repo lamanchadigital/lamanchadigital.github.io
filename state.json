@@ -12627,7 +12627,7 @@
    "fuente": "https://www.eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios"
   }
  },
- "offset": 914301922,
+ "offset": 914301923,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13392,5 +13392,13 @@
    "intentos": 0
   }
  },
- "resumen_redes": "2026-12-02"
+ "resumen_redes": "2026-12-02",
+ "media_espera": {
+  "fotos": [
+   "AgACAgEAAxkBAAIIV2sQw1sYnPgecUE16bNta7UxzpUVAALqDGsbKImIRO3Yi2Xsg1rjAQADAgADeQADPQQ"
+  ],
+  "video": "",
+  "video_tam": 0,
+  "ts": 1796260828.7819834
+ }
 }
