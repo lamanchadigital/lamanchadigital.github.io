@@ -1815,7 +1815,11 @@
   "tag:google.com,2013:googlealerts/feed:16704300094074257195",
   "url:eltribunodejujuy.com/informacion-general/2026-12-3-0-0-0-en-la-escuela-de-minas-rinden-750-aspirantes",
   "tag:google.com,2013:googlealerts/feed:5566741694640278732",
-  "url:eltribunodejujuy.com/policiales/2026-12-3-0-0-0-apedreo-la-casa-de-su-expareja-y-derribo-la-puerta-a-patadas"
+  "url:eltribunodejujuy.com/policiales/2026-12-3-0-0-0-apedreo-la-casa-de-su-expareja-y-derribo-la-puerta-a-patadas",
+  "tag:google.com,2013:googlealerts/feed:6326399852084676049",
+  "url:quepasajujuy.com.ar/jujuy/mi-vida-depende-de-ese-remedio-jubilados-reclaman-demoras-y-recortes-del-pami-en-palpala",
+  "tag:google.com,2013:googlealerts/feed:10615335870765304445",
+  "url:jujuyalmomento.com/palpala/en-palpala-afiliados-al-pami-expusieron-demoras-medicamentos-y-falta-medicos-n210764"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12712,6 +12716,52 @@
     ]
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88352563"
+  },
+  "718483f371": {
+   "nota": {
+    "titulo": "Jubilados de Palpalá reclaman demoras y recortes del PAMI",
+    "bajada": "En una jornada del Club Altos Hornos Zapla, adultos mayores denunciaron la falta de medicamentos, la ausencia de médico auditor y cobros extra en el sistema de salud.",
+    "cuerpo": "El pasado jueves, un grupo de afiliados al PAMI se congregó en el Club Altos Hornos Zapla de Palpalá para dar a conocer las dificultades que atraviesan con la obra social, entre ellas demoras en la entrega de fármacos, escasez de especialistas y la eliminación del médico auditor local.\n\nEntre los testimonios, la docente jubilada Juana Gómez relató que, pese a haber presentado la documentación requerida y contar con la aprobación administrativa el 23 de octubre, la droga biológica que necesita para su artritis reumatoidea no ha llegado, generándole inflamación y dolor en articulaciones, pulmones y corazón.\n\nOtra vecina, Herenia Trinidad Sivila, explicó que le retiraron los medicamentos y el \"bolsón\" por cobrar apenas $30 de más, y que el pedido de una faja ortopédica quedó estancado tras exigirle nueva documentación, a pesar de haberla presentado con anterioridad.\n\nLos presentes también señalaron que muchos especialistas dejaron de atender pacientes del PAMI o cobran aranceles diferenciados, que los análisis de urgencia se pagan de contado por falta de cupos y que, desde este año, la ciudad carece de un médico auditor, obligando a los afiliados a desplazarse a San Salvador de Jujuy.\n\nSegún la cobertura de Quépasa Jujuy, los jubilados piden una respuesta urgente del PAMI para restablecer la entrega de medicamentos y la presencia de personal médico en Palpalá.",
+    "seccion": "sociedad",
+    "copy_facebook": "Adultos mayores de Palpalá alzaron la voz contra las demoras y recortes del PAMI. 📢 Conocé sus testimonios y la urgencia de la situación. 👉 Lee la nota completa.",
+    "copy_instagram": "Jubilados de Palpalá denuncian falta de meds y cobros extra. 🏥\nSin médico auditor, deben viajar a San Salvador. 🚍\nExigen respuesta del PAMI ahora.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PAMI",
+     "#Jubilados",
+     "#Salud"
+    ],
+    "verificar": [
+     "No se indica cuántos jubilados están afectados por la falta de medicamentos",
+     "No se especifica el tipo exacto de droga biológica que espera Juana Gómez",
+     "No se detalla el monto total de los cobros extra que provocaron la suspensión del \"bolsón\""
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/mi-vida-depende-de-ese-remedio-jubilados-reclaman-demoras-y-recortes-del-pami-en-palpala/"
+  },
+  "8bc16fd656": {
+   "nota": {
+    "titulo": "Afiliados al PAMI de Palpalá denuncian demoras en medicamentos y falta de médicos",
+    "bajada": "Jubilados de Palpalá señalan que la tardanza en la entrega de fármacos y la ausencia de un auditor local del PAMI dificultan su acceso a tratamientos esenciales.",
+    "cuerpo": "Juana Gómez, docente jubilada y afiliada al PAMI, relata que lleva más de un mes esperando una medicación biológica indispensable para su artritis reumatoidea, a pesar de haber presentado la documentación completa y haber recibido la aprobación administrativa el 23 de octubre.\n\nSegún la misma fuente, muchos adultos mayores de la ciudad siderúrgica deben pagar consultas y estudios aunque el PAMI sea su obra social, y a veces se ven obligados a cubrir aranceles o pagar de contado por análisis de urgencia por falta de cupos.\n\nLos afiliados también denuncian recortes en la cobertura de medicamentos, que afectan incluso a quienes perciben la jubilación mínima, y la ausencia de un médico auditor local desde el año pasado, lo que obliga a derivar los trámites a la capital jujeña con mayores costos y esperas.\n\nHerenia Trinidad Sivila, también jubilada, relata una larga espera para obtener una faja ortopédica y la pérdida del acceso a medicamentos gratuitos y al bolsón alimentario por una diferencia mínima en sus haberes, lo que agrava su situación de salud.",
+    "seccion": "sociedad",
+    "copy_facebook": "Jubilados de Palpalá protestan por la demora de medicamentos vitales y la falta de un auditor local del PAMI 🩺💊. La ausencia de fármacos afecta a quienes padecen artritis reumatoidea y otras enfermedades crónicas. Conocé más en nuestro sitio.",
+    "copy_instagram": "🗣️ Jubilados de Palpalá exigen su derecho a meds\n⏳ Demoran más de un mes la entrega de biológicos\n⚖️ Sin auditor local, los trámites llegan a Capital\n✊ La comunidad sigue reclamando",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#PAMI",
+     "#LaManchaDigital",
+     "#Salud",
+     "#Jubilados"
+    ],
+    "verificar": [
+     "Confirmar los criterios exactos que provocaron la pérdida del bolsón alimentario y de los medicamentos gratuitos para los afiliados."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/en-palpala-afiliados-al-pami-expusieron-demoras-medicamentos-y-falta-medicos-n210764"
   }
  },
  "offset": 914301936,
@@ -12828,8 +12878,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "acero amplia artistica cartelera entrada festival jujuy libre voz vuelve",
-  "habitos infancia infantes jardines palpala primera promueven saludables",
   "destaco durante educacion formacion libertario potencial sadir tecnica visita",
   "ante antonio concepcion cuando cuanto dar juega quiere san serie villa vuelta",
   "atropello clama diario familia jujuy justicia panorama peregrinos villarroel",
@@ -13227,7 +13275,9 @@
   "acelera acuerdo comercial digital informe presupuesto senado",
   "bioceanico obras reclaman tribuno",
   "750 aspirantes escuela jujuy minas rinden tribuno",
-  "apedreo casa derribo expareja jujuy patadas puerta tribuno"
+  "apedreo casa derribo expareja jujuy patadas puerta tribuno",
+  "demoras depende jubilados palpala pami reclaman recortes remedio vida",
+  "afiliados demoras expusieron falta medicamentos medicos palpala pami"
  ],
  "cola_redes": [],
  "manuales": {
