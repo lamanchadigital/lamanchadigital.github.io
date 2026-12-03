@@ -13160,7 +13160,8 @@
     "#LaManchaDigital"
    ],
    "hecho": {},
-   "intentos": 0
+   "intentos": 0,
+   "esperas": 1
   }
  ],
  "manuales": {
