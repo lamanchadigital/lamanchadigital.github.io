@@ -12627,7 +12627,7 @@
    "fuente": "https://www.eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios"
   }
  },
- "offset": 914301923,
+ "offset": 914301924,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13150,6 +13150,15 @@
    "seccion": "deportes",
    "fotos": [],
    "video": "BAACAgEAAxkBAAIEjWr6SbA0G3TmVK8sLnK3rf9oEV2TAAKlCAAC6c7ZRyJ2cZ-M38AdPQQ"
+  },
+  "a4825d65": {
+   "titulo": "😡 ¡GRAN INDIGNACIÓN DE LOS ABONADOS DE CANAL 4!",
+   "cuerpo": "⚽️ Canal 4 no está transmitiendo el partido de Boca, el canal TyC Sports figura como inhabilitado y no transmite su programación habitual lo que ha generado numerosas quejas por parte de los clientes en las redes sociales.\n\n📱 Asimismo, el centro de atención al cliente no está operando, ya que las llamadas no están siendo atendidas por ningún representante de la empresa para proporcionar explicaciones.\n\n🫣 Un lamentable suceso para los abonados que pagan mes a mes la cuota la cual sube sin preguntar.",
+   "seccion": "sociedad",
+   "fotos": [
+    "AgACAgEAAxkBAAIIV2sQw1sYnPgecUE16bNta7UxzpUVAALqDGsbKImIRO3Yi2Xsg1rjAQADAgADeQADPQQ"
+   ],
+   "video": ""
   }
  },
  "pendientes_redes": {
@@ -13392,13 +13401,5 @@
    "intentos": 0
   }
  },
- "resumen_redes": "2026-12-02",
- "media_espera": {
-  "fotos": [
-   "AgACAgEAAxkBAAIIV2sQw1sYnPgecUE16bNta7UxzpUVAALqDGsbKImIRO3Yi2Xsg1rjAQADAgADeQADPQQ"
-  ],
-  "video": "",
-  "video_tam": 0,
-  "ts": 1796260828.7819834
- }
+ "resumen_redes": "2026-12-02"
 }
