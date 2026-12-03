@@ -1795,7 +1795,17 @@
   "tag:google.com,2013:googlealerts/feed:11508375393335067891",
   "url:noticiasd.com/argentina/jujuy/palpala/palpala-realizo-una-jornada-por-el-25n-para-prevenir-la-violencia-contra-las-mujeres-201346400",
   "tag:google.com,2013:googlealerts/feed:8241304576269490156",
-  "url:jujuyalmomento.com/palpala/buscan-padrinos-la-cartita-navidena-100-ninos-palpala-n210718"
+  "url:jujuyalmomento.com/palpala/buscan-padrinos-la-cartita-navidena-100-ninos-palpala-n210718",
+  "tag:google.com,2013:googlealerts/feed:9112969357542251951",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-3-0-9-0-retiro-de-bienestar-para-volver-a-lo-esencial-del-ser",
+  "tag:google.com,2013:googlealerts/feed:5323460600216481281",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-3-0-4-0-industrias-zapla-expuso-su-situacion-en-diputados",
+  "tag:google.com,2013:googlealerts/feed:11998530053069288209",
+  "url:eltribunodejujuy.com/deportes/2026-12-3-0-0-0-con-4-partidos-hoy-arrancan-cuartos-de-final",
+  "tag:google.com,2013:googlealerts/feed:10249527621636194196",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-2-23-53-0-las-internas-del-pj-de-jujuy-no-estan-suspendidas",
+  "tag:google.com,2013:googlealerts/feed:7633944820593733926",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-2-23-56-0-luz-y-fuerza-amenaza-con-un-paro-y-movilizacion"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12625,6 +12635,120 @@
     ]
    },
    "fuente": "https://www.eltribuno.com/espectaculos/2026-12-2-0-0-0-el-conjunto-salteno-embajadores-combina-talento-y-experiencia-sobre-los-escenarios"
+  },
+  "4447cef425": {
+   "nota": {
+    "titulo": "Retiro de bienestar en Humahuaca: volver a lo esencial del ser",
+    "bajada": "Micaela Coronel y la psicóloga Jhara Buenaño organizan dos jornadas de introspección en la Quebrada de Humahuaca los días 12 y 13 de diciembre.",
+    "cuerpo": "Humahuaca, Jujuy – Un proyecto llamado “Retiro de bienestar: Volver a lo esencial” se realizará el 12 y 13 de diciembre en la Quebrada de Humahuaca, abierto al público en general. La iniciativa está a cargo de Micaela Coronel, docente, y Jhara Buenaño, psicóloga clínica, quienes buscan ofrecer un espacio de reflexión y reconexión con la propia esencia.\n\nDurante las dos jornadas se proponen actividades orientadas al autoconocimiento, la gestión de emociones y la integración cuerpo‑mente, con la intención de que los participantes puedan cuestionarse y aceptar distintas facetas de su vida. Para inscribirse o solicitar información, el organizador indica el número de teléfono 388 487 2734. (Según el artículo de El Tribuno de Jujuy).",
+    "seccion": "cultura",
+    "copy_facebook": "Micaela Coronel y Jhara Buenaño invitan a una experiencia de introspección en la Quebrada de Humahuaca este 12 y 13 de diciembre. ✨ Descubrí cómo volver a lo esencial del ser. Más info en el enlace.",
+    "copy_instagram": "🧘‍♀️ Retiro de bienestar en Humahuaca\n12‑13 dic, abierto a todos\nConecta con tu interior y la naturaleza\nInfo y reservas al 388 487 2734",
+    "hashtags": [
+     "#Humahuaca",
+     "#Jujuy",
+     "#Bienestar",
+     "#Retiro",
+     "#LaManchaDigital",
+     "#SaludMental"
+    ],
+    "verificar": [
+     "Confirmar si el retiro tiene costo de inscripción",
+     "Verificar si hay cupo limitado o requisitos de edad"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-3-0-9-0-retiro-de-bienestar-para-volver-a-lo-esencial-del-ser"
+  },
+  "5c5d015940": {
+   "nota": {
+    "titulo": "Industrias Zapla presenta su plan de recuperación en la Legislatura de Jujuy",
+    "bajada": "Los directivos de la empresa mostraron sus avances productivos y los proyectos para generar empleo, según informó El Tribuno.",
+    "cuerpo": "En la Legislatura de la provincia de Jujuy, los representantes de Industrias Zapla SA se reunieron con las diputadas Mariela Ortiz y Adelma Torres para exponer la situación de la compañía y sus expectativas de crecimiento.\n\nEl contador Fernando Yarade y los propietarios Simón y Jorge Yobi describieron la recuperación de mercados, la puesta en marcha de una nueva línea de fabricación de mallas y la incorporación de personal capacitado, además de la compra de camiones, grúas y palas cargadoras.\n\nComo próximo proyecto, plantearon la reactivación de una segunda planta de oxígeno, que podría permitir a la provincia alcanzar el autoabastecimiento y, eventualmente, exportar a provincias vecinas.",
+    "seccion": "economia",
+    "copy_facebook": "Industrias Zapla expuso sus avances y planes de crecimiento en la Legislatura de Jujuy. El encuentro abordó la recuperación de mercados y la creación de puestos de trabajo 🚀. Conocé más detalles en el artículo.",
+    "copy_instagram": "🛠️ Industrias Zapla presentó su plan de recuperación.\nNuevas líneas de producción y equipamiento.\nProyecto de segunda planta de oxígeno.\nMás información en nuestro sitio.",
+    "hashtags": [
+     "#Jujuy",
+     "#IndustriasZapla",
+     "#Economía",
+     "#Trabajo",
+     "#Industria",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se indica la cantidad exacta de puestos de trabajo creados",
+     "Falta la fecha concreta del encuentro en la Legislatura",
+     "No se especifican los montos de inversión previstos"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-3-0-4-0-industrias-zapla-expuso-su-situacion-en-diputados"
+  },
+  "93ee1c429c": {
+   "nota": {
+    "titulo": "Inician los cuartos de final del Metropolitano en La Tablada",
+    "bajada": "Hoy comienzan los cuartos de final del Torneo Metropolitano de primera división, masculino y femenino, en el estadio La Tablada de San Salvador de Jujuy.",
+    "cuerpo": "En la capital jujeña, San Salvador de Jujuy, el estadio La Tablada será el escenario de los cuartos de final del Metropolitano, según informó el Consejo Directivo de la Liga Jujeña de Fútbol.\n\nEsta tarde se jugarán ocho encuentros: en femenino, Asociación Atlética La Viña enfrenta a Gimnasia a las 15 hs y Deportivo Luján a Sportivo Palermo a las 19 hs; en masculino, La Viña se mide contra Atlético Cuyaya a las 17 hs y Deportivo Luján contra General Lavalle a las 21 hs.\n\nEl lunes y martes seguirán los partidos en La Tablada y en la avenida Córdoba de la capital, culminando con el clásico siderúrgico y el choque entre Atlético Talleres y Deportivo Alberdi. Con esta fase se cierra la temporada 2026 del certamen doméstico, que dio el título a Altos Hornos Zapla.",
+    "seccion": "deportes",
+    "copy_facebook": "Los cuartos de final del Torneo Metropolitano arrancan hoy en La Tablada. Se disputarán ocho encuentros entre masculino y femenino. Seguí la acción en vivo ⚽️",
+    "copy_instagram": "⚽️ Cuartos de final en La Tablada hoy\n🔹 La Viña vs Gimnasia y más partidos\n🔸 No te pierdas la jornada de fútbol local",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#LaTablada",
+     "#Deporte",
+     "#LigaJujeña"
+    ],
+    "verificar": [
+     "Confirmar si la \"cena blanca\" realmente impidió programar partidos el viernes"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/deportes/2026-12-3-0-0-0-con-4-partidos-hoy-arrancan-cuartos-de-final"
+  },
+  "d5b0ca9843": {
+   "nota": {
+    "titulo": "Elecciones internas del PJ de Jujuy siguen en pie, a la espera del fallo judicial",
+    "bajada": "Las primarias del Partido Justicialista programadas para el 6 de diciembre continúan vigentes, mientras se espera la decisión del juez federal Esteban Hansen.",
+    "cuerpo": "En la provincia de Jujuy, las elecciones internas del Partido Justicialista previstas para el domingo 6 de diciembre siguen vigentes.\n\nLa Junta Electoral del distrito emitió la Resolución Nº 33/2026 solicitando la postergación del proceso por supuestas carencias operativas, financieras y de seguridad, pero esa medida sólo producirá efecto tras el pronunciamiento del juez federal Esteban Hansen, quien tiene la última palabra.\n\nEntre los argumentos de la Junta figuran la falta de autorización del Ministerio de Educación para usar los colegios, la ausencia de un operativo policial confirmado y la carencia de fondos. La Lista Celeste y Blanca Nº 2 desmintió esas razones, asegurando que el operativo está garantizado y los recursos están depositados en el Banco Nación. Hasta que el juez emita su fallo, el llamado a las urnas permanece activo.",
+    "seccion": "politica",
+    "copy_facebook": "Las internas del PJ de Jujuy siguen programadas para este domingo, pero la decisión final depende del juez federal Esteban Hansen. La Junta Electoral pidió postergación por problemas operativos, mientras la Lista Celeste y Blanca asegura que todo está garantizado. 📅⚖️",
+    "copy_instagram": "⚖️ Las internas del PJ de Jujuy siguen en pie.\n✅ La Junta Electoral pidió suspenderlas por falta de recursos y seguridad.\n🔍 El juez federal Esteban Hansen decidirá si se vota este domingo.",
+    "hashtags": [
+     "#Jujuy",
+     "#PJ",
+     "#EleccionesInternas",
+     "#Política",
+     "#Argentina",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Aún no se ha publicado la resolución definitiva del juez federal Esteban Hansen",
+     "No hay confirmación oficial del operativo policial solicitado por la Junta Electoral"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-2-23-53-0-las-internas-del-pj-de-jujuy-no-estan-suspendidas"
+  },
+  "5be4e2568f": {
+   "nota": {
+    "titulo": "Sindicato de Luz y Fuerza de Jujuy advierte paro y movilización si no hay propuesta salarial",
+    "bajada": "El gremio fijó el viernes como último plazo para recibir una oferta y, de no obtenerla, contempla iniciar un plan de lucha desde el miércoles siguiente.",
+    "cuerpo": "En la provincia de Jujuy, el Sindicato de Luz y Fuerza declaró en asamblea permanente y estableció hasta este viernes como plazo para que las empresas distribuidoras presenten una propuesta salarial. La decisión fue tomada en una reunión de la comisión directiva y delegados de toda la provincia.\n\nEl gremio reclama una actualización del 15% en los haberes, argumentando que el porcentaje se ajusta a la evolución de la inflación y a los acuerdos salariales de referencia. Hasta la fecha, según explicó el titular Pedro Belizán, no han recibido ninguna oferta concreta por parte de las empresas, entre ellas Ejesa.\n\nAnte la ausencia de respuestas, el sindicato anunció que, a partir del miércoles de la próxima semana, podría iniciar un plan de lucha progresivo que incluya un paro con movilización y la suspensión del servicio, involucrando a alrededor de mil trabajadores directos e indirectos.",
+    "seccion": "economia",
+    "copy_facebook": "El Sindicato de Luz y Fuerza de Jujuy avisa que podría iniciar un paro con movilización si no recibe una oferta salarial antes del viernes. La demanda es un ajuste del 15% para cubrir la inflación. Conocé más detalles en nuestro sitio. 🔧⚡",
+    "copy_instagram": "⚡️ Sindicato de Luz y Fuerza de Jujuy en asamblea permanente.\nExigen un aumento del 15% por la inflación.\nSi no hay propuesta, podrían iniciar un paro con movilización desde el miércoles.\nSeguimos la situación.",
+    "hashtags": [
+     "#Jujuy",
+     "#LuzYFuerza",
+     "#Sindicato",
+     "#Trabajo",
+     "#LaManchaDigital",
+     "#Economia"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del posible paro (miércoles de la próxima semana).",
+     "Verificar el número preciso de trabajadores involucrados (aprox. 1.000)."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-2-23-56-0-luz-y-fuerza-amenaza-con-un-paro-y-movilizacion"
   }
  },
  "offset": 914301927,
@@ -12741,11 +12865,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "2027 anuncian brasil caribe charter jujuy verano vuelos",
-  "cayo control jujuy perder rodado ruta tribuno",
-  "aerea anuncian conectividad jujuy tribuno",
-  "dni jujuy noviembre nuevos pasaporte precios tribuno",
-  "agosto bajaron gran hurtos jujuy octubre robos",
   "antonio anuncian cortes energia mantenimiento palpala san tareas",
   "antonio electrica energia interrupcion palpala programada san viernes",
   "amistoso ante argentina canal jujuy transmitira uruguay viernes",
@@ -13140,7 +13259,12 @@
   "300 alto anuncio atenciones brindo comedero movil perico sanitario",
   "controles diferentes durante jujuy motos secuestraron",
   "25n contra jornada mujeres palpala prevenir realizo violencia",
-  "100 buscan cartita jujuy momento navidena ninos padrinos palpala"
+  "100 buscan cartita jujuy momento navidena ninos padrinos palpala",
+  "bienestar esencial retiro volver",
+  "diputados expuso industrias jujuy situacion tribuno zapla",
+  "arrancan cuartos final hoy jujuy partidos tribuno",
+  "estan internas jujuy suspendidas",
+  "amenaza fuerza jujuy luz movilizacion paro tribuno"
  ],
  "cola_redes": [],
  "manuales": {
