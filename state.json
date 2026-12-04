@@ -1855,7 +1855,9 @@
   "tag:google.com,2013:googlealerts/feed:17058616141182262847",
   "url:misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones",
   "tag:google.com,2013:googlealerts/feed:2942697069476286264",
-  "url:noticiasd.com/argentina/jujuy/palpala/mas-de-400-deportistas-en-el-cierre-de-la-liga-de-deporte-adaptado-en-palpala-201347127"
+  "url:noticiasd.com/argentina/jujuy/palpala/mas-de-400-deportistas-en-el-cierre-de-la-liga-de-deporte-adaptado-en-palpala-201347127",
+  "tag:google.com,2013:googlealerts/feed:15584187232502093292",
+  "url:paginacentral.com.ar/politica/industrias-zapla-busca-consolidar-su-recuperacion-productiva-y-ampliar-la-generacion-de-empleo"
  ],
  "pendientes": {
   "a89a382273": {
@@ -12938,6 +12940,30 @@
     ]
    },
    "fuente": "https://www.misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones/"
+  },
+  "9b01213a7f": {
+   "nota": {
+    "titulo": "Industrias Zapla impulsa su recuperación y busca generar más empleos en Palpalá",
+    "bajada": "La empresa se reunió con el vicegobernador y diputadas para presentar avances, retos y proyectos que apuntan a reforzar la producción y crear puestos de trabajo en la zona.",
+    "cuerpo": "Representantes de Industrias Zapla mantuvieron una reunión con el vicegobernador de Jujuy, Alberto Bernis, y con las diputadas Mariela Ortiz y Adelma Torres en la Legislatura provincial. En el encuentro, que también contó con el contador Fernando Yarade, los propietarios Simón Exequiel Yobi y Jorge Aníbal Yobi y el abogado Manuel Brizuela, se expusieron los avances de la recuperación productiva, las dificultades del sector y los proyectos previstos para fortalecer la industria en Palpalá (según Páginas Centrales). \n\nSe debatieron los desafíos que plantea el contexto económico nacional, como la apertura de importaciones y el aumento de los costos de producción, y se presentaron estrategias para recuperar mercados, modernizar la estructura y ampliar líneas de trabajo. La diputada Ortiz resaltó la necesidad de articular el sector público y privado para sostener el empleo y destacó el rol de Palpalá como polo industrial de la provincia, mencionando también iniciativas de beneficios impositivos para nuevas y ya establecidas empresas. \n\nEl contador Yarade informó que, a pesar de la caída de la obra pública y del encarecimiento energético, la compañía ha puesto en marcha una nueva línea de fabricación de mallas, reactivado áreas administrativas, incorporado capital de trabajo y adquirido camiones, grúas y palas cargadoras. Entre los proyectos futuros están la puesta en funcionamiento de una segunda planta de oxígeno, que permitiría el autoabastecimiento de Jujuy y potencialmente abastecer a provincias vecinas, y la recuperación de escoria para aprovechar materiales antes desechados. Yarade agradeció el acompañamiento institucional, considerándolo clave para continuar las inversiones.",
+    "seccion": "economia",
+    "copy_facebook": "Industrias Zapla avanza en su proceso de recuperación y plantea nuevos proyectos para sumar empleos en Palpalá. Conocé los detalles de la reunión con el vicegobernador y la visión de futuro de la empresa 📈💼",
+    "copy_instagram": "⚙️ Industrias Zapla muestra avances en su recuperación productiva.\n👥 Reunión con el vicegobernador y diputadas para impulsar empleo.\n📍 Proyectos como una segunda planta de oxígeno y reciclaje de escoria están en marcha.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#IndustriasZapla",
+     "#LaManchaDigital",
+     "#Empleo",
+     "#Industria",
+     "#Economía"
+    ],
+    "verificar": [
+     "Confirmar el estado actual del proyecto de recuperación de la segunda planta de oxígeno",
+     "Verificar si existen beneficios impositivos concretos aprobados para la empresa"
+    ]
+   },
+   "fuente": "https://www.paginacentral.com.ar/politica/industrias-zapla-busca-consolidar-su-recuperacion-productiva-y-ampliar-la-generacion-de-empleo/"
   }
  },
  "offset": 914301976,
@@ -13054,7 +13080,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "alberdi barrio jujuy momento peluchin perdio",
   "agua auto avenida canal carriego dentro jujuy palpala termino voz",
   "alcohol camioneta choque frente tenia tremendo vina",
   "2026 canal museos noche youtube",
@@ -13453,7 +13478,8 @@
   "chin combate copa destreza jornada jujuy momento puro vuelve wan",
   "dedo dias dos industria jujuy pasa perdio puesto trabajador zapla",
   "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
-  "400 adaptado cierre deporte deportistas liga noticias palpala"
+  "400 adaptado cierre deporte deportistas liga noticias palpala",
+  "ampliar busca consolidar empleo generacion industrias productiva recuperacion zapla"
  ],
  "cola_redes": [],
  "manuales": {
