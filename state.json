@@ -1853,7 +1853,9 @@
   "tag:google.com,2013:googlealerts/feed:12411205835882903127",
   "url:quepasajujuy.com.ar/jujuy/industria-zapla-un-trabajador-con-dos-dias-en-el-puesto-perdio-un-dedo",
   "tag:google.com,2013:googlealerts/feed:17058616141182262847",
-  "url:misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones"
+  "url:misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones",
+  "tag:google.com,2013:googlealerts/feed:2942697069476286264",
+  "url:noticiasd.com/argentina/jujuy/palpala/mas-de-400-deportistas-en-el-cierre-de-la-liga-de-deporte-adaptado-en-palpala-201347127"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13170,6 +13172,27 @@
     ]
    },
    "fuente": "https://www.misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones/"
+  },
+  "bfc84c03bc": {
+   "nota": {
+    "titulo": "Más de 400 atletas cierran la Liga de Deporte Adaptado en Palpalá",
+    "bajada": "El cierre, organizado por la municipalidad y el gobierno provincial, reunió a cientos de deportistas con discapacidad en el Estadio Olímpico Municipal.",
+    "cuerpo": "Más de 400 deportistas de distintas localidades jujeñas participaron en la clausura anual de la Liga Provincial de Deporte Adaptado, celebrada en el Estadio Olímpico Municipal de Palpalá. La municipalidad de Palpalá y el Gobierno provincial articularon el evento con el objetivo de dar visibilidad y sostener espacios de práctica deportiva para personas con discapacidad y sus familias.\n\nDurante la jornada se alternaron competencias adaptadas y momentos de integración, con propuestas ajustadas a las necesidades de cada grupo. Se priorizó el juego, el respeto a los ritmos individuales y la inclusión, garantizando la participación de todas las delegaciones.\n\nAl concluir, se entregaron medallas y distinciones a los atletas y a los representantes de los municipios asistentes, reconociendo el esfuerzo sostenido a lo largo del año. La presencia de familiares y referentes comunitarios generó un ambiente de apoyo y valoración colectiva.\n\nEl uso del estadio como sede brindó la infraestructura necesaria y la coordinación entre el municipio anfitrión y las áreas provinciales permitió asegurar recursos y condiciones de participación para toda la jornada. Según El Tribuno de Jujuy, el cierre marcó la finalización del calendario anual de la liga, reafirmando el compromiso institucional con el deporte inclusivo.",
+    "seccion": "deportes",
+    "copy_facebook": "Más de 400 atletas con discapacidad celebraron el cierre de la Liga Provincial de Deporte Adaptado en Palpalá. La jornada combinó competencia y encuentro familiar, y culminó con la entrega de medallas. 🏅🤝",
+    "copy_instagram": "🏟️ Más de 400 deportistas en Palpalá\n🤸‍♀️ Competencias adaptadas y momentos de integración\n🏅 Entrega de medallas a atletas y familiares",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#DeporteAdaptado",
+     "#Inclusión",
+     "#LaManchaDigital",
+     "#Deporte",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/mas-de-400-deportistas-en-el-cierre-de-la-liga-de-deporte-adaptado-en-palpala-201347127"
   }
  },
  "offset": 914301953,
@@ -13286,7 +13309,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "extravio guardian jujuy momento quiaca",
   "alberdi barrio jujuy momento peluchin perdio",
   "agua auto avenida canal carriego dentro jujuy palpala termino voz",
   "alcohol camioneta choque frente tenia tremendo vina",
@@ -13685,7 +13707,8 @@
   "barbara barrio dia honra jujuy momento palpala patrona santa",
   "chin combate copa destreza jornada jujuy momento puro vuelve wan",
   "dedo dias dos industria jujuy pasa perdio puesto trabajador zapla",
-  "2027 argentino consejo crucero evalua guarani interior invitaciones torneo"
+  "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
+  "400 adaptado cierre deporte deportistas liga noticias palpala"
  ],
  "cola_redes": [],
  "manuales": {
