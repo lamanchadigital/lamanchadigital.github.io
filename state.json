@@ -1843,7 +1843,17 @@
   "tag:google.com,2013:googlealerts/feed:11020587060279130877",
   "url:eltribunodejujuy.com/informacion-general/2026-12-4-0-0-0-las-elecciones-internas-del-pj-jujeno-seran-el13-de-diciembre",
   "tag:google.com,2013:googlealerts/feed:1587393602251502491",
-  "url:eltribunodejujuy.com/policiales/2026-12-4-0-0-0-joven-discutio-con-su-hermano-y-le-disparo-en-la-cabeza"
+  "url:eltribunodejujuy.com/policiales/2026-12-4-0-0-0-joven-discutio-con-su-hermano-y-le-disparo-en-la-cabeza",
+  "tag:google.com,2013:googlealerts/feed:14391207943771582304",
+  "url:jujuyalmomento.com/reclamo/reclamo-educacion-exigen-la-restitucion-la-directora-los-blancos-n210815/amp",
+  "tag:google.com,2013:googlealerts/feed:9778309374937195010",
+  "url:jujuyalmomento.com/santa-barbara/el-barrio-santa-barbara-palpala-honra-su-patrona-su-dia-n210821",
+  "tag:google.com,2013:googlealerts/feed:12841363639125248437",
+  "url:jujuyalmomento.com/artes-marciales/la-copa-chin-wan-vuelve-una-jornada-puro-combate-y-destreza-n210778",
+  "tag:google.com,2013:googlealerts/feed:12411205835882903127",
+  "url:quepasajujuy.com.ar/jujuy/industria-zapla-un-trabajador-con-dos-dias-en-el-puesto-perdio-un-dedo",
+  "tag:google.com,2013:googlealerts/feed:17058616141182262847",
+  "url:misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13045,6 +13055,121 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-4-0-0-0-joven-discutio-con-su-hermano-y-le-disparo-en-la-cabeza"
+  },
+  "391d31a419": {
+   "nota": {
+    "titulo": "Familias de Los Blancos piden la restitución de la directora de la escuela N°273",
+    "bajada": "Madres de la escuela N°273 de Los Blancos protestan en el Ministerio de Educación exigiendo la reincorporación de su directora, tras su remoción en julio luego de un conflicto con un padre.",
+    "cuerpo": "Las madres de alumnos de la Escuela N° 273, ubicada en la zona rural de Los Blancos, Palpalá, se congregaron desde la madrugada del viernes en el Complejo Ministerial del barrio Malvinas para visibilizar la situación y solicitar la restitución de la directora.\n\nSegún denuncian, la remoción de la autoridad escolar se produjo en julio después de un episodio con el padre de un niño de nivel inicial, hecho que habría generado temor entre los estudiantes y derivó en la intervención de la supervisora Pistán, a quien las familias cuestionan.\n\nLas madres relataron que la directora fue expulsada del plantel, se le retiró la llave y el sello, y que el trato recibido por las autoridades habría incluido comentarios despectivos hacia la comunidad, lo que provocó la ausencia de alumnos por miedo y la falta de docentes suficientes para los cursos multiedad.\n\nEn la jornada de protesta, las familias aguardaron la presencia de un representante del Ministerio de Educación, advirtiendo que mantendrán la medida hasta obtener una respuesta oficial.\n\n(Información basada en el reporte de Jujuy Al Momento).",
+    "seccion": "sociedad",
+    "copy_facebook": "Madres de la escuela N°273 de Los Blancos se reunieron en el Ministerio de Educación exigiendo la restitución de su directora. La protesta surge tras su remoción en julio por un conflicto con un padre. 📢 Lee la nota completa.",
+    "copy_instagram": "👩‍👧‍👦 Madres de Los Blancos protestan en el Ministerio.\n🚸 Piden volver a la directora de la escuela N°273.\n✊ Mantendrán la medida hasta recibir respuesta.\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#LosBlancos",
+     "#Escuela273"
+    ],
+    "verificar": [
+     "Fecha exacta de la concentración (día y mes).",
+     "Identidad del representante del Ministerio que se espera recibir.",
+     "Número preciso de docentes que faltan en la escuela."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/reclamo/reclamo-educacion-exigen-la-restitucion-la-directora-los-blancos-n210815/amp"
+  },
+  "bfe000ccc3": {
+   "nota": {
+    "titulo": "El barrio Santa Bárbara de Palpalá celebra el día de su patrona",
+    "bajada": "Vecinos y feligreses se reunieron en la mañana para adornar el barrio y luego participaron en una serie de actos religiosos en el SUM.",
+    "cuerpo": "Desde temprano, los residentes del barrio colocaron flores y encendieron velas en el espacio comunitario, con el objetivo de que quienes pasen recuerden la fecha del 4 de diciembre, día de Santa Bárbara, según contó Rosa Ríos, vecina del sector.\n\nEn la tarde, el Salón de Usos Múltiples del barrio será el escenario de las celebraciones: a las 18 hs se rezará el Santo Rosario y a las 19 hs se celebrará la Santa Misa, con la invitación abierta a toda la comunidad palpaleña.\n\nAl concluir la misa, está prevista una procesión por las calles del barrio, siempre que las condiciones climáticas lo permitan, y la organizadora vuelve a llamar a la participación de todos los vecinos.\n\nLa información proviene de Jujuy Al Momento, que cubrió la actividad del barrio Santa Bárbara.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los vecinos de Santa Bárbara en Palpalá se reunieron para embellecer su barrio y celebrar su patrona. La tarde incluyó rosario, misa y una posible procesión, si el clima lo permite 🙏🌸. Leé la nota completa para conocer todos los detalles.",
+    "copy_instagram": "Flores y velas decoraron Santa Bárbara al amanecer.\nRosario y misa a partir de las 18 hs en el SUM.\n¡Te esperamos en la procesión, si el tiempo lo permite! 🙏🌼",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#SantaBarbara",
+     "#LaManchaDigital",
+     "#Comunidad"
+    ],
+    "verificar": [
+     "Confirmar si la procesión se realizó según el pronóstico del tiempo"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/santa-barbara/el-barrio-santa-barbara-palpala-honra-su-patrona-su-dia-n210821"
+  },
+  "3f988a57e3": {
+   "nota": {
+    "titulo": "La Copa Chin Wan regresa con jornada de combate y destreza en Palpalá",
+    "bajada": "Este domingo 6 de diciembre, el Polideportivo de Alto Palpalá acoge la Copa Chin Wan, un encuentro abierto de artes marciales con modalidades de forma, arma y combate.",
+    "cuerpo": "Según Jujuy Al Momento, la Copa Chin Wan se realizará este domingo 6 de diciembre a partir de las 10 hs en el Polideportivo de Alto Palpalá, ubicado en la calle Los Paraísos, esquina Los Claveles.\n\nMaestros, instructores y competidores de distintas provincias del país participarán en tres modalidades tradicionales: forma de puño, forma de arma y combate, que ponen a prueba técnica, precisión y estrategia.\n\nLa convocatoria está abierta a la comunidad de Palpalá y a toda la provincia; cualquier edad o nivel puede acercarse a ver y participar, y para consultas o inscripciones pueden llamar al 388 507 1388.\n\nEl evento busca combinar deporte, disciplina, respeto y cultura, ofreciendo a las familias una jornada diferente donde se comparten experiencias y se fortalecen lazos en el mundo marcial.",
+    "seccion": "deportes",
+    "copy_facebook": "Este domingo la ciudad de Palpalá será sede de la Copa Chin Wan, una jornada de artes marciales con karate, taekwondo y kung fu. Vení a disfrutar de combates, formas y demostraciones de armas. 🎉🥋",
+    "copy_instagram": "📅 Domingo 6/12, 10 hs en el Polideportivo de Alto Palpalá.\n🏆 Karate, Taekwondo, Kung Fu y más en una sola jornada.\n🤼‍♂️ Formas, armas y combate para todas las edades.\n¡Te esperamos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ArtesMarciales",
+     "#CopaChinWan",
+     "#Deportes"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/artes-marciales/la-copa-chin-wan-vuelve-una-jornada-puro-combate-y-destreza-n210778"
+  },
+  "b162f4ccb3": {
+   "nota": {
+    "titulo": "Accidente en Industria ZAPLA: trabajador pierde un dedo tras 45 minutos sin ambulancia",
+    "bajada": "La UOM denunció que un operario de dos días sin capacitación perdió un dedo y fue trasladado en auto particular porque la ambulancia tardó 45 minutos en llegar.",
+    "cuerpo": "El viernes 27 de noviembre, alrededor de las 11, un operario de la zona de Acería de Industria ZAPLA, en Palpalá, quedó atrapado por un cable de acero mientras trabajaba en el carro transferidor de chatarra, lo que le provocó la pérdida de un dedo.\n\nLa Unión Obrera Metalúrgica (UOM) Seccional Salta – Filial Palpalá señaló que el trabajador, con apenas dos días en el puesto, no recibió capacitación ni inducción de seguridad para la tarea de alto riesgo que se le asignó, y denunció presiones del jefe inmediato, identificado como César Morales.\n\nSegún la denuncia, la ambulancia tardó aproximadamente 45 min en llegar; mientras tanto, la gravedad de la lesión obligó a trasladar al operario en un vehículo particular a un centro de salud.\n\nLa UOM presentó la denuncia ante la Dirección Provincial de Trabajo, solicitando una inspección urgente de la planta, la investigación de responsabilidades, la verificación de la capacitación del personal y la revisión de los protocolos de emergencia y la seguridad del equipo.\n\nEl sindicato recordó que no es el primer accidente en la planta y pidió que ningún trabajador realice tareas de riesgo sin la capacitación adecuada.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un operario de Industria ZAPLA perdió un dedo después de que la ambulancia tardara 45 minutos en llegar 🚑. La UOM denunció la falta de capacitación y exigió una inspección urgente. Leé más en nuestro sitio.",
+    "copy_instagram": "⚙️ Un trabajador de 2 días perdió un dedo en Industria ZAPLA.\n🕒 La ambulancia tardó 45 min y lo trasladaron en auto particular.\nLa UOM exige inspección y capacitación. #Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#IndustriaZAPLA",
+     "#UOM",
+     "#TrabajoSeguro",
+     "#AccidenteLaboral"
+    ],
+    "verificar": [
+     "No se indica el nombre ni la edad del trabajador afectado",
+     "No se especifican los resultados de la investigación policial o judicial",
+     "Falta información sobre las condiciones exactas del cable y del equipo que provocó el accidente",
+     "No se confirma si hubo testigos que pudieran aportar datos adicionales"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/industria-zapla-un-trabajador-con-dos-dias-en-el-puesto-perdio-un-dedo/"
+  },
+  "fcba710df1": {
+   "nota": {
+    "titulo": "Guaraní y Crucero, potenciales candidatos al Torneo Argentino del Interior 2027",
+    "bajada": "El Consejo de la AFA estudia invitar a los clubes misioneses para la nueva competencia de 2027.",
+    "cuerpo": "El fútbol del interior vivirá una profunda reestructuración en 2027 con la creación del Torneo Argentino del Interior, que ocupará la cuarta categoría de la AFA para los clubes indirectamente afiliados. Según Misiones Opina, el certamen contará con 64 participantes y, por el momento, tiene seis lugares definidos: cuatro para equipos descendidos del Torneo Federal A y dos para clubes del Torneo Regional Federal Amateur.\n\nAunque Misiones aún no tiene plazas confirmadas, Guaraní Antonio Franco y Crucero del Norte aparecen como los principales candidatos de la provincia, basándose en su mérito deportivo e institucional. El proyecto contempla la incorporación de al menos 46 clubes seleccionados por mérito institucional, lo que abriría la puerta a los dos clubes misioneses.\n\nEl nuevo esquema de ascensos y descensos establece que el Torneo Federal A se jugará de marzo a diciembre, con dos ascensos a la Primera Nacional y seis descensos al Torneo Argentino del Interior. El Torneo Argentino del Interior, que se disputará de abril a noviembre, ofrecerá seis ascensos al Federal A y 16 descensos al Torneo Regional Federal Amateur.\n\nDe concretarse las invitaciones, el fútbol misionero volvería a contar con dos representantes históricos en el plano nacional, a la espera de la confirmación oficial por parte de los organismos organizadores.",
+    "seccion": "deportes",
+    "copy_facebook": "⚽ El nuevo Torneo Argentino del Interior 2027 abrirá 64 cupos y podría incluir a Guaraní Antonio Franco y Crucero del Norte, dos clubes históricos de Misiones. La AFA aún no dio el sí definitivo. 👉 Lee la nota completa.",
+    "copy_instagram": "⚽ El Torneo Argentino del Interior 2027 se perfila con 64 equipos.\n🔎 Guaraní Antonio Franco y Crucero del Norte están entre los candidatos misioneses.\n📅 Aún falta la confirmación oficial de la AFA.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Misiones",
+     "#Fútbol",
+     "#TorneoInterior",
+     "#GuaraníAntonioFranco",
+     "#CruceroDelNorte"
+    ],
+    "verificar": [
+     "Confirmar oficialmente si la AFA otorga la invitación a Guaraní Antonio Franco y Crucero del Norte.",
+     "Verificar el número exacto de plazas asignadas por mérito institucional (mínimo 46) para el torneo."
+    ]
+   },
+   "fuente": "https://www.misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones/"
   }
  },
  "offset": 914301950,
@@ -13161,11 +13286,6 @@
   "assets/fondos/cultura/images.jpg": 1
  },
  "titulos": [
-  "dos fueron grave hombres humahuaca jujuy nacional rescatados ruta todo vuelco",
-  "adentro auto canal dormido jujuy palpala pasa quedo termino volante",
-  "auto canal cayo jujuy palpala todo",
-  "cada casos colesterol hipertension jujuy momento ninos vez",
-  "gringa jujuy momento ofrecen palpala perdio recompensa",
   "extravio guardian jujuy momento quiaca",
   "alberdi barrio jujuy momento peluchin perdio",
   "agua auto avenida canal carriego dentro jujuy palpala termino voz",
@@ -13560,7 +13680,12 @@
   "2026 blanca cena hoy jovenes jujuy luciran miles tribuno",
   "adolescentes derechos jujuy ninos promocion tribuno",
   "diciembre el13 elecciones internas jujeno jujuy seran tribuno",
-  "cabeza discutio disparo hermano joven"
+  "cabeza discutio disparo hermano joven",
+  "blancos directora educacion exigen jujuy momento reclamo restitucion",
+  "barbara barrio dia honra jujuy momento palpala patrona santa",
+  "chin combate copa destreza jornada jujuy momento puro vuelve wan",
+  "dedo dias dos industria jujuy pasa perdio puesto trabajador zapla",
+  "2027 argentino consejo crucero evalua guarani interior invitaciones torneo"
  ],
  "cola_redes": [],
  "manuales": {
