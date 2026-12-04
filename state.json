@@ -12852,7 +12852,7 @@
   "assets/fondos/sociedad/images (6).jpg": 6,
   "assets/fondos/policiales/images (4).jpg": 5,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 11,
+  "assets/fondos/resumen/images (1).jpg": 12,
   "assets/fondos/deportes/images (3).jpg": 3,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -12866,7 +12866,7 @@
   "assets/fondos/sociedad/images (5).jpg": 5,
   "assets/fondos/sociedad/images (7).jpg": 6,
   "assets/fondos/policiales/images (1).jpg": 4,
-  "assets/fondos/resumen/images.jpg": 11,
+  "assets/fondos/resumen/images.jpg": 12,
   "assets/fondos/policiales/images (2).jpg": 5,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 12,
   "assets/fondos/deportes/images (7).jpg": 3,
@@ -13527,7 +13527,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261203": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (jueves 3 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/03/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-03-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: jueves 3 de diciembre\n\n• 750 aspirantes rinden examen de ingreso en la Escuela de Minas de San Salvador\n• Elecciones internas del PJ de Jujuy siguen en pie, a la espera del fallo judicial\n• Entidades del norte salteño piden un Plan Maestro para el corredor Bioceánico\n• Hombre en estado de ebriedad destroza casa de su expareja en Aeroclub\n• Industrias Zapla presenta su plan de recuperación en la Legislatura de Jujuy\n• Inician los cuartos de final del Metropolitano en La Tablada\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: jueves 3 de diciembre\n\n• 750 aspirantes rinden examen de ingreso en la Escuela de Minas de San Salvador\n• Elecciones internas del PJ de Jujuy siguen en pie, a la espera del fallo judicial\n• Entidades del norte salteño piden un Plan Maestro para el corredor Bioceánico\n• Hombre en estado de ebriedad destroza casa de su expareja en Aeroclub\n• Industrias Zapla presenta su plan de recuperación en la Legislatura de Jujuy\n• Inician los cuartos de final del Metropolitano en La Tablada\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-02"
+ "resumen_redes": "2026-12-03"
 }
