@@ -12799,26 +12799,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/en-palpala-afiliados-al-pami-expusieron-demoras-medicamentos-y-falta-medicos-n210764"
   },
-  "2c19d4315f": {
-   "nota": {
-    "titulo": "Palpalá se prepara para el torneo de rugby en modalidad tocata",
-    "bajada": "Se disputará un torneo de Rugby 7s adaptado a la tocata, abierto a equipos mixtos y con cupos limitados.",
-    "cuerpo": "La tocata es una variante del rugby en la que el tackle se sustituye por un toque con la mano; al ser tocado, el equipo entrega la pelota al rival.\n\nEl encuentro se jugará bajo la modalidad Rugby 7s, con equipos de siete jugadores (cinco en cancha y dos suplentes) y partidos de corta duración, ideal para jugadores habituales y para quienes se animen por primera vez.\n\nLa competencia será de categoría libre, tanto masculina como femenina, y se espera una amplia participación de jugadores de la provincia y público que quiera disfrutar del ambiente del deporte.\n\nLas inscripciones siguen abiertas; los interesados pueden contactar a Los Perales Rugby Club a través de sus redes sociales para asegurar su lugar, ya que los cupos son limitados.\n\nOrganizadores destacan que este tipo de torneos favorecen el crecimiento del rugby en Palpalá y la provincia, generando nuevos valores y fortaleciendo el sentido de pertenencia.",
-    "seccion": "deportes",
-    "copy_facebook": "En Palpalá llega el torneo de rugby 7s en versión tocata, una variante sin placajes que promueve juego rápido y divertido 🏉. Las inscripciones están abiertas y los cupos son limitados, así que podés apuntar a tu equipo a través de Los Perales Rugby Club. ¡No te lo pierdas!",
-    "copy_instagram": "Torneo de rugby 7s en versión tocata 🏉\nJuego rápido y sin placajes\nInscripciones abiertas, cupos limitados\n¡Sumate y disfrutá el tercer tiempo!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Rugby",
-     "#Tocata",
-     "#LosPeralesRugbyClub",
-     "#Rugby7s"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/rugby/rugby-amigos-y-tercer-tiempo-palpala-se-prepara-el-tocata-n210772"
-  },
   "b68d2d5d5e": {
    "nota": {
     "titulo": "Jujuy lanza plan hídrico a 30 años para asegurar el agua hasta 2055",
@@ -13028,7 +13008,7 @@
    "fuente": "https://www.misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones/"
   }
  },
- "offset": 914301970,
+ "offset": 914301971,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13117,7 +13097,7 @@
   "assets/fondos/policiales/images (4).jpg": 5,
   "assets/fondos/deportes/images (6).jpg": 4,
   "assets/fondos/resumen/images (1).jpg": 12,
-  "assets/fondos/deportes/images (3).jpg": 3,
+  "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
   "assets/fondos/sociedad/images (3).jpg": 6,
@@ -13543,7 +13523,25 @@
   "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
   "400 adaptado cierre deporte deportistas liga noticias palpala"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá se prepara para el torneo de rugby en modalidad tocata",
+   "url": "https://lamanchadigital.github.io/2026/12/04/palpala-se-prepara-para-el-torneo-de-rugby-en-modalidad-toca-b245.html",
+   "imagen": "/assets/placas/2026-12-04-palpala-se-prepara-para-el-torneo-de-rugby-en-modalidad-toca-b245.jpg",
+   "copy_facebook": "En Palpalá llega el torneo de rugby 7s en versión tocata, una variante sin placajes que promueve juego rápido y divertido 🏉. Las inscripciones están abiertas y los cupos son limitados, así que podés apuntar a tu equipo a través de Los Perales Rugby Club. ¡No te lo pierdas!",
+   "copy_instagram": "Torneo de rugby 7s en versión tocata 🏉\nJuego rápido y sin placajes\nInscripciones abiertas, cupos limitados\n¡Sumate y disfrutá el tercer tiempo!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Rugby",
+    "#Tocata",
+    "#LosPeralesRugbyClub",
+    "#Rugby7s"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
