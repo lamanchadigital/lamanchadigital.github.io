@@ -12977,47 +12977,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/reclamo/reclamo-educacion-exigen-la-restitucion-la-directora-los-blancos-n210815/amp"
   },
-  "bfe000ccc3": {
-   "nota": {
-    "titulo": "El barrio Santa Bárbara de Palpalá celebra el día de su patrona",
-    "bajada": "Vecinos y feligreses se reunieron en la mañana para adornar el barrio y luego participaron en una serie de actos religiosos en el SUM.",
-    "cuerpo": "Desde temprano, los residentes del barrio colocaron flores y encendieron velas en el espacio comunitario, con el objetivo de que quienes pasen recuerden la fecha del 4 de diciembre, día de Santa Bárbara, según contó Rosa Ríos, vecina del sector.\n\nEn la tarde, el Salón de Usos Múltiples del barrio será el escenario de las celebraciones: a las 18 hs se rezará el Santo Rosario y a las 19 hs se celebrará la Santa Misa, con la invitación abierta a toda la comunidad palpaleña.\n\nAl concluir la misa, está prevista una procesión por las calles del barrio, siempre que las condiciones climáticas lo permitan, y la organizadora vuelve a llamar a la participación de todos los vecinos.\n\nLa información proviene de Jujuy Al Momento, que cubrió la actividad del barrio Santa Bárbara.",
-    "seccion": "sociedad",
-    "copy_facebook": "Los vecinos de Santa Bárbara en Palpalá se reunieron para embellecer su barrio y celebrar su patrona. La tarde incluyó rosario, misa y una posible procesión, si el clima lo permite 🙏🌸. Leé la nota completa para conocer todos los detalles.",
-    "copy_instagram": "Flores y velas decoraron Santa Bárbara al amanecer.\nRosario y misa a partir de las 18 hs en el SUM.\n¡Te esperamos en la procesión, si el tiempo lo permite! 🙏🌼",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#SantaBarbara",
-     "#LaManchaDigital",
-     "#Comunidad"
-    ],
-    "verificar": [
-     "Confirmar si la procesión se realizó según el pronóstico del tiempo"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/santa-barbara/el-barrio-santa-barbara-palpala-honra-su-patrona-su-dia-n210821"
-  },
-  "3f988a57e3": {
-   "nota": {
-    "titulo": "La Copa Chin Wan regresa con jornada de combate y destreza en Palpalá",
-    "bajada": "Este domingo 6 de diciembre, el Polideportivo de Alto Palpalá acoge la Copa Chin Wan, un encuentro abierto de artes marciales con modalidades de forma, arma y combate.",
-    "cuerpo": "Según Jujuy Al Momento, la Copa Chin Wan se realizará este domingo 6 de diciembre a partir de las 10 hs en el Polideportivo de Alto Palpalá, ubicado en la calle Los Paraísos, esquina Los Claveles.\n\nMaestros, instructores y competidores de distintas provincias del país participarán en tres modalidades tradicionales: forma de puño, forma de arma y combate, que ponen a prueba técnica, precisión y estrategia.\n\nLa convocatoria está abierta a la comunidad de Palpalá y a toda la provincia; cualquier edad o nivel puede acercarse a ver y participar, y para consultas o inscripciones pueden llamar al 388 507 1388.\n\nEl evento busca combinar deporte, disciplina, respeto y cultura, ofreciendo a las familias una jornada diferente donde se comparten experiencias y se fortalecen lazos en el mundo marcial.",
-    "seccion": "deportes",
-    "copy_facebook": "Este domingo la ciudad de Palpalá será sede de la Copa Chin Wan, una jornada de artes marciales con karate, taekwondo y kung fu. Vení a disfrutar de combates, formas y demostraciones de armas. 🎉🥋",
-    "copy_instagram": "📅 Domingo 6/12, 10 hs en el Polideportivo de Alto Palpalá.\n🏆 Karate, Taekwondo, Kung Fu y más en una sola jornada.\n🤼‍♂️ Formas, armas y combate para todas las edades.\n¡Te esperamos!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#ArtesMarciales",
-     "#CopaChinWan",
-     "#Deportes"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/artes-marciales/la-copa-chin-wan-vuelve-una-jornada-puro-combate-y-destreza-n210778"
-  },
   "b162f4ccb3": {
    "nota": {
     "titulo": "Accidente en Industria ZAPLA: trabajador pierde un dedo tras 45 minutos sin ambulancia",
@@ -13069,7 +13028,7 @@
    "fuente": "https://www.misionesopina.com.ar/crucero-y-guarani-al-torneo-argentino-del-interior-2027-el-consejo-evalua-invitaciones/"
   }
  },
- "offset": 914301960,
+ "offset": 914301970,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13101,7 +13060,7 @@
   "assets/fondos/sociedad/plaza.jpg": 6,
   "assets/fondos/economia/economía1.jpg": 5,
   "assets/fondos/deportes/deportes1.jpg": 2,
-  "assets/fondos/sociedad/autos5.jpg": 5,
+  "assets/fondos/sociedad/autos5.jpg": 6,
   "assets/fondos/cultura/musica1.jpg": 3,
   "assets/fondos/cultura/cultura3.jpg": 2,
   "assets/fondos/policiales/policia4.jpg": 3,
@@ -13142,7 +13101,7 @@
   "assets/fondos/politica/politica9.jpg": 4,
   "assets/fondos/sociedad/calle.jpg": 6,
   "assets/fondos/deportes/deportes3.jpg": 3,
-  "assets/fondos/deportes/deportes5.jpg": 3,
+  "assets/fondos/deportes/deportes5.jpg": 4,
   "assets/fondos/deportes/deportes4.jpg": 3,
   "assets/fondos/politica/politica5.jpg": 4,
   "assets/fondos/politica/politica8.jpg": 4,
@@ -13584,7 +13543,41 @@
   "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
   "400 adaptado cierre deporte deportistas liga noticias palpala"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "La Copa Chin Wan regresa con jornada de combate y destreza en Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/04/la-copa-chin-wan-regresa-con-jornada-de-combate-y-destreza-e-cdaa.html",
+   "imagen": "/assets/placas/2026-12-04-la-copa-chin-wan-regresa-con-jornada-de-combate-y-destreza-e-cdaa.jpg",
+   "copy_facebook": "Este domingo la ciudad de Palpalá será sede de la Copa Chin Wan, una jornada de artes marciales con karate, taekwondo y kung fu. Vení a disfrutar de combates, formas y demostraciones de armas. 🎉🥋",
+   "copy_instagram": "📅 Domingo 6/12, 10 hs en el Polideportivo de Alto Palpalá.\n🏆 Karate, Taekwondo, Kung Fu y más en una sola jornada.\n🤼‍♂️ Formas, armas y combate para todas las edades.\n¡Te esperamos!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#ArtesMarciales",
+    "#CopaChinWan",
+    "#Deportes"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "El barrio Santa Bárbara de Palpalá celebra el día de su patrona",
+   "url": "https://lamanchadigital.github.io/2026/12/04/el-barrio-santa-barbara-de-palpala-celebra-el-dia-de-su-patr-4524.html",
+   "imagen": "/assets/placas/2026-12-04-el-barrio-santa-barbara-de-palpala-celebra-el-dia-de-su-patr-4524.jpg",
+   "copy_facebook": "Los vecinos de Santa Bárbara en Palpalá se reunieron para embellecer su barrio y celebrar su patrona. La tarde incluyó rosario, misa y una posible procesión, si el clima lo permite 🙏🌸. Leé la nota completa para conocer todos los detalles.",
+   "copy_instagram": "Flores y velas decoraron Santa Bárbara al amanecer.\nRosario y misa a partir de las 18 hs en el SUM.\n¡Te esperamos en la procesión, si el tiempo lo permite! 🙏🌼",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#SantaBarbara",
+    "#LaManchaDigital",
+    "#Comunidad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
