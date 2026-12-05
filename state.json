@@ -1887,7 +1887,9 @@
   "tag:google.com,2013:googlealerts/feed:4307325358094357944",
   "url:jujuyalmomento.com/palpala/comedor-palpala-aumento-la-demanda-y-pedido-solidario-navidad-n210714",
   "tag:google.com,2013:googlealerts/feed:492261721223322050",
-  "url:eltribunodejujuy.com/municipios/2026-12-5-0-0-0-convocante-expo-venta-de-emprendedores-en-palpala"
+  "url:eltribunodejujuy.com/municipios/2026-12-5-0-0-0-convocante-expo-venta-de-emprendedores-en-palpala",
+  "tag:google.com,2013:googlealerts/feed:17867417694020152226",
+  "url:todojujuy.com/jujuy/cambian-las-paradas-colectivos-que-van-san-salvador-jujuy-palpala-n299814/amp"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13059,6 +13061,29 @@
     "verificar": []
    },
    "fuente": "https://las24horasdejujuy.com.ar/jujuy-capacita-a-arbitros-para-fortalecer-el-desarrollo-del-handbol-en-la-provincia/"
+  },
+  "4ba399e57a": {
+   "nota": {
+    "titulo": "Modifican paradas de colectivos a Palpalá por obras en calle Iguazú",
+    "bajada": "A partir del lunes 7 de diciembre los pasajeros deberán abordar los colectivos a Palpalá en avenida El Éxodo y Campero, mientras se mantienen restricciones de tránsito en la calle Iguazú.",
+    "cuerpo": "Según informó TodoJujuy, a partir del lunes 7 de diciembre comienzan los trabajos en la calle Iguazú de San Salvador de Jujuy, lo que implica desvíos tanto para el tránsito particular como para los colectivos interjurisdiccionales que van a Palpalá.\n\nLos usuarios de estos servicios deberán bajar en las nuevas paradas ubicadas en la avenida El Éxodo y Campero para continuar su viaje hacia la ciudad siderúrgica.\n\nDurante la ejecución de la obra, entre las calles Ayacucho y Dorrego solo se podrá circular por media calzada y estará prohibido estacionar en toda la calle Iguazú; se recomienda buscar rutas alternativas para evitar demoras.\n\nEl municipio ha solicitado a los conductores respetar la señalización y las indicaciones del personal de Tránsito mientras duren las obras, cuya fecha de finalización no fue especificada.",
+    "seccion": "sociedad",
+    "copy_facebook": "A partir del 7/12 cambian las paradas de colectivos a Palpalá y hay restricciones en la calle Iguazú. 🚍⚠️ Conocé todos los detalles y cómo evitar demoras.",
+    "copy_instagram": "🚍 Cambian las paradas de colectivos a Palpalá\n🛣️ Restricciones en calle Iguazú\n📍 Nuevas ubicaciones: El Éxodo y Campero\n✅ Seguí la señalización",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#LaManchaDigital",
+     "#TodoJujuy",
+     "#Colectivos",
+     "#Obras"
+    ],
+    "verificar": [
+     "No se indica la fecha exacta de finalización de las obras"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/cambian-las-paradas-colectivos-que-van-san-salvador-jujuy-palpala-n299814/amp"
   }
  },
  "offset": 914301997,
@@ -13175,7 +13200,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "acumulada basura cumpla jujuy momento palpala piden recoleccion vecinos",
   "144 ciudadano dejan despedidos duenos jujuy otros zinc",
   "desarrollo humano jornada participacion realizo recreacion recreativa ritmica",
   "amateur final jugara norte penales regional talleres vencio zapla zona",
@@ -13574,7 +13598,8 @@
   "fiesta huacalera jujuy martes patronal proximo tribuno",
   "educativo jujuy notable proyecto puna tribuno",
   "aumento comedor demanda jujuy momento navidad palpala pedido solidario",
-  "convocante emprendedores expo jujuy palpala tribuno venta"
+  "convocante emprendedores expo jujuy palpala tribuno venta",
+  "cambian colectivos jujuy palpala paradas salvador san van"
  ],
  "cola_redes": [],
  "manuales": {
