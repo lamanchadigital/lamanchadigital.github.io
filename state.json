@@ -13063,12 +13063,12 @@
   "assets/fondos/sociedad/images (4).jpg": 6,
   "assets/fondos/deportes/images (1).jpg": 3,
   "assets/fondos/sociedad/images.jpg": 6,
-  "assets/fondos/resumen/1764872970097.webp": 12,
+  "assets/fondos/resumen/1764872970097.webp": 13,
   "assets/fondos/sociedad/images (1).jpg": 6,
   "assets/fondos/sociedad/images (5).jpg": 5,
   "assets/fondos/sociedad/images (7).jpg": 6,
   "assets/fondos/policiales/images (1).jpg": 5,
-  "assets/fondos/resumen/images.jpg": 12,
+  "assets/fondos/resumen/images.jpg": 13,
   "assets/fondos/policiales/images (2).jpg": 5,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 13,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -13763,7 +13763,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261204": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 4 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/04/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-04-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: viernes 4 de diciembre\n\n• El barrio Santa Bárbara de Palpalá celebra el día de su patrona\n• Elecciones internas del PJ jujeño se fijan para el 13 de diciembre\n• Humahuaca abre sus puertas a turistas con el Alborozo Humahuaqueño\n• Joven de 17 años dispara a su hermano en Matheu durante discusión familiar\n• La Copa Chin Wan regresa con jornada de combate y destreza en Palpalá\n• Lista 2 busca un peronismo fuerte y participativo en Jujuy\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: viernes 4 de diciembre\n\n• El barrio Santa Bárbara de Palpalá celebra el día de su patrona\n• Elecciones internas del PJ jujeño se fijan para el 13 de diciembre\n• Humahuaca abre sus puertas a turistas con el Alborozo Humahuaqueño\n• Joven de 17 años dispara a su hermano en Matheu durante discusión familiar\n• La Copa Chin Wan regresa con jornada de combate y destreza en Palpalá\n• Lista 2 busca un peronismo fuerte y participativo en Jujuy\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-03"
+ "resumen_redes": "2026-12-04"
 }
