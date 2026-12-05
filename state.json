@@ -13059,54 +13059,9 @@
     "verificar": []
    },
    "fuente": "https://las24horasdejujuy.com.ar/jujuy-capacita-a-arbitros-para-fortalecer-el-desarrollo-del-handbol-en-la-provincia/"
-  },
-  "0d37f29992": {
-   "nota": {
-    "titulo": "Comedor de Palpalá incrementa la demanda y lanza campaña solidaria para Navidad",
-    "bajada": "El comedor comunitario de Palpalá, que lleva seis años sirviendo alrededor de 200 porciones cada miércoles, enfrenta una mayor demanda y convoca a la población a colaborar con insumos para alcanzar 200 viandas navideñas en 12 barrios vulnerables.",
-    "cuerpo": "Facundo García, referente del comedor comunitario de Palpalá, informó que cada miércoles se preparan alrededor de 200 porciones de fideos, verduras y cortes de pollo para adultos mayores, niños, jóvenes y familias que retiran viandas para la noche.\n\nEl encargado comentó que, ante la creciente demanda, algunos vecinos llegan sin poder esperar permiso y él trata de repartir los platos para que nadie se quede sin comida, a pesar del clima adverso que a veces complica la jornada.\n\nPara la Navidad, el comedor prevé entregar 200 viandas en la madrugada del 24 en doce barrios vulnerables censados, y solicita bandejas plásticas, papel film y otros insumos para lograrlo.\n\nQuienes quieran colaborar pueden acercarse los miércoles al comedor, llamar al 388‑604‑7955 o enviar un mensaje a la página de Facebook de Comedor Bajo el Árbol.",
-    "seccion": "sociedad",
-    "copy_facebook": "El comedor de Palpalá ve crecer la demanda y lanza una campaña solidaria para repartir 200 viandas navideñas en 12 barrios vulnerables. Podés colaborar con alimentos o insumos este miércoles; sumá tu ayuda a la comunidad. 🎄🤝",
-    "copy_instagram": "🚨 El comedor de Palpalá necesita más insumos para la Navidad.\n👥 Queremos 200 viandas para 12 barrios vulnerables.\n📞 Coordiná tu aporte llamando al 388‑604‑7955.\n#Palpalá",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#ComedorBajoElÁrbol",
-     "#NavidadSolidaria",
-     "#Comunidades",
-     "#Solidaridad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/comedor-palpala-aumento-la-demanda-y-pedido-solidario-navidad-n210714"
-  },
-  "8b7ead656b": {
-   "nota": {
-    "titulo": "Más de 200 emprendedores exhiben sus productos en la Expo Venta de Palpalá",
-    "bajada": "El municipio de Palpalá organizó una Expo Venta donde más de 200 emprendedores mostraron trabajos aprendidos en los cursos municipales.",
-    "cuerpo": "Con la participación de más de 200 emprendedores, la Expo Venta se realizó en las galerías del Cine Teatro Altos Hornos Zapla, donde el intendente Rubén Eduardo Rivarola recorrió los stands y conoció las producciones locales.\n\nEl evento fue coordinado por el departamento de Fortalecimiento Pymes, dependiente del Instituto Municipal de Desarrollo (IMD), que durante 2026 ofreció una amplia oferta de cursos y masterclass para aprender oficios, iniciar emprendimientos y generar ingresos.\n\nDurante el recorrido, Rivarola señaló que, ante la compleja situación económica del país, es fundamental brindar capacitaciones como cuidador domiciliario, barbería y peluquería, dictadas los sábados para facilitar la participación.\n\nGustavo Guerrero, referente de Fortalecimiento Pymes, informó que se superaron los 200 nuevos emprendedores, con más de 30 cursos y numerosas masterclass, reforzando la política municipal de acompañar a los vecinos y fortalecer la economía local.",
-    "seccion": "economia",
-    "copy_facebook": "Más de 200 vecinos presentaron sus productos en la Expo Venta de Palpalá, fruto de los cursos municipales. El intendente Rubén Eduardo Rivarola recorrió los stands y destacó la importancia de la capacitación para generar empleo. 👏🛍️",
-    "copy_instagram": "🚀 Expo Venta: 200+ emprendedores.\n📍 Cine Teatro Altos Hornos Zapla.\n🛠️ Cursos municipales impulsan negocios.\n#Palpalá #Emprendedores",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Emprendedores",
-     "#EconomíaLocal",
-     "#IMD",
-     "#FortalecimientoPyMEs"
-    ],
-    "verificar": [
-     "Confirmar la fecha exacta de la Expo Venta.",
-     "Verificar el número preciso de cursos impartidos (más de 30)."
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-5-0-0-0-convocante-expo-venta-de-emprendedores-en-palpala"
   }
  },
- "offset": 914301992,
+ "offset": 914301997,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13129,7 +13084,7 @@
   "assets/fondos/policiales/oscuro4.jpg": 3,
   "assets/fondos/policiales/ladron1.jpg": 1,
   "assets/fondos/deportes/corriendo1.jpg": 1,
-  "assets/fondos/economia/economía3.jpg": 5,
+  "assets/fondos/economia/economía3.jpg": 6,
   "assets/fondos/sociedad/escuela2.jpg": 2,
   "assets/fondos/sociedad/montaña1.jpg": 6,
   "assets/fondos/sociedad/plaza1.jpg": 2,
@@ -13200,7 +13155,7 @@
   "assets/fondos/deportes/images (4).jpg": 4,
   "assets/fondos/sociedad/images (3).jpg": 6,
   "assets/fondos/sociedad/images (2).jpg": 6,
-  "assets/fondos/sociedad/images (4).jpg": 6,
+  "assets/fondos/sociedad/images (4).jpg": 7,
   "assets/fondos/deportes/images (1).jpg": 4,
   "assets/fondos/sociedad/images.jpg": 6,
   "assets/fondos/resumen/1764872970097.webp": 14,
@@ -13621,7 +13576,44 @@
   "aumento comedor demanda jujuy momento navidad palpala pedido solidario",
   "convocante emprendedores expo jujuy palpala tribuno venta"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Más de 200 emprendedores exhiben sus productos en la Expo Venta de Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/05/mas-de-200-emprendedores-exhiben-sus-productos-en-la-expo-ve-1f8e.html",
+   "imagen": "/assets/placas/2026-12-05-mas-de-200-emprendedores-exhiben-sus-productos-en-la-expo-ve-1f8e.jpg",
+   "copy_facebook": "Más de 200 vecinos presentaron sus productos en la Expo Venta de Palpalá, fruto de los cursos municipales. El intendente Rubén Eduardo Rivarola recorrió los stands y destacó la importancia de la capacitación para generar empleo. 👏🛍️",
+   "copy_instagram": "🚀 Expo Venta: 200+ emprendedores.\n📍 Cine Teatro Altos Hornos Zapla.\n🛠️ Cursos municipales impulsan negocios.\n#Palpalá #Emprendedores",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Emprendedores",
+    "#EconomíaLocal",
+    "#IMD",
+    "#FortalecimientoPyMEs"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Comedor de Palpalá incrementa la demanda y lanza campaña solidaria para Navidad",
+   "url": "https://lamanchadigital.github.io/2026/12/05/comedor-de-palpala-incrementa-la-demanda-y-lanza-campana-sol-24b6.html",
+   "imagen": "/assets/placas/2026-12-05-comedor-de-palpala-incrementa-la-demanda-y-lanza-campana-sol-24b6.jpg",
+   "copy_facebook": "El comedor de Palpalá ve crecer la demanda y lanza una campaña solidaria para repartir 200 viandas navideñas en 12 barrios vulnerables. Podés colaborar con alimentos o insumos este miércoles; sumá tu ayuda a la comunidad. 🎄🤝",
+   "copy_instagram": "🚨 El comedor de Palpalá necesita más insumos para la Navidad.\n👥 Queremos 200 viandas para 12 barrios vulnerables.\n📞 Coordiná tu aporte llamando al 388‑604‑7955.\n#Palpalá",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#ComedorBajoElÁrbol",
+    "#NavidadSolidaria",
+    "#Comunidades",
+    "#Solidaridad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
