@@ -13130,7 +13130,7 @@
   "assets/fondos/policiales/images (1).jpg": 5,
   "assets/fondos/resumen/images.jpg": 13,
   "assets/fondos/policiales/images (2).jpg": 5,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 13,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 14,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 5,
   "assets/fondos/policiales/images (6).jpg": 5,
@@ -13836,6 +13836,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261205": {
+   "titulo": "El tiempo en Palpalá: sábado 5 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-05-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 5 de diciembre:\n\n🌡️ Mínima 14° · Máxima 23°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 5 de diciembre:\n\n🌡️ Mínima 14° · Máxima 23°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
