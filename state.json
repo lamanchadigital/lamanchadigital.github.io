@@ -13114,7 +13114,7 @@
   "assets/fondos/sociedad/images (6).jpg": 6,
   "assets/fondos/policiales/images (4).jpg": 5,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 12,
+  "assets/fondos/resumen/images (1).jpg": 13,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -13123,7 +13123,7 @@
   "assets/fondos/sociedad/images (4).jpg": 6,
   "assets/fondos/deportes/images (1).jpg": 4,
   "assets/fondos/sociedad/images.jpg": 6,
-  "assets/fondos/resumen/1764872970097.webp": 13,
+  "assets/fondos/resumen/1764872970097.webp": 14,
   "assets/fondos/sociedad/images (1).jpg": 7,
   "assets/fondos/sociedad/images (5).jpg": 6,
   "assets/fondos/sociedad/images (7).jpg": 6,
@@ -13823,7 +13823,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261205": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 5 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/05/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-05-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: sábado 5 de diciembre\n\n• Detienen a una jujeña con ocho kilos de cocaína en control de la RN9 en Tucumán\n• Legislatura de Jujuy declara Interés Legislativo al programa ‘Creo en Mí’\n• Lula advierte a Milei sobre acuerdos unilaterales del Mercosur\n• Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre\n• Se lanza la primera Copa Tade 3x3 en el Club Atlético Gorriti\n• Talleres habilitados para la Revisión Técnica Vehicular en Jujuy: dónde ir, requisitos y precios\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: sábado 5 de diciembre\n\n• Detienen a una jujeña con ocho kilos de cocaína en control de la RN9 en Tucumán\n• Legislatura de Jujuy declara Interés Legislativo al programa ‘Creo en Mí’\n• Lula advierte a Milei sobre acuerdos unilaterales del Mercosur\n• Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre\n• Se lanza la primera Copa Tade 3x3 en el Club Atlético Gorriti\n• Talleres habilitados para la Revisión Técnica Vehicular en Jujuy: dónde ir, requisitos y precios\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-04"
+ "resumen_redes": "2026-12-05"
 }
