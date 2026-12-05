@@ -13024,28 +13024,9 @@
     ]
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88362369"
-  },
-  "8ffaccf900": {
-   "nota": {
-    "titulo": "Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre",
-    "bajada": "La Comisión Organizadora reprogramó el evento para el domingo 6 de diciembre por el pronóstico de lluvias, manteniendo el horario establecido.",
-    "cuerpo": "Monterrico, Jujuy – La Comisión Organizadora de la Cena Blanca anunció que la pasarela prevista para este viernes y sábado se trasladó al domingo 6 de diciembre, según informó el portal El Tribuno de Jujuy.\n\nLa decisión se tomó ante el pronóstico de lluvias para las noches de hoy y mañana, pero el horario de la actividad permanecerá sin cambios.\n\nLa organización agradeció la comprensión de la comunidad y destacó que el cambio busca garantizar el normal desarrollo del evento.",
-    "seccion": "cultura",
-    "copy_facebook": "La pasarela de la Cena Blanca en Monterrico se moverá al domingo 6 de diciembre por el pronóstico de lluvia 🌧️. La actividad seguirá en el horario previsto y la organización agradece la comprensión de la comunidad. Consultá más detalles en el enlace.",
-    "copy_instagram": "⚡️ La Cena Blanca de Monterrico se reprogramó para el 6/12.\nMantendrá el horario previsto.\n🌧️ La medida responde al pronóstico de lluvias.",
-    "hashtags": [
-     "#Jujuy",
-     "#Monterrico",
-     "#CenaBlanca",
-     "#Eventos",
-     "#LaManchaDigital"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-4-13-11-0-reprograman-la-pasarela-de-la-cena-blanca-en-monterrico"
   }
  },
- "offset": 914301985,
+ "offset": 914301987,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13156,7 +13137,7 @@
   "assets/fondos/cultura/images (4).jpg": 2,
   "assets/fondos/cultura/images (3).jpg": 2,
   "assets/fondos/cultura/images (2).jpg": 2,
-  "assets/fondos/cultura/images.jpg": 1
+  "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
   "2027 aun comicios cuales definieron duda elecciones estan fecha provincias",
@@ -13560,7 +13541,24 @@
   "acuerdos advirtio fuera jujuy lula mercosur milei tribuno",
   "blanca cena jujuy monterrico pasarela reprograman tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre",
+   "url": "https://lamanchadigital.github.io/2026/12/05/pasarela-de-la-cena-blanca-en-monterrico-se-pospone-al-6-de-ce87.html",
+   "imagen": "/assets/placas/2026-12-05-pasarela-de-la-cena-blanca-en-monterrico-se-pospone-al-6-de-ce87.jpg",
+   "copy_facebook": "La pasarela de la Cena Blanca en Monterrico se moverá al domingo 6 de diciembre por el pronóstico de lluvia 🌧️. La actividad seguirá en el horario previsto y la organización agradece la comprensión de la comunidad. Consultá más detalles en el enlace.",
+   "copy_instagram": "⚡️ La Cena Blanca de Monterrico se reprogramó para el 6/12.\nMantendrá el horario previsto.\n🌧️ La medida responde al pronóstico de lluvias.",
+   "hashtags": [
+    "#Jujuy",
+    "#Monterrico",
+    "#CenaBlanca",
+    "#Eventos",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
