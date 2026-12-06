@@ -1889,7 +1889,9 @@
   "tag:google.com,2013:googlealerts/feed:492261721223322050",
   "url:eltribunodejujuy.com/municipios/2026-12-5-0-0-0-convocante-expo-venta-de-emprendedores-en-palpala",
   "tag:google.com,2013:googlealerts/feed:17867417694020152226",
-  "url:todojujuy.com/jujuy/cambian-las-paradas-colectivos-que-van-san-salvador-jujuy-palpala-n299814/amp"
+  "url:todojujuy.com/jujuy/cambian-las-paradas-colectivos-que-van-san-salvador-jujuy-palpala-n299814/amp",
+  "tag:google.com,2013:googlealerts/feed:6862749629134924333",
+  "url:palpalainforma.com/busqueda-gisela-arancibia-beba-madyson-desaparecidas-jujuy-cindac"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13061,6 +13063,29 @@
     "verificar": []
    },
    "fuente": "https://las24horasdejujuy.com.ar/jujuy-capacita-a-arbitros-para-fortalecer-el-desarrollo-del-handbol-en-la-provincia/"
+  },
+  "46880fffb2": {
+   "nota": {
+    "titulo": "Desaparecen Gisela Arancibia y su bebé de ocho meses en San Salvador de Jujuy",
+    "bajada": "Una joven de 25 años y su hija de ocho meses fueron reportadas desaparecidas el 30 de noviembre en el barrio Alberdi y el CINDAC activó el protocolo de búsqueda.",
+    "cuerpo": "La familia de Gisela Hilda del Milagro Arancibia, de 25 años, vive una situación de angustia tras la desaparición de ella y su bebé Madyson Ayme Chara Arancibia, de ocho meses, desde el 30 de noviembre. La denuncia se formalizó el 3 de diciembre y el Comité Interinstitucional de Actuación en Casos de Desaparición de Mujeres, Niñas y Personas de la Diversidad (CINDAC) puso en marcha el protocolo de búsqueda.\n\nGisela mide alrededor de 1,50 m, es delgada, de tez trigueña, tiene el pelo largo y negro, una cicatriz de cesárea y tatuajes en ambos antebrazos y el muslo derecho. Cuando fue vista por última vez llevaba un short de jean, un top verde y una mochila azul y negra. Madyson, de unos 60 cm, tez morocha y cabello castaño oscuro, vestía un conjunto rosado.\n\nPolicías, organismos provinciales y familiares recorren distintos puntos de la ciudad pidiendo que se intensifiquen los rastreos. La familia ha pedido que, de poder, Gisela se comunique, y ha hecho un llamado a la comunidad para que cualquier pista, por mínima que sea, sea informada.\n\nSe activaron los canales de denuncia: 911, la línea de WhatsApp del CINDAC (388 6828607) y el número de la familia (388 5141040). Difundir la imagen y los datos de Gisela y Madyson es clave para avanzar en su localización.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una madre de 25 años y su bebé de ocho meses siguen desaparecidas en San Salvador de Jujuy. La familia y la policía piden ayuda para encontrarlas. 🙏📞",
+    "copy_instagram": "🔎 Desaparecieron Gisela (25) y su bebé Madyson (8 meses) en Alberdi.\n👩‍👧 Familia y autoridades buscan pistas.\nSi sabés algo, comunicate al 911 o al CINDAC (388 6828607).",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Desapariciones",
+     "#CINDAC",
+     "#AltoComedero"
+    ],
+    "verificar": [
+     "No se conoce el motivo de la desaparición",
+     "No se confirmó si el sector de Alto Comedero está directamente vinculado al caso"
+    ]
+   },
+   "fuente": "https://palpalainforma.com/busqueda-gisela-arancibia-beba-madyson-desaparecidas-jujuy-cindac/"
   }
  },
  "offset": 914301998,
@@ -13177,7 +13202,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "144 ciudadano dejan despedidos duenos jujuy otros zinc",
   "desarrollo humano jornada participacion realizo recreacion recreativa ritmica",
   "amateur final jugara norte penales regional talleres vencio zapla zona",
   "altos amateur elimino finalista hornos perico regional talleres torneo zapla",
@@ -13576,7 +13600,8 @@
   "educativo jujuy notable proyecto puna tribuno",
   "aumento comedor demanda jujuy momento navidad palpala pedido solidario",
   "convocante emprendedores expo jujuy palpala tribuno venta",
-  "cambian colectivos jujuy palpala paradas salvador san van"
+  "cambian colectivos jujuy palpala paradas salvador san van",
+  "anos beba gisela meses ocho palpalainforma salio tiene"
  ],
  "cola_redes": [],
  "manuales": {
