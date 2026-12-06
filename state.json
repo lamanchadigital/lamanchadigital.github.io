@@ -1911,7 +1911,9 @@
   "tag:google.com,2013:googlealerts/feed:15907096086568759722",
   "url:lavozdejujuy.com/grilla-2/la-legislatura-distinguio-a-creo-en-mi-una-iniciativa-de-salud-mental-que-se-desarrolla-en-escuelas-de-palpala",
   "tag:google.com,2013:googlealerts/feed:18406395001439347864",
-  "url:todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821"
+  "url:todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821",
+  "tag:google.com,2013:googlealerts/feed:7403417812606559067",
+  "url:somosjujuy.com.ar/deportes/zapla-espera-ascenso-domingo-empieza-definirse-su-posible-rival-n128237"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13218,6 +13220,30 @@
     ]
    },
    "fuente": "https://www.todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821"
+  },
+  "ca80db8248": {
+   "nota": {
+    "titulo": "Zapla espera su rival para la fase final del ascenso al Federal A 2027",
+    "bajada": "Altos Hornos Zapla, campeón de la Región Norte, aguarda definir su oponente en la única final del 20 de diciembre.",
+    "cuerpo": "El Torneo Regional Federal Amateur 2026 está en la fase decisiva, con finales de ida el 6 de diciembre de Patagonia, Pampeana Norte y Centro, y revanchas el 13. Los ganadores se sumarán a los ocho equipos que lucharán por los cuatro ascensos al Federal A 2027.\n\nAltos Hornos Zapla ya tiene su lugar tras consagrarse campeón de la Región Norte el 29 de noviembre, venciendo a Concepción FC en penales (5‑4) tras empatar 2‑2 en el global. El equipo de Palpalá espera la etapa final que se disputará el 20 de diciembre en estadio neutral, a partido único y con penales si es necesario.\n\nSegún el esquema usado el año pasado, el posible rival de Zapla sería el ganador de la Región Centro, es decir Villa Cubas o General Paz Juniors. Ambos equipos se enfrentarán en la final de la región el domingo.\n\nEn caso de que el Consejo Federal decida otro tipo de cruces, Zapla podría medirse con cualquiera de los siete clasificados, entre ellos Municipal de Laishí, Juventud Unida, Pacífico y Huracán, más los tres campeones que se definirán este fin de semana.\n\nLos cuatro vencedores del cuadro final ascenderán al Federal A 2027, mientras que los cuatro perdedores competirán en el Torneo Argentino del Interior 2027. Fuente: Somos Jujuy.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla ya es campeón de la Región Norte y aguarda su rival para la fase final del ascenso al Federal A 2027. El partido será único, el 20 de diciembre, y el oponente podría ser Villa Cubas o General Paz Juniors. 🏟️⚽",
+    "copy_instagram": "Zapla, campeón de la Región Norte, espera su próximo rival.\nLa final será el 20/12 en estadio neutral.\nPosibles oponentes: Villa Cubas o General Paz Juniors.\n¡Vamos por el ascenso! ⚽",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Deportes",
+     "#Zapla",
+     "#FederalA",
+     "#TorneoRegional"
+    ],
+    "verificar": [
+     "Confirmar el rival definitivo de Zapla una vez el Consejo Federal oficialice los cruces",
+     "Verificar el horario exacto del partido del 20 de diciembre"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-espera-ascenso-domingo-empieza-definirse-su-posible-rival-n128237"
   }
  },
  "offset": 914302012,
@@ -13334,7 +13360,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "jujuy mayor mejoras piden seguridad transito tribuno",
   "caluroso capital jujena jujuy lunes tribuno",
   "fascio gobernador importancia jose jujuy protagonismo tribuno",
   "desconocido jujuy lleno totalmente tribuno",
@@ -13733,7 +13758,8 @@
   "cambian capital colectivos desvios donde palpala paradas tomar",
   "campeonas deportistas hockey jujuy libertador mamis pasa provinciales salieron",
   "creo distinguio iniciativa jujuy legislatura mental salud voz",
-  "bomberos jujuy lanzan magos palpala reyes rifa solidaria todo voluntarios"
+  "bomberos jujuy lanzan magos palpala reyes rifa solidaria todo voluntarios",
+  "ascenso definirse domingo empieza espera jujuy posible rival somos zapla"
  ],
  "cola_redes": [],
  "manuales": {
