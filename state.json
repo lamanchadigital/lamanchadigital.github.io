@@ -1903,7 +1903,13 @@
   "tag:google.com,2013:googlealerts/feed:384208614461660818",
   "url:eltribunodejujuy.com/informacion-general/2026-12-6-0-46-0-despues-de-50-anos-la-promo-volvio-a-reunirse",
   "tag:google.com,2013:googlealerts/feed:5878932420244993004",
-  "url:eltribunodejujuy.com/municipios/2026-12-6-0-41-0-puesteros-reclaman-una-solucion-para-seguir-trabajando"
+  "url:eltribunodejujuy.com/municipios/2026-12-6-0-41-0-puesteros-reclaman-una-solucion-para-seguir-trabajando",
+  "tag:google.com,2013:googlealerts/feed:8021311567243791206",
+  "url:jujuyalmomento.com/palpala/cambian-las-paradas-palpala-donde-tomar-los-colectivos-y-desvios-la-capital-n210865/amp",
+  "tag:google.com,2013:googlealerts/feed:15802485097287040378",
+  "url:quepasajujuy.com.ar/deportes/mamis-deportistas-de-libertador-salieron-campeonas-provinciales-de-hockey",
+  "tag:google.com,2013:googlealerts/feed:15907096086568759722",
+  "url:lavozdejujuy.com/grilla-2/la-legislatura-distinguio-a-creo-en-mi-una-iniciativa-de-salud-mental-que-se-desarrolla-en-escuelas-de-palpala"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13164,6 +13170,72 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/municipios/2026-12-6-0-56-0-en-san-pedro-se-prepara-el-operativo-cena-blanca-2026"
+  },
+  "cb020c2f0d": {
+   "nota": {
+    "titulo": "Cambian las paradas de colectivos a Palpalá y hay desvíos en calle Iguazú",
+    "bajada": "Desde el lunes 7 de diciembre los colectivos a Palpalá se ubican en la esquina de El Éxodo y Campero y la calle Iguazú tendrá tránsito reducido y prohibición de estacionar.",
+    "cuerpo": "A partir del lunes 7 de diciembre se trasladan las paradas de los colectivos interjurisdiccionales que van a Palpalá a la intersección de avenida El Éxodo y Campero, según informó la autoridad de Tránsito.\n\nEn la calle Iguazú, entre Ayacucho y Dorrego, el tránsito quedará reducido a media calzada; se recomienda a los automovilistas usar vías alternas para evitar demoras.\n\nDurante la obra está prohibido estacionar en toda la extensión de la calle Iguazú y se pide a los conductores respetar la señalización y las indicaciones del personal de Tránsito.\n\nLos trabajos continuarán hasta que se concluya la obra, sin fecha de finalización anunciada, por lo que se sugiere estar atentos a nuevas comunicaciones.",
+    "seccion": "sociedad",
+    "copy_facebook": "A partir del lunes 7 de diciembre los colectivos a Palpalá se deben subir en la esquina de El Éxodo y Campero 🚍. En la calle Iguazú el tránsito queda reducido y está prohibido estacionar, así que pensá en rutas alternas 🛣️. Más información en el enlace.",
+    "copy_instagram": "🚌 Nuevas paradas: El Éxodo y Campero.\n🚧 Tránsito reducido en Iguazú.\n🚫 Prohibido estacionar mientras duren los trabajos.\n💡 Usá rutas alternas y respetá la señalización.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Colectivos",
+     "#Tránsito",
+     "#LaManchaDigital",
+     "#SanSalvador"
+    ],
+    "verificar": [
+     "No se indica la fecha de finalización de las obras en calle Iguazú",
+     "No se especifican las rutas alternativas recomendadas para evitar demoras"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/cambian-las-paradas-palpala-donde-tomar-los-colectivos-y-desvios-la-capital-n210865/amp"
+  },
+  "01f32518b8": {
+   "nota": {
+    "titulo": "Arrieta Mamis Hockey se consagró campeona provincial en Palpalá",
+    "bajada": "El plantel dirigido por el profesor Carlos Padilla ganó el Torneo Provincial de Mamis Hockey entre 21 equipos de la provincia.",
+    "cuerpo": "El equipo de Arrieta, integrado por jugadoras de la Asociación ARJHA, se impuso en el certamen anual que tuvo lugar en Palpalá, superando a veinte planteles de distintos puntos de Jujuy.\n\nBajo la dirección técnica del profesor Carlos Padilla, el plantel combinó entrenamiento constante y trabajo colectivo para alcanzar el primer puesto.\n\nLa nómina de las campeonas incluyó a titulares como Cintia Ancich, Daniela Orquera y Analía Jurado, y a suplentes como Lucía Salgado y Patricia Cuellar, cuyo aporte también fue fundamental.\n\nJugadoras y familias destacaron el acompañamiento mutuo, señalando que el título refleja valores de compañerismo y superación más allá del resultado deportivo.",
+    "seccion": "deportes",
+    "copy_facebook": "Arrieta Mamis Hockey se llevó el título provincial en Palpalá, superando a 20 equipos rivales. Con la guía del profe Carlos Padilla y el apoyo de sus familias, las jugadoras celebraron un año de trabajo y pasión por el hockey. 🏑🎉",
+    "copy_instagram": "🏑 Arrieta Mamis Hockey es la nueva campeona provincial.\n🎉 Un año de entrega y esfuerzo bajo la dirección de Carlos Padilla.\n#MamisHockey #Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#MamisHockey",
+     "#DeporteFemenino",
+     "#CampeonatoProvincial",
+     "#Hockey",
+     "#Arrieta"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/mamis-deportistas-de-libertador-salieron-campeonas-provinciales-de-hockey/"
+  },
+  "ebe5e20e78": {
+   "nota": {
+    "titulo": "La Legislatura reconoce a “Creo en Mí”, proyecto de salud mental en escuelas de Palpalá",
+    "bajada": "El reconocimiento legislativo destaca el trabajo del programa “Creo en Mí”, que brinda acompañamiento psicológico a alrededor de 600 estudiantes de secundaria en Palpalá.",
+    "cuerpo": "La Legislatura de Jujuy entregó una distinción al programa “Creo en Mí”, recibiéndola el director de Gestión de Salud del hospital, Raúl Román, junto a las integrantes del equipo Pamela Carranza, Liliana Martínez, Virginia Toledo y Brenda Gramajo. La iniciativa fue presentada por el diputado Juan Manuel Soler y contó con el acompañamiento del presidente de la Comisión de Salud, Omar Gutiérrez.\n\nDurante el acto, Gutiérrez subrayó la necesidad de abordar la salud mental y la prevención del suicidio con acciones coordinadas entre organismos, señalando la vulnerabilidad de los adolescentes. Soler explicó que el reconocimiento busca visibilizar el trabajo del equipo interdisciplinario y favorecer su expansión a otras localidades de la provincia.\n\nClaudia Najar, referente del Instituto de Prevención, Promoción y Protección de los Derechos de la Mujer de la Defensoría del Pueblo, resaltó el valor de las estrategias de acompañamiento comunitario y la creación de espacios de contención para los jóvenes.\n\nRomán detalló que “Creo en Mí” nació como proyecto en escuelas secundarias y, con el tiempo, consolidó una red de intervención integrada por profesionales de la salud, trabajadoras sociales y agentes de Atención Primaria. Actualmente el programa se desarrolla todo el año en los establecimientos de Palpalá, alcanzando a cerca de 600 estudiantes al año.\n\nEl director concluyó que la distinción no solo representa un reconocimiento, sino también un compromiso para seguir fortaleciendo y ampliando la iniciativa mediante redes vivas e interinstitucionales.",
+    "seccion": "sociedad",
+    "copy_facebook": "La Legislatura otorgó una distinción al programa “Creo en Mí”, que apoya la salud mental de adolescentes en Palpalá. El equipo del hospital, junto a la Diputación y la Defensoría, celebra este reconocimiento y su expansión a otras localidades. 📚💙",
+    "copy_instagram": "🎓 “Creo en Mí” recibe reconocimiento legislativo.\nApoyo psicológico para 600 jóvenes de Palpalá.\nUn paso importante para la salud mental en la provincia.\n#",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SaludMental",
+     "#Educación",
+     "#Juventud",
+     "#Legislatura"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/la-legislatura-distinguio-a-creo-en-mi-una-iniciativa-de-salud-mental-que-se-desarrolla-en-escuelas-de-palpala"
   }
  },
  "offset": 914302009,
@@ -13280,9 +13352,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "clases dias estudiantes jujenos jujuy momento semana solo tendran tres",
-  "campeon jujuy nacional",
-  "caspala jujuy mejor real tribuno veteranos",
   "captura jujuy pedido persecucion protagonizo tenia tribuno",
   "jujuy mayor mejoras piden seguridad transito tribuno",
   "caluroso capital jujena jujuy lunes tribuno",
@@ -13679,7 +13748,10 @@
   "acceso lideran pensiones reclamos salud",
   "2026 blanca cena jujuy operativo pedro prepara san tribuno",
   "anos despues jujuy promo reunirse tribuno volvio",
-  "jujuy puesteros reclaman seguir solucion trabajando tribuno"
+  "jujuy puesteros reclaman seguir solucion trabajando tribuno",
+  "cambian capital colectivos desvios donde palpala paradas tomar",
+  "campeonas deportistas hockey jujuy libertador mamis pasa provinciales salieron",
+  "creo distinguio iniciativa jujuy legislatura mental salud voz"
  ],
  "cola_redes": [],
  "manuales": {
