@@ -13153,7 +13153,7 @@
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 5,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 13,
+  "assets/fondos/resumen/images (1).jpg": 14,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -13167,7 +13167,7 @@
   "assets/fondos/sociedad/images (5).jpg": 6,
   "assets/fondos/sociedad/images (7).jpg": 6,
   "assets/fondos/policiales/images (1).jpg": 5,
-  "assets/fondos/resumen/images.jpg": 13,
+  "assets/fondos/resumen/images.jpg": 14,
   "assets/fondos/policiales/images (2).jpg": 5,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 14,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -13879,7 +13879,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261206": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 6 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/06/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-06-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: domingo 6 de diciembre\n\n• Desaparecen Gisela Arancibia y su bebé de ocho meses en San Salvador de Jujuy\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: domingo 6 de diciembre\n\n• Desaparecen Gisela Arancibia y su bebé de ocho meses en San Salvador de Jujuy\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-05"
+ "resumen_redes": "2026-12-06"
 }
