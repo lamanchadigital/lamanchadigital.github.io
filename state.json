@@ -1909,7 +1909,9 @@
   "tag:google.com,2013:googlealerts/feed:15802485097287040378",
   "url:quepasajujuy.com.ar/deportes/mamis-deportistas-de-libertador-salieron-campeonas-provinciales-de-hockey",
   "tag:google.com,2013:googlealerts/feed:15907096086568759722",
-  "url:lavozdejujuy.com/grilla-2/la-legislatura-distinguio-a-creo-en-mi-una-iniciativa-de-salud-mental-que-se-desarrolla-en-escuelas-de-palpala"
+  "url:lavozdejujuy.com/grilla-2/la-legislatura-distinguio-a-creo-en-mi-una-iniciativa-de-salud-mental-que-se-desarrolla-en-escuelas-de-palpala",
+  "tag:google.com,2013:googlealerts/feed:18406395001439347864",
+  "url:todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13193,6 +13195,29 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/cambian-las-paradas-palpala-donde-tomar-los-colectivos-y-desvios-la-capital-n210865/amp"
+  },
+  "b5648b90e8": {
+   "nota": {
+    "titulo": "Bomberos de Palpalá organizan rifa solidaria para los Reyes Magos",
+    "bajada": "El cuartel de Bomberos Voluntarios de Palpalá realizará una rifa el 19 de diciembre para financiar el recorrido de los Reyes Magos por la ciudad.",
+    "cuerpo": "Los Bomberos Voluntarios de Palpalá continúan con su tradición anual de organizar una rifa solidaria cuyo objetivo es reunir recursos para el tradicional paseo de los Reyes Magos por los distintos barrios de la ciudad.\n\nEl sorteo está programado para el 19 de diciembre y ofrecerá alrededor de veinte premios, más un premio sorpresa, según informó la institución.\n\nSe invita a los vecinos a participar adquiriendo números de la rifa, con la finalidad de cubrir los gastos de logística y garantizar que los Reyes lleguen a varios puntos de Palpalá, llevando regalos y alegría a los niños.\n\nLa iniciativa busca reforzar el sentido de comunidad y compartir un momento de felicidad en las celebraciones de enero, como señala Todo Jujuy.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los Bomberos Voluntarios de Palpalá vuelven a lanzar su rifa solidaria para los Reyes Magos. Con 20 premios y uno sorpresa, la suerte está en tus manos 🎁. Sumá tu número y ayudá a que los niños reciban regalos 🎉.",
+    "copy_instagram": "🎅 Rifa solidaria de los Bomberos de Palpalá\n📅 Sorteo 19/12 con 20 premios + sorpresa\nParticipá comprando tu número y sumá alegría a los niños\n#Palpalá #Jujuy #LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Bomberos",
+     "#ReyesMagos",
+     "#Solidaridad"
+    ],
+    "verificar": [
+     "No se indica el precio de los números de la rifa",
+     "No se detallan los premios específicos más allá del número aproximado"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821"
   }
  },
  "offset": 914302012,
@@ -13309,7 +13334,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "captura jujuy pedido persecucion protagonizo tenia tribuno",
   "jujuy mayor mejoras piden seguridad transito tribuno",
   "caluroso capital jujena jujuy lunes tribuno",
   "fascio gobernador importancia jose jujuy protagonismo tribuno",
@@ -13708,7 +13732,8 @@
   "jujuy puesteros reclaman seguir solucion trabajando tribuno",
   "cambian capital colectivos desvios donde palpala paradas tomar",
   "campeonas deportistas hockey jujuy libertador mamis pasa provinciales salieron",
-  "creo distinguio iniciativa jujuy legislatura mental salud voz"
+  "creo distinguio iniciativa jujuy legislatura mental salud voz",
+  "bomberos jujuy lanzan magos palpala reyes rifa solidaria todo voluntarios"
  ],
  "cola_redes": [],
  "manuales": {
