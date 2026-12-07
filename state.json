@@ -13329,7 +13329,7 @@
   "assets/fondos/policiales/images (1).jpg": 5,
   "assets/fondos/resumen/images.jpg": 15,
   "assets/fondos/policiales/images (2).jpg": 5,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 14,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 15,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 5,
   "assets/fondos/policiales/images (6).jpg": 5,
@@ -13751,23 +13751,6 @@
   }
  },
  "pendientes_redes": {
-  "c20261121": {
-   "titulo": "El tiempo en Palpalá: sábado 21 de noviembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-11-21-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 21 de noviembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 92%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 21 de noviembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 92%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261122": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 22 de noviembre)",
    "tipo": "foto",
@@ -14086,6 +14069,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261207": {
+   "titulo": "El tiempo en Palpalá: lunes 7 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-07-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
