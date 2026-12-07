@@ -1913,7 +1913,9 @@
   "tag:google.com,2013:googlealerts/feed:18406395001439347864",
   "url:todojujuy.com/jujuy/bomberos-voluntarios-palpala-lanzan-una-rifa-solidaria-los-reyes-magos-n299821",
   "tag:google.com,2013:googlealerts/feed:7403417812606559067",
-  "url:somosjujuy.com.ar/deportes/zapla-espera-ascenso-domingo-empieza-definirse-su-posible-rival-n128237"
+  "url:somosjujuy.com.ar/deportes/zapla-espera-ascenso-domingo-empieza-definirse-su-posible-rival-n128237",
+  "tag:google.com,2013:googlealerts/feed:7288459824697670955",
+  "url:jujuyalmomento.com/aumento/preocupa-el-aumento-del-consumo-problematico-los-barrios-palpala-n210660/amp"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13244,6 +13246,30 @@
     ]
    },
    "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-espera-ascenso-domingo-empieza-definirse-su-posible-rival-n128237"
+  },
+  "ebb8d79fd8": {
+   "nota": {
+    "titulo": "Aumenta la demanda de asistencia por consumo problemático en barrios de Palpalá",
+    "bajada": "La Casa de Atención y Acompañamiento Comunitario “Manitos Traviesas” registra un aumento sostenido de la asistencia en barrios periféricos de Palpalá, ligado a consumo de sustancias y otras problemáticas sociales.",
+    "cuerpo": "Bibiana Mamaní, referente de la Casa de Atención y Acompañamiento Comunitario “Manitos Traviesas” en el barrio 18 de Noviembre, señaló que la asistencia ha crecido de forma sostenida en los barrios periféricos de Palpalá, donde se observan casos de consumo problemático, bullying, discriminación y conflictos intrafamiliares.\n\nLa falta de escolarización y la vulnerabilidad económica hacen que muchos niños y adolescentes queden expuestos al narcomenudeo y otras conductas de riesgo, según la propia Mamaní, quien destaca la necesidad de que padres y madres reciban herramientas para acompañar a sus hijos.\n\nEl centro trabaja de manera coordinada con la Secretaría de Niñez, las Oficinas de Protección de Derechos y el Ministerio Público de la Acusación para abordar la complejidad de los casos, pero advierte que las transferencias de la SEDRONAR llegan con retrasos de dos a tres meses.\n\nTras más de un año sin energía eléctrica, la comunidad logró restablecer el suministro hace una semana y se preparan nuevos talleres dirigidos a familias, mientras continúan solicitando donaciones y la venta de bonos contribución para cubrir los insumos diarios.",
+    "seccion": "sociedad",
+    "copy_facebook": "La asistencia en la Casa “Manitos Traviesas” de Palpalá sigue creciendo, señalando más casos de consumo problemático y vulnerabilidad social. La entidad trabaja junto a la Secretaría de Niñez y otros organismos, mientras enfrenta retrasos en los fondos. 📈🤝",
+    "copy_instagram": "📊 La demanda de la CAAC “Manitos Traviesas” sigue en alza.\nNiños y adolescentes se ven expuestos al consumo y al bullying.\nTrabajan con la Secretaría de Niñez y la OPD para acompañarlos.\nSe busca financiarse con donaciones y bonos. 🙏",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ManitosTraviesas",
+     "#ConsumoProblemático",
+     "#VulnerabilidadSocial"
+    ],
+    "verificar": [
+     "Faltan cifras exactas del aumento de la asistencia en la CAAC.",
+     "Confirmar la fecha exacta de la próxima actualización presupuestaria (marzo/abril 2027).",
+     "Verificar la duración precisa del corte eléctrico (un año y un mes)."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/aumento/preocupa-el-aumento-del-consumo-problematico-los-barrios-palpala-n210660/amp"
   }
  },
  "offset": 914302012,
@@ -13360,7 +13386,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "caluroso capital jujena jujuy lunes tribuno",
   "fascio gobernador importancia jose jujuy protagonismo tribuno",
   "desconocido jujuy lleno totalmente tribuno",
   "antiguas jujuy nuevas tradiciones tribuno",
@@ -13759,7 +13784,8 @@
   "campeonas deportistas hockey jujuy libertador mamis pasa provinciales salieron",
   "creo distinguio iniciativa jujuy legislatura mental salud voz",
   "bomberos jujuy lanzan magos palpala reyes rifa solidaria todo voluntarios",
-  "ascenso definirse domingo empieza espera jujuy posible rival somos zapla"
+  "ascenso definirse domingo empieza espera jujuy posible rival somos zapla",
+  "aumento barrios consumo jujuy momento palpala preocupa problematico"
  ],
  "cola_redes": [],
  "manuales": {
