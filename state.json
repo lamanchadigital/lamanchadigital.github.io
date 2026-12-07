@@ -13313,7 +13313,7 @@
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 5,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 14,
+  "assets/fondos/resumen/images (1).jpg": 15,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -13327,7 +13327,7 @@
   "assets/fondos/sociedad/images (5).jpg": 6,
   "assets/fondos/sociedad/images (7).jpg": 6,
   "assets/fondos/policiales/images (1).jpg": 5,
-  "assets/fondos/resumen/images.jpg": 14,
+  "assets/fondos/resumen/images.jpg": 15,
   "assets/fondos/policiales/images (2).jpg": 5,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 14,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -14073,7 +14073,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261207": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 7 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/07/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-07-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: lunes 7 de diciembre\n\n• Bomberos de Palpalá organizan rifa solidaria para los Reyes Magos\n• Zapla espera su rival para la fase final del ascenso al Federal A 2027\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: lunes 7 de diciembre\n\n• Bomberos de Palpalá organizan rifa solidaria para los Reyes Magos\n• Zapla espera su rival para la fase final del ascenso al Federal A 2027\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-06"
+ "resumen_redes": "2026-12-07"
 }
