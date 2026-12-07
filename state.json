@@ -13313,30 +13313,9 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/politica/elecciones-pj-es-buen-momento-reencontrarnos-todos-sienten-justicialismo-como-parte-su-vida-n128294/amp"
-  },
-  "5eccb424b1": {
-   "nota": {
-    "titulo": "Inspector de tránsito quedó lesionado en control de Humahuaca",
-    "bajada": "Un inspector municipal resultó herido en la pierna tras un control de motos en contramano en Humahuaca, según informó la vocera policial Vanesa Lobo.",
-    "cuerpo": "El sábado, alrededor de las 11:40, un inspector de tránsito municipal intentó detener a dos personas que circulaban en moto en contramano y sin chapa en la calle Córdoba, frente a la plaza 25 de Mayo, en Humahuaca. Al ser solicitada la documentación, los ocupantes se mostraron agresivos y escaparon; durante la fuga la rueda delantera del vehículo pasó por encima del pie del agente, causándole heridas considerables en una pierna.\n\nSegún la vocera Vanesa Lobo, el inspector está fuera de peligro. Horas después la policía localizó al acompañante del conductor, a quien se le constató alcoholemia positiva y se le practicaron diversas actas contravencionales.\n\nLa investigación siguió durante la noche en el barrio 2 de Abril, donde los efectivos hallaron la vivienda del conductor. Tras la entrevista, el sospechoso salió voluntariamente; con la intervención de la fiscalía y un registro domiciliario voluntario, se recuperó la motocicleta involucrada.\n\nEn el marco de los controles provinciales se registraron 1.619 infracciones, y en Palpalá se incautaron alrededor de 40 motocicletas por conducción peligrosa. La Policía ya está trabajando en un operativo especial de seguridad para las fiestas de fin de año, cuya fecha será anunciada próximamente.",
-    "seccion": "policiales",
-    "copy_facebook": "Un inspector de tránsito quedó lesionado tras un accidente durante un control en Humahuaca. La policía recuperó la moto del sospechoso y detuvo a un acompañante con alcoholemia positiva. 📖🔎 Lee la nota completa.",
-    "copy_instagram": "🚔 Inspector herido en control de motos en Humahuaca.\n⚡️ Conductores escaparon y una rueda le pasó por el pie.\n🔍 Policía recuperó la moto y detuvo a un alcohólico.\n#Seguridad",
-    "hashtags": [
-     "#Humahuaca",
-     "#Jujuy",
-     "#Palpalá",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#SeguridadVial",
-     "#ControlDeTránsito"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://elexpresodejujuy.com.ar/contenido/22469/un-inspector-de-transito-resulto-lesionado-en-un-control-en-humahuaca"
   }
  },
- "offset": 914302042,
+ "offset": 914302043,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13442,7 +13421,7 @@
   "assets/fondos/policiales/images (2).jpg": 6,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 15,
   "assets/fondos/deportes/images (7).jpg": 4,
-  "assets/fondos/policiales/images (8).jpg": 5,
+  "assets/fondos/policiales/images (8).jpg": 6,
   "assets/fondos/policiales/images (6).jpg": 5,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
@@ -13851,7 +13830,26 @@
   "control humahuaca inspector lesionado resulto transito",
   "abandono alto atraviesa avenida comedero juellar palpala reclamo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Inspector de tránsito quedó lesionado en control de Humahuaca",
+   "url": "https://lamanchadigital.github.io/2026/12/07/inspector-de-transito-quedo-lesionado-en-control-de-humahuac-3078.html",
+   "imagen": "/assets/placas/2026-12-07-inspector-de-transito-quedo-lesionado-en-control-de-humahuac-3078.jpg",
+   "copy_facebook": "Un inspector de tránsito quedó lesionado tras un accidente durante un control en Humahuaca. La policía recuperó la moto del sospechoso y detuvo a un acompañante con alcoholemia positiva. 📖🔎 Lee la nota completa.",
+   "copy_instagram": "🚔 Inspector herido en control de motos en Humahuaca.\n⚡️ Conductores escaparon y una rueda le pasó por el pie.\n🔍 Policía recuperó la moto y detuvo a un alcohólico.\n#Seguridad",
+   "hashtags": [
+    "#Humahuaca",
+    "#Jujuy",
+    "#Palpalá",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#SeguridadVial",
+    "#ControlDeTránsito"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
