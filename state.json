@@ -13236,31 +13236,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/aumento/preocupa-el-aumento-del-consumo-problematico-los-barrios-palpala-n210660/amp"
   },
-  "a34a1e9528": {
-   "nota": {
-    "titulo": "Reconocieron a docentes y alumnos destacados de Palpalá",
-    "bajada": "El Rotary Club “Corazones de Acero” y el intendente Rubén Eduardo Rivarola entregaron medallas y distinciones a estudiantes y profesores de la ciudad.",
-    "cuerpo": "El Rotary Club \"Corazones de Acero\", junto al intendente de Palpalá Rubén Eduardo Rivarola, realizó un acto para reconocer la dedicación de docentes y abanderados de la ciudad, destacando valores como el compañerismo, la solidaridad y el compromiso diario.\n\nEl intendente subrayó la importancia de institucionalizar este homenaje, que por primera vez el municipio otorga medallas y distinciones a los mejores compañeros elegidos por sus pares y la comunidad educativa.\n\nEn la ceremonia fueron premiados alumnos y docentes de distintas escuelas, entre ellas la Escuela N°78 \"José Benito de la Bárcena\", la Escuela N°119 \"General Manuel Nicolás Savio\", la Escuela N°144 \"Víctor Mercante\", la Escuela nocturna N°150 \"República del Perú\" y el Colegio Modelo Palpalá, entre otras, con nombres como Mateo Valentín Delgadillo, Megan Solange Vázquez, Pamela Rocío Americe, María Estela Cruz y muchos más.\n\nHebe Callejo, presidenta del Rotary Club Palpalá, resaltó que las distinciones surgen de la elección de los propios compañeros, mientras que el edil Franco Yarvi entregó el proyecto de Declaración de Interés Educativo y destacó la labor cotidiana de los educadores y el acompañamiento familiar.",
-    "seccion": "sociedad",
-    "copy_facebook": "Docentes y alumnos de Palpalá fueron homenajeados con medallas y distinciones en un emotivo acto 🎖️. El Rotary Club y el intendente Rivarola destacaron el valor del compañerismo y la solidaridad. Leer más en el link.",
-    "copy_instagram": "✨ Reconocieron a docentes y estudiantes de Palpalá\n👩‍🏫🏅 Medallas entregadas por el Rotary y el intendente\n💪 Se institucionaliza el homenaje\n#OrgulloPalpalá",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Educación",
-     "#Reconocimiento",
-     "#RotaryClub",
-     "#Docentes",
-     "#Alumnos"
-    ],
-    "verificar": [
-     "Fecha exacta del acto no se indica en la fuente",
-     "No se menciona si participaron autoridades provinciales adicionales"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-7-0-42-0-reconocimiento-a-docentes-y-alumnos-destacados-de-palpala"
-  },
   "46929890f8": {
    "nota": {
     "titulo": "Pagano pide impulsar juicio político contra Milei en la Legislatura de Jujuy",
@@ -13379,7 +13354,7 @@
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-7-0-45-0-proyectan-llevar-las-campanas-de-reciclaje-al-interior-de-jujuy"
   }
  },
- "offset": 914302022,
+ "offset": 914302024,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13389,7 +13364,7 @@
   "assets/fondos/deportes/estadio4.jpg": 1,
   "assets/fondos/politica/politica4.jpg": 4,
   "assets/fondos/deportes/cancha2.jpg": 1,
-  "assets/fondos/sociedad/calle4.jpg": 6,
+  "assets/fondos/sociedad/calle4.jpg": 7,
   "assets/fondos/economia/economía.jpg": 5,
   "assets/fondos/policiales/oscuro2.jpg": 3,
   "assets/fondos/sociedad/bus1.jpg": 1,
@@ -13894,7 +13869,44 @@
   "jujuy obras pedro remodelacion san tecnica tribuno",
   "campanas interior jujuy llevar proyectan reciclaje"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: lunes 7 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-07-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Reconocieron a docentes y alumnos destacados de Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/07/reconocieron-a-docentes-y-alumnos-destacados-de-palpala-fa7d.html",
+   "imagen": "/assets/placas/2026-12-07-reconocieron-a-docentes-y-alumnos-destacados-de-palpala-fa7d.jpg",
+   "copy_facebook": "Docentes y alumnos de Palpalá fueron homenajeados con medallas y distinciones en un emotivo acto 🎖️. El Rotary Club y el intendente Rivarola destacaron el valor del compañerismo y la solidaridad. Leer más en el link.",
+   "copy_instagram": "✨ Reconocieron a docentes y estudiantes de Palpalá\n👩‍🏫🏅 Medallas entregadas por el Rotary y el intendente\n💪 Se institucionaliza el homenaje\n#OrgulloPalpalá",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Educación",
+    "#Reconocimiento",
+    "#RotaryClub",
+    "#Docentes",
+    "#Alumnos"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -14223,23 +14235,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261207": {
-   "titulo": "El tiempo en Palpalá: lunes 7 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-07-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 7 de diciembre:\n\n🌡️ Mínima 18° · Máxima 29°\nCielo con llovizna\n☔ Probabilidad de lluvia: 94%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
