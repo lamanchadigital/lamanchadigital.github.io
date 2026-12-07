@@ -13334,32 +13334,9 @@
     "verificar": []
    },
    "fuente": "https://elexpresodejujuy.com.ar/contenido/22469/un-inspector-de-transito-resulto-lesionado-en-un-control-en-humahuaca"
-  },
-  "b7be1c08f1": {
-   "nota": {
-    "titulo": "Vecinos reclaman solución para la Avenida Juellar entre Alto Comedero y Palpalá",
-    "bajada": "Los vecinos de Alto Comedero y Palpalá denuncian el deterioro de la Avenida Juellar y reclaman al gobierno provincial y a los municipios respuestas concretas.",
-    "cuerpo": "Los residentes de la zona fronteriza entre Alto Comedero y Palpalá vuelven a hacer público su reclamo por el estado de abandono de la Avenida Juellar, una arteria que marca el límite entre ambos barrios. Según la información de Jujuy al Momento, los expedientes se presentaron desde 2017 sin que se haya obtenido una solución de fondo.\n\nLa vecina Marcela Ramírez señaló que la calzada se encuentra reducida a menos de la mitad de su ancho original por montículos de tierra dejados por maquinaria municipal, acumulación de escombros y microbasurales que se extienden a lo largo de varias manzanas. Además, existen pozos con agua estancada donde proliferan alimañas como ratas y víboras.\n\nEse deterioro impacta directamente en una zona de alta circulación peatonal y vehicular, ya que en los alrededores operan dos instituciones educativas que concentran los cuatro niveles de enseñanza. Los vecinos advierten un riesgo sanitario y la falta de respuestas ante la necesidad de garantizar la seguridad de los estudiantes.\n\nRespecto a la obra anunciada, los referentes locales indicaron que la pavimentación prevista solo cubre un tramo ubicado unas diez cuadras más abajo, dejando fuera la parte superior del barrio. Con la llegada de la temporada de lluvias, persisten problemas cloacales que provocaron derrames de líquidos con olores nauseabundos cerca del río Los Alisos. (según Jujuy al Momento)",
-    "seccion": "sociedad",
-    "copy_facebook": "Los vecinos de Alto Comedero y Palpalá siguen reclamando la reparación de la Avenida Juellar, que lleva años en abandono. La comunidad denuncia falta de pavimentación y problemas cloacales que afectan a escuelas y a la salud. 🛣️🚧",
-    "copy_instagram": "🔊 Vecinos de Alto Comedero y Palpalá alzan la voz por la Avenida Juellar.\n📚 La vía afecta a cuatro niveles escolares y genera riesgos sanitarios.\n🚧 Prometieron pavimentación parcial, pero la zona sigue deteriorada.\n⚠️ Esperan respuestas del gobierno provincial y municipal.",
-    "hashtags": [
-     "#Palpalá",
-     "#AltoComedero",
-     "#Jujuy",
-     "#AvenidaJuellar",
-     "#LaManchaDigital",
-     "#Sociedad"
-    ],
-    "verificar": [
-     "Falta información sobre los plazos y recursos asignados al proyecto de pavimentación anunciado.",
-     "No se dispone de datos oficiales sobre la cantidad exacta de denuncias presentadas desde 2017."
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/abandono/abandono-la-avenida-juellar-un-reclamo-que-atraviesa-alto-comedero-y-palpala-n210904/amp"
   }
  },
- "offset": 914302036,
+ "offset": 914302042,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13459,7 +13436,7 @@
   "assets/fondos/resumen/1764872970097.webp": 14,
   "assets/fondos/sociedad/images (1).jpg": 7,
   "assets/fondos/sociedad/images (5).jpg": 7,
-  "assets/fondos/sociedad/images (7).jpg": 6,
+  "assets/fondos/sociedad/images (7).jpg": 7,
   "assets/fondos/policiales/images (1).jpg": 5,
   "assets/fondos/resumen/images.jpg": 15,
   "assets/fondos/policiales/images (2).jpg": 6,
@@ -13874,7 +13851,25 @@
   "control humahuaca inspector lesionado resulto transito",
   "abandono alto atraviesa avenida comedero juellar palpala reclamo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Vecinos reclaman solución para la Avenida Juellar entre Alto Comedero y Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/07/vecinos-reclaman-solucion-para-la-avenida-juellar-entre-alto-9ded.html",
+   "imagen": "/assets/placas/2026-12-07-vecinos-reclaman-solucion-para-la-avenida-juellar-entre-alto-9ded.jpg",
+   "copy_facebook": "Los vecinos de Alto Comedero y Palpalá siguen reclamando la reparación de la Avenida Juellar, que lleva años en abandono. La comunidad denuncia falta de pavimentación y problemas cloacales que afectan a escuelas y a la salud. 🛣️🚧",
+   "copy_instagram": "🔊 Vecinos de Alto Comedero y Palpalá alzan la voz por la Avenida Juellar.\n📚 La vía afecta a cuatro niveles escolares y genera riesgos sanitarios.\n🚧 Prometieron pavimentación parcial, pero la zona sigue deteriorada.\n⚠️ Esperan respuestas del gobierno provincial y municipal.",
+   "hashtags": [
+    "#Palpalá",
+    "#AltoComedero",
+    "#Jujuy",
+    "#AvenidaJuellar",
+    "#LaManchaDigital",
+    "#Sociedad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
