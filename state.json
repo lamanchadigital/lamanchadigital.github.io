@@ -1929,7 +1929,17 @@
   "tag:google.com,2013:googlealerts/feed:17140263717666522012",
   "url:eltribunodejujuy.com/informacion-general/2026-12-7-0-45-0-proyectan-llevar-las-campanas-de-reciclaje-al-interior-de-jujuy",
   "tag:google.com,2013:googlealerts/feed:14567918066925314264",
-  "url:jujuyalmomento.com/verano/altos-hornos-zapla-inaugura-su-temporada-pileta-2027-n210887"
+  "url:jujuyalmomento.com/verano/altos-hornos-zapla-inaugura-su-temporada-pileta-2027-n210887",
+  "tag:google.com,2013:googlealerts/feed:12679993300079718741",
+  "url:jujuyalmomento.com/sobremesa/sobremesa-rodrigo-reynaga-concejal-lla-palpala-n210923",
+  "tag:google.com,2013:googlealerts/feed:8365376686842821138",
+  "url:somosjujuy.com.ar/jujuy/el-comedor-nolasco-convoca-padrinos-regalarles-una-navidad-especial-ninos-n128301",
+  "tag:google.com,2013:googlealerts/feed:11274164389037806841",
+  "url:somosjujuy.com.ar/politica/elecciones-pj-es-buen-momento-reencontrarnos-todos-sienten-justicialismo-como-parte-su-vida-n128294/amp",
+  "tag:google.com,2013:googlealerts/feed:2767995508117102490",
+  "url:elexpresodejujuy.com.ar/contenido/22469/un-inspector-de-transito-resulto-lesionado-en-un-control-en-humahuaca",
+  "tag:google.com,2013:googlealerts/feed:10376914921320266714",
+  "url:jujuyalmomento.com/abandono/abandono-la-avenida-juellar-un-reclamo-que-atraviesa-alto-comedero-y-palpala-n210904/amp"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13237,6 +13247,116 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/aumento/preocupa-el-aumento-del-consumo-problematico-los-barrios-palpala-n210660/amp"
+  },
+  "25646ba341": {
+   "nota": {
+    "titulo": "Incautan casi mil dosis de droga y 827 kilos de coca en 17 operativos en Jujuy",
+    "bajada": "Según la policía, en 17 operativos se secuestraron cerca de mil dosis de droga y más de 827 kilos de hojas de coca en la provincia.",
+    "cuerpo": "La policía provincial informó que, durante 17 operativos realizados en la zona, se confiscaron casi mil dosis de droga.\n\nAdemás, se incautaron más de 827 kilos de hojas de coca, según los datos publicados.\n\nLa información fue difundida en el programa Sobremesa, emitido por Canal 2 Jujuy, el 7 de diciembre de 2026.",
+    "seccion": "policiales",
+    "copy_facebook": "Casi mil dosis de droga y 827 kilos de coca fueron incautados en 17 operativos policiales en Jujuy. 🚔📹 Leé la nota completa.",
+    "copy_instagram": "🔍 Casi mil dosis de droga incautadas\n🌿 827 kg de hojas de coca confiscados\n17 operativos policiales en Jujuy\nMás detalles en la nota completa.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Narcomenudeo",
+     "#Policiales",
+     "#Seguridad",
+     "#Coca"
+    ],
+    "verificar": [
+     "Número exacto de dosis incautadas",
+     "Lugares precisos donde se realizaron los 17 operativos",
+     "Autoridad policial específica que informó",
+     "Posible vínculo con actividades políticas de Rodrigo Reynaga"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/sobremesa/sobremesa-rodrigo-reynaga-concejal-lla-palpala-n210923"
+  },
+  "889516075c": {
+   "nota": {
+    "titulo": "Comedor Nolasco busca padrinos para una Navidad con regalos",
+    "bajada": "El comedor Nolasco de Palpalá lanzó una campaña para que la comunidad apadrine las cartas de Navidad de los niños y aporte alimentos al encuentro del 23 de diciembre.",
+    "cuerpo": "El comedor Nolasco, ubicado en el barrio Las Tipas, abrió una iniciativa solidaria para que los vecinos apadrinen las cartas que los niños y niñas escribieron a Papá Noel.\n\nQuienes se sumen podrán elegir una carta y financiar el regalo que el pequeño espera recibir, según la institución.\n\nLa entrega está programada para el 23 de diciembre a las 13 hs, y se invita a colaborar con un refrigerio navideño que incluya jugos, gaseosas, sándwiches, pizzas, papas fritas y pollos.\n\nLos interesados pueden contactar al 3884‑691‑580 o a través de la página de Facebook del comedor Nolasco.",
+    "seccion": "sociedad",
+    "copy_facebook": "El comedor Nolasco de Palpalá necesita padrinos para cumplir los deseos navideños de los niños 🎁. Sumate y ayudá a armar el refrigerio del 23 de diciembre. Más info en el enlace.",
+    "copy_instagram": "🎄 El comedor Nolasco busca padrinos\n🖍️ Apadriná una cartita y regalá una sonrisa\n📞 3884‑691‑580 para sumarte\n#NavidadConNolasco",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Navidad",
+     "#ComedorNolasco",
+     "#Solidaridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/el-comedor-nolasco-convoca-padrinos-regalarles-una-navidad-especial-ninos-n128301"
+  },
+  "e0438f944a": {
+   "nota": {
+    "titulo": "Elecciones del PJ en Jujuy: llamado a la unidad y apoyo a la Lista Celeste y Blanca",
+    "bajada": "El referente justicialista de Palpalá, Fabián Rodríguez, pide unidad del partido y respalda la Lista Celeste y Blanca de cara a las primarias del 13 de diciembre, según Somos Jujuy.",
+    "cuerpo": "El Partido Justicialista de Jujuy convoca a los afiliados a las elecciones internas del domingo 13 de diciembre, con la Lista Celeste y Blanca como una de las opciones que busca la apertura del sector.\n\nFabián Rodríguez, referente justicialista de Palpalá, señaló que el partido ha vivido fragmentaciones y diversas intervenciones, tanto partidarias como judiciales, y destacó la importancia de que la decisión recae en el voto de los militantes para garantizar la democracia interna.\n\nRodríguez afirmó que a nivel nacional se trabaja por la unidad y consideró que es un buen momento para reencontrarse con quienes ven al justicialismo como parte de su vida, invitando a los militantes que se alejaron a regresar al proyecto provincial y a apoyar la Lista Celeste y Blanca. Según Somos Jujuy.",
+    "seccion": "politica",
+    "copy_facebook": "Fabián Rodríguez, referente justicialista de Palpalá, pide unidad del PJ y respalda la Lista Celeste y Blanca de cara a las primarias del 13/12. Según Somos Jujuy, el objetivo es que los militantes vuelvan a encontrarse con el proyecto provincial. 📅🗳️",
+    "copy_instagram": "🗳️ El PJ de Jujuy se prepara para las primarias del 13 de diciembre.\n🤝 Fabián Rodríguez pide unidad y apoya la Lista Celeste y Blanca.\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PJ",
+     "#Elecciones",
+     "#ListaCelesteBlanca"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/politica/elecciones-pj-es-buen-momento-reencontrarnos-todos-sienten-justicialismo-como-parte-su-vida-n128294/amp"
+  },
+  "5eccb424b1": {
+   "nota": {
+    "titulo": "Inspector de tránsito quedó lesionado en control de Humahuaca",
+    "bajada": "Un inspector municipal resultó herido en la pierna tras un control de motos en contramano en Humahuaca, según informó la vocera policial Vanesa Lobo.",
+    "cuerpo": "El sábado, alrededor de las 11:40, un inspector de tránsito municipal intentó detener a dos personas que circulaban en moto en contramano y sin chapa en la calle Córdoba, frente a la plaza 25 de Mayo, en Humahuaca. Al ser solicitada la documentación, los ocupantes se mostraron agresivos y escaparon; durante la fuga la rueda delantera del vehículo pasó por encima del pie del agente, causándole heridas considerables en una pierna.\n\nSegún la vocera Vanesa Lobo, el inspector está fuera de peligro. Horas después la policía localizó al acompañante del conductor, a quien se le constató alcoholemia positiva y se le practicaron diversas actas contravencionales.\n\nLa investigación siguió durante la noche en el barrio 2 de Abril, donde los efectivos hallaron la vivienda del conductor. Tras la entrevista, el sospechoso salió voluntariamente; con la intervención de la fiscalía y un registro domiciliario voluntario, se recuperó la motocicleta involucrada.\n\nEn el marco de los controles provinciales se registraron 1.619 infracciones, y en Palpalá se incautaron alrededor de 40 motocicletas por conducción peligrosa. La Policía ya está trabajando en un operativo especial de seguridad para las fiestas de fin de año, cuya fecha será anunciada próximamente.",
+    "seccion": "policiales",
+    "copy_facebook": "Un inspector de tránsito quedó lesionado tras un accidente durante un control en Humahuaca. La policía recuperó la moto del sospechoso y detuvo a un acompañante con alcoholemia positiva. 📖🔎 Lee la nota completa.",
+    "copy_instagram": "🚔 Inspector herido en control de motos en Humahuaca.\n⚡️ Conductores escaparon y una rueda le pasó por el pie.\n🔍 Policía recuperó la moto y detuvo a un alcohólico.\n#Seguridad",
+    "hashtags": [
+     "#Humahuaca",
+     "#Jujuy",
+     "#Palpalá",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#SeguridadVial",
+     "#ControlDeTránsito"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22469/un-inspector-de-transito-resulto-lesionado-en-un-control-en-humahuaca"
+  },
+  "b7be1c08f1": {
+   "nota": {
+    "titulo": "Vecinos reclaman solución para la Avenida Juellar entre Alto Comedero y Palpalá",
+    "bajada": "Los vecinos de Alto Comedero y Palpalá denuncian el deterioro de la Avenida Juellar y reclaman al gobierno provincial y a los municipios respuestas concretas.",
+    "cuerpo": "Los residentes de la zona fronteriza entre Alto Comedero y Palpalá vuelven a hacer público su reclamo por el estado de abandono de la Avenida Juellar, una arteria que marca el límite entre ambos barrios. Según la información de Jujuy al Momento, los expedientes se presentaron desde 2017 sin que se haya obtenido una solución de fondo.\n\nLa vecina Marcela Ramírez señaló que la calzada se encuentra reducida a menos de la mitad de su ancho original por montículos de tierra dejados por maquinaria municipal, acumulación de escombros y microbasurales que se extienden a lo largo de varias manzanas. Además, existen pozos con agua estancada donde proliferan alimañas como ratas y víboras.\n\nEse deterioro impacta directamente en una zona de alta circulación peatonal y vehicular, ya que en los alrededores operan dos instituciones educativas que concentran los cuatro niveles de enseñanza. Los vecinos advierten un riesgo sanitario y la falta de respuestas ante la necesidad de garantizar la seguridad de los estudiantes.\n\nRespecto a la obra anunciada, los referentes locales indicaron que la pavimentación prevista solo cubre un tramo ubicado unas diez cuadras más abajo, dejando fuera la parte superior del barrio. Con la llegada de la temporada de lluvias, persisten problemas cloacales que provocaron derrames de líquidos con olores nauseabundos cerca del río Los Alisos. (según Jujuy al Momento)",
+    "seccion": "sociedad",
+    "copy_facebook": "Los vecinos de Alto Comedero y Palpalá siguen reclamando la reparación de la Avenida Juellar, que lleva años en abandono. La comunidad denuncia falta de pavimentación y problemas cloacales que afectan a escuelas y a la salud. 🛣️🚧",
+    "copy_instagram": "🔊 Vecinos de Alto Comedero y Palpalá alzan la voz por la Avenida Juellar.\n📚 La vía afecta a cuatro niveles escolares y genera riesgos sanitarios.\n🚧 Prometieron pavimentación parcial, pero la zona sigue deteriorada.\n⚠️ Esperan respuestas del gobierno provincial y municipal.",
+    "hashtags": [
+     "#Palpalá",
+     "#AltoComedero",
+     "#Jujuy",
+     "#AvenidaJuellar",
+     "#LaManchaDigital",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Falta información sobre los plazos y recursos asignados al proyecto de pavimentación anunciado.",
+     "No se dispone de datos oficiales sobre la cantidad exacta de denuncias presentadas desde 2017."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/abandono/abandono-la-avenida-juellar-un-reclamo-que-atraviesa-alto-comedero-y-palpala-n210904/amp"
   }
  },
  "offset": 914302036,
@@ -13353,11 +13473,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "anuncio cortes ejesa jujuy luz martes varias zonas",
-  "anuncio cortes ejesa jujuy localidades luz martes programados tres",
-  "acordaron cuatro educacion escuelas hacienda localidad mejorar obras yuto",
-  "alcoholizado blanco conductor embestida motociclista murio rio",
-  "alcoholizado conductor embestida iba jujuy motociclista murio trabajar",
   "alumbrado barrio falta inseguridad jujuy momento palpala propicia publico",
   "aduaneros arca clausuro comercio depositos exterior paralizo salta tribuno",
   "celebran dia federal juntos massismo militancia muestran peronismo",
@@ -13752,7 +13867,12 @@
   "golpes hombre jujuy mujer redujeron robos sendos tribuno",
   "jujuy obras pedro remodelacion san tecnica tribuno",
   "campanas interior jujuy llevar proyectan reciclaje",
-  "2027 altos hornos inaugura jujuy momento pileta temporada zapla"
+  "2027 altos hornos inaugura jujuy momento pileta temporada zapla",
+  "concejal jujuy lla momento palpala reynaga rodrigo sobremesa",
+  "comedor convoca especial navidad ninos nolasco padrinos regalarles",
+  "buen elecciones jujuy momento reencontrarnos somos todos",
+  "control humahuaca inspector lesionado resulto transito",
+  "abandono alto atraviesa avenida comedero juellar palpala reclamo"
  ],
  "cola_redes": [],
  "manuales": {
