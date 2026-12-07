@@ -1927,7 +1927,9 @@
   "tag:google.com,2013:googlealerts/feed:13354950560953233305",
   "url:eltribunodejujuy.com/municipios/2026-12-7-0-53-0-obras-de-remodelacion-para-la-tecnica-n-1-de-san-pedro",
   "tag:google.com,2013:googlealerts/feed:17140263717666522012",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-7-0-45-0-proyectan-llevar-las-campanas-de-reciclaje-al-interior-de-jujuy"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-7-0-45-0-proyectan-llevar-las-campanas-de-reciclaje-al-interior-de-jujuy",
+  "tag:google.com,2013:googlealerts/feed:14567918066925314264",
+  "url:jujuyalmomento.com/verano/altos-hornos-zapla-inaugura-su-temporada-pileta-2027-n210887"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13235,6 +13237,30 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/aumento/preocupa-el-aumento-del-consumo-problematico-los-barrios-palpala-n210660/amp"
+  },
+  "94e98c59de": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla abre su pileta 2027 para socios y público",
+    "bajada": "El club de Palpalá inicia la temporada estival con la inauguración de su pileta, con entrada gratuita para socios al día y costo para el público general.",
+    "cuerpo": "Altos Hornos Zapla anunció la apertura de su pileta para la temporada 2027, con el objetivo de reunir a familias durante el verano.\n\nLos socios que tengan la cuota al día pueden ingresar sin costo; la entrada general tiene un precio de $6.000 y la revisión médica es de $1.000. Se exige el uso de traje de baño y presentar el carnet de socio al acceder.\n\nLa pileta destinada a los más pequeños aún no está habilitada, por lo que su apertura queda pendiente.\n\nEl club destaca que el espacio está pensado para el encuentro, la recreación y el disfrute familiar, según informó Jujuy Al Momento.",
+    "seccion": "sociedad",
+    "copy_facebook": "Altos Hornos Zapla abrió su pileta 2027 y ofrece entrada gratuita a socios al día. La entrada general cuesta $6.000 y se requiere una revisión médica de $1.000. ¡Sumate a la temporada de verano! 🌞🏊",
+    "copy_instagram": "🏊‍♂️ Altos Hornos Zapla arranca la pileta 2027\nEntrada gratuita para socios al día\n$6.000 la entrada general (+ $1.000 revisión médica)\n¡Verano familiar en Palpalá!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#Verano2027",
+     "#LaManchaDigital",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Fecha exacta de apertura de la pileta",
+     "Horarios de funcionamiento diarios",
+     "Capacidad máxima de usuarios por jornada"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/verano/altos-hornos-zapla-inaugura-su-temporada-pileta-2027-n210887"
   }
  },
  "offset": 914302035,
@@ -13351,7 +13377,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "aseguro club concepcion finalista futbol jugar torneoargentino",
   "anuncio cortes ejesa jujuy luz martes varias zonas",
   "anuncio cortes ejesa jujuy localidades luz martes programados tres",
   "acordaron cuatro educacion escuelas hacienda localidad mejorar obras yuto",
@@ -13750,7 +13775,8 @@
   "abuso diario dos hombres imputados jujuy movil panorama sexual",
   "golpes hombre jujuy mujer redujeron robos sendos tribuno",
   "jujuy obras pedro remodelacion san tecnica tribuno",
-  "campanas interior jujuy llevar proyectan reciclaje"
+  "campanas interior jujuy llevar proyectan reciclaje",
+  "2027 altos hornos inaugura jujuy momento pileta temporada zapla"
  ],
  "cola_redes": [],
  "manuales": {
