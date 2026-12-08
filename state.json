@@ -13740,31 +13740,6 @@
    },
    "fuente": "https://www.lavozdejujuy.com/grilla-2/cambian-paradas-y-restringen-la-circulacion-en-calle-iguazu-por-obras"
   },
-  "6602c6f1ea": {
-   "nota": {
-    "titulo": "Palpalá: secuestro de vehículo tras conducción peligrosa",
-    "bajada": "Policía detuvo a dos conductores que, pese a la orden, siguieron circulando con maniobras peligrosas y terminaron con el vehículo incautado.",
-    "cuerpo": "El procedimiento se inició en la madrugada cuando el 911 informó sobre un grupo de vehículos que transcurrían por Av. Martijena; una camioneta llevaba en su caja un equipo de sonido de alta densidad que generaba ruidos molestos.\n\nLos agentes intentaron detener la camioneta, pero los ocupantes desestimaron la orden y continuaron con maniobras peligrosas. Un seguimiento coordinado entre el Grupo de Operaciones Motorizadas y los móviles del Centro de Gestión logró que el conductor se detuviera entre las calles Roque Alvarado y Pedro Castañeda, en el barrio Constitución.\n\nAl solicitar identificación, se constató que uno de los involucrados tenía medidas restrictivas vigentes. El test de alcoholemia arrojó 1,08 g/L y 2,03 g/L de alcohol en sangre.\n\nSe levantaron actas contravencionales, se trasladó a los dos involucrados a la dependencia policial y se procedió al secuestro del rodado.",
-    "seccion": "policiales",
-    "copy_facebook": "🚔 En Palpalá una camioneta con música alta y maniobras peligrosas fue interceptada por la policía. 📋 Los conductores fueron detenidos, se detectó alcohol en sangre y el vehículo quedó bajo secuestro. Lee la nota completa.",
-    "copy_instagram": "🚔 Intervención policial en Av. Martijena.\nManiobras peligrosas y ruido molesto, se registró alcohol en sangre.\nLos dos ocupantes fueron trasladados y el auto quedó secuestrado. 📋",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Seguridad",
-     "#Tránsito"
-    ],
-    "verificar": [
-     "No se especifica la cantidad exacta de ocupantes de la camioneta",
-     "No se indica el modelo ni la placa del rodado incautado",
-     "No se detalla la identidad de los conductores",
-     "No se menciona la duración del proceso de secuestro del vehículo"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-8-12-2-0-palpala-secuestro-de-rodado-y-demora-por-conduccion-peligrosa"
-  },
   "f1d073413f": {
    "nota": {
     "titulo": "Duki anuncia concierto en Tucumán el 4 de abril y abre preventa de entradas",
@@ -13789,7 +13764,7 @@
    "fuente": "https://www.contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
   }
  },
- "offset": 914302073,
+ "offset": 914302075,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -13832,7 +13807,7 @@
   "assets/fondos/policiales/oscura.jpg": 3,
   "assets/fondos/politica/politica6.jpg": 4,
   "assets/fondos/sociedad/escuela1.jpg": 2,
-  "assets/fondos/policiales/policía8.jpg": 5,
+  "assets/fondos/policiales/policía8.jpg": 6,
   "assets/fondos/sociedad/plaza4.jpg": 2,
   "assets/fondos/sociedad/montaña3.jpg": 2,
   "assets/fondos/policiales/oscuro3.jpg": 3,
@@ -14304,7 +14279,25 @@
   "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
   "comprar cuando deportes duki entradas palacio toca tucuman viene"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: secuestro de vehículo tras conducción peligrosa",
+   "url": "https://lamanchadigital.github.io/2026/12/08/palpala-secuestro-de-vehiculo-tras-conduccion-peligrosa-cf1b.html",
+   "imagen": "/assets/placas/2026-12-08-palpala-secuestro-de-vehiculo-tras-conduccion-peligrosa-cf1b.jpg",
+   "copy_facebook": "🚔 En Palpalá una camioneta con música alta y maniobras peligrosas fue interceptada por la policía. 📋 Los conductores fueron detenidos, se detectó alcohol en sangre y el vehículo quedó bajo secuestro. Lee la nota completa.",
+   "copy_instagram": "🚔 Intervención policial en Av. Martijena.\nManiobras peligrosas y ruido molesto, se registró alcohol en sangre.\nLos dos ocupantes fueron trasladados y el auto quedó secuestrado. 📋",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Seguridad",
+    "#Tránsito"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
