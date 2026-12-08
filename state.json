@@ -1939,7 +1939,11 @@
   "tag:google.com,2013:googlealerts/feed:2767995508117102490",
   "url:elexpresodejujuy.com.ar/contenido/22469/un-inspector-de-transito-resulto-lesionado-en-un-control-en-humahuaca",
   "tag:google.com,2013:googlealerts/feed:10376914921320266714",
-  "url:jujuyalmomento.com/abandono/abandono-la-avenida-juellar-un-reclamo-que-atraviesa-alto-comedero-y-palpala-n210904/amp"
+  "url:jujuyalmomento.com/abandono/abandono-la-avenida-juellar-un-reclamo-que-atraviesa-alto-comedero-y-palpala-n210904/amp",
+  "tag:google.com,2013:googlealerts/feed:16180118571090901287",
+  "url:quepasajujuy.com.ar/policiales/perdio-su-tarjeta-y-le-hicieron-compras-por-700-mil-dos-mujeres-la-tenian-encima-y-los-comercios-nunca-pidieron-dni",
+  "tag:google.com,2013:googlealerts/feed:11738953444004659439",
+  "url:todojujuy.com/jujuy/obras-calle-iguazu-este-lunes-corte-parcial-prohibicion-estacionamiento-y-cambios-paradas-n299828"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13313,6 +13317,54 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/politica/elecciones-pj-es-buen-momento-reencontrarnos-todos-sienten-justicialismo-como-parte-su-vida-n128294/amp"
+  },
+  "f17c3acb03": {
+   "nota": {
+    "titulo": "Dos mujeres usan tarjeta extraviada y hacen compras por $700 mil en Palpalá",
+    "bajada": "Según Que Pasa Jujuy, la Policía de la Unidad Regional 8 detuvo a dos mujeres que, sin presentar DNI, realizaron compras de unos $700.000 con una tarjeta perdida.",
+    "cuerpo": "Una persona de Palpalá perdió su tarjeta y, antes de poder bloquearla, se realizaron compras por aproximadamente $700.000 en comercios locales.\n\nLos investigadores, a partir de la denuncia, visitaron los comercios donde se usó la tarjeta y obtuvieron la descripción de dos mujeres que habían efectuado las compras. Con esos datos la Policía las localizó y, al requisarlas, encontró la tarjeta extraviada.\n\nEl comisario Dino Narváez destacó la falta de control en los establecimientos: ninguno solicitó el DNI ni verificó que el nombre coincidiera con el de la tarjeta.\n\nEl caso sigue bajo investigación para esclarecer la situación de las sospechosas y si existen más operaciones con la tarjeta. La Policía recomienda bloquear la tarjeta de inmediato, revisar los movimientos y presentar denuncia; a los comercios, pedir DNI y confirmar la identidad del titular.",
+    "seccion": "policiales",
+    "copy_facebook": "Una persona de Palpalá perdió su tarjeta y, sin que la bloquearan, dos mujeres realizaron compras por $700.000. La Policía las detuvo tras identificar a las sospechosas en los comercios, aunque no se pidió DNI. 📢🔍",
+    "copy_instagram": "🔎 Dos mujeres fueron detenidas por usar una tarjeta extraviada en Palpalá.\n💳 Compras de $700.000 sin pedir DNI.\n📞 Llamá al banco y denunciá cualquier uso no autorizado.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Tarjeta",
+     "#Seguridad",
+     "#QuePasaJujuy"
+    ],
+    "verificar": [
+     "Confirmar la cifra exacta de la compra (aprox. $700.000)",
+     "Identificar al titular de la tarjeta perdida",
+     "Determinar si hubo más operaciones con la misma tarjeta"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/perdio-su-tarjeta-y-le-hicieron-compras-por-700-mil-dos-mujeres-la-tenian-encima-y-los-comercios-nunca-pidieron-dni/"
+  },
+  "16ae18a2e2": {
+   "nota": {
+    "titulo": "Obras en calle Iguazú: corte parcial y prohibición de estacionamiento desde el lunes",
+    "bajada": "A partir del 7 de diciembre la municipalidad limita el tránsito y prohíbe el estacionamiento en la calle Iguazú, y modifica las paradas de los colectivos que van a Palpalá, según informó la Dirección de Tránsito.",
+    "cuerpo": "Según la Dirección General de Tránsito y Transporte de la Municipalidad de San Salvador de Jujuy, a partir del lunes 7 de diciembre se implementarán nuevas restricciones en la calle Iguazú, dentro del tramo comprendido entre las calles Ayacucho y Dorrego.\\n\\nEl tránsito quedará limitado a una sola calzada y el estacionamiento quedará prohibido en toda la vía. Las autoridades piden a los conductores circular con precaución, respetar la señalización y seguir las indicaciones del personal de Tránsito que permanecerá en el sector.\\n\\nLos servicios interjurisdiccionales también se ven afectados: los usuarios que se dirigen a Palpalá deberán abordar los colectivos en las nuevas paradas ubicadas en la avenida El Éxodo y en la calle Campero.\\n\\nEstas medidas son temporales y permanecerán vigentes hasta que concluya la obra, aunque la municipalidad no ha anunciado una fecha exacta de término. (Fuente: Todo Jujuy)",
+    "seccion": "sociedad",
+    "copy_facebook": "A partir de este lunes 7/12 la calle Iguazú tendrá corte parcial y prohibición de estacionamiento entre Ayacucho y Dorrego. Los colectivos que van a Palpalá deberán usar nuevas paradas en El Éxodo y Campero. 🚧🚍",
+    "copy_instagram": "🚧 Desde el 7/12 la calle Iguazú funciona a media calzada.\n🚍 Cambiaron las paradas a El Éxodo y Campero para ir a Palpalá.\n⚠️ No se permite estacionar en toda la vía.\n#MantenteInformado",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Obras",
+     "#Transporte",
+     "#Iguazú"
+    ],
+    "verificar": [
+     "Fecha exacta de finalización de las obras en calle Iguazú",
+     "Posibles cambios en los horarios de los colectivos hacia Palpalá"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/obras-calle-iguazu-este-lunes-corte-parcial-prohibicion-estacionamiento-y-cambios-paradas-n299828"
   }
  },
  "offset": 914302043,
@@ -13429,8 +13481,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "alumbrado barrio falta inseguridad jujuy momento palpala propicia publico",
-  "aduaneros arca clausuro comercio depositos exterior paralizo salta tribuno",
   "celebran dia federal juntos massismo militancia muestran peronismo",
   "cerca estaba jujuy mato mujer rayo rio trabajando tragedia",
   "dia diario emocion jimenez jujuy mama plata sofia voy",
@@ -13828,7 +13878,9 @@
   "comedor convoca especial navidad ninos nolasco padrinos regalarles",
   "buen elecciones jujuy momento reencontrarnos somos todos",
   "control humahuaca inspector lesionado resulto transito",
-  "abandono alto atraviesa avenida comedero juellar palpala reclamo"
+  "abandono alto atraviesa avenida comedero juellar palpala reclamo",
+  "700 compras dos hicieron jujuy mil mujeres pasa perdio tarjeta tenian",
+  "calle corte estacionamiento iguazu jujuy lunes obras parcial prohibicion todo"
  ],
  "cola_redes": [],
  "manuales": {
