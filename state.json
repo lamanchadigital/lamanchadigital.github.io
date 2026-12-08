@@ -1975,7 +1975,15 @@
   "tag:google.com,2013:googlealerts/feed:10707211861097392967",
   "url:laopinionaustral.com.ar/argentina/duki-llega-a-la-patagonia-se-presentara-en-rio-gallegos-y-comodoro-rivadavia-741491.html",
   "tag:google.com,2013:googlealerts/feed:11069524519802150662",
-  "url:jujuydice.com.ar/noticias/jujuy-3/alerta-amarilla-en-jujuy-se-esperan-tormentas-fuertes-y-rafagas-de-viento-para-esta-noche-57575"
+  "url:jujuydice.com.ar/noticias/jujuy-3/alerta-amarilla-en-jujuy-se-esperan-tormentas-fuertes-y-rafagas-de-viento-para-esta-noche-57575",
+  "tag:google.com,2013:googlealerts/feed:3458832302695443730",
+  "url:pronto.com.ar/espectaculos/2026/12/8/duki-anuncia-otra-noche-en-argentina-una-gira-historica-de-23-shows-por-las-23-provincias-del-pais-267245.html",
+  "tag:google.com,2013:googlealerts/feed:7833106945891125873",
+  "url:lavozdejujuy.com/grilla-2/cambian-paradas-y-restringen-la-circulacion-en-calle-iguazu-por-obras",
+  "tag:google.com,2013:googlealerts/feed:16819284994360284789",
+  "url:eltribunodejujuy.com/policiales/2026-12-8-12-2-0-palpala-secuestro-de-rodado-y-demora-por-conduccion-peligrosa",
+  "tag:google.com,2013:googlealerts/feed:7855803228468148900",
+  "url:contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13687,6 +13695,98 @@
     "verificar": []
    },
    "fuente": "https://www.jujuydice.com.ar/noticias/jujuy-3/alerta-amarilla-en-jujuy-se-esperan-tormentas-fuertes-y-rafagas-de-viento-para-esta-noche-57575"
+  },
+  "964a264275": {
+   "nota": {
+    "titulo": "Duki lanza gira “Otra Noche en Argentina” con 23 shows en todo el país",
+    "bajada": "El rapero Duki recorrerá las 23 provincias argentinas con un concierto en cada una, iniciando en Ushuaia el 10 de marzo de 2027 y cerrando en Santa Fe el 22 de mayo, según informó Pronto.",
+    "cuerpo": "Según informó Pronto, el rapero Duki dio a conocer su nueva gira nacional “Otra Noche en Argentina”, una iniciativa sin precedentes que llevará un espectáculo a cada una de las 23 provincias del país.\n\nEl recorrido arranca el 10 de marzo de 2027 en Ushuaia, Tierra del Fuego, y se cierra el 22 de mayo de 2027 en la provincia de Santa Fe, con más de dos meses de presentaciones que implicarán un viaje terrestre a lo largo de miles de kilómetros.\n\nEntre los escenarios confirmados están el Gimnasio Cochocho Vargas en Ushuaia, el Estadio Olímpico de Palpalá, el Arena Maipú en Mendoza y el Estadio Aldo Cantoni en San Juan, entre otros recintos comunitarios, feriales y anfiteatros que cubren todas las regiones del país.\n\nLas entradas estarán a la venta simultánea en todo el territorio a través del sitio www.duki.com.ar. La preventa exclusiva para tarjetahabientes Mastercard de Banco Nación comienza el 10 de diciembre a las 16:00 hs, seguida de la venta general el 11 de diciembre con la posibilidad de pagar en cuotas sin interés.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki hará una gira histórica con 23 shows, llegando a cada provincia de Argentina. Desde Ushuaia hasta Santa Fe, el artista promete acercarse a sus fans. 🎤🚐 Lee la nota completa.",
+    "copy_instagram": "🚀 Duki inicia su gira en Ushuaia (10/3) y recorre 23 provincias.\n🎶 Cada show en espacios locales, de estadios a ferias.\n🗓️ Hasta el 22/5 en Santa Fe. #OtraNocheEnArgentina",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Duki",
+     "#GiraArgentina",
+     "#MúsicaUrbana",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.pronto.com.ar/espectaculos/2026/12/8/duki-anuncia-otra-noche-en-argentina-una-gira-historica-de-23-shows-por-las-23-provincias-del-pais-267245.html"
+  },
+  "0ab4001b2d": {
+   "nota": {
+    "titulo": "Modifican paradas y restringen la circulación en calle Iguazú por obras",
+    "bajada": "La Dirección de Tránsito de la Municipalidad de San Salvador de Jujuy anuncia cambios en el tránsito y en la ubicación de la parada interurbana a Palpalá a partir del 7 de diciembre.",
+    "cuerpo": "Según la Dirección General de Tránsito y Transporte de la municipalidad, las nuevas disposiciones entraron en vigor el lunes 7 de diciembre y permanecerán vigentes hasta que terminen los trabajos.\n\nEl servicio interurbano que une Palpalá con la capital seguirá operando, pero la parada antes ubicada en la calle Iguazú, detrás de la antigua terminal, se trasladó unos metros más abajo, a la calle Éxodo, frente al Big Mall. La parada del sector del Puente Gorriti sigue funcionando como siempre.\n\nEl municipio pide a los usuarios prestar especial atención al abordar, ya que la zona presenta intenso tráfico vehicular y peatonal. Se solicita respetar la señalización y los cambios para evitar inconvenientes.\n\nEstas medidas buscan facilitar el avance de las obras y ordenar el tránsito mientras se realizan los trabajos en la calle Iguazú.",
+    "seccion": "sociedad",
+    "copy_facebook": "Las obras en la calle Iguazú modifican las paradas y restringen el tránsito. La parada interurbana a Palpalá pasa a la calle Éxodo, cerca del Big Mall. Consultá los cambios y evitá inconvenientes 🚧🚌",
+    "copy_instagram": "🚧 Obras en Iguazú cambian la circulación.\n🚌 La parada a Palpalá se mueve a calle Éxodo.\n👀 Atenti a la señalización y planificá tu viaje.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Tránsito",
+     "#Obras",
+     "#Iguazú",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": [
+     "Fecha exacta de finalización de las obras no especificada"
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/cambian-paradas-y-restringen-la-circulacion-en-calle-iguazu-por-obras"
+  },
+  "6602c6f1ea": {
+   "nota": {
+    "titulo": "Palpalá: secuestro de vehículo tras conducción peligrosa",
+    "bajada": "Policía detuvo a dos conductores que, pese a la orden, siguieron circulando con maniobras peligrosas y terminaron con el vehículo incautado.",
+    "cuerpo": "El procedimiento se inició en la madrugada cuando el 911 informó sobre un grupo de vehículos que transcurrían por Av. Martijena; una camioneta llevaba en su caja un equipo de sonido de alta densidad que generaba ruidos molestos.\n\nLos agentes intentaron detener la camioneta, pero los ocupantes desestimaron la orden y continuaron con maniobras peligrosas. Un seguimiento coordinado entre el Grupo de Operaciones Motorizadas y los móviles del Centro de Gestión logró que el conductor se detuviera entre las calles Roque Alvarado y Pedro Castañeda, en el barrio Constitución.\n\nAl solicitar identificación, se constató que uno de los involucrados tenía medidas restrictivas vigentes. El test de alcoholemia arrojó 1,08 g/L y 2,03 g/L de alcohol en sangre.\n\nSe levantaron actas contravencionales, se trasladó a los dos involucrados a la dependencia policial y se procedió al secuestro del rodado.",
+    "seccion": "policiales",
+    "copy_facebook": "🚔 En Palpalá una camioneta con música alta y maniobras peligrosas fue interceptada por la policía. 📋 Los conductores fueron detenidos, se detectó alcohol en sangre y el vehículo quedó bajo secuestro. Lee la nota completa.",
+    "copy_instagram": "🚔 Intervención policial en Av. Martijena.\nManiobras peligrosas y ruido molesto, se registró alcohol en sangre.\nLos dos ocupantes fueron trasladados y el auto quedó secuestrado. 📋",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Seguridad",
+     "#Tránsito"
+    ],
+    "verificar": [
+     "No se especifica la cantidad exacta de ocupantes de la camioneta",
+     "No se indica el modelo ni la placa del rodado incautado",
+     "No se detalla la identidad de los conductores",
+     "No se menciona la duración del proceso de secuestro del vehículo"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-8-12-2-0-palpala-secuestro-de-rodado-y-demora-por-conduccion-peligrosa"
+  },
+  "f1d073413f": {
+   "nota": {
+    "titulo": "Duki anuncia concierto en Tucumán el 4 de abril y abre preventa de entradas",
+    "bajada": "El rapero Duki tocará en el Palacio de los Deportes de San Miguel de Tucumán el 4 de abril de 2027 y la preventa de boletos inicia el 10 de diciembre.",
+    "cuerpo": "Duki incluyó a San Miguel de Tucumán en su gira “Otra Noche en Argentina”, que recorre las 23 provincias del país. Según La Nación, el show será el domingo 4 de abril de 2027 en el Palacio de los Deportes, un día después de su presentación en Salta.\n\nLa parada forma parte del tramo noroeste, que arranca el 1 de abril en Palpalá, Jujuy, y continuará en Santiago del Estero (7 de abril), Catamarca y La Rioja. La gira comenzó el 10 de marzo en Ushuaia y concluirá el 22 de mayo en Santa Fe.\n\nLa preventa de entradas para Tucumán empieza el jueves 10 de diciembre a las 16 hs y será exclusiva para pagos con tarjetas Mastercard del Banco Nación, con opción de 9 cuotas sin interés. La venta general se abre el viernes 11 de diciembre a las 16 hs, con todas las formas de pago y beneficio de 6 cuotas sin interés para esas mismas tarjetas.\n\nLos boletos estarán disponibles en el sitio oficial de Duki; para adquirir los de Tucumán basta seleccionar la fecha “San Miguel de Tucumán, 4 de abril”. La nota de La Nación no indicó precios ni horario del concierto.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki llegará a Tucumán el 4 de abril y podrás comprar tu entrada a partir del 10/12. La preventa es exclusiva para tarjetas Mastercard del Banco Nación, con cuotas sin interés. 🎶📅",
+    "copy_instagram": "Duki en Tucumán el 4/4/27 🎤\nPreventa 10/12 a las 16 hs – solo Mastercard del Banco Nación\nVenta general 11/12, todas las formas de pago\nEntrá al sitio oficial para comprar 🎟️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Tucumán",
+     "#Duki",
+     "#LaManchaDigital",
+     "#Cultura",
+     "#OtraNocheEnArgentina"
+    ],
+    "verificar": [
+     "No se indicaron precios de las entradas ni el horario del espectáculo"
+    ]
+   },
+   "fuente": "https://www.contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
   }
  },
  "offset": 914302073,
@@ -13803,10 +13903,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "cada compiten departamento familias furor",
-  "canal cayendo conducia control ebrio jujuy momento palpala perdio termino",
-  "2026 conquisto evita juegos maidana maquina mateo medalla nacionales plata",
-  "cuatro despacho diario emitio favorable general jujuy legislacion proyectos",
   "aduaneros cerusico clausura depositos desmedida javier tribuno",
   "corre jujuy llega",
   "jujuy patear penal sone tribuno ultimo",
@@ -14202,7 +14298,11 @@
   "detalles duki fechas gira inicia nacional provincias shows todas",
   "camioneta conduccion demorados dos palpala persecucion policial secuestrada",
   "comodoro duki gallegos llega patagonia presentara rio rivadavia",
-  "alerta amarilla esperan fuertes jujuy noche rafagas tormentas viento"
+  "alerta amarilla esperan fuertes jujuy noche rafagas tormentas viento",
+  "anuncia argentina duki gira historica noche otra shows",
+  "calle cambian circulacion iguazu jujuy obras paradas restringen voz",
+  "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
+  "comprar cuando deportes duki entradas palacio toca tucuman viene"
  ],
  "cola_redes": [],
  "manuales": {
