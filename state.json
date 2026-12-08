@@ -1955,7 +1955,17 @@
   "tag:google.com,2013:googlealerts/feed:9541480713572809595",
   "url:eltribunodejujuy.com/policiales/2026-12-8-0-41-0-ataco-a-golpes-a-su-exmujer-recien-operada-y-es-buscado",
   "tag:google.com,2013:googlealerts/feed:13293566452070590971",
-  "url:eltribunodejujuy.com/policiales/2026-12-8-0-34-0-cuatro-sospechosos-fueron-detenidos-luego-de-un-robo"
+  "url:eltribunodejujuy.com/policiales/2026-12-8-0-34-0-cuatro-sospechosos-fueron-detenidos-luego-de-un-robo",
+  "tag:google.com,2013:googlealerts/feed:8786129195755407519",
+  "url:somosjujuy.com.ar/jujuy/por-rotura-una-caneria-interrumpieron-servicio-agua-sector-palpala-n128330",
+  "tag:google.com,2013:googlealerts/feed:7725025684599242958",
+  "url:quepasajujuy.com.ar/jujuy/palpala-el-barrio-25-de-mayo-se-quedo-sin-agua-por-la-rotura-de-un-cano",
+  "tag:google.com,2013:googlealerts/feed:7532908659109000328",
+  "url:todojujuy.com/corte-agua-palpala-la-rotura-una-caneria-que-barrio-esta-afectado-n299891",
+  "tag:google.com,2013:googlealerts/feed:5586893675660552743",
+  "url:jujuyalmomento.com/gran-gesto/en-el-clasico-siderurgico-atletico-palpala-tuvo-un-gesto-que-se-llevo-todos-los-aplausos-n210951",
+  "tag:google.com,2013:googlealerts/feed:11780537611013913635",
+  "url:jujuyalmomento.com/descuentos/descuentos-salariales-falta-insumos-y-avance-la-droga-cerca-las-escuelas-jujenas-n210922"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13515,6 +13525,116 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-8-0-34-0-cuatro-sospechosos-fueron-detenidos-luego-de-un-robo"
+  },
+  "1650035e7e": {
+   "nota": {
+    "titulo": "Corte de agua en el barrio 25 de Mayo de Palpalá por rotura de cañería",
+    "bajada": "Agua Potable de Jujuy informó que el suministro está temporalmente interrumpido por la rotura de una cañería en la avenida Remedios de Escalada al 600.",
+    "cuerpo": "Agua Potable de Jujuy comunicó que el suministro de agua potable se encuentra interrumpido en el barrio 25 de Mayo de Palpalá, a causa de una cañería rota en la avenida Remedios de Escalada al 600.\n\nLa empresa indicó que su personal operativo ya está trabajando en el lugar para reparar la avería y restablecer el servicio lo antes posible.\n\nSegún la información difundida, se estima que el suministro vuelva a normalizarse alrededor de las 13:30 y, mientras duren los trabajos, se pidió a los vecinos un uso responsable y solidario de las reservas de agua en sus hogares.",
+    "seccion": "sociedad",
+    "copy_facebook": "🚱 Una cañería rota dejó sin agua a los vecinos del barrio 25 de Mayo en Palpalá. El equipo de Agua Potable de Jujuy ya está reparando el daño y espera restablecer el servicio alrededor de las 13:30. 💧 Lee la nota completa.",
+    "copy_instagram": "🚱 Corte de agua en 25 de Mayo, Palpalá\n🔧 Trabajos en la cañería de Remedios de Escalada 600\n💧 Se espera normalizar a las 13:30\nUsá el agua con responsabilidad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AguaPotable",
+     "#Sociedad",
+     "#LaManchaDigital",
+     "#25deMayo"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/por-rotura-una-caneria-interrumpieron-servicio-agua-sector-palpala-n128330"
+  },
+  "c853188998": {
+   "nota": {
+    "titulo": "Rotura de cañería deja sin agua al barrio 25 de Mayo en Palpalá",
+    "bajada": "Una rotura en la cañería de Av. Remedios de Escalada obligó a Agua Potable de Jujuy a cortar el suministro, que se espera restablezca alrededor de las 13:30 del martes.",
+    "cuerpo": "Los vecinos del barrio 25 de Mayo, en Palpalá, quedaron sin agua potable desde la mañana del martes 8 de diciembre tras la rotura de una cañería ubicada en Av. Remedios de Escalada al 600, según informó Agua Potable de Jujuy.\n\nLos operarios ya están trabajando en la reparación y la empresa calcula que el servicio se normalice aproximadamente a las 13:30, aunque advierten que el horario puede variar según el avance de los trabajos.\n\nMientras dure el corte, se recomienda usar con prudencia el agua almacenada en tanques, reservándola sólo para beber, cocinar y la higiene básica, como indicó la empresa. Para cualquier novedad, la entidad invita a los residentes a comunicarse vía WhatsApp de Que Pasa Jujuy. (según Que Pasa Jujuy)",
+    "seccion": "sociedad",
+    "copy_facebook": "Una rotura de cañería dejó sin agua al barrio 25 de Mayo en Palpalá. El suministro se espera restablezca cerca de las 13:30. 🙏💧 Lee la nota completa.",
+    "copy_instagram": "💧 Rotura de cañería corta el agua en 25 de Mayo.\n🚰 Se estima que vuelva a fluir a las 13:30.\nUsá el agua de los tanques con cuidado.\nMás info en nuestro sitio.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#AguaPotable",
+     "#25deMayo",
+     "#SinAgua"
+    ],
+    "verificar": [
+     "Confirmar si el agua se restableció a la hora estimada"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/palpala-el-barrio-25-de-mayo-se-quedo-sin-agua-por-la-rotura-de-un-cano/"
+  },
+  "1c134dc36c": {
+   "nota": {
+    "titulo": "Corte de agua en Palpalá: barrio 25 de Mayo sin suministro",
+    "bajada": "Una rotura de cañería en la avenida Remedios de Escalada dejó sin agua al barrio 25 de Mayo, con estimación de restablecimiento alrededor de las 13:30 del martes 8 de diciembre.",
+    "cuerpo": "El martes 8 de diciembre, vecinos del barrio 25 de Mayo, en Palpalá, se vieron privados del suministro de agua potable por la rotura de una cañería ubicada en la avenida Remedios de Escalada al 600. \n\nAgua Potable de Jujuy informó que el daño exigió la ejecución de trabajos de emergencia y que sus operarios continúan en el lugar realizando la reparación. \n\nLa empresa indicó que la normalización del servicio está prevista para aproximadamente las 13:30, aunque advirtió que el horario depende del avance de los trabajos. \n\nMientras dure el corte, la compañía pidió a los residentes utilizar de forma responsable las reservas de agua en sus hogares.",
+    "seccion": "sociedad",
+    "copy_facebook": "Corte de agua en Palpalá afecta al barrio 25 de Mayo por una cañería rota. 🚱 Se espera que el suministro vuelva alrededor de las 13:30. Conocé más detalles en el enlace.",
+    "copy_instagram": "⚠️ Corte de agua en Palpalá\n💧 Barrio 25 de Mayo sin suministro\n⏰ Restablecimiento estimado a las 13:30\nUsá el agua con responsabilidad.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Agua",
+     "#CorteDeAgua",
+     "#25deMayo"
+    ],
+    "verificar": [
+     "Confirmar si el suministro se restableció efectivamente a las 13:30.",
+     "Verificar si existen otros barrios de Palpalá afectados además del 25 de Mayo."
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/corte-agua-palpala-la-rotura-una-caneria-que-barrio-esta-afectado-n299891"
+  },
+  "293c798848": {
+   "nota": {
+    "titulo": "Atlético Palpalá rinde homenaje a campeones y se lleva el aplauso",
+    "bajada": "Antes del clásico siderúrgico, el plantel de Atlético Palpalá ofreció un pasillo de honor a Altos Hornos Zapla, recién coronado campeón, generó un gesto de respeto que fue aplaudido por todos.",
+    "cuerpo": "El encuentro entre Altos Hornos Zapla y Pirata definió las semifinales del Metropolitano, con una victoria 2‑0 de Zapla.\n\nSin embargo, el momento más destacado de la jornada fue el pasillo de honor que organizó Atlético Palpalá para recibir al plantel campeón del Clausura y del Anual.\n\nLos jugadores de Palpalá formaron una fila para aplaudir y reconocer públicamente los logros de Zapla, gesto que el propio Merengue agradeció destacando la importancia del compañerismo en el deporte.\n\nDesde Zapla se devolvió el saludo, resaltando que el fútbol no solo se mide en goles, sino también en el respeto mutuo, y se mostraron optimistas para los próximos partidos.",
+    "seccion": "deportes",
+    "copy_facebook": "Atlético Palpalá dedicó un pasillo de honor a los campeones del Merengue antes del clásico siderúrgico. El gesto de respeto fue ovacionado y mostró que el fútbol también celebra los logros ajenos. 📸⚽ Lee la nota completa.",
+    "copy_instagram": "Pasillo de honor de Atlético Palpalá al Merengue 🙌\nZapla gana 2‑0 y se lleva el aplauso 👏\nEl respeto y la unión se vistieron de fútbol.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#Deporte",
+     "#LigaJujeña",
+     "#ClásicoSiderúrgico"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/gran-gesto/en-el-clasico-siderurgico-atletico-palpala-tuvo-un-gesto-que-se-llevo-todos-los-aplausos-n210951"
+  },
+  "41461fe80b": {
+   "nota": {
+    "titulo": "Descuentos salariales, falta de insumos y droga cerca de escuelas jujeñas",
+    "bajada": "El docente David Pizarro denuncia descuentos de hasta 700 mil pesos, aulas sobrepobladas y venta de drogas en los alrededores de colegios de Palpalá, Perico y Alto Comedero.",
+    "cuerpo": "David Pizarro, delegado del CEDEMS y docente con 40 años de trayectoria, informó que el gremio presentó más de 250 expedientes por descuentos salariales que van de 500.000 a 700.000 pesos, incluso a maestros que no participaron en la medida de fuerza. Aún no hay respuestas oficiales ni claridad sobre el mecanismo aplicado, y el reclamo se centra en la devolución de los montos, una paritaria real y un bono de fin de año.\n\nEl docente describió aulas con hasta 45 o 54 alumnos, ausencia de conectividad en escuelas técnicas de informática y carencia de insumos básicos como papel y marcadores, que a menudo deben financiarse mediante rifas o cooperadoras. Estas condiciones, sumadas a la sobrecarga laboral y el contexto familiar y social de los estudiantes, dificultan la garantía de calidad educativa.\n\nPizarro también advirtió que los conflictos callejeros se trasladan al entorno escolar: en Palpalá, Perico y Alto Comedero se venden drogas y se consumen en la cercanía de los colegios, con kioscos que operan frente a las instituciones. El docente pidió vincular la formación de los jóvenes a las realidades productivas de la región, como el litio y la agricultura, para evitar esa vulnerabilidad.",
+    "seccion": "sociedad",
+    "copy_facebook": "El docente David Pizarro denunció que más de 250 expedientes apuntan a descuentos de entre 500 y 700 mil pesos a maestros que no protestaron, además de señalar aulas saturadas y la presencia de venta de drogas cerca de colegios. Conocé más detalles y la respuesta del gremio en nuestro artículo. 📚🚨",
+    "copy_instagram": "📚 Docentes denuncian descuentos de hasta $700.000 sin paro\n🏫 Aulas con 45‑54 alumnos y sin internet\n🚨 Drogas a la vista de los colegios",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#Descuentos",
+     "#Escuelas",
+     "#Droga"
+    ],
+    "verificar": [
+     "No se dispone de respuesta oficial del Gobierno provincial sobre el mecanismo de los descuentos",
+     "No se confirmó la existencia de un plan educativo sostenido a lo largo de los años"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/descuentos/descuentos-salariales-falta-insumos-y-avance-la-droga-cerca-las-escuelas-jujenas-n210922"
   }
  },
  "offset": 914302043,
@@ -13631,11 +13751,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "destacaron jujuy municipales tribuno tumbaya",
-  "bebe derribaron jujuy local pistola punta robaron tribuno",
-  "bioceanico corredor jujuy potencial presentara",
-  "conductores jujuy ordenanza proyecto reparos tribuno",
-  "alerta cedems denuncian desfinanciamiento docentes movilizacion nuevo",
   "antonio distintos estara movil palpala perico salvador san sanitario sectores",
   "alcohol atropellada blanco conductor iba moto murio rio tenia trabajar",
   "distinguida muna ninez palpala programa trabajo unicef",
@@ -14030,7 +14145,12 @@
   "agredio anos futbol jugaba jujuy nino once patadas tribuno",
   "desobedecio detenido hombre jujuy justicia tribuno",
   "ataco buscado exmujer golpes jujuy operada recien tribuno",
-  "cuatro detenidos fueron jujuy luego robo sospechosos tribuno"
+  "cuatro detenidos fueron jujuy luego robo sospechosos tribuno",
+  "agua caneria interrumpieron palpala rotura sector servicio",
+  "agua barrio cano jujuy mayo palpala pasa quedo rotura",
+  "afectado agua barrio caneria corte jujuy palpala rotura todo",
+  "aplausos atletico clasico gesto llevo palpala siderurgico todos tuvo",
+  "avance cerca descuentos droga escuelas falta insumos jujenas salariales"
  ],
  "cola_redes": [],
  "manuales": {
