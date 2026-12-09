@@ -13780,31 +13780,9 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/jujuy/con-jujuy-la-agenda-duki-anuncio-su-gira-todo-el-pais-n210985"
-  },
-  "18e628a0cd": {
-   "nota": {
-    "titulo": "Colegios con sobredemanda en la tercera etapa del ingreso 2027",
-    "bajada": "El Ministerio de Educación de Jujuy anunció que siete establecimientos superaron la oferta de vacantes en la tercera fase de preinscripción para primer año 2027.",
-    "cuerpo": "El Ministerio de Educación de Jujuy publicó el miércoles 9 de diciembre el listado de colegios y escuelas con sobredemanda en la tercera etapa del ingreso a primer año 2027. Esta fase estuvo dirigida a los estudiantes que no lograron una vacante en las dos etapas previas y permitió a las familias elegir hasta dos instituciones mediante el sistema de preinscripción online.\n\nLos establecimientos con más candidatos que plazas fueron: Bachillerato Provincial N° 22 Héroes de Malvinas (Palpalá) – 21 vacantes y 61 preinscriptos; Colegio Secundario de Artes N° 42 (San Salvador de Jujuy) – 43 vacantes y 52 preinscriptos; Colegio Secundario N° 34 (San Salvador de Jujuy) – 10 vacantes y 30 preinscriptos; Colegio Secundario N° 47 Dr. René Favaloro (Libertador General San Martín) – 13 vacantes y 53 preinscriptos; Colegio Secundario N° 5 (Palpalá) – 36 vacantes y 38 preinscriptos; Escuela Provincial de Comercio N° 3 José Manuel Estrada (San Salvador de Jujuy) – 122 vacantes y 261 preinscriptos; Escuela Provincial de Comercio N° 7 San Marcelino Champagnat (San Pedro) – 20 vacantes y 27 preinscriptos.\n\nLa escuela provincial de comercio N° 3 fue la que acumuló la mayor demanda, con 261 aspirantes para 122 lugares. El cronograma establece que el 10 de diciembre se asignarán los turnos a través de INPROJUY, el 12 de diciembre se publicarán las vacantes asignadas y entre el 14 y 16 de diciembre se confirmarán las plazas e inscribirá definitivamente a los estudiantes.\n\nQuienes no obtengan una vacante podrán participar de una nueva instancia de reubicación entre el 22 de febrero y el 31 de marzo de 2027. Los resultados y novedades se podrán consultar en los canales oficiales del Ministerio de Educación y en el sitio web habilitado para el ingreso a primer año, según TodoJujuy.com.",
-    "seccion": "sociedad",
-    "copy_facebook": "El Ministerio de Educación de Jujuy informó que siete colegios superaron la oferta de vacantes en la tercera etapa del ingreso a primer año 2027. La Escuela Provincial de Comercio N° 3 lideró con 261 preinscripciones para 122 plazas. Consultá fechas y turnos en TodoJujuy.com 📚",
-    "copy_instagram": "📢 Ingreso a primer año 2027: 7 colegios con sobredemanda.\n🏫 La escuela N° 3 encabeza con 261 aspirantes.\n🔎 Conocé turnos y fechas de asignación.\n#Jujuy #Educación",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Educación",
-     "#Ingreso2027",
-     "#TodoJujuy"
-    ],
-    "verificar": [
-     "Revisar si hay actualizaciones del proceso después del 16 de diciembre según fuentes oficiales"
-    ]
-   },
-   "fuente": "https://www.todojujuy.com/jujuy/ingreso-primer-ano-2027-estos-son-los-colegios-sobredemanda-la-tercera-etapa-n299942"
   }
  },
- "offset": 914302103,
+ "offset": 914302104,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -13896,7 +13874,7 @@
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
-  "assets/fondos/sociedad/images (3).jpg": 7,
+  "assets/fondos/sociedad/images (3).jpg": 8,
   "assets/fondos/sociedad/images (2).jpg": 7,
   "assets/fondos/sociedad/images (4).jpg": 7,
   "assets/fondos/deportes/images (1).jpg": 4,
@@ -14319,7 +14297,25 @@
   "agenda anuncio duki gira jujuy pais todo",
   "2027 ano colegios etapa ingreso primer sobredemanda tercera"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Colegios con sobredemanda en la tercera etapa del ingreso 2027",
+   "url": "https://lamanchadigital.github.io/2026/12/09/colegios-con-sobredemanda-en-la-tercera-etapa-del-ingreso-20-3ba6.html",
+   "imagen": "/assets/placas/2026-12-09-colegios-con-sobredemanda-en-la-tercera-etapa-del-ingreso-20-3ba6.jpg",
+   "copy_facebook": "El Ministerio de Educación de Jujuy informó que siete colegios superaron la oferta de vacantes en la tercera etapa del ingreso a primer año 2027. La Escuela Provincial de Comercio N° 3 lideró con 261 preinscripciones para 122 plazas. Consultá fechas y turnos en TodoJujuy.com 📚",
+   "copy_instagram": "📢 Ingreso a primer año 2027: 7 colegios con sobredemanda.\n🏫 La escuela N° 3 encabeza con 261 aspirantes.\n🔎 Conocé turnos y fechas de asignación.\n#Jujuy #Educación",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Educación",
+    "#Ingreso2027",
+    "#TodoJujuy"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
