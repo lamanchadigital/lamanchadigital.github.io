@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17074889930318480045",
-  "tag:google.com,2013:googlealerts/feed:16327616804239343035",
-  "tag:google.com,2013:googlealerts/feed:10917746499590058240",
-  "tag:google.com,2013:googlealerts/feed:18093152116901387864",
-  "tag:google.com,2013:googlealerts/feed:15649961208421629082",
-  "tag:google.com,2013:googlealerts/feed:15339348411857034530",
-  "tag:google.com,2013:googlealerts/feed:3182583555982316627",
-  "tag:google.com,2013:googlealerts/feed:12570665239938962245",
-  "tag:google.com,2013:googlealerts/feed:5932427975427281749",
-  "tag:google.com,2013:googlealerts/feed:8435556842581250195",
   "tag:google.com,2013:googlealerts/feed:7002995182266123901",
   "tag:google.com,2013:googlealerts/feed:16346490430596354521",
   "tag:google.com,2013:googlealerts/feed:12706769150006420896",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:17279061581823689956",
   "url:jujuyalmomento.com/control/circulaban-alcoholizados-y-se-fugaron-un-control-palpala-tenian-108-y-203-gl-n210987",
   "tag:google.com,2013:googlealerts/feed:4836401508784144205",
-  "url:somosjujuy.com.ar/policiales/circulaban-estado-ebriedad-musica-alto-volumen-palpala-fueron-demorados-n128367"
+  "url:somosjujuy.com.ar/policiales/circulaban-estado-ebriedad-musica-alto-volumen-palpala-fueron-demorados-n128367",
+  "tag:google.com,2013:googlealerts/feed:10003232549302626399",
+  "url:diariopampero.com/ataque-de-abejas-en-palpala-un-nene-internado",
+  "tag:google.com,2013:googlealerts/feed:2061710094213421289",
+  "url:quepasajujuy.com.ar/jujuy/duki-hace-una",
+  "tag:google.com,2013:googlealerts/feed:1575871499322510401",
+  "url:showonline.com.ar/contenido/15539/duki-llegara-a-jujuy-con-un-desafio-sin-precedentes-en-la-musica-argentina",
+  "tag:google.com,2013:googlealerts/feed:9307846558727334952",
+  "url:jujuyalmomento.com/jujuy/con-jujuy-la-agenda-duki-anuncio-su-gira-todo-el-pais-n210985",
+  "tag:google.com,2013:googlealerts/feed:10755094649684942171",
+  "url:todojujuy.com/jujuy/ingreso-primer-ano-2027-estos-son-los-colegios-sobredemanda-la-tercera-etapa-n299942"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13688,6 +13688,120 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/control/circulaban-alcoholizados-y-se-fugaron-un-control-palpala-tenian-108-y-203-gl-n210987"
+  },
+  "8983ef7355": {
+   "nota": {
+    "titulo": "Ataque de abejas en Palpalá deja a un niño internado y un perro muerto",
+    "bajada": "Un enjambre de abejas atacó la calle Pachi Gorriti, provocando la hospitalización de un niño de seis años y la muerte de un perro, y reactivó el reclamo vecinal por una colmena en postes de alta tensión.",
+    "cuerpo": "Según el portal Diario Pampero, un enjambre de abejas descendió repentinamente en la calle Pachi Gorriti, barrio 18 de Noviembre, mientras un niño de seis años caminaba junto a su madre.\n\nEl menor sufrió múltiples picaduras en la cabeza y los brazos, presentando ronchas, dolor de cabeza y una reacción alérgica; fue atendido por bomberos, policías y una ambulancia, y permaneció hospitalizado hasta recibir el alta en la madrugada.\n\nEn el mismo lugar murió un perro; el material difundido no detalla las circunstancias del fallecimiento ni si recibió atención antes de morir.\n\nLos vecinos denunciaron que la colmena se habría instalado hace dos o tres años en dos postes de cemento de alta tensión, señalando el riesgo para residentes y transeúntes y solicitando a la Defensa Civil y a la distribuidora EJESA su retiro.\n\nHasta el momento no se informó si la colmena fue retirada, y la familia del niño decidió trasladarlo temporalmente a otra vivienda mientras se espera una solución.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un enjambre de abejas sorprendió a vecinos en la calle Pachi Gorriti, dejando a un niño de seis años internado y a un perro sin vida. La comunidad vuelve a reclamar la retirada de una colmena instalada en postes de alta tensión. 🐝🚑 Lee la nota completa.",
+    "copy_instagram": "🐝 Un enjambre atacó a un niño y un perro en Palpalá.\nEl pequeño fue internado por reacción alérgica.\nVecinos exigen retirar la colmena de los postes.\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#Abejas",
+     "#Colmena"
+    ],
+    "verificar": [
+     "No se confirmó si la colmena fue removida tras el incidente",
+     "No se precisan las circunstancias exactas de la muerte del perro",
+     "No se indica si hubo intervención concreta de la empresa EJESA ni resultados de la gestión vecinal",
+     "Falta información sobre posibles medidas preventivas o sanciones aplicadas"
+    ]
+   },
+   "fuente": "https://diariopampero.com/ataque-de-abejas-en-palpala-un-nene-internado/"
+  },
+  "962c1f26e3": {
+   "nota": {
+    "titulo": "Duki anuncia concierto en Palpalá dentro de su gira nacional 2027",
+    "bajada": "El rapero Duki confirmó que tocará en el Estadio Olímpico de Palpalá el 1 de abril de 2027, como parte de su gira de 23 shows por todo el país, según Que Pasa Jujuy.",
+    "cuerpo": "Duki dio a conocer que su próximo recorrido incluye una parada en Palpalá, donde se presentará en el Estadio Olímpico el 1 de abril de 2027, enmarcado en la gira “Otra noche en Argentina”.\n\nEl artista explicó en Instagram que después de diez años de carrera y de giras internacionales, se debe un viaje por todas las provincias argentinas, prometiendo 23 conciertos, uno por cada una. En su mensaje dirigió palabras de cercanía a sus seguidores, a quienes llama “mis diablos y diablas”.\n\nLa venta de entradas empezará con una preventa exclusiva para tarjetahabientes del Banco Nación con Mastercard el 10 de diciembre a las 16 hs, y la venta general se abrirá al público el 11 de diciembre a la misma hora, con todos los medios de pago disponibles.\n\nQuedan pendientes la publicación del calendario completo y los escenarios de las demás provincias, lo que genera gran expectativa entre los fanáticos.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki se presentará en Palpalá el 1 de abril de 2027 dentro de su gira “Otra noche en Argentina”. La preventa de entradas inicia el 10 de diciembre. 🎟️ No te pierdas los detalles. 🎤",
+    "copy_instagram": "🎤 Duki llega a Palpalá en abril 2027.\nVenta de entradas: preventa 10/12, general 11/12.\n23 shows, 23 provincias.\n¡Te esperamos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Duki",
+     "#TrapArgentino",
+     "#LaManchaDigital",
+     "#Cultura",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/duki-hace-una/"
+  },
+  "93112e0145": {
+   "nota": {
+    "titulo": "Duki tocará en Palpalá el 1 de abril de 2027 dentro de la gira Otra Noche en Argentina",
+    "bajada": "El rapero argentino ofrecerá un único show en Jujuy como parte de una gira que pasará por las 23 provincias del país.",
+    "cuerpo": "Según Showonline, Duki se presentará en Palpalá el 1 de abril de 2027 dentro de la gira nacional “Otra Noche en Argentina”, que propone un concierto exclusivo en cada una de las 23 provincias.\n\nLa gira arranca el 10 de marzo en Ushuaia y culmina el 22 de mayo en Santa Fe, recorriendo el territorio por ruta y buscando acercar la música urbana a públicos que normalmente deben desplazarse a otras ciudades.\n\nEl proyecto incluye una identidad visual basada en el DNI, el mapa del recorrido y postales con referencias al paisaje y la cultura de cada provincia, resaltando la diversidad local.\n\nLas entradas estarán a la venta simultáneamente en duki.com.ar; la preventa exclusiva para tarjetahabientes Mastercard Banco Nación comienza el 10 de diciembre a las 16 hs, y la venta general arranca el 11 de diciembre a la misma hora.\n\nDespués de una agenda internacional que incluyó 60 shows en 12 países y 12 funciones agotadas en el Movistar Arena, Duki vuelve a enfocarse en el territorio nacional para compartir su música con los seguidores de cada provincia.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki llega a Palpalá el 1/4/2027 con un concierto único en cada provincia. La gira “Otra Noche en Argentina” busca acercar la música urbana a todos los rincones del país. 🎤🚐",
+    "copy_instagram": "🚀 Duki en Palpalá el 1 de abril 2027\nUn show exclusivo en cada provincia 🇦🇷\nEntrada en duki.com.ar, preventa Mastercard 10/12 🎟️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Duki",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#MúsicaUrbana"
+    ],
+    "verificar": [
+     "Horario del concierto en Palpalá",
+     "Precio de las entradas"
+    ]
+   },
+   "fuente": "https://showonline.com.ar/contenido/15539/duki-llegara-a-jujuy-con-un-desafio-sin-precedentes-en-la-musica-argentina"
+  },
+  "cee8e76a48": {
+   "nota": {
+    "titulo": "Duki lanza la gira “Otra Noche en Argentina” y recorre todo el país",
+    "bajada": "El trapero Duki anunció su gira nacional “Otra Noche en Argentina”, que empezará en Ushuaia el 10 de marzo de 2027 y cerrará en Santa Fe el 22 de mayo, con 23 presentaciones y preventa de entradas a partir del 10 de diciembre.",
+    "cuerpo": "Según Jujuy al Momento, Duki dio a conocer su nuevo tour “Otra Noche en Argentina”, el primer recorrido por las 23 provincias del país. El itinerario arranca el 10 de marzo de 2027 en Ushuaia (Gimnasio Cochocho Vargas) y concluye el 22 de mayo en Santa Fe (Estación Belgrano).\n\nLa primera fase patagónica incluye shows en Río Gallegos, Comodoro Rivadavia, Bariloche, Neuquén y Santa Rosa, entre el 10 y el 21 de marzo. Cada provincia contará con una pieza gráfica que refleja su paisaje y cultura.\n\nA partir del 1 de abril el artista continuará por el noroeste, con fechas en Palpalá (Estadio Olímpico), Salta, Tucumán, Santiago del Estero, Catamarca y La Rioja. La única presentación en la zona de Buenos Aires será el 17 de abril en el Arena de Mar del Plata, seguida de shows en el noreste (Entre Ríos, Corrientes, Misiones, Chaco y Formosa) y, finalmente, en la región de Cuyo y el centro del país.\n\nLas entradas estarán disponibles en la web oficial de Duki. La preventa comienza el jueves 10 de diciembre a las 16:00 para clientes del Banco Nación con tarjetas Mastercard (hasta 9 cuotas sin interés). La venta general arranca el viernes 11 de diciembre, también con Mastercard del BNA pero con un máximo de 6 cuotas sin interés.",
+    "seccion": "cultura",
+    "copy_facebook": "El trapero Duki dio a conocer su gira “Otra Noche en Argentina”, que lo llevará por las 23 provincias del país desde marzo hasta mayo. 🎤💥 Conocé las fechas y cómo comprar entradas en la web del artista.",
+    "copy_instagram": "🎤 Duki inicia su gira en Ushuaia y recorre todo Argentina.\n🗺️ 23 shows, de Patagonia a Cuyo.\nEntradas en preventa 10/12 con Mastercard del BNA.\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Duki",
+     "#Argentina",
+     "#Gira",
+     "#OtraNocheEnArgentina",
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar que la única fecha en “Buenos Aires” corresponde al Arena de Mar del Plata y no a la capital.\nVerificar si la mención de \"tour de Mauro Lombardo\" es un error y debería referirse a Duki.\nAclarar el año exacto de la preventa y venta general (presumiblemente 2026)."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/con-jujuy-la-agenda-duki-anuncio-su-gira-todo-el-pais-n210985"
+  },
+  "18e628a0cd": {
+   "nota": {
+    "titulo": "Colegios con sobredemanda en la tercera etapa del ingreso 2027",
+    "bajada": "El Ministerio de Educación de Jujuy anunció que siete establecimientos superaron la oferta de vacantes en la tercera fase de preinscripción para primer año 2027.",
+    "cuerpo": "El Ministerio de Educación de Jujuy publicó el miércoles 9 de diciembre el listado de colegios y escuelas con sobredemanda en la tercera etapa del ingreso a primer año 2027. Esta fase estuvo dirigida a los estudiantes que no lograron una vacante en las dos etapas previas y permitió a las familias elegir hasta dos instituciones mediante el sistema de preinscripción online.\n\nLos establecimientos con más candidatos que plazas fueron: Bachillerato Provincial N° 22 Héroes de Malvinas (Palpalá) – 21 vacantes y 61 preinscriptos; Colegio Secundario de Artes N° 42 (San Salvador de Jujuy) – 43 vacantes y 52 preinscriptos; Colegio Secundario N° 34 (San Salvador de Jujuy) – 10 vacantes y 30 preinscriptos; Colegio Secundario N° 47 Dr. René Favaloro (Libertador General San Martín) – 13 vacantes y 53 preinscriptos; Colegio Secundario N° 5 (Palpalá) – 36 vacantes y 38 preinscriptos; Escuela Provincial de Comercio N° 3 José Manuel Estrada (San Salvador de Jujuy) – 122 vacantes y 261 preinscriptos; Escuela Provincial de Comercio N° 7 San Marcelino Champagnat (San Pedro) – 20 vacantes y 27 preinscriptos.\n\nLa escuela provincial de comercio N° 3 fue la que acumuló la mayor demanda, con 261 aspirantes para 122 lugares. El cronograma establece que el 10 de diciembre se asignarán los turnos a través de INPROJUY, el 12 de diciembre se publicarán las vacantes asignadas y entre el 14 y 16 de diciembre se confirmarán las plazas e inscribirá definitivamente a los estudiantes.\n\nQuienes no obtengan una vacante podrán participar de una nueva instancia de reubicación entre el 22 de febrero y el 31 de marzo de 2027. Los resultados y novedades se podrán consultar en los canales oficiales del Ministerio de Educación y en el sitio web habilitado para el ingreso a primer año, según TodoJujuy.com.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Ministerio de Educación de Jujuy informó que siete colegios superaron la oferta de vacantes en la tercera etapa del ingreso a primer año 2027. La Escuela Provincial de Comercio N° 3 lideró con 261 preinscripciones para 122 plazas. Consultá fechas y turnos en TodoJujuy.com 📚",
+    "copy_instagram": "📢 Ingreso a primer año 2027: 7 colegios con sobredemanda.\n🏫 La escuela N° 3 encabeza con 261 aspirantes.\n🔎 Conocé turnos y fechas de asignación.\n#Jujuy #Educación",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#Ingreso2027",
+     "#TodoJujuy"
+    ],
+    "verificar": [
+     "Revisar si hay actualizaciones del proceso después del 16 de diciembre según fuentes oficiales"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/ingreso-primer-ano-2027-estos-son-los-colegios-sobredemanda-la-tercera-etapa-n299942"
   }
  },
  "offset": 914302103,
@@ -13804,11 +13918,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "centro civico denuncias genero habilitan palpala recepcion violencia",
-  "jujuy momento palpala perdio pipi",
-  "conductor imputaron involucrado motociclista muerte provincial ruta",
-  "aniversario barrio celebro jujuy noviembre palpala tribuno",
-  "conductor imputan jujuy maidana melinda muerte tribuno",
   "comenzo denuncias funcionar genero nueva oficina palpala violencia",
   "concepcion confirmaron final horario jujuy pasa tucuman zapla",
   "conductor imputaron joven motociclista muerte",
@@ -14203,7 +14312,12 @@
   "anuncio argentina comenzara duki gira marzo mes provincias",
   "cortaron directora escuela madres medida rechazo removieron rural ruta",
   "alcoholizados circulaban control fugaron palpala tenian",
-  "alto circulaban demorados ebriedad estado fueron musica palpala volumen"
+  "alto circulaban demorados ebriedad estado fueron musica palpala volumen",
+  "abejas ataque diario internado nene palpala pampero",
+  "2027 duki gira jujuy llega marco pais palpala pasa recorrera todo",
+  "argentina desafio duki jujuy llegara musica precedentes",
+  "agenda anuncio duki gira jujuy pais todo",
+  "2027 ano colegios etapa ingreso primer sobredemanda tercera"
  ],
  "cola_redes": [],
  "manuales": {
