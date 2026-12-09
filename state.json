@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:14883230640977760118",
-  "tag:google.com,2013:googlealerts/feed:11628351299610408108",
-  "tag:google.com,2013:googlealerts/feed:6392617473246765625",
-  "tag:google.com,2013:googlealerts/feed:4152053244478919243",
   "tag:google.com,2013:googlealerts/feed:168831699682105246",
   "tag:google.com,2013:googlealerts/feed:10897891915003643927",
   "tag:google.com,2013:googlealerts/feed:12394947462058926831",
@@ -1983,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:16819284994360284789",
   "url:eltribunodejujuy.com/policiales/2026-12-8-12-2-0-palpala-secuestro-de-rodado-y-demora-por-conduccion-peligrosa",
   "tag:google.com,2013:googlealerts/feed:7855803228468148900",
-  "url:contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
+  "url:contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html",
+  "tag:google.com,2013:googlealerts/feed:9817350945211271902",
+  "url:airederadioweb.com.ar/nacionales/ataque-de-abejas-en-jujuy-hospitalizaron-a-un-nene-de-6-anos-y-murio-un-perro",
+  "tag:google.com,2013:googlealerts/feed:768255003104501905",
+  "url:quepasajujuy.com.ar/policiales/urgente-565",
+  "tag:google.com,2013:googlealerts/feed:15958909490929561919",
+  "url:somosjujuy.com.ar/espectaculos/duki-llegara-jujuy-su-gira-nacional-presentara-1-abril-2027-palpala-n128346",
+  "tag:google.com,2013:googlealerts/feed:14734395491542457712",
+  "url:todojujuy.com/jujuy/un-enjambre-abejas-ataco-vecinos-palpala-un-nino-termino-herido-y-un-perro-murio-n299920/amp",
+  "tag:google.com,2013:googlealerts/feed:5667662599857156188",
+  "url:quepasajujuy.com.ar/policiales/murio-un-empleado-municipal-tras-ser-atacado-por-un-enjambre-de-abejas",
+  "tag:google.com,2013:googlealerts/feed:17425773909148566547",
+  "url:somosjujuy.com.ar/jujuy/mas-17-mil-turistas-recorrieron-jujuy-fin-semana-largo-n128355/amp",
+  "tag:google.com,2013:googlealerts/feed:15432418106104802454",
+  "url:eltribunodejujuy.com/policiales/2026-12-9-0-0-0-es-ninera-y-tiene-dos-autos-a-su-nombre-por-creditos-prendarios",
+  "tag:google.com,2013:googlealerts/feed:6723306228612498944",
+  "url:eltribunodejujuy.com/policiales/2026-12-8-23-48-0-manejaba-a-contramano-y-con-2-33-de-alcohol-en-sangre",
+  "tag:google.com,2013:googlealerts/feed:11078575947911458288",
+  "url:eltribunodejujuy.com/policiales/2026-12-8-23-57-0-cerca-del-rio-grande-hallan-el-cuerpo-de-un-hombre",
+  "tag:google.com,2013:googlealerts/feed:5584469334607917937",
+  "url:eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13556,6 +13572,235 @@
     ]
    },
    "fuente": "https://www.contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
+  },
+  "8c12392921": {
+   "nota": {
+    "titulo": "Enjambre de abejas en Palpalá: niño de 6 años hospitalizado y un perro falleció",
+    "bajada": "Un ataque inesperado de abejas en la calle Pachi Gorriti dejó al pequeño hospitalizado por alergia y provocó la muerte de un perro atado, mientras vecinos reclaman intervención en los postes de alta tensión donde se ubica la colmena.",
+    "cuerpo": "Según Aire de Radio Web, ayer a eso de las 18 hs un enjambre de abejas descendió de forma repentina sobre la calle Pachi Gorriti, en el barrio 18 de Noviembre de Palpalá, generando pánico entre quienes transitaban por la zona.\n\nUn niño de 6 años recibió picaduras en cabeza y brazos mientras caminaba con su madre; ambos se refugiaron en una vivienda vecina y el menor fue trasladado al hospital por reacción alérgica, ronchas y dolor de cabeza, recibiendo el alta durante la madrugada.\n\nEn el mismo episodio un perro atado falleció al no poder alejarse del enjambre, y un adulto mayor también sufrió múltiples picaduras en cabeza, manos y rostro.\n\nLos vecinos señalan que la colmena se habría instalado hace dos o tres años en dos postes de cemento de alta tensión y exigen una intervención urgente. Bomberos, policías y una ambulancia acudieron al lugar, y la empresa eléctrica EJESA tomó fotografías y anunció que intentaría retirar la colmena cuando la actividad de las abejas disminuya.\n\nLa comunidad mantiene la alerta y pide que se definan plazos y responsables para eliminar el riesgo antes de que se produzca otro incidente.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un enjambre de abejas atacó a vecinos de la calle Pachi Gorriti en Palpalá, dejando a un niño de 6 años hospitalizado y a un perro sin vida. Los residentes exigen que se retire la colmena instalada en postes de alta tensión. 🐝🚑",
+    "copy_instagram": "🐝 Enjambre ataca en Palpalá\nNiño de 6 años hospitalizado por alergia\nUn perro murió en el lugar\nVecinos exigen solución urgente",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Abejas",
+     "#SeguridadComunitaria",
+     "#EJESA",
+     "#Bomberos"
+    ],
+    "verificar": [
+     "Confirmar la ubicación exacta de la colmena en los postes de alta tensión de EJESA"
+    ]
+   },
+   "fuente": "https://airederadioweb.com.ar/nacionales/ataque-de-abejas-en-jujuy-hospitalizaron-a-un-nene-de-6-anos-y-murio-un-perro/"
+  },
+  "7c790038a0": {
+   "nota": {
+    "titulo": "Hombre cayó del puente Spinola en Palpalá, lo atiende SAME",
+    "bajada": "Un hombre mayor de edad fue hallado tras una caída del puente Spinola sobre la avenida Libertad y recibió atención del SAME, según informó Que Pasa Jujuy.",
+    "cuerpo": "Un hombre fue encontrado después de haber caído del puente Spinola, a la altura de la avenida Libertad en Palpalá, alrededor de las 20:30 de este martes.\n\nEl SAME llegó al sitio y prestó asistencia al individuo, quien presentaba signos vitales al momento de la llegada.\n\nPersonal de la Seccional N° 23 también intervino para asegurar el área y registrar lo ocurrido. Hasta el momento no se han publicado detalles oficiales sobre la causa de la caída ni el estado de salud del hombre; se espera un informe de las autoridades.",
+    "seccion": "policiales",
+    "copy_facebook": "🔎 Un hombre cayó del puente Spinola en Palpalá y fue atendido por el SAME. 🚑 La policía de la Seccional 23 está investigando los hechos. Conocé más en el artículo.",
+    "copy_instagram": "Hombre cayó del puente Spinola en Palpalá.\nAtención del SAME y presencia policial.\nAún sin detalles sobre la causa.\nSeguí la nota completa. #LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Spinola",
+     "#SAME"
+    ],
+    "verificar": [
+     "Falta información oficial sobre la causa de la caída",
+     "Se desconoce el estado de salud actual del hombre",
+     "No hay datos sobre testigos o circunstancias exactas"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/urgente-565/"
+  },
+  "02afd065c0": {
+   "nota": {
+    "titulo": "Duki llegará a Palpalá el 1 de abril de 2027 dentro de su gira nacional",
+    "bajada": "El rapero presentará su show en el Estadio Olímpico de Palpalá como parte de la gira “Otra Noche en Argentina”, con 23 conciertos en todo el país.",
+    "cuerpo": "Duki confirmó que se presentará en Palpalá el 1 de abril de 2027, dentro de la gira nacional “Otra Noche en Argentina”, según informó Somos Jujuy.\n\nEl recorrido comprende 23 espectáculos que arrancarán el 10 de marzo en Ushuaia y concluirán el 22 de mayo en Santa Fe, organizados en cinco bloques regionales: Patagonia, NOA, Buenos Aires, NEA y Centro‑Cuyo.\n\nLas entradas estarán a la venta por el sitio oficial www.duki.com.ar. La preventa exclusiva para titulares de tarjetas Mastercard Banco Nación comenzará el 10 de diciembre a las 16 hs, con financiación en nueve cuotas sin interés; la venta general se habilitará el 11 de diciembre a la misma hora, con opción a seis cuotas sin interés.\n\nCon este concierto, Palpalá se suma a la agenda de la gira que busca acercar la música de Duki a seguidores de todas las provincias argentinas, fomentando el contacto directo con el público.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki tocará en Palpalá el 1 de abril de 2027 dentro de su gira nacional “Otra Noche en Argentina”. Las entradas estarán a la venta pronto, con preventa para tarjetahabientes Mastercard Banco Nación. 🎤✨ ¡Entérate de los detalles y compra tus boletos!",
+    "copy_instagram": "Duki en Palpalá el 1/4/2027 🎶\nGira “Otra Noche en Argentina” con 23 shows.\nPreventa exclusiva 10 dic. para titulares Mastercard Banco Nación.\n¡No te lo pierdas! 🔥",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Duki",
+     "#GiraNacional",
+     "#OtraNocheEnArgentina",
+     "#SomosJujuy",
+     "#Música",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/espectaculos/duki-llegara-jujuy-su-gira-nacional-presentara-1-abril-2027-palpala-n128346"
+  },
+  "e32a3ac9b5": {
+   "nota": {
+    "titulo": "Enjambre de abejas hiere a un niño y mata a un perro en Palpalá",
+    "bajada": "Un enjambre que los vecinos habían denunciado atacó la calle Pachi Gorriti, dejando a un menor herido, a un perro muerto y a varios residentes con picaduras, según informó Todo Jujuy.",
+    "cuerpo": "El lunes 8 de diciembre de 2026 un enjambre de abejas se descargó sobre la calle Pachi Gorriti, en la zona siderúrgica de Palpalá. Un niño recibió numerosas picaduras y fue trasladado al Hospital Wenceslao Gallardo; un perro que se encontraba en la calle falleció en el lugar, y varios adultos resultaron también picados, aunque sin gravedad aparente.\n\nLos vecinos aseguraron que en la zona había dos panales instalados sobre postes y que, desde hacía tiempo, habían alertado a Defensa Civil, Bomberos y la Policía sin obtener respuesta. La falta de acción provocó que, al producirse el ataque, algunas familias encendieran fuego en los accesos a sus viviendas para intentar alejar a las abejas.\n\nTras el incidente, efectivos policiales, personal de bomberos y representantes de la empresa propietaria de los postes acudieron al lugar. Los residentes reiteraron la necesidad de retirar los dos panales de forma urgente para evitar nuevos episodios.\n\nSegún Todo Jujuy, la comunidad sigue esperando una solución definitiva por parte de las autoridades y la empresa responsable del mantenimiento de los postes.",
+    "seccion": "sociedad",
+    "copy_facebook": "🐝 Un enjambre de abejas atacó a vecinos en la calle Pachi Gorriti de Palpalá, hiriendo a un niño y matando a un perro. Los residentes habían avisado sobre dos panales y siguen sin respuesta. 👉 Leer la nota completa en el enlace.",
+    "copy_instagram": "🐝 Enjambre ataca en Palpalá\n👦 Niño herido, perro falleció\nVecinos denuncian panales en postes\nExigen solución urgente",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#TodoJujuy",
+     "#Sociedad",
+     "#Abejas",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Confirmar si hubo adultos con consecuencias graves",
+     "Identificar a la empresa responsable de los postes",
+     "Número exacto de residentes afectados"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/un-enjambre-abejas-ataco-vecinos-palpala-un-nino-termino-herido-y-un-perro-murio-n299920/amp"
+  },
+  "13753dc153": {
+   "nota": {
+    "titulo": "Fallece un trabajador municipal de 60 años tras ser picado por un enjambre de abejas",
+    "bajada": "Un empleado municipal de 60 años murió tras recibir múltiples picaduras de abejas mientras realizaba tareas de desmalezamiento en la zona suburbana de Porteña, Córdoba.",
+    "cuerpo": "El lunes 7 de diciembre un trabajador municipal de 60 años estaba cortando pasto en una zona periférica de Porteña, en el departamento San Justo, cuando un enjambre de abejas lo sorprendió y lo atacó.\n\nEl hombre fue trasladado de urgencia al dispensario local, pero a pesar de la atención médica no se pudo revertir el cuadro y se constató su fallecimiento.\n\nLa Fiscalía de Delitos Complejos, bajo la dirección de la fiscal Silvana Quaglia, tomó el caso y está investigando las circunstancias que originaron el ataque y los protocolos seguidos después del incidente.\n\nLa tragedia se produce pocos días después de otro episodio con abejas en el barrio 18 de Noviembre de Palpalá, donde un niño fue hospitalizado, varios vecinos resultaron afectados y un perro falleció.\n\nLas picaduras múltiples pueden provocar reacciones graves como anafilaxia, que exige atención médica inmediata. Las autoridades recomiendan precaución al trabajar en áreas con colmenas y buscar ayuda profesional si se detecta un enjambre.",
+    "seccion": "policiales",
+    "copy_facebook": "Un trabajador municipal de 60 años perdió la vida tras ser atacado por un enjambre de abejas en Porteña, Córdoba. 🐝🚑 Conocé los detalles y la investigación en curso.",
+    "copy_instagram": "🛠️ Un empleado municipal de 60 años fue picado por abejas mientras desmalezaba.\n👨‍⚕️ Fue llevado al dispensario, pero falleció.\n🔎 La Fiscalía investiga el caso.\n#Porteña #Córdoba",
+    "hashtags": [
+     "#Porteña",
+     "#Córdoba",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Abejas"
+    ],
+    "verificar": [
+     "Falta confirmar si la muerte se debió a anafilaxia u otra complicación médica",
+     "Se desconoce si hubo respuesta de emergencias antes del traslado al dispensario",
+     "Se necesita información sobre medidas preventivas adoptadas por la municipalidad tras el hecho"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/murio-un-empleado-municipal-tras-ser-atacado-por-un-enjambre-de-abejas/"
+  },
+  "e11b76af17": {
+   "nota": {
+    "titulo": "Más de 17.000 visitantes recorren Jujuy en el fin de semana largo",
+    "bajada": "Según Somos Jujuy, la provincia recibió 17.085 turistas, alcanzando una ocupación promedio del 62,24 % y generando más de 7 mil millones de pesos en actividad económica.",
+    "cuerpo": "En la provincia de Jujuy, del sábado 5 al martes 8, las festividades patronales de San Antonio, El Fuerte y Huacalera atrajeron a 17.085 turistas, según datos de Somos Jujuy.\n\nSe pusieron a disposición 14.645 plazas en 714 alojamientos distribuidos en las cuatro regiones de la provincia, con una ocupación media del 62,24 % y 45.576 pernoctes, equivalente a 2,67 noches por visitante. La tasa de ocupación más alta se registró en Purmamarca (81,4 %) y en la región de los Valles, con cerca del 58 %.\n\nEl gasto diario promedio por persona fue de 154.873 pesos, lo que elevó el impacto económico del periodo a 7.065.788.059 pesos. El ministro de Cultura y Turismo, Federico Posadas, señaló que el resultado muestra el potencial de la provincia más allá de su paisaje. (Fuente: Somos Jujuy)",
+    "seccion": "economia",
+    "copy_facebook": "El fin de semana largo atrajo a más de 17 000 turistas a Jujuy, ocupando el 62 % de las plazas disponibles. El gasto promedio por persona superó los 150 000 pesos, generando un impacto económico de 7 mil millones. 📊🧭 Lee la nota completa.",
+    "copy_instagram": "🚗 Más de 17 000 visitantes recorrieron Jujuy este fin de semana largo.\n🏨 Ocupación promedio del 62 % en 714 alojamientos.\n💰 El gasto total superó los 7 mil millones de pesos.\n#TurismoJujuy",
+    "hashtags": [
+     "#Jujuy",
+     "#Turismo",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#FinDeSemanaLargo",
+     "#Economía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/mas-17-mil-turistas-recorrieron-jujuy-fin-semana-largo-n128355/amp"
+  },
+  "c5c0578296": {
+   "nota": {
+    "titulo": "Niñera de 37 años acumula dos autos y una deuda de 90 millones por créditos prendarios",
+    "bajada": "Una mujer de San Salvador, Jujuy, denunció que le fueron otorgados dos créditos prendarios sin su consentimiento, generándole una deuda millonaria.",
+    "cuerpo": "En la ciudad de San Salvador, Jujuy, una niñera de 37 años manifestó que, sin haber solicitado ningún préstamo, se le cargaron dos créditos prendarios que le dejaron una deuda cercana a los 90 millones de pesos y la titularidad de dos vehículos. Según la denunciante, la situación comenzó cuando un desconocido se presentó en su casa y le entregó una documentación del Registro Automotor donde aparecía su nombre como propietario de una camioneta.\n\nLa mujer explicó que, poco después, un supuesto abogado del banco Santander le informó que debía pagar un crédito por una VW Amarok 4x4 que nunca había contratado. Además, recibió una notificación de multa de un VW Track cuya titularidad comparte al 50 % con otra persona, y la infracción se registró en Orán, Salta. La defensa legal de la denunciante, la abogada Ana Estefanía Álvarez García, solicitó al banco el historial de movimientos y créditos, pero la entidad negó el acceso.\n\nEl caso forma parte de una serie de denuncias vinculadas a una supuesta megaestafa de créditos prendarios que afecta a más de 40 jujeños. Los denunciantes, entre ellos la niñera, reclaman la investigación de Diego Martínez (también conocido como Diego Martínez Cardozo), quien habría facilitado la firma de documentos en 2024. Los afectados planifican una manifestación en el microcentro jujeño para exigir mayor celeridad en la causa, según informó La Mancha Digital.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una niñera de 37 años de San Salvador, Jujuy, asegura que le impusieron dos créditos prendarios sin su autorización, dejándola con una deuda de casi 90 millones. La defensa pide que se investiguen las supuestas irregularidades del banco y la actuación de un amigo involucrado. 📄🚗",
+    "copy_instagram": "🧒👩‍🦰 Niñera de 37 años denuncia dos créditos prendarios sin su permiso.\n💸 Deuda supera los 90 millones y aparecen dos autos a su nombre.\n⚖️ Busca justicia e investigación del presunto intermediario.",
+    "hashtags": [
+     "#Jujuy",
+     "#Santander",
+     "#Estafa",
+     "#CréditosPrendarios",
+     "#LaManchaDigital",
+     "#SanSalvador"
+    ],
+    "verificar": [
+     "Confirmar la residencia exacta de la denunciante en San Salvador",
+     "Obtener la fecha exacta de la firma de los créditos prendarios",
+     "Verificar si Diego Martínez ha sido citado judicialmente"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-9-0-0-0-es-ninera-y-tiene-dos-autos-a-su-nombre-por-creditos-prendarios"
+  },
+  "171771c87e": {
+   "nota": {
+    "titulo": "Joven de 19 años detenido por conducir a contramano con 2,33 g/l de alcohol en la ruta 9",
+    "bajada": "Un conductor de 19 años fue detenido en la ruta nacional N° 9 por circular a contramano y presentar 2,33 g/l de alcohol en sangre, según informó la policía.",
+    "cuerpo": "El hecho ocurrió en la ruta nacional N° 9, a la altura del barrio Alto Comedero, en la capital jujeña. Según El Tribuno de Jujuy, un transeúnte alertó al 911 sobre un Fiat 147 que circulaba en sentido contrario cerca del cruce con la avenida Fuerza Aérea.\n\nUna comisaría de la Seccional 46° se desplazó al lugar y encontró el vehículo involucrado en un leve choque con una Toyota Hilux. Al realizar el control de alcoholemia, el joven de 19 años dio positivo con 2,33 g/l, mientras el conductor de la camioneta resultó negativo.\n\nNo se registraron heridos. El Departamento Contravencional multó al conductor por manejo peligroso bajo los efectos del alcohol y lo trasladó a la Seccional 46° como detenido hasta que se recupere.",
+    "seccion": "policiales",
+    "copy_facebook": "🚔 Un joven de 19 años fue detenido por circular a contramano y con 2,33 g/l de alcohol en sangre en la ruta 9 de Jujuy. No hubo heridos, pero recibió una multa y fue llevado a la Seccional 46°. Lee la nota completa. 📖",
+    "copy_instagram": "🚗 Joven de 19 años detenido por ir a contramano en la ruta 9.\n🍺 Alcoholemia: 2,33 g/l.\nSin heridos, multado y trasladado a la Seccional 46°.\n#Jujuy #Policiales",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadordeJujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Ruta9",
+     "#AltoComedero"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-8-23-48-0-manejaba-a-contramano-y-con-2-33-de-alcohol-en-sangre"
+  },
+  "0035fd83a5": {
+   "nota": {
+    "titulo": "Hallan cuerpo de un hombre de 32 años a orillas del Río Grande en Humahuaca",
+    "bajada": "Según la policía, un vecino avisó del hallazgo y la autopsia determinó que la muerte se debió a una bronco aspiración tras consumir alcohol.",
+    "cuerpo": "Humahuaca, Jujuy – Un vecino de la localidad avisó a la Seccional 15° alrededor del mediodía del lunes que había una persona recostada sin signos de vida en la ribera del Río Grande. La comisaría acudió al lugar a las 13:54, confirmó la ausencia de pulso y solicitó la intervención del personal médico del SAME.\n\nEl cuerpo fue trasladado por bomberos al Hospital General Belgrano, donde la autopsia confirmó que la causa de fallecimiento fue una bronco aspiración tras ingerir bebidas alcohólicas. En el sitio es frecuente que personas se reúnan a beber; el fallecido, de 32 años, tenía antecedentes de alcoholismo crónico según familiares. (según El Tribuno de Jujuy)",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre de 32 años fue encontrado sin vida a la orilla del Río Grande en Humahuaca. La autopsia reveló que la causa fue una bronco aspiración después de beber alcohol. Más detalles en el link. 📍🕒",
+    "copy_instagram": "👤 Hombre de 32 años hallado sin vida en la ribera del Río Grande.\n🔍 La autopsia señaló bronco aspiración tras consumo de alcohol.\n📍 Humahuaca, Jujuy.",
+    "hashtags": [
+     "#Humahuaca",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#RíoGrande",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar antecedentes de alcoholismo crónico del fallecido",
+     "Verificar la fecha exacta del hallazgo (lunes después del mediodía)"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-8-23-57-0-cerca-del-rio-grande-hallan-el-cuerpo-de-un-hombre"
+  },
+  "4011958206": {
+   "nota": {
+    "titulo": "Taxista volca su auto frente a la Terminal de ómnibus y abandona a tres pasajeras",
+    "bajada": "Según informó el Tribuno de Jujuy, el conductor perdió el control, volcó el vehículo y huyó, dejando lesionadas a tres mujeres que fueron atendidas en el Hospital Pablo Soria.",
+    "cuerpo": "El siniestro se produjo en la ruta nacional Nº 9, frente al ingreso de la Terminal de ómnibus de San Salvador de Jujuy. Según fuentes policiales, la mujer que llamaba al 911 alertó a la comisión de la Seccional 62°, que llegó a las 5:40 y constató el taxi amarillo volcado sobre su techo.\n\nLas tres pasajeras, de 22 y 23 años, viajaban en los asientos traseros del Fiat Siena cuando el chofer, que habría circulado en zigzag, perdió el control y volcó. El personal del SAME atendió a las jóvenes; una sufrió traumatismo encéfalo craneal leve y policontusiones, y otra fue diagnosticada con politraumatismo leve. Todas fueron trasladadas al Hospital Pablo Soria.\n\nEl conductor se alejó del lugar a bordo de otro automóvil que lo esperó, sin brindar explicaciones a las víctimas. Posteriormente, el propietario del taxi, quien lo alquía por día, se presentó ante la autoridad, mientras Criminalística y Seguridad Vial realizaron las diligencias correspondientes. El asistente fiscal del Ministerio Público de la Acusación ordenó la devolución del vehículo.",
+    "seccion": "policiales",
+    "copy_facebook": "Un taxi se volcó frente a la Terminal de ómnibus de Jujuy y dejó a tres mujeres heridas. 🚖 El conductor escapó y la investigación sigue en curso. 👉 Leé la nota completa.",
+    "copy_instagram": "🚖 Taxi volcado frente a la Terminal de ómnibus.\n3 pasajeras lesionadas, trasladadas al Hospital Pablo Soria.\nEl conductor huyó y la justicia lo busca.\n#Jujuy #Policiales",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Taxista",
+     "#TerminalDeÓmnibus",
+     "#HospitalPabloSoria"
+    ],
+    "verificar": [
+     "No se ha confirmado la identidad del conductor que huyó",
+     "Se desconoce si el conductor será imputado por el hecho"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras"
   }
  },
  "offset": 914302089,
@@ -13672,16 +13917,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "aduaneros cerusico clausura depositos desmedida javier tribuno",
-  "corre jujuy llega",
-  "jujuy patear penal sone tribuno ultimo",
-  "agencia intentaron jujuy robar tombola tribuno",
-  "asesinados balazos fueron hombre jujuy sobrino tribuno",
-  "afina altos ante concepcion detalles final gran hornos prepara zapla",
-  "anos asesino bajen hermano injusto jujuy tribuno",
-  "apunaladas asalto jujuy mataron tribuno violento",
-  "feriante jujuy mordio robo tribuno",
-  "investigan irregulares jujuy oftalmologicas practicas presuntas tribuno",
   "arma detenidos fueron jujuy manipulaban replica tribuno",
   "agredieron arbitro barrial batalla campal desataron final futbol palpala",
   "creacion demoras explico presupuesto respaldo rivarola ruben viceintendente",
@@ -14071,7 +14306,17 @@
   "anuncia argentina duki gira historica noche otra shows",
   "calle cambian circulacion iguazu jujuy obras paradas restringen voz",
   "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
-  "comprar cuando deportes duki entradas palacio toca tucuman viene"
+  "comprar cuando deportes duki entradas palacio toca tucuman viene",
+  "abejas anos ataque hospitalizaron jujuy murio nene perro",
+  "caido habria hombre jujuy palpala pasa puente spinola urgente",
+  "2027 abril duki gira jujuy llegara nacional palpala presentara",
+  "abejas ataco enjambre herido murio nino palpala perro termino vecinos",
+  "abejas anos atacado empleado enjambre municipal murio tenia",
+  "fin jujuy largo mil recorrieron semana turistas",
+  "autos creditos dos jujuy ninera nombre prendarios tiene tribuno",
+  "alcohol contramano jujuy manejaba sangre tribuno",
+  "cerca cuerpo grande hallan hombre jujuy rio tribuno",
+  "abandono auto jujuy pasajeras taxista tres tribuno volco"
  ],
  "cola_redes": [],
  "manuales": {
