@@ -13558,7 +13558,7 @@
    "fuente": "https://www.contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
   }
  },
- "offset": 914302088,
+ "offset": 914302089,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -14073,7 +14073,25 @@
   "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
   "comprar cuando deportes duki entradas palacio toca tucuman viene"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: miércoles 9 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-09-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -14397,23 +14415,6 @@
    "imagen": "/assets/placas/2026-12-08-clima.jpg",
    "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 8 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%",
    "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 8 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261209": {
-   "titulo": "El tiempo en Palpalá: miércoles 9 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-09-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%\n\nPronóstico de 7 días en nuestra web.",
    "hashtags": [
     "#Palpalá",
     "#Jujuy",
