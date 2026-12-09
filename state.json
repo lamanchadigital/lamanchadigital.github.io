@@ -13558,7 +13558,7 @@
    "fuente": "https://www.contextotucuman.com/nota/430640/duki-viene-a-tucuman-cuando-toca-en-el-palacio-de-los-deportes-y-como-comprar-entradas.html"
   }
  },
- "offset": 914302085,
+ "offset": 914302088,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 5,
@@ -14073,7 +14073,25 @@
   "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
   "comprar cuando deportes duki entradas palacio toca tucuman viene"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (martes 8 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/08/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-08-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: martes 8 de diciembre\n\n• Alerta amarilla en Jujuy: tormentas fuertes y vientos de 60 km/h para esta noche\n• Atlético Palpalá rinde homenaje a campeones y se lleva el aplauso\n• Avanzan un 75 % las obras del nuevo puente sobre el arroyo Pozo Cavado\n• Concejo de Palpalá votará interpelar a funcionarios por Cannava 2\n• Descuentos salariales, falta de insumos y droga cerca de escuelas jujeñas\n• Detienen a cuatro sospechosos de robo en Alto Comedero\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: martes 8 de diciembre\n\n• Alerta amarilla en Jujuy: tormentas fuertes y vientos de 60 km/h para esta noche\n• Atlético Palpalá rinde homenaje a campeones y se lleva el aplauso\n• Avanzan un 75 % las obras del nuevo puente sobre el arroyo Pozo Cavado\n• Concejo de Palpalá votará interpelar a funcionarios por Cannava 2\n• Descuentos salariales, falta de insumos y droga cerca de escuelas jujeñas\n• Detienen a cuatro sospechosos de robo en Alto Comedero\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -14402,23 +14420,6 @@
     "#Jujuy",
     "#ElTiempo",
     "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "r20261208": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (martes 8 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/08/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-08-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: martes 8 de diciembre\n\n• Alerta amarilla en Jujuy: tormentas fuertes y vientos de 60 km/h para esta noche\n• Atlético Palpalá rinde homenaje a campeones y se lleva el aplauso\n• Avanzan un 75 % las obras del nuevo puente sobre el arroyo Pozo Cavado\n• Concejo de Palpalá votará interpelar a funcionarios por Cannava 2\n• Descuentos salariales, falta de insumos y droga cerca de escuelas jujeñas\n• Detienen a cuatro sospechosos de robo en Alto Comedero\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: martes 8 de diciembre\n\n• Alerta amarilla en Jujuy: tormentas fuertes y vientos de 60 km/h para esta noche\n• Atlético Palpalá rinde homenaje a campeones y se lleva el aplauso\n• Avanzan un 75 % las obras del nuevo puente sobre el arroyo Pozo Cavado\n• Concejo de Palpalá votará interpelar a funcionarios por Cannava 2\n• Descuentos salariales, falta de insumos y droga cerca de escuelas jujeñas\n• Detienen a cuatro sospechosos de robo en Alto Comedero\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
     "#LaManchaDigital"
    ],
    "hecho": {},
