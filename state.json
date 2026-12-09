@@ -13662,7 +13662,7 @@
   "assets/fondos/policiales/images (1).jpg": 5,
   "assets/fondos/resumen/images.jpg": 15,
   "assets/fondos/policiales/images (2).jpg": 6,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 16,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 17,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 6,
   "assets/fondos/policiales/images (6).jpg": 6,
@@ -14397,6 +14397,23 @@
    "imagen": "/assets/placas/2026-12-08-clima.jpg",
    "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 8 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%",
    "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 8 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con llovizna\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261209": {
+   "titulo": "El tiempo en Palpalá: miércoles 9 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-09-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 9 de diciembre:\n\n🌡️ Mínima 19° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 76%\n\nPronóstico de 7 días en nuestra web.",
    "hashtags": [
     "#Palpalá",
     "#Jujuy",
