@@ -13756,7 +13756,7 @@
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 6,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 15,
+  "assets/fondos/resumen/images (1).jpg": 16,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -13770,7 +13770,7 @@
   "assets/fondos/sociedad/images (5).jpg": 7,
   "assets/fondos/sociedad/images (7).jpg": 7,
   "assets/fondos/policiales/images (1).jpg": 7,
-  "assets/fondos/resumen/images.jpg": 15,
+  "assets/fondos/resumen/images.jpg": 16,
   "assets/fondos/policiales/images (2).jpg": 6,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 17,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -14516,7 +14516,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261209": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 9 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/09/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-09-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: miércoles 9 de diciembre\n\n• Fallece un trabajador municipal de 60 años tras ser picado por un enjambre de abejas\n• Hallan cuerpo de un hombre de 32 años a orillas del Río Grande en Humahuaca\n• Hombre cayó del puente Spinola en Palpalá, lo atiende SAME\n• Joven de 19 años detenido por conducir a contramano con 2,33 g/l de alcohol en la ruta 9\n• Más de 17.000 visitantes recorren Jujuy en el fin de semana largo\n• Niñera de 37 años acumula dos autos y una deuda de 90 millones por créditos prendarios\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: miércoles 9 de diciembre\n\n• Fallece un trabajador municipal de 60 años tras ser picado por un enjambre de abejas\n• Hallan cuerpo de un hombre de 32 años a orillas del Río Grande en Humahuaca\n• Hombre cayó del puente Spinola en Palpalá, lo atiende SAME\n• Joven de 19 años detenido por conducir a contramano con 2,33 g/l de alcohol en la ruta 9\n• Más de 17.000 visitantes recorren Jujuy en el fin de semana largo\n• Niñera de 37 años acumula dos autos y una deuda de 90 millones por créditos prendarios\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-08"
+ "resumen_redes": "2026-12-09"
 }
