@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:168831699682105246",
-  "tag:google.com,2013:googlealerts/feed:10897891915003643927",
-  "tag:google.com,2013:googlealerts/feed:12394947462058926831",
-  "tag:google.com,2013:googlealerts/feed:11708677323827988507",
-  "tag:google.com,2013:googlealerts/feed:17864392474827231008",
-  "tag:google.com,2013:googlealerts/feed:18316887252281414785",
-  "tag:google.com,2013:googlealerts/feed:9665950844621573158",
-  "tag:google.com,2013:googlealerts/feed:1405907867896287475",
-  "tag:google.com,2013:googlealerts/feed:18336084786603411395",
-  "tag:google.com,2013:googlealerts/feed:5276736388444548121",
   "tag:google.com,2013:googlealerts/feed:17074889930318480045",
   "tag:google.com,2013:googlealerts/feed:16327616804239343035",
   "tag:google.com,2013:googlealerts/feed:10917746499590058240",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:11078575947911458288",
   "url:eltribunodejujuy.com/policiales/2026-12-8-23-57-0-cerca-del-rio-grande-hallan-el-cuerpo-de-un-hombre",
   "tag:google.com,2013:googlealerts/feed:5584469334607917937",
-  "url:eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras"
+  "url:eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras",
+  "tag:google.com,2013:googlealerts/feed:17418131905893149292",
+  "url:jujuyalmomento.com/movil-sanitario/gran-concurrencia-al-movil-sanitario-el-barrio-las-tipas-palpala-n210995",
+  "tag:google.com,2013:googlealerts/feed:2201046713075271069",
+  "url:actualidadtdf.com.ar/duki-anuncio-su-gira-por-las-23-provincias-de-la-argentina-y-comenzara-en-el-mes-de-marzo-en-ushuaia",
+  "tag:google.com,2013:googlealerts/feed:17604355388589475670",
+  "url:jujuydice.com.ar/noticias/jujuy-3/removieron-a-una-directora-de-una-escuela-rural-madres-cortaron-la-ruta-en-rechazo-a-la-medida-57577",
+  "tag:google.com,2013:googlealerts/feed:17279061581823689956",
+  "url:jujuyalmomento.com/control/circulaban-alcoholizados-y-se-fugaron-un-control-palpala-tenian-108-y-203-gl-n210987",
+  "tag:google.com,2013:googlealerts/feed:4836401508784144205",
+  "url:somosjujuy.com.ar/policiales/circulaban-estado-ebriedad-musica-alto-volumen-palpala-fueron-demorados-n128367"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13666,6 +13666,123 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras"
+  },
+  "4863d5fefd": {
+   "nota": {
+    "titulo": "Alta asistencia al móvil sanitario en Las Tipas, Palpalá",
+    "bajada": "Vecinos del barrio Las Tipas se congregaron desde temprano para recibir atención médica gratuita en el móvil sanitario del Ministerio de Salud.",
+    "cuerpo": "Desde las 6:30 de la mañana, vecinos del barrio Las Tipas formaron fila para acceder al móvil sanitario instalado en el SUM del sector. \n\nEl operativo, impulsado por el Ministerio de Salud y el equipo de Atención Primaria del Hospital Wenceslao Gallardo, ofreció consultas médicas, vacunación, farmacia y controles de salud sin costo. \n\nEl objetivo, según la autoridad sanitaria, es acercar la atención primaria a barrios en expansión que no cuentan con centros de salud propios.",
+    "seccion": "sociedad",
+    "copy_facebook": "🏥 Vecinos de Las Tipas esperaron desde las 6:30 para recibir consultas, vacunas y farmacia gratuitas. El móvil sanitario del Ministerio de Salud lleva la atención primaria al barrio. Conocé más en el enlace.",
+    "copy_instagram": "📍 Las Tipas, Palpalá\n🕡 Desde las 6:30, fila de vecinos\n🩺 Atención médica, vacunas y farmacia gratuitas\n👩‍⚕️ Salud al alcance del barrio",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Salud",
+     "#LasTipas",
+     "#MóvilSanitario"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del operativo"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/movil-sanitario/gran-concurrencia-al-movil-sanitario-el-barrio-las-tipas-palpala-n210995"
+  },
+  "b90d02720d": {
+   "nota": {
+    "titulo": "Duki lanza su gira por 23 provincias y arranca en Palpalá y Salta",
+    "bajada": "El rapero anunció una gira nacional que inicia en abril con shows en Palpalá (Jujuy) y Salta, dentro de un recorrido por 23 provincias.",
+    "cuerpo": "Duki anunció que realizará una gira por las 23 provincias de la Argentina, según informó Actualidad TDF.\n\nEl itinerario incluye una presentación el 1 de abril en el Estadio Olímpico de Palpalá, Jujuy, y otra el 3 de abril en el Estadio Delmi, Salta.\n\nLa gira está programada para comenzar en el mes de marzo, aunque la información disponible solo detalla los conciertos de abril; se esperan más fechas a medida que se confirme el calendario completo.\n\nSe invita al público a seguir los canales oficiales del artista para enterarse de los próximos shows.",
+    "seccion": "cultura",
+    "copy_facebook": "Duki confirmó una gira nacional por 23 provincias, con shows en Palpalá (1/4) y Salta (3/4). ¡Enterate de los detalles y no te pierdas los próximos conciertos! 🎤📅",
+    "copy_instagram": "Duki está de gira por Argentina 🎶\nPalpalá 1/4 y Salta 3/4\nMás fechas en camino\n¡Seguimos al ritmo del rap!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Salta",
+     "#Duki",
+     "#Gira",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar fecha exacta de inicio de la gira en marzo",
+     "Verificar lista completa de provincias que integran la gira"
+    ]
+   },
+   "fuente": "https://www.actualidadtdf.com.ar/duki-anuncio-su-gira-por-las-23-provincias-de-la-argentina-y-comenzara-en-el-mes-de-marzo-en-ushuaia/"
+  },
+  "3a8b86c630": {
+   "nota": {
+    "titulo": "Madres de Los Blancos bloquean la ruta por destituir a la directora de la escuela 273",
+    "bajada": "Madres de Los Blancos protestaron bloqueando la ruta tras la destitución de la directora de la escuela primaria Nº 273, medida que buscan revertir.",
+    "cuerpo": "Casi al finalizar el ciclo lectivo, un grupo de madres protagonizó un corte de ruta en Los Blancos, Palpalá, en rechazo a la destitución de la directora de la escuela primaria Nº 273 \"Francisco Antonio Rizzuto\" (según JujuyDice). \n\nSegún relataron, la medida surgió tras una denuncia del padre de un niño de nivel inicial, quien habría tenido un enfrentamiento con la directora, insultándola frente a los estudiantes e intentando golpear a dos menores. La comunidad educativa sostiene que la directora cumplía bien su labor y rechaza su apartamiento. \n\nLas madres apuntan a la supervisora de Educación Primaria, Claudia Pistán, como responsable de la decisión y denuncian un patrón de malos tratos, como comentarios de que los padres deberían tener más hijos para cubrir vacantes y el temor que genera en los niños al entrar al establecimiento. \n\nDespués de presentar la denuncia en la sede del Ministerio de Educación la semana pasada, el grupo de madres no recibió respuesta y advirtió que seguirán organizando cortes de ruta o presentándose en la cartera educativa para exigir la reversión de la medida.",
+    "seccion": "sociedad",
+    "copy_facebook": "Madres de Los Blancos bloquearon la ruta en Palpalá para exigir la reincorporación de la directora de la escuela 273 🚧. Según la comunidad, la medida se tomó por una denuncia del padre de un alumno y la intervención de la supervisora Claudia Pistán. Leé la nota completa (según JujuyDice).",
+    "copy_instagram": "🚧 Madres bloquean la ruta en Los Blancos.\nExigen la reincorporación de la directora de la escuela 273.\nDenuncian a la supervisora Claudia Pistán.\nSeguiremos informando.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#EscuelasRurales",
+     "#MadresEnAcción",
+     "#Educación",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Falta de respuesta oficial del Ministerio de Educación",
+     "No se indica la fecha exacta de la destitución",
+     "No se menciona el nombre de la directora destituida",
+     "No se detalla la autoridad que tomó la decisión de destitución"
+    ]
+   },
+   "fuente": "https://www.jujuydice.com.ar/noticias/jujuy-3/removieron-a-una-directora-de-una-escuela-rural-madres-cortaron-la-ruta-en-rechazo-a-la-medida-57577"
+  },
+  "43664f51bc": {
+   "nota": {
+    "titulo": "Detuvieron a dos conductores ebrios que huían de control en Palpalá",
+    "bajada": "Según la policía, la camioneta con sonido alto y sus ocupantes fueron interceptados tras huir de un control y presentaron alcoholemia de 1,08 y 2,03 g/L.",
+    "cuerpo": "Una alerta del 911 informó que un grupo de vehículos circulaba por la avenida Martijena, acompañado de una camioneta con un equipo de sonido de gran potencia que generaba ruidos molestos. \n\nLos efectivos motorizados detuvieron la camioneta, pero los ocupantes desobedieron la orden y continuaron el recorrido realizando maniobras peligrosas por distintas arterias. \n\nSe activó un seguimiento coordinado entre el Grupo de Operaciones Motorizadas y los móviles del Centro de Gestión para la Seguridad Ciudadana de la Unidad Regional Nº 8, logrando interceptar el vehículo en la intersección de Roque Alvarado y Pedro Castañeda, barrio Constitución. \n\nAl realizar la consulta en el Sistema Federal de Comunicaciones Policiales (SIFCOP) se detectó que uno de los involucrados tenía medidas restrictivas vigentes. El test de alcoholemia indicó niveles de 1,08 g/L y 2,03 g/L, por lo que se levantaron actas contravencionales, se trasladó a los detenidos a la dependencia policial y se secuestró la camioneta. (según Jujuy al Momento)",
+    "seccion": "policiales",
+    "copy_facebook": "Una camioneta con música a todo volumen y sus ocupantes intentaron evadir la autoridad en Palpalá 🚗💨. La policía los interceptó y les constató niveles de alcohol superiores a 1 g/L. Leé la nota completa.",
+    "copy_instagram": "🚔 Intervención policial en Palpalá\n📍 La camioneta con sonido alto intentó escapar\n🔎 Ambos conductores dieron positivo en alcoholemia (1,08 y 2,03 g/L)\n✅ Se registraron actas y se secuestró el vehículo",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#ControlVial",
+     "#Alcoholemia"
+    ],
+    "verificar": [
+     "Falta de datos sobre la identidad y edad de los conductores."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/control/circulaban-alcoholizados-y-se-fugaron-un-control-palpala-tenian-108-y-203-gl-n210987"
+  },
+  "71301ae979": {
+   "nota": {
+    "titulo": "Detuvieron a dos conductores ebrios con música a alto volumen en Palpalá",
+    "bajada": "Policía de Palpalá interceptó una camioneta que circulaba bajo los efectos del alcohol y con un equipo de sonido de alta densidad que generaba ruido molesto en la avenida Martijena.",
+    "cuerpo": "Personal del Centro de Gestión para la Seguridad Ciudadana de la Unidad Regional 8 de Palpalá recibió una alerta del 911 sobre un grupo de vehículos que circulaba por la avenida Martijena con una camioneta que transportaba un equipo de sonido de alta densidad.\n\nLos agentes detuvieron la camioneta, pero los ocupantes desobedecieron la orden y continuaron conduciendo de forma peligrosa, lo que motivó una persecución coordinada entre el Grupo de Operaciones Motorizadas y los móviles del Centro de Gestión.\n\nEn la intersección de las calles Roque Alvarado y Pedro Castañeda, el conductor aceptó detenerse; la prueba de alcoholemia mostró niveles de 1,08 g/L y 2,03 g/L, por encima del límite legal.\n\nSe levantaron actas por contravenciones y los dos involucrados fueron trasladados a la dependencia policial, mientras el vehículo fue incautado.",
+    "seccion": "policiales",
+    "copy_facebook": "Una camioneta con música a alto volumen fue detenida por la policía de Palpalá después de que sus ocupantes fueran sorprendidos conduciendo ebrios. El operativo incluyó una persecución y pruebas de alcoholemia que superaron el límite permitido. 🚔🔊 Lee la nota completa.",
+    "copy_instagram": "🚔 Detuvieron a dos conductores ebrios con música a todo volumen.\n👮‍♂️ La intervención se dio tras una alerta al 911 en la avenida Martijena.\nSe realizaron pruebas de alcoholemia con resultados de 1,08 g/L y 2,03 g/L.\nLos involucrados fueron llevados a la comisaría y el vehículo incautado.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#SeguridadCiudadana",
+     "#AvenidaMartijena"
+    ],
+    "verificar": [
+     "Falta el nombre y datos de identificación de los involucrados.",
+     "No se detalla la naturaleza de las medidas restrictivas que uno de los ocupantes tenía vigentes."
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/policiales/circulaban-estado-ebriedad-musica-alto-volumen-palpala-fueron-demorados-n128367"
   }
  },
  "offset": 914302099,
@@ -13782,11 +13899,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "arma detenidos fueron jujuy manipulaban replica tribuno",
-  "agredieron arbitro barrial batalla campal desataron final futbol palpala",
-  "creacion demoras explico presupuesto respaldo rivarola ruben viceintendente",
-  "900 acceder alto departamentos interesados torres",
-  "denuncias genero habilitaron oficinas palpala recepcion violencia",
   "centro civico denuncias genero habilitan palpala recepcion violencia",
   "jujuy momento palpala perdio pipi",
   "conductor imputaron involucrado motociclista muerte provincial ruta",
@@ -14181,7 +14293,12 @@
   "autos creditos dos jujuy ninera nombre prendarios tiene tribuno",
   "alcohol contramano jujuy manejaba sangre tribuno",
   "cerca cuerpo grande hallan hombre jujuy rio tribuno",
-  "abandono auto jujuy pasajeras taxista tres tribuno volco"
+  "abandono auto jujuy pasajeras taxista tres tribuno volco",
+  "barrio concurrencia gran jujuy momento movil palpala sanitario tipas",
+  "anuncio argentina comenzara duki gira marzo mes provincias",
+  "cortaron directora escuela madres medida rechazo removieron rural ruta",
+  "alcoholizados circulaban control fugaron palpala tenian",
+  "alto circulaban demorados ebriedad estado fueron musica palpala volumen"
  ],
  "cola_redes": [],
  "manuales": {
