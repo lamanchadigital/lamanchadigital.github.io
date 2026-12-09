@@ -13596,30 +13596,6 @@
    },
    "fuente": "https://airederadioweb.com.ar/nacionales/ataque-de-abejas-en-jujuy-hospitalizaron-a-un-nene-de-6-anos-y-murio-un-perro/"
   },
-  "7c790038a0": {
-   "nota": {
-    "titulo": "Hombre cayó del puente Spinola en Palpalá, lo atiende SAME",
-    "bajada": "Un hombre mayor de edad fue hallado tras una caída del puente Spinola sobre la avenida Libertad y recibió atención del SAME, según informó Que Pasa Jujuy.",
-    "cuerpo": "Un hombre fue encontrado después de haber caído del puente Spinola, a la altura de la avenida Libertad en Palpalá, alrededor de las 20:30 de este martes.\n\nEl SAME llegó al sitio y prestó asistencia al individuo, quien presentaba signos vitales al momento de la llegada.\n\nPersonal de la Seccional N° 23 también intervino para asegurar el área y registrar lo ocurrido. Hasta el momento no se han publicado detalles oficiales sobre la causa de la caída ni el estado de salud del hombre; se espera un informe de las autoridades.",
-    "seccion": "policiales",
-    "copy_facebook": "🔎 Un hombre cayó del puente Spinola en Palpalá y fue atendido por el SAME. 🚑 La policía de la Seccional 23 está investigando los hechos. Conocé más en el artículo.",
-    "copy_instagram": "Hombre cayó del puente Spinola en Palpalá.\nAtención del SAME y presencia policial.\nAún sin detalles sobre la causa.\nSeguí la nota completa. #LaManchaDigital",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Spinola",
-     "#SAME"
-    ],
-    "verificar": [
-     "Falta información oficial sobre la causa de la caída",
-     "Se desconoce el estado de salud actual del hombre",
-     "No hay datos sobre testigos o circunstancias exactas"
-    ]
-   },
-   "fuente": "https://www.quepasajujuy.com.ar/policiales/urgente-565/"
-  },
   "02afd065c0": {
    "nota": {
     "titulo": "Duki llegará a Palpalá el 1 de abril de 2027 dentro de su gira nacional",
@@ -13692,7 +13668,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-9-0-0-0-taxista-volco-con-su-auto-y-abandono-a-tres-pasajeras"
   }
  },
- "offset": 914302096,
+ "offset": 914302099,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -13793,7 +13769,7 @@
   "assets/fondos/sociedad/images (1).jpg": 7,
   "assets/fondos/sociedad/images (5).jpg": 7,
   "assets/fondos/sociedad/images (7).jpg": 7,
-  "assets/fondos/policiales/images (1).jpg": 6,
+  "assets/fondos/policiales/images (1).jpg": 7,
   "assets/fondos/resumen/images.jpg": 15,
   "assets/fondos/policiales/images (2).jpg": 6,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 17,
@@ -14207,7 +14183,25 @@
   "cerca cuerpo grande hallan hombre jujuy rio tribuno",
   "abandono auto jujuy pasajeras taxista tres tribuno volco"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Hombre cayó del puente Spinola en Palpalá, lo atiende SAME",
+   "url": "https://lamanchadigital.github.io/2026/12/09/hombre-cayo-del-puente-spinola-en-palpala-lo-atiende-same-e1ef.html",
+   "imagen": "/assets/placas/2026-12-09-hombre-cayo-del-puente-spinola-en-palpala-lo-atiende-same-e1ef.jpg",
+   "copy_facebook": "🔎 Un hombre cayó del puente Spinola en Palpalá y fue atendido por el SAME. 🚑 La policía de la Seccional 23 está investigando los hechos. Conocé más en el artículo.",
+   "copy_instagram": "Hombre cayó del puente Spinola en Palpalá.\nAtención del SAME y presencia policial.\nAún sin detalles sobre la causa.\nSeguí la nota completa. #LaManchaDigital",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Spinola",
+    "#SAME"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
