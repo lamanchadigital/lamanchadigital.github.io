@@ -13902,31 +13902,6 @@
    },
    "fuente": "https://www.lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes"
   },
-  "77e3b1d02a": {
-   "nota": {
-    "titulo": "Investigan la caída de un hombre de 56 años desde el puente Espínola",
-    "bajada": "Un hombre de 56 años quedó grave tras saltar del puente Espínola en Palpalá y sigue internado mientras la Brigada de Investigaciones trata de esclarecer los hechos.",
-    "cuerpo": "Un hombre de 56 años se habría arrojado desde el puente Espínola en la noche del martes, alrededor de las 20:30, según informó la comisaría de la Unidad Regional N.º 8. Una mujer llamó al 911 al observar la caída y un móvil policial que patrullaba la zona llegó rápidamente al lugar, encontrando al hombre con una importante pérdida de sangre en la cabeza y múltiples lesiones corporales (según La Voz de Jujuy).\\n\\nEl personal del SAME atendió al herido y lo trasladó de urgencia al hospital Pablo Soria de San Salvador de Jujuy, donde permanece internado con asistencia respiratoria mecánica. Las lesiones incluyen un pulmón colapsado, fractura de una vértebra, una rodilla y otras lesiones de consideración.\\n\\nLa Brigada de Investigaciones tomó la evidencia encontrada en el sitio, entre la que se registraron rastros de sangre en una de las escaleras del puente y un objeto cortante. Se está revisando el material de las cámaras de seguridad, se realizan entrevistas a testigos y a familiares del afectado, con el objetivo de reconstruir los hechos.\\n\\nHasta el momento no se ha determinado oficialmente qué motivó el salto ni las circunstancias exactas del episodio; la investigación continúa para esclarecerlo.",
-    "seccion": "policiales",
-    "copy_facebook": "Un hombre de 56 años quedó gravemente herido tras saltar del puente Espínola y sigue internado. La policía investiga las causas del hecho. 🕵️‍♂️📹",
-    "copy_instagram": "👤 Hombre de 56 años cayó del puente Espínola.\n🚑 Internado en estado delicado.\n🔎 Policía investiga el suceso.\n#Palpalá #Jujuy",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#PuenteEspinola",
-     "#Investigación",
-     "#Policiales"
-    ],
-    "verificar": [
-     "Motivo exacto por el cual el hombre se arrojó desde el puente",
-     "Identidad de la mujer que alertó al 911",
-     "Resultado de los exámenes médicos o autopsia",
-     "Si hubo testigos presenciales adicionales"
-    ]
-   },
-   "fuente": "https://www.lavozdejujuy.com/grilla-1/investigan-las-circunstancias-en-las-que-un-hombre-cayo-desde-el-puente-espinola-permanece-internado-en-estado-delicado"
-  },
   "69e23f808a": {
    "nota": {
     "titulo": "Independiente celebra una nueva fiesta del tenis de mesa",
@@ -14138,7 +14113,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
   }
  },
- "offset": 914302104,
+ "offset": 914302107,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14222,7 +14197,7 @@
   "assets/fondos/cultura/images (7).jpg": 3,
   "assets/fondos/policiales/images (3).jpg": 6,
   "assets/fondos/policiales/images.jpg": 6,
-  "assets/fondos/policiales/images (5).jpg": 6,
+  "assets/fondos/policiales/images (5).jpg": 7,
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 6,
   "assets/fondos/deportes/images (6).jpg": 4,
@@ -14653,7 +14628,42 @@
   "botellazo detenido jujuy propino transeunte tribuno",
   "agredido cabeza joven jujuy piedra robo tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: jueves 10 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-10-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 10 de diciembre:\n\n🌡️ Mínima 19° · Máxima 28°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 10 de diciembre:\n\n🌡️ Mínima 19° · Máxima 28°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Investigan la caída de un hombre de 56 años desde el puente Espínola",
+   "url": "https://lamanchadigital.github.io/2026/12/10/investigan-la-caida-de-un-hombre-de-56-anos-desde-el-puente-46df.html",
+   "imagen": "/assets/placas/2026-12-10-investigan-la-caida-de-un-hombre-de-56-anos-desde-el-puente-46df.jpg",
+   "copy_facebook": "Un hombre de 56 años quedó gravemente herido tras saltar del puente Espínola y sigue internado. La policía investiga las causas del hecho. 🕵️‍♂️📹",
+   "copy_instagram": "👤 Hombre de 56 años cayó del puente Espínola.\n🚑 Internado en estado delicado.\n🔎 Policía investiga el suceso.\n#Palpalá #Jujuy",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#PuenteEspinola",
+    "#Investigación",
+    "#Policiales"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -14982,23 +14992,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261210": {
-   "titulo": "El tiempo en Palpalá: jueves 10 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-10-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 10 de diciembre:\n\n🌡️ Mínima 19° · Máxima 28°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 10 de diciembre:\n\n🌡️ Mínima 19° · Máxima 28°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
