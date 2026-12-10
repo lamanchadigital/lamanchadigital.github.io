@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17292015317021884148",
-  "tag:google.com,2013:googlealerts/feed:2187662914839027377",
-  "tag:google.com,2013:googlealerts/feed:13048064599339938375",
-  "tag:google.com,2013:googlealerts/feed:5732105361481099572",
-  "tag:google.com,2013:googlealerts/feed:8294117456755176830",
-  "tag:google.com,2013:googlealerts/feed:15127448324378566135",
-  "tag:google.com,2013:googlealerts/feed:58506863690019098",
-  "tag:google.com,2013:googlealerts/feed:13477945477013536987",
   "tag:google.com,2013:googlealerts/feed:13623390869859626444",
   "tag:google.com,2013:googlealerts/feed:5407927356364119714",
   "tag:google.com,2013:googlealerts/feed:4696600651720781763",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:2807063792126012431",
   "url:eltribunodejujuy.com/nota/2026-12-10-4-50-0-propino-un-botellazo-a-un-transeunte-y-fue-detenido",
   "tag:google.com,2013:googlealerts/feed:12324235183168292955",
-  "url:eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
+  "url:eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo",
+  "tag:google.com,2013:googlealerts/feed:8110859974949108403",
+  "url:jujuyalmomento.com/anses/el-movil-anses-llego-al-barrio-las-tipas-palpala-n211042",
+  "tag:google.com,2013:googlealerts/feed:12672365070588557983",
+  "url:jujuyalmomento.com/compras/hicieron-compras-700000-una-tarjeta-extraviada-palpala-n211039",
+  "tag:google.com,2013:googlealerts/feed:9930783406969433827",
+  "url:quepasajujuy.com.ar/policiales/avisamos-y-nadie-vino-el-incendio-de-un-camion-en-palpala-que-los-vecinos-veian-venir",
+  "tag:google.com,2013:googlealerts/feed:15166651837722603804",
+  "url:lagaceta.com.ar/nota/1166403/sociedad/enjambre-ataco-nene-mato-perro-denuncian-hay-colmena-peligrosa-desde-hace-anos.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14014,6 +14014,107 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
+  },
+  "9fb36e2037": {
+   "nota": {
+    "titulo": "El móvil de ANSES llega al barrio Las Tipas de Palpalá",
+    "bajada": "El organismo llevó un camión de atención a los vecinos para agilizar trámites y evitar desplazamientos a la capital.",
+    "cuerpo": "El vecino Enrique Condorí contó que el operativo se coordinó con los concejales Rodrigo Reynaga y Alicia Zerpa, con la intención de que los residentes no tengan que viajar hasta San Salvador de Jujuy y sufran los costos y el tiempo de traslado. (según Jujuy al Momento)\n\nA través de los grupos vecinales se informó que el móvil atendió consultas sobre asignaciones familiares y universales, presentó certificados de escolaridad, gestionó trámites vinculados al CUIL y brindó asesoramiento general sobre cobros.\n\nEl camión estuvo disponible hasta las 14:00, pero el encargado indicó que, si la demanda lo requiere, podría prolongar la atención. Además, se evaluará una posible nueva visita en las próximas semanas según la concurrencia y las necesidades del sector.",
+    "seccion": "sociedad",
+    "copy_facebook": "El móvil de ANSES estuvo en Las Tipas y permitió a los vecinos hacer sus trámites sin ir a San Salvador de Jujuy. Se ofrecieron consultas de asignaciones, certificados y CUIL. 📋🚐",
+    "copy_instagram": "📍El móvil de ANSES pasó por Las Tipas.\n✅ Trámites de asignaciones, CUIL y certificados.\n🕑 Horario hasta las 14:00, con posible ampliación.\n🔜 Evaluan una nueva visita.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ANSES",
+     "#LasTipas",
+     "#Trámites",
+     "#Barrio"
+    ],
+    "verificar": [
+     "Fecha exacta del operativo no se indica",
+     "Confirmación oficial de la nueva jornada del móvil de ANSES"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/anses/el-movil-anses-llego-al-barrio-las-tipas-palpala-n211042"
+  },
+  "e01fb8412b": {
+   "nota": {
+    "titulo": "Detuvieron a dos mujeres por compras de $700.000 con tarjeta extraviada en Palpalá",
+    "bajada": "La Seccional 23 detuvo a dos mujeres en el barrio San Martín tras rastrear compras de $700.000 realizadas con una tarjeta de débito que la titular había reportado como perdida.",
+    "cuerpo": "Una mujer denunció ante la Seccional Nº 23 haber extraviado su tarjeta de débito luego de usar un cajero automático y, al revisar sus movimientos, detectó compras en varios comercios de Palpalá.\n\nEl Grupo Dinámico de Prevención del delito, junto a la denunciante, revisó los locales implicados, tomó descripciones y registros de cámara, y enfocó la búsqueda en dos mujeres del barrio San Martín. En la requisa autorizada por la fiscalía, se incautó la tarjeta entre las pertenencias de una de ellas y ambas fueron puestas a disposición de la Justicia.\n\nSegún las fuentes policiales, los comercios deben solicitar el DNI junto a la tarjeta para verificar la identidad del comprador. Mientras tanto, la Brigada de Investigaciones y los bancos continúan analizando la procedencia de los fondos y los pagos a los comercios, y la justicia investiga posibles vínculos entre los establecimientos y las detenidas.",
+    "seccion": "policiales",
+    "copy_facebook": "Una denuncia por tarjeta perdida llevó a la policía a detener a dos mujeres que habrían gastado $700.000 en comercios de Palpalá. La investigación sigue en curso. 🔎💳",
+    "copy_instagram": "📍 Palpalá, Jujuy\n🔎 Dos mujeres detenidas por compras con tarjeta extraviada\n💰 Se rastrearon $700.000 en varios comercios\n🕵️‍♀️ La investigación continúa",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#TarjetaExtraviada",
+     "#Compras",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Confirmar si los fondos fueron devueltos a la titular de la tarjeta",
+     "Precisar si existen pruebas de vinculación entre los comercios y las dos mujeres detenidas"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/compras/hicieron-compras-700000-una-tarjeta-extraviada-palpala-n211039"
+  },
+  "7b5202c5b1": {
+   "nota": {
+    "titulo": "Incendio de un camión en Ciudadela (Palpalá) que vecinos ya habían alertado",
+    "bajada": "El jueves 10 de diciembre, un camión estacionado se incendió en el barrio Ciudadela y las llamas alcanzaron el cableado, pese a los avisos previos de los vecinos a la policía.",
+    "cuerpo": "El pasado jueves 10 de diciembre, en el barrio Ciudadela de Palpalá, un camión que estaba estacionado prendió fuego y las llamas llegaron hasta el cableado del tendido de servicios.\n\nSegún relato de un vecino, el vehículo era frecuentado por personas en situación de calle y la comunidad había comunicado en varias ocasiones a la policía la situación, sin recibir respuesta.\n\nEl incendio obligó a la intervención de Bomberos y efectivos policiales por el riesgo que representaba el contacto con la infraestructura eléctrica.\n\nHasta el momento no se ha comunicado la causa del fuego ni si hubo personas lesionadas, y se desconocen los posibles cortes de servicio derivados del daño a los cables.\n\nLas autoridades no han aclarado de quién es el camión ni por cuánto tiempo llevaba allí estacionado, preguntas que siguen sin respuesta.",
+    "seccion": "policiales",
+    "copy_facebook": "Un camión se incendió en Ciudadela y las llamas alcanzaron el cableado, pese a los avisos de los vecinos a la policía. Hasta ahora no se conoce la causa ni si hubo heridos. 🔥📲",
+    "copy_instagram": "🔥 Camión se incendia en Ciudadela, toca cables eléctricos.\nVecinos habían alertado a la policía sin respuesta.\nBomberos y policías controlan la llama.\nAún se desconocen causas y posibles cortes.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Ciudadela",
+     "#Incendio",
+     "#Bomberos"
+    ],
+    "verificar": [
+     "Identidad y titularidad del camión incendiado",
+     "Causa del incendio del camión",
+     "Si hubo heridos o víctimas",
+     "Si se produjeron cortes de servicio por el daño al cableado",
+     "Respuesta concreta de la policía a los avisos de los vecinos"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/avisamos-y-nadie-vino-el-incendio-de-un-camion-en-palpala-que-los-vecinos-veian-venir/"
+  },
+  "02f8448ee1": {
+   "nota": {
+    "titulo": "Enjambre de abejas hiere a un niño y mata a un perro en Palpalá",
+    "bajada": "Un enjambre que había colonizado postes de alta tensión en el barrio 18 de Noviembre atacó a un niño de seis años y a un perro, dejando al menor hospitalizado y reavivando la demanda vecinal de retirar la colmena.",
+    "cuerpo": "Un enjambre descendió inesperadamente sobre la calle Pachi Gorriti, donde un niño de seis años caminaba con su madre, provocando que ambos buscaran refugio en la casa de una vecina. En el mismo momento, un perro que se encontraba en la zona recibió el ataque y falleció.\n\nEl menor fue trasladado a un centro de salud, donde le atendieron por picaduras, reacción alérgica, ronchas y dolor de cabeza. Tras observación, recibió el alta en la madrugada y su familia lo mudó temporalmente a otra vivienda por temor a un nuevo episodio.\n\nLos vecinos del barrio 18 de Noviembre afirman que la colmena está instalada desde hace dos o tres años en dos postes de cemento de alta tensión y que sus denuncias anteriores no fueron atendidas. Reclaman a la empresa eléctrica EJESA la remoción definitiva del panal.\n\nBomberos, efectivos policiales y personal de Defensa Civil intervinieron en el lugar para asistir a los afectados y para gestionar la solicitud de retiro de la colmena ante la distribuidora de energía.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un enjambre de abejas que habitaba postes de alta tensión atacó a un niño y a un perro en Palpalá, dejando al pequeño en el hospital. Vecinos exigen que la empresa eléctrica retire la colmena para evitar nuevos incidentes 🐝🚑",
+    "copy_instagram": "⚠️ En Palpalá un enjambre de abejas atacó a un niño de 6 años y mató a un perro.\nEl menor estuvo en observación y ya recibió el alta.\nVecinos piden a EJESA la retirada de la colmena que lleva años en postes.\n#Seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#Abejas",
+     "#EJESA",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Fecha exacta del incidente no especificada",
+     "Identidad y características del perro fallecido",
+     "Declaración oficial de la empresa eléctrica EJESA sobre la remoción",
+     "Número estimado de abejas del enjambre",
+     "Historial de incidentes previos con la misma colmena"
+    ]
+   },
+   "fuente": "https://www.lagaceta.com.ar/nota/1166403/sociedad/enjambre-ataco-nene-mato-perro-denuncian-hay-colmena-peligrosa-desde-hace-anos.html"
   }
  },
  "offset": 914302120,
@@ -14130,10 +14231,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "blanco conductor detuvieron involucrado maidana melinda muerte rio",
-  "ate crecimiento destaca jujuy provincial territorio",
-  "cedems descarta fuerza jujuy medidas momento paritarias retomar",
-  "apelan blanca cena comunitario palpala ropero solidaridad traves vecinal",
   "accidente buscan hombre palpala pelea testigos vida violento",
   "ante arbitro concepcion final ida norte region rivero zapla",
   "2027 jujuy momento palpala plazo presentar presupuesto vencio",
@@ -14529,7 +14626,11 @@
   "auditoria avanza control interna isj medidas nuevas prestaciones",
   "ablaciones alcanzo ano jujuy nuevo organos procedimiento",
   "botellazo detenido jujuy propino transeunte tribuno",
-  "agredido cabeza joven jujuy piedra robo tribuno"
+  "agredido cabeza joven jujuy piedra robo tribuno",
+  "anses barrio jujuy llego momento movil palpala tipas",
+  "000 700 compras extraviada hicieron jujuy momento palpala tarjeta",
+  "avisamos camion incendio nadie palpala vecinos veian venir vino",
+  "ataco colmena denuncian enjambre mato nene peligrosa perro"
  ],
  "cola_redes": [],
  "manuales": {
