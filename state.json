@@ -14042,52 +14042,6 @@
    },
    "fuente": "https://www.jujuyaldia.com.ar/2026/12/09/el-isj-avanza-con-una-auditoria-interna-y-nuevas-medidas-de-control-sobre-las-prestaciones/"
   },
-  "87be67601e": {
-   "nota": {
-    "titulo": "Jujuy registra 93 ablaciones de órganos en lo que va del año",
-    "bajada": "El nuevo procedimiento en el Hospital Pablo Soria permitió alcanzar 93 donaciones en 2026, según el Ministerio de Salud.",
-    "cuerpo": "San Salvador de Jujuy, a través del Hospital Pablo Soria, alcanzó 93 ablaciones de órganos en lo que va del año, sumando la participación de los sectores público y privado.\n\nLas campañas de sensibilización realizadas durante todo el año involucraron equipos de salud, instituciones educativas, deportivas, culturales y civiles, reforzando la información sobre la importancia de la donación y manteniendo la capacitación constante de los profesionales.\n\nQuienes deseen más información pueden acercarse al Centro Único Coordinador de Ablación e Implante de Jujuy (CUCAIJUY), en Güemes 1360, San Salvador de Jujuy, o llamar al 388 4221228.",
-    "seccion": "sociedad",
-    "copy_facebook": "Jujuy suma 93 ablaciones de órganos en 2026 gracias a un nuevo procedimiento en el Hospital Pablo Soria 🫀. La comunidad y las instituciones se unieron para impulsar la donación 💙. Leé la nota completa.",
-    "copy_instagram": "🔹 93 ablaciones de órganos en 2026\n🔹 Nuevo protocolo en Hospital Pablo Soria\n🔹 Campañas de sensibilización en la provincia\n🔹 Consultas en CUCAIJUY (Güemes 1360) 🩺",
-    "hashtags": [
-     "#Jujuy",
-     "#Organos",
-     "#Donación",
-     "#Salud",
-     "#LaManchaDigital",
-     "#SanSalvadorDeJujuy",
-     "#Transplante"
-    ],
-    "verificar": [
-     "Confirmar que el año mencionado (2026) corresponde al periodo actual de la estadística."
-    ]
-   },
-   "fuente": "https://www.somosjujuy.com.ar/jujuy/con-nuevo-procedimiento-jujuy-alcanzo-93-ablaciones-organos-lo-va-ano-n128380"
-  },
-  "39f5a7a8cf": {
-   "nota": {
-    "titulo": "Detuvieron a un joven de 29 años tras propinar un botellazo en la cabeza a un transeúnte",
-    "bajada": "Según El Tribuno de Jujuy, el agresor fue capturado en el barrio 18 de Noviembre y puesto a disposición judicial.",
-    "cuerpo": "En la ciudad de Palpalá, provincia de Jujuy, el hecho se registró alrededor de las 13:30 en la calle Combate de Humahuaca, cerca de la intersección con Agustín Dávila, en el barrio 18 de Noviembre.\n\nUn joven de 29 años interceptó a un transeúnte de 45 años y, ante la negativa de entregarle sus pertenencias, le lanzó una botella de vidrio contra la cabeza. Testigos redujeron al agresor en el lugar y la policía lo trasladó a la Seccional 51°, donde quedó a disposición de la justicia. La víctima sufrió una herida cortante en la frente y fue trasladada al Hospital Pablo Soria por personal del SAME; posteriormente presentó la denuncia correspondiente.",
-    "seccion": "policiales",
-    "copy_facebook": "Un joven de 29 años fue detenido después de atacar con una botella a un transeúnte en la calle Combate de Humahuaca, barrio 18 de Noviembre. La víctima requirió atención hospitalaria. 👉 Lee la nota completa en nuestro sitio. 🔎",
-    "copy_instagram": "👤 Joven de 29 años detenido por un botellazo.\n📍 Barrio 18 de Noviembre, Palpalá.\n🚑 Víctima con herida en la frente, trasladada al hospital.\n🕵️‍♂️ Caso sigue en la Seccional 51°.",
-    "hashtags": [
-     "#Jujuy",
-     "#Palpalá",
-     "#Policiales",
-     "#Sociedad",
-     "#Violencia",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Confirmar el número de expediente judicial del caso",
-     "Verificar si la víctima requirió intervención quirúrgica"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/nota/2026-12-10-4-50-0-propino-un-botellazo-a-un-transeunte-y-fue-detenido"
-  },
   "6307a0e002": {
    "nota": {
     "titulo": "Joven agredido con piedra en la cabeza durante robo en la avenida Las Vicuñas",
@@ -14113,7 +14067,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
   }
  },
- "offset": 914302107,
+ "offset": 914302117,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14184,7 +14138,7 @@
   "assets/fondos/sociedad/escuela.jpg": 7,
   "assets/fondos/politica/politica2.jpg": 4,
   "assets/fondos/politica/politica9.jpg": 4,
-  "assets/fondos/sociedad/calle.jpg": 7,
+  "assets/fondos/sociedad/calle.jpg": 8,
   "assets/fondos/deportes/deportes3.jpg": 3,
   "assets/fondos/deportes/deportes5.jpg": 5,
   "assets/fondos/deportes/deportes4.jpg": 4,
@@ -14220,7 +14174,7 @@
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 18,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 6,
-  "assets/fondos/policiales/images (6).jpg": 6,
+  "assets/fondos/policiales/images (6).jpg": 7,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
   "assets/fondos/cultura/images (2).jpg": 3,
@@ -14628,7 +14582,43 @@
   "botellazo detenido jujuy propino transeunte tribuno",
   "agredido cabeza joven jujuy piedra robo tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Detuvieron a un joven de 29 años tras propinar un botellazo en la cabeza a un transeúnte",
+   "url": "https://lamanchadigital.github.io/2026/12/10/detuvieron-a-un-joven-de-29-anos-tras-propinar-un-botellazo-6556.html",
+   "imagen": "/assets/placas/2026-12-10-detuvieron-a-un-joven-de-29-anos-tras-propinar-un-botellazo-6556.jpg",
+   "copy_facebook": "Un joven de 29 años fue detenido después de atacar con una botella a un transeúnte en la calle Combate de Humahuaca, barrio 18 de Noviembre. La víctima requirió atención hospitalaria. 👉 Lee la nota completa en nuestro sitio. 🔎",
+   "copy_instagram": "👤 Joven de 29 años detenido por un botellazo.\n📍 Barrio 18 de Noviembre, Palpalá.\n🚑 Víctima con herida en la frente, trasladada al hospital.\n🕵️‍♂️ Caso sigue en la Seccional 51°.",
+   "hashtags": [
+    "#Jujuy",
+    "#Palpalá",
+    "#Policiales",
+    "#Sociedad",
+    "#Violencia",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Jujuy registra 93 ablaciones de órganos en lo que va del año",
+   "url": "https://lamanchadigital.github.io/2026/12/10/jujuy-registra-93-ablaciones-de-organos-en-lo-que-va-del-ano-b639.html",
+   "imagen": "/assets/placas/2026-12-10-jujuy-registra-93-ablaciones-de-organos-en-lo-que-va-del-ano-b639.jpg",
+   "copy_facebook": "Jujuy suma 93 ablaciones de órganos en 2026 gracias a un nuevo procedimiento en el Hospital Pablo Soria 🫀. La comunidad y las instituciones se unieron para impulsar la donación 💙. Leé la nota completa.",
+   "copy_instagram": "🔹 93 ablaciones de órganos en 2026\n🔹 Nuevo protocolo en Hospital Pablo Soria\n🔹 Campañas de sensibilización en la provincia\n🔹 Consultas en CUCAIJUY (Güemes 1360) 🩺",
+   "hashtags": [
+    "#Jujuy",
+    "#Organos",
+    "#Donación",
+    "#Salud",
+    "#LaManchaDigital",
+    "#SanSalvadorDeJujuy",
+    "#Transplante"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
