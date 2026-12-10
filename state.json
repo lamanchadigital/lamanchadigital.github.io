@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:1675876989587795620",
-  "tag:google.com,2013:googlealerts/feed:4820666606042805776",
-  "tag:google.com,2013:googlealerts/feed:5408554457884280190",
-  "tag:google.com,2013:googlealerts/feed:9286147637578943009",
-  "tag:google.com,2013:googlealerts/feed:13121084324071111003",
-  "tag:google.com,2013:googlealerts/feed:18102929843295407063",
-  "tag:google.com,2013:googlealerts/feed:3479695862886921212",
-  "tag:google.com,2013:googlealerts/feed:15048193876111135402",
-  "tag:google.com,2013:googlealerts/feed:1188030370052955498",
-  "tag:google.com,2013:googlealerts/feed:11635598859637611763",
-  "tag:google.com,2013:googlealerts/feed:13830203700580400421",
-  "tag:google.com,2013:googlealerts/feed:12401335817018465550",
-  "tag:google.com,2013:googlealerts/feed:15133258239303405934",
-  "tag:google.com,2013:googlealerts/feed:8698686720793054285",
-  "tag:google.com,2013:googlealerts/feed:11592234574625446122",
-  "tag:google.com,2013:googlealerts/feed:4496224471806398902",
-  "tag:google.com,2013:googlealerts/feed:8072619237866820814",
-  "tag:google.com,2013:googlealerts/feed:7199565301071428204",
-  "tag:google.com,2013:googlealerts/feed:11937874763769104623",
-  "tag:google.com,2013:googlealerts/feed:17054988794954364414",
   "tag:google.com,2013:googlealerts/feed:17292015317021884148",
   "tag:google.com,2013:googlealerts/feed:2187662914839027377",
   "tag:google.com,2013:googlealerts/feed:13048064599339938375",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:1583643133208744667",
   "url:elonce.com/temas/palpala",
   "tag:google.com,2013:googlealerts/feed:18329342266647794389",
-  "url:lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes"
+  "url:lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes",
+  "tag:google.com,2013:googlealerts/feed:1686163614168332294",
+  "url:lavozdejujuy.com/grilla-1/investigan-las-circunstancias-en-las-que-un-hombre-cayo-desde-el-puente-espinola-permanece-internado-en-estado-delicado",
+  "tag:google.com,2013:googlealerts/feed:1495095852533661770",
+  "url:jujuyalmomento.com/tenis-mesa/independiente-recibio-una-nueva-fiesta-del-tenis-mesa-n210973",
+  "tag:google.com,2013:googlealerts/feed:16537978108276766044",
+  "url:diariohuarpe.com/nota/un-nino-de-seis-anos-termino-en-el-hospital-tras-un-ataque-de-abejas-20261298350",
+  "tag:google.com,2013:googlealerts/feed:2266838970224185346",
+  "url:radiomitre.cienradios.com/sociedad/horror-en-jujuy-un-enjambre-de-abejas-ataco-a-un-nene-de-6-anos-y-murio-un-perro",
+  "tag:google.com,2013:googlealerts/feed:5574736236163688923",
+  "url:lavozdejujuy.com/tags/escuelas-secundarias-con-sobredemanda",
+  "tag:google.com,2013:googlealerts/feed:15346565735152261438",
+  "url:noticiasdebariloche.com.ar/una-integrante-de-la-onu-visito-maimara-el-pueblo-de-jujuy-premiado-como-destino-turistico",
+  "tag:google.com,2013:googlealerts/feed:13301866881443499593",
+  "url:jujuyaldia.com.ar/2026/12/09/el-isj-avanza-con-una-auditoria-interna-y-nuevas-medidas-de-control-sobre-las-prestaciones",
+  "tag:google.com,2013:googlealerts/feed:11875905848302890428",
+  "url:somosjujuy.com.ar/jujuy/con-nuevo-procedimiento-jujuy-alcanzo-93-ablaciones-organos-lo-va-ano-n128380",
+  "tag:google.com,2013:googlealerts/feed:2807063792126012431",
+  "url:eltribunodejujuy.com/nota/2026-12-10-4-50-0-propino-un-botellazo-a-un-transeunte-y-fue-detenido",
+  "tag:google.com,2013:googlealerts/feed:12324235183168292955",
+  "url:eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13901,6 +13901,241 @@
     ]
    },
    "fuente": "https://www.lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes"
+  },
+  "77e3b1d02a": {
+   "nota": {
+    "titulo": "Investigan la caída de un hombre de 56 años desde el puente Espínola",
+    "bajada": "Un hombre de 56 años quedó grave tras saltar del puente Espínola en Palpalá y sigue internado mientras la Brigada de Investigaciones trata de esclarecer los hechos.",
+    "cuerpo": "Un hombre de 56 años se habría arrojado desde el puente Espínola en la noche del martes, alrededor de las 20:30, según informó la comisaría de la Unidad Regional N.º 8. Una mujer llamó al 911 al observar la caída y un móvil policial que patrullaba la zona llegó rápidamente al lugar, encontrando al hombre con una importante pérdida de sangre en la cabeza y múltiples lesiones corporales (según La Voz de Jujuy).\\n\\nEl personal del SAME atendió al herido y lo trasladó de urgencia al hospital Pablo Soria de San Salvador de Jujuy, donde permanece internado con asistencia respiratoria mecánica. Las lesiones incluyen un pulmón colapsado, fractura de una vértebra, una rodilla y otras lesiones de consideración.\\n\\nLa Brigada de Investigaciones tomó la evidencia encontrada en el sitio, entre la que se registraron rastros de sangre en una de las escaleras del puente y un objeto cortante. Se está revisando el material de las cámaras de seguridad, se realizan entrevistas a testigos y a familiares del afectado, con el objetivo de reconstruir los hechos.\\n\\nHasta el momento no se ha determinado oficialmente qué motivó el salto ni las circunstancias exactas del episodio; la investigación continúa para esclarecerlo.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre de 56 años quedó gravemente herido tras saltar del puente Espínola y sigue internado. La policía investiga las causas del hecho. 🕵️‍♂️📹",
+    "copy_instagram": "👤 Hombre de 56 años cayó del puente Espínola.\n🚑 Internado en estado delicado.\n🔎 Policía investiga el suceso.\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PuenteEspinola",
+     "#Investigación",
+     "#Policiales"
+    ],
+    "verificar": [
+     "Motivo exacto por el cual el hombre se arrojó desde el puente",
+     "Identidad de la mujer que alertó al 911",
+     "Resultado de los exámenes médicos o autopsia",
+     "Si hubo testigos presenciales adicionales"
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-1/investigan-las-circunstancias-en-las-que-un-hombre-cayo-desde-el-puente-espinola-permanece-internado-en-estado-delicado"
+  },
+  "69e23f808a": {
+   "nota": {
+    "titulo": "Independiente celebra una nueva fiesta del tenis de mesa",
+    "bajada": "El torneo provincial se realizó en Palpalá con destacados ganadores en las cuatro categorías, según informó Jujuy Al Momento.",
+    "cuerpo": "En Palpalá se realizó la nueva edición del Circuito Provincial de tenis de mesa, con participación de jugadores de distintas localidades de la región, según informó Jujuy Al Momento.\n\nEn la Primera categoría ganó Lautaro Vilca (Palpalá), seguido por Carlos Guzmán (Libertador) y Gonzalo Girón (El Carmen); Joel Sabarza (Perico) quedó en cuarto lugar.\n\nEn la Segunda categoría el primer puesto lo obtuvo Camilo Rojas, representante de Bolivia; Natael Veliz (El Carmen) quedó segundo, Danilo Farfán (San Salvador) tercero y Clarita Arenas (capital jujeña) cuarta.\n\nEn la Tercera categoría se consagró Stefano Hiruela, con Pilar Gallardo (Salta) como segunda y Fedra Caucota y Francisco Maestro (San Salvador) completando el podio. En la Cuarta, Milo Hiruela se quedó con el primer lugar, seguido por Isabel Ibarra (Bolivia) y Bianca Aguirre (San Salvador), con Lorenzo Fernández también de San Salvador en cuarto.\n\nLa próxima jornada del circuito será el domingo 13 de diciembre en el Club Talleres de Perico, donde continuará la competencia con una nueva convocatoria. La disciplina sigue sumando participantes y consolidando su crecimiento en la provincia.",
+    "seccion": "deportes",
+    "copy_facebook": "El Circuito Provincial de tenis de mesa volvió a Palpalá con una gran participación de la región 🎾. Lautaro Vilca se consagró campeón en Primera y se confirmó la siguiente fecha para el 13 de diciembre en Perico 🎉. Enterate de todos los resultados en el enlace.",
+    "copy_instagram": "Lautaro Vilca (Palpalá) ganó la categoría Primera 🏆\nCamilo Rojas (Bolivia) se llevó el primer puesto en Segunda 🌟\nPróxima ronda: 13 de diciembre en Club Talleres de Perico",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#TenisDeMesa",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#CircuitoProvincial"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/tenis-mesa/independiente-recibio-una-nueva-fiesta-del-tenis-mesa-n210973"
+  },
+  "cd88ca7311": {
+   "nota": {
+    "titulo": "Niño de 6 años hospitalizado tras ataque de abejas en Palpalá",
+    "bajada": "Un niño de seis años fue picado por un enjambre de abejas mientras caminaba con su madre en la calle Pachi Gorriti y tuvo que ser atendido en un hospital.",
+    "cuerpo": "Según informó Diario Huarpe, un niño de seis años fue picado por un enjambre de abejas mientras caminaba con su madre por la calle Pachi Gorriti, en Palpalá, Jujuy. Las picaduras se concentraron en la cabeza y los brazos, provocaron una reacción alérgica, ronchas y dolor de cabeza, y lo obligaron a ser trasladado a un hospital, donde recibió el alta durante la madrugada.\n\nEl episodio generó preocupación entre los vecinos, que afirman que una colmena se ha instalado hace dos o tres años en dos postes de cemento de alta tensión de la calle. Además del menor, otro adulto mayor recibió múltiples picaduras y un perro atado falleció después del ataque.\n\nBomberos, policías y una ambulancia acudieron al lugar. Los residentes gestionaron la intervención ante Defensa Civil y la empresa distribuidora de energía EJESA, que tomó fotos del poste y prometió volver por la noche, cuando la actividad de las abejas disminuya, para evaluar una posible remoción.\n\nLos vecinos siguen exigiendo una respuesta rápida, pues la zona es de alta circulación familiar y el riesgo persiste mientras el enjambre no sea retirado.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un niño de 6 años fue atacado por un enjambre de abejas en Palpalá y terminó en el hospital. Vecinos piden que la empresa eléctrica retire la colmena sobre el poste de alta tensión. 🐝🚑",
+    "copy_instagram": "🧒⚡️ Niño de 6 años atacado por abejas en Palpalá.\nFue trasladado al hospital y dio el alta.\nVecinos reclaman intervención urgente.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#Abejas",
+     "#Salud",
+     "#EJESA"
+    ],
+    "verificar": [
+     "No se indica la hora exacta del ataque.",
+     "No se confirma si la colmena ya fue removida después del compromiso de EJESA.",
+     "No se especifican datos médicos detallados del adulto mayor afectado."
+    ]
+   },
+   "fuente": "https://www.diariohuarpe.com/nota/un-nino-de-seis-anos-termino-en-el-hospital-tras-un-ataque-de-abejas-20261298350"
+  },
+  "c45f09851f": {
+   "nota": {
+    "titulo": "Enjambre de abejas hiere a niño de 6 años y mata a un perro en Palpalá",
+    "bajada": "Un enjambre de abejas atacó a un niño de 6 años y a un perro en la calle Pachi Gorriti, barrio 18 de Noviembre, generando la intervención de bomberos, policía y Defensa Civil.",
+    "cuerpo": "Según informó Radio Mitre, el ataque se produjo cuando el menor caminaba junto a su madre por la calle Pachi Gorriti y un enjambre descendió repentinamente sobre los peatones, obligándolos a refugiarse en la casa de una vecina.\n\nEl niño recibió picaduras principalmente en la cabeza y los brazos, presentó una reacción alérgica, ronchas y dolor de cabeza, y fue trasladado a un hospital donde estuvo bajo observación antes de recibir el alta durante la madrugada.\n\nEn el mismo incidente falleció un perro que se encontraba en la zona; la familia decidió trasladar al menor a otra vivienda mientras evalúan la seguridad del barrio.\n\nLos vecinos del barrio 18 de Noviembre denuncian que la colmena está instalada desde hace dos o tres años en dos postes de alta tensión de cemento, lo que consideran un peligro permanente para la comunidad.\n\nTras el ataque intervinieron bomberos, efectivos policiales y una ambulancia; los residentes también gestionaron la intervención de Defensa Civil y solicitaron a la distribuidora de energía EJESA la retirada de la colmena.",
+    "seccion": "sociedad",
+    "copy_facebook": "🚨 Un enjambre de abejas sorprendió a una familia en Palpalá, dejando al niño de 6 años con picaduras y al perro sin vida. 🐾 Vecinos reclaman la retirada de la colmena que lleva años en la zona. Lee la nota completa.",
+    "copy_instagram": "🧒🏼 picaduras y reacción alérgica en Palpalá\n🐶 perro falleció en el mismo ataque\n🚧 vecinos exigen retirar la colmena\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#Bomberos",
+     "#DefensaCivil",
+     "#EJESA"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://radiomitre.cienradios.com/sociedad/horror-en-jujuy-un-enjambre-de-abejas-ataco-a-un-nene-de-6-anos-y-murio-un-perro/"
+  },
+  "054b64502b": {
+   "nota": {
+    "titulo": "Listas de colegios secundarios con y sin sobredemanda ya disponibles",
+    "bajada": "El Ministerio de Educación de Jujuy publicó los listados para el ingreso a primer año del ciclo secundario.",
+    "cuerpo": "El Ministerio de Educación informó que hoy están accesibles los listados de establecimientos secundarios que presentan sobredemanda y los que no, para la etapa de ingreso a primer año.\n\nLa publicación busca transparentar el proceso de asignación y facilitar la búsqueda de cupos a los estudiantes y familias de la provincia.\n\nLos datos se encuentran en la página de La Voz de Jujuy y pueden consultarse para conocer la situación de cada establecimiento.\n\nSe espera que la información ayude a evitar congestiones y a organizar mejor la distribución de plazas.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Ministerio de Educación de Jujuy dio a conocer los listados de escuelas con y sin sobredemanda para el ingreso a primer año. Conocé qué colegios están saturados y cuáles tienen vacantes disponibles. 📚👩‍🏫",
+    "copy_instagram": "📄 Listas de colegios con y sin sobredemanda ya publicadas.\n🔎 Consultá los datos para elegir la mejor opción.\n¡Informate y planificá tu ingreso!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#EscuelasSecundarias",
+     "#Sobredemanda",
+     "#MinisterioDeEducación"
+    ],
+    "verificar": [
+     "Falta el enlace directo a los listados publicados",
+     "No se especifican los criterios para determinar la sobredemanda",
+     "No se indica cuántas escuelas están en cada categoría"
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/tags/escuelas-secundarias-con-sobredemanda"
+  },
+  "f27114a2e8": {
+   "nota": {
+    "titulo": "Una integrante de la ONU visita Maimará, pueblo jujeño premiado como destino turístico",
+    "bajada": "Según Noticias de Bariloche, la visita destaca la estrategia de Maimará para generar empleo sin desplazar sus actividades tradicionales.",
+    "cuerpo": "Maimará, localidad ubicada en la provincia de Jujuy, recibió la visita de una representante de la Organización de las Naciones Unidas, quien recorrió el pueblo y constató los avances en turismo sostenible.\n\nEl municipio, recientemente galardonado como destino turístico, se diferencia de destinos más grandes por una estrategia que busca crear oportunidades económicas y empleo sin desplazar las actividades locales, según la información publicada por la fuente.",
+    "seccion": "cultura",
+    "copy_facebook": "Una integrante de la ONU estuvo en Maimará y destacó su modelo de turismo sostenible. El pueblo jujeño fue premiado por crear empleo sin desplazar sus actividades tradicionales. Conocé más detalles en el artículo completo. 🌎✨",
+    "copy_instagram": "👩‍💼 Una delegada de la ONU visita Maimará.\n🌟 Destino turístico premiado por su modelo de desarrollo.\nEmpleos y oportunidades sin desplazar la tradición.\nDescubrí más en nuestro sitio.",
+    "hashtags": [
+     "#Maimará",
+     "#Jujuy",
+     "#TurismoSostenible",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#UN",
+     "#DestinoTurístico"
+    ],
+    "verificar": [
+     "Nombre y cargo exacto de la integrante de la ONU",
+     "Fecha precisa de la visita",
+     "Nombre del premio y entidad que lo otorgó",
+     "Detalles de la estrategia económica mencionada"
+    ]
+   },
+   "fuente": "https://www.noticiasdebariloche.com.ar/una-integrante-de-la-onu-visito-maimara-el-pueblo-de-jujuy-premiado-como-destino-turistico/"
+  },
+  "a117534498": {
+   "nota": {
+    "titulo": "ISJ impulsa auditoría interna y nuevas medidas de control sobre prestaciones",
+    "bajada": "El Instituto de Seguros de Jujuy inicia una auditoría interna y prepara la implementación de un token para reforzar el control de las prestaciones tras la denuncia del Ministerio de Seguridad.",
+    "cuerpo": "San Salvador de Jujuy – El Instituto de Seguros de Jujuy (ISJ) dio inicio a una auditoría interna después de que el Ministerio de Seguridad denunciara presuntas irregularidades en el uso de órdenes de prestaciones de la obra social provincial. El presidente del ISJ, David Alejandro Arias, explicó que la medida busca determinar responsabilidades y medir el posible impacto económico en los fondos, y que se está gestionando la incorporación como parte querellante a través de la Fiscalía de Estado.\n\nArias informó que el organismo mantiene controles permanentes y alentó a los afiliados a revisar su historial de atenciones mediante la aplicación oficial, con la opción de presentar reclamos si detectan consultas no realizadas. Asimismo, anunció que en 2027 se implementará de forma obligatoria un token para validar las consultas médicas, con alternativas previstas para adultos mayores y usuarios en situaciones especiales, con el objetivo de mejorar la transparencia y el control de la obra social provincial.",
+    "seccion": "sociedad",
+    "copy_facebook": "El ISJ de Jujuy abrió una auditoría interna para esclarecer presuntas irregularidades en órdenes de prestaciones y anunció la incorporación de un token digital en 2027. 👀 Consultá los detalles y cómo podés revisar tu historial en la app oficial. 👉 Leer más.",
+    "copy_instagram": "🔍 El ISJ de Jujuy inició una auditoría interna tras denuncias de irregularidades.\n💻 Invitó a los afiliados a revisar su historial en la app oficial.\n🛡️ En 2027 se implementará un token para validar consultas médicas.",
+    "hashtags": [
+     "#Jujuy",
+     "#ISJ",
+     "#Salud",
+     "#Transparencia",
+     "#LaManchaDigital",
+     "#ObraSocial"
+    ],
+    "verificar": [
+     "Confirmar la localidad exacta donde se desarrollan las actuaciones (solo se menciona la provincia).",
+     "Verificar si el token será obligatorio para todos los afiliados o solo para ciertos grupos."
+    ]
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/09/el-isj-avanza-con-una-auditoria-interna-y-nuevas-medidas-de-control-sobre-las-prestaciones/"
+  },
+  "87be67601e": {
+   "nota": {
+    "titulo": "Jujuy registra 93 ablaciones de órganos en lo que va del año",
+    "bajada": "El nuevo procedimiento en el Hospital Pablo Soria permitió alcanzar 93 donaciones en 2026, según el Ministerio de Salud.",
+    "cuerpo": "San Salvador de Jujuy, a través del Hospital Pablo Soria, alcanzó 93 ablaciones de órganos en lo que va del año, sumando la participación de los sectores público y privado.\n\nLas campañas de sensibilización realizadas durante todo el año involucraron equipos de salud, instituciones educativas, deportivas, culturales y civiles, reforzando la información sobre la importancia de la donación y manteniendo la capacitación constante de los profesionales.\n\nQuienes deseen más información pueden acercarse al Centro Único Coordinador de Ablación e Implante de Jujuy (CUCAIJUY), en Güemes 1360, San Salvador de Jujuy, o llamar al 388 4221228.",
+    "seccion": "sociedad",
+    "copy_facebook": "Jujuy suma 93 ablaciones de órganos en 2026 gracias a un nuevo procedimiento en el Hospital Pablo Soria 🫀. La comunidad y las instituciones se unieron para impulsar la donación 💙. Leé la nota completa.",
+    "copy_instagram": "🔹 93 ablaciones de órganos en 2026\n🔹 Nuevo protocolo en Hospital Pablo Soria\n🔹 Campañas de sensibilización en la provincia\n🔹 Consultas en CUCAIJUY (Güemes 1360) 🩺",
+    "hashtags": [
+     "#Jujuy",
+     "#Organos",
+     "#Donación",
+     "#Salud",
+     "#LaManchaDigital",
+     "#SanSalvadorDeJujuy",
+     "#Transplante"
+    ],
+    "verificar": [
+     "Confirmar que el año mencionado (2026) corresponde al periodo actual de la estadística."
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/con-nuevo-procedimiento-jujuy-alcanzo-93-ablaciones-organos-lo-va-ano-n128380"
+  },
+  "39f5a7a8cf": {
+   "nota": {
+    "titulo": "Detuvieron a un joven de 29 años tras propinar un botellazo en la cabeza a un transeúnte",
+    "bajada": "Según El Tribuno de Jujuy, el agresor fue capturado en el barrio 18 de Noviembre y puesto a disposición judicial.",
+    "cuerpo": "En la ciudad de Palpalá, provincia de Jujuy, el hecho se registró alrededor de las 13:30 en la calle Combate de Humahuaca, cerca de la intersección con Agustín Dávila, en el barrio 18 de Noviembre.\n\nUn joven de 29 años interceptó a un transeúnte de 45 años y, ante la negativa de entregarle sus pertenencias, le lanzó una botella de vidrio contra la cabeza. Testigos redujeron al agresor en el lugar y la policía lo trasladó a la Seccional 51°, donde quedó a disposición de la justicia. La víctima sufrió una herida cortante en la frente y fue trasladada al Hospital Pablo Soria por personal del SAME; posteriormente presentó la denuncia correspondiente.",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven de 29 años fue detenido después de atacar con una botella a un transeúnte en la calle Combate de Humahuaca, barrio 18 de Noviembre. La víctima requirió atención hospitalaria. 👉 Lee la nota completa en nuestro sitio. 🔎",
+    "copy_instagram": "👤 Joven de 29 años detenido por un botellazo.\n📍 Barrio 18 de Noviembre, Palpalá.\n🚑 Víctima con herida en la frente, trasladada al hospital.\n🕵️‍♂️ Caso sigue en la Seccional 51°.",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Policiales",
+     "#Sociedad",
+     "#Violencia",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar el número de expediente judicial del caso",
+     "Verificar si la víctima requirió intervención quirúrgica"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-12-10-4-50-0-propino-un-botellazo-a-un-transeunte-y-fue-detenido"
+  },
+  "6307a0e002": {
+   "nota": {
+    "titulo": "Joven agredido con piedra en la cabeza durante robo en la avenida Las Vicuñas",
+    "bajada": "Un joven fue golpeado en la cabeza con una piedra por presuntos asaltantes en moto en el barrio Chijra y fue trasladado al hospital Pablo Soria con traumatismo craneal.",
+    "cuerpo": "El hecho se registró en la capital provincial, San Salvador de Jujuy, sobre la avenida Las Vicuñas, en el barrio Chijra, alrededor de las 23 hs de la noche.\n\nSegún informó el diario El Tribuno de Jujuy, dos hombres a bordo de una motocicleta interceptaron al joven, le exigieron sus pertenencias y, al negarse, uno de ellos le arrojó una piedra a la cabeza, dejándolo tendido en el pavimento. Los agresores escaparon en la moto.\n\nLa víctima recibió atención médica en su domicilio y luego fue trasladada a la guardia del Hospital Pablo Soria, donde se le diagnosticó traumatismo encéfalo‑craneal sin pérdida de conocimiento y una herida cortante con sangrado. La denuncia fue formalizada y el caso quedó a cargo de la Seccional 3° del Ministerio Público Fiscal.",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven fue agredido con una piedra en la cabeza durante un robo en la avenida Las Vicuñas, barrio Chijra. La víctima terminó en el Hospital Pablo Soria con traumatismo craneal. Conocé más detalles en nuestro sitio. 🔍📰",
+    "copy_instagram": "🚨 Robo con violencia en Chijra\n🪨 Joven recibe golpe de piedra en la cabeza\n👮‍♂️ Denuncia formalizada, caso a cargo del MPF",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Chijra",
+     "#AvenidaLasVicuñas"
+    ],
+    "verificar": [
+     "Fecha exacta del asalto (solo se indica “días atrás”).",
+     "Identidad y edades de los presuntos agresores no se conocen.",
+     "Motivo del robo y si se sustrajeron objetos no especificado."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
   }
  },
  "offset": 914302104,
@@ -14017,16 +14252,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "carolina moises presupuesto rector reunio senadora universitario unju",
-  "192 acto aniversario autonomia celebro jujuy politica serenata",
-  "ate consejo continua directivo jujenas nacional recorrida seccionales",
-  "accidente diario exige familia justicia maidana melinda movil panorama tragico",
-  "empleo muestra privado recuperacion registrado salta senales tribuno",
-  "culpable declaro femicidio jujuy mujer tribuno",
-  "ahogarse canal hijo hombre jujuy murieron tribuno",
-  "ate estuvo humahuaca jujuy seccional titular tribuno",
-  "comenzaron jujuy obras travesia tribuno urbana",
-  "ctj deuda diputados jujuy provincia tribuno",
   "blanco conductor detuvieron involucrado maidana melinda muerte rio",
   "ate crecimiento destaca jujuy provincial territorio",
   "cedems descarta fuerza jujuy medidas momento paritarias retomar",
@@ -14416,7 +14641,17 @@
   "centro choque jujeno jujuy moto pasa termino terrible vereda",
   "espindola gravemente hallazgo herido hombre investigan ocurrio puente",
   "com elonce palpala",
-  "2027 aspirantes escuelas jujuy preinscripcion secundarias siete tienen vacantes"
+  "2027 aspirantes escuelas jujuy preinscripcion secundarias siete tienen vacantes",
+  "cayo circunstancias espinola hombre investigan jujuy puente voz",
+  "fiesta independiente jujuy mesa momento nueva recibio tenis",
+  "abejas anos ataque diario hospital huarpe nino seis termino",
+  "abejas anos ataco enjambre horror jujuy murio nene perro",
+  "escuelas jujuy secundarias sobredemanda voz",
+  "destino integrante jujuy maimara onu premiado pueblo turistico visito",
+  "auditoria avanza control interna isj medidas nuevas prestaciones",
+  "ablaciones alcanzo ano jujuy nuevo organos procedimiento",
+  "botellazo detenido jujuy propino transeunte tribuno",
+  "agredido cabeza joven jujuy piedra robo tribuno"
  ],
  "cola_redes": [],
  "manuales": {
