@@ -13968,31 +13968,6 @@
    },
    "fuente": "https://radiomitre.cienradios.com/sociedad/horror-en-jujuy-un-enjambre-de-abejas-ataco-a-un-nene-de-6-anos-y-murio-un-perro/"
   },
-  "054b64502b": {
-   "nota": {
-    "titulo": "Listas de colegios secundarios con y sin sobredemanda ya disponibles",
-    "bajada": "El Ministerio de Educación de Jujuy publicó los listados para el ingreso a primer año del ciclo secundario.",
-    "cuerpo": "El Ministerio de Educación informó que hoy están accesibles los listados de establecimientos secundarios que presentan sobredemanda y los que no, para la etapa de ingreso a primer año.\n\nLa publicación busca transparentar el proceso de asignación y facilitar la búsqueda de cupos a los estudiantes y familias de la provincia.\n\nLos datos se encuentran en la página de La Voz de Jujuy y pueden consultarse para conocer la situación de cada establecimiento.\n\nSe espera que la información ayude a evitar congestiones y a organizar mejor la distribución de plazas.",
-    "seccion": "sociedad",
-    "copy_facebook": "El Ministerio de Educación de Jujuy dio a conocer los listados de escuelas con y sin sobredemanda para el ingreso a primer año. Conocé qué colegios están saturados y cuáles tienen vacantes disponibles. 📚👩‍🏫",
-    "copy_instagram": "📄 Listas de colegios con y sin sobredemanda ya publicadas.\n🔎 Consultá los datos para elegir la mejor opción.\n¡Informate y planificá tu ingreso!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Educación",
-     "#EscuelasSecundarias",
-     "#Sobredemanda",
-     "#MinisterioDeEducación"
-    ],
-    "verificar": [
-     "Falta el enlace directo a los listados publicados",
-     "No se especifican los criterios para determinar la sobredemanda",
-     "No se indica cuántas escuelas están en cada categoría"
-    ]
-   },
-   "fuente": "https://www.lavozdejujuy.com/tags/escuelas-secundarias-con-sobredemanda"
-  },
   "a117534498": {
    "nota": {
     "titulo": "ISJ impulsa auditoría interna y nuevas medidas de control sobre prestaciones",
@@ -14041,7 +14016,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
   }
  },
- "offset": 914302119,
+ "offset": 914302120,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14066,7 +14041,7 @@
   "assets/fondos/deportes/corriendo1.jpg": 1,
   "assets/fondos/economia/economía3.jpg": 6,
   "assets/fondos/sociedad/escuela2.jpg": 2,
-  "assets/fondos/sociedad/montaña1.jpg": 7,
+  "assets/fondos/sociedad/montaña1.jpg": 8,
   "assets/fondos/sociedad/plaza1.jpg": 2,
   "assets/fondos/economia/economía5.jpg": 6,
   "assets/fondos/sociedad/autos4.jpg": 7,
@@ -14556,7 +14531,26 @@
   "botellazo detenido jujuy propino transeunte tribuno",
   "agredido cabeza joven jujuy piedra robo tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Listas de colegios secundarios con y sin sobredemanda ya disponibles",
+   "url": "https://lamanchadigital.github.io/2026/12/10/listas-de-colegios-secundarios-con-y-sin-sobredemanda-ya-dis-aead.html",
+   "imagen": "/assets/placas/2026-12-10-listas-de-colegios-secundarios-con-y-sin-sobredemanda-ya-dis-aead.jpg",
+   "copy_facebook": "El Ministerio de Educación de Jujuy dio a conocer los listados de escuelas con y sin sobredemanda para el ingreso a primer año. Conocé qué colegios están saturados y cuáles tienen vacantes disponibles. 📚👩‍🏫",
+   "copy_instagram": "📄 Listas de colegios con y sin sobredemanda ya publicadas.\n🔎 Consultá los datos para elegir la mejor opción.\n¡Informate y planificá tu ingreso!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Educación",
+    "#EscuelasSecundarias",
+    "#Sobredemanda",
+    "#MinisterioDeEducación"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
