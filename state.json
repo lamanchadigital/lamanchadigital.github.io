@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13623390869859626444",
-  "tag:google.com,2013:googlealerts/feed:5407927356364119714",
-  "tag:google.com,2013:googlealerts/feed:4696600651720781763",
-  "tag:google.com,2013:googlealerts/feed:5420245356719594362",
-  "tag:google.com,2013:googlealerts/feed:17523931341461966594",
-  "tag:google.com,2013:googlealerts/feed:15547211702192645769",
-  "tag:google.com,2013:googlealerts/feed:7126499987833910793",
-  "tag:google.com,2013:googlealerts/feed:9942694809537368445",
   "tag:google.com,2013:googlealerts/feed:10521561335149923073",
   "tag:google.com,2013:googlealerts/feed:12447890126315154761",
   "tag:google.com,2013:googlealerts/feed:13586843878376403254",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:9930783406969433827",
   "url:quepasajujuy.com.ar/policiales/avisamos-y-nadie-vino-el-incendio-de-un-camion-en-palpala-que-los-vecinos-veian-venir",
   "tag:google.com,2013:googlealerts/feed:15166651837722603804",
-  "url:lagaceta.com.ar/nota/1166403/sociedad/enjambre-ataco-nene-mato-perro-denuncian-hay-colmena-peligrosa-desde-hace-anos.html"
+  "url:lagaceta.com.ar/nota/1166403/sociedad/enjambre-ataco-nene-mato-perro-denuncian-hay-colmena-peligrosa-desde-hace-anos.html",
+  "tag:google.com,2013:googlealerts/feed:12847945659007543575",
+  "url:todojujuy.com/ingreso-primer-ano-2027-jujuy-estos-son-los-resultados-del-tercer-sorteo-n300004/amp",
+  "tag:google.com,2013:googlealerts/feed:15711891478515292451",
+  "url:somosjujuy.com.ar/jujuy/ingreso-primer-ano-2027-jujuy-asignaron-momentos-siete-escuelas-sobredemanda-n128465",
+  "tag:google.com,2013:googlealerts/feed:11847974045226346530",
+  "url:jujuyalmomento.com/castracion/se-realiza-la-ultima-jornada-castracion-del-ano-palpala-n211048",
+  "tag:google.com,2013:googlealerts/feed:16639115727177255544",
+  "url:jujuyalmomento.com/palpala/palpala-ultima-detalles-su-cena-blanca-n211044"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14115,6 +14115,94 @@
     ]
    },
    "fuente": "https://www.lagaceta.com.ar/nota/1166403/sociedad/enjambre-ataco-nene-mato-perro-denuncian-hay-colmena-peligrosa-desde-hace-anos.html"
+  },
+  "4b466908b9": {
+   "nota": {
+    "titulo": "Resultados del tercer sorteo para ingreso a primer año 2027 en Jujuy",
+    "bajada": "El 10 de diciembre se definieron los momentos de asignación para siete colegios con sobredemanda y la distribución final se publicará el 12 de diciembre.",
+    "cuerpo": "El jueves 10 de diciembre se llevó a cabo el tercer sorteo del ingreso a primer año 2027 en la provincia de Jujuy, gestionado por INPROJUY, para los colegios que tenían más preinscriptos que vacantes.\n\nSe asignaron momentos específicos (día, hora, minuto y segundo) a los siete establecimientos con sobredemanda: Bachillerato Provincial N° 22 Héroes de Malvinas (Palpalá) – día 5 a las 10:39:51 con 21 vacantes y 61 preinscriptos; Colegio Secundario de Artes N° 42 (San Salvador de Jujuy) – día 3 a las 15:52:18 con 43 vacantes y 52 preinscriptos; Colegio Secundario N° 34 (San Salvador de Jujuy) – día 3 a las 12:09:50 con 10 vacantes y 30 preinscriptos; Colegio Secundario N° 47 Dr. René Favaloro (Libertador General San Martín) – día 5 a las 15:53:51 con 13 vacantes y 53 preinscriptos; Colegio Secundario N° 5 (Palpalá) – día 6 a las 19:56:25 con 36 vacantes y 38 preinscriptos; Escuela Provincial de Comercio N° 3 José Manuel Estrada (San Salvador de Jujuy) – día 5 a las 19:13:50 con 122 vacantes y 261 preinscriptos; y Escuela Provincial de Comercio N° 7 San Marcelino Champagnat (San Pedro) – día 6 a las 00:32:41 con 20 vacantes y 27 preinscriptos.\n\nAunque ya se conocen los momentos, la asignación definitiva de vacantes se publicará el sábado 12 de diciembre; las familias podrán consultar si sus hijos obtuvieron plaza.\n\nLos alumnos que reciban vacante deberán confirmar e inscribirse entre el 14 y el 16 de diciembre, mientras que quienes no la obtengan podrán participar del proceso de reubicación previsto por el Ministerio de Educación entre el 22 de febrero y el 31 de marzo de 2027.\n\n(Información según TodoJujuy)",
+    "seccion": "sociedad",
+    "copy_facebook": "Conocé los resultados del tercer sorteo para ingreso a primer año 2027 en Jujuy y sabé en qué colegio corresponde a tu hijo. La lista definitiva se publica el 12/12. 📅",
+    "copy_instagram": "🗓️ Tercer sorteo 10/12\n📍 7 colegios con momentos asignados\n🔜 Resultado definitivo 12/12\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Educación",
+     "#LaManchaDigital",
+     "#Ingreso2027",
+     "#TodoJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/ingreso-primer-ano-2027-jujuy-estos-son-los-resultados-del-tercer-sorteo-n300004/amp"
+  },
+  "59ed47955b": {
+   "nota": {
+    "titulo": "Asignaron horarios de ingreso a primer año 2027 para siete escuelas con sobredemanda",
+    "bajada": "El Ministerio de Educación de Jujuy definió día y hora exacta para que los alumnos preinscritos compitan por la vacante en cada institución, según el comunicado oficial.",
+    "cuerpo": "El jueves 10 de diciembre el Ministerio de Educación de Jujuy realizó en la sede de INPROJUY la segunda asignación de momentos para los colegios que superaron la demanda de preinscriptos al primer año del nivel secundario 2027. En el acto estuvieron presentes el director de Sistemas, Martín Miranda, y el jefe de Desarrollo de Software, Héctor Segovia.\n\nSe estableció un día y horario preciso, con hora, minutos y segundos, para cada una de las siete instituciones con sobredemanda: Bachillerato Provincial N.º 22 Héroes de Malvinas (Palpalá) – 5 de dic, 10:39:51; Colegio Secundario de Arte N.º 42 (San Salvador) – 3 de dic, 15:52:18; Colegio Secundario N.º 34 (San Salvador) – 3 de dic, 12:09:50; Colegio Secundario N.º 47 Dr. René Favaloro (Libertador General San Martín) – 5 de dic, 15:53:51; Colegio Secundario N.º 5 (Palpalá) – 6 de dic, 19:56:25; Escuela Provincial de Comercio N.º 3 José Manuel Estrada (San Salvador) – 5 de dic, 19:13:50; y Escuela Provincial de Comercio N.º 7 San Marcelino Champagnat (San Pedro) – 6 de dic, 00:32:41.\n\nEl Ministerio anunció que el sábado 12 de diciembre se publicarán las vacantes asignadas en cada escuela, paso previo a la confirmación e inscripción definitiva entre el 14 y 16 de diciembre, que requerirá la entrega de la documentación correspondiente.\n\nLos alumnos que no logren una vacante dispondrán de un periodo de reubicación del 22 de febrero al 31 de marzo de 2027. Las familias pueden iniciar la preinscripción y consultar el cronograma completo ingresando a www.ingreso2027.jujuy.edu.ar.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Ministerio de Educación asignó fechas y horarios exactos para la preinscripción de primer año 2027 en siete colegios de Jujuy. Cada escuela tendrá un momento preciso para competir por las vacantes. 📅🔍",
+    "copy_instagram": "📅 Se asignaron horarios exactos para el ingreso 2027 en 7 escuelas de Jujuy.\n⏰ Cada alumno tendrá un momento preciso para la preinscripción.\n🔎 Las vacantes se anunciarán el 12/12 y habrá reubicación si no hay cupo.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#Ingreso2027",
+     "#Escuelas",
+     "#Sobredemanda"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/ingreso-primer-ano-2027-jujuy-asignaron-momentos-siete-escuelas-sobredemanda-n128465"
+  },
+  "56aaf28378": {
+   "nota": {
+    "titulo": "Última jornada de castración de mascotas en Palpalá 2026",
+    "bajada": "Este sábado 12 de diciembre la Fundación Fe y Esperanza y la Fundación Amor Animal realizan la última jornada de castración del año en el barrio San Cayetano.",
+    "cuerpo": "La Fundación Fe y Esperanza, en articulación con la Fundación Amor Animal, organiza la última jornada de castración del año 2026 en Palpalá, el sábado 12 de diciembre a partir de las 8:00, en el barrio San Cayetano.\n\nEl responsable del espacio, Fabián Rodríguez, señaló que el operativo atenderá tanto a perros como a gatos y que se completarán los turnos previamente asignados por vía telefónica.\n\nLos vecinos interesados deben reservar su turno por WhatsApp al 388-453-4111 y seguir las indicaciones prequirúrgicas, entre ellas el ayuno, el uso de correa y bozal para perros nerviosos y el traslado de felinos en caniles o transportadoras.\n\nSegún el balance anual, la campaña registró entre 60 y 70 castraciones por jornada, cifra inferior a los 90‑100 habituales, y se invita a aprovechar esta última fecha para promover la salud animal y prevenir la sobrepoblación.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este sábado 12 de diciembre se lleva a cabo la última jornada de castración de perros y gatos en Palpalá. La Fundación Fe y Esperanza y Amor Animal recuerdan la importancia de la tenencia responsable. 👉 Lee más en el enlace. 🐾",
+    "copy_instagram": "📅 12/12, 8:00 – última jornada de castración en Palpalá\n🐶🐱 Perros y gatos, turnos previos por WhatsApp 388‑453‑4111\n🔒 Correa, bozal y transportadora obligatorios\n#TenenciaResponsable",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#TenenciaResponsable",
+     "#CastraciónAnimal",
+     "#FundaciónFeYEspañza",
+     "#FundaciónAmorAnimal"
+    ],
+    "verificar": [
+     "Confirmar que el año de la jornada es 2026 y no otro año",
+     "Verificar el rango exacto de intervenciones habituales (90‑100) mencionado en el balance anual"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/castracion/se-realiza-la-ultima-jornada-castracion-del-ano-palpala-n211048"
+  },
+  "45daf3eb62": {
+   "nota": {
+    "titulo": "Palpalá ultima detalles para la Cena Blanca de la promoción 2026",
+    "bajada": "El coordinador de Juventud, Franco Fábrego, informó los horarios, el menú y la programación musical de la Cena Blanca que se realizará este viernes en el Estadio Olímpico de Palpalá.",
+    "cuerpo": "El coordinador del área de Juventud, Franco Fábrego, indicó que la concentración de los estudiantes será a las 18:30 en la avenida Martijena, junto a la Parroquia San Cayetano, y que el desfile y el vals con familiares empezarán a las 19:30.\n\nLos alumnos serán recibidos en el Estadio Olímpico con chipá, sándwiches de miga y un trago de bienvenida; como menú completo se servirá panaché de ternera a los cuatro quesos, lomo al jamón a la crema, chocotorta de postre y hamburguesas para cerrar la madrugada.\n\nEn la parte musical actuarán los DJs locales Uli DJ, DJ Samir Mendoza y DJ Z, y el artista nacional Tirri La Roca cerrará la noche.\n\nFábrego aseguró que, pese a posibles lluvias, la fiesta seguirá normalmente porque el estadio está techado; solo la pasarela al aire libre se suspendería en caso de lluvia.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los detalles de la Cena Blanca de la promoción 2026 ya están listos: horarios, menú y DJs confirmados. No te pierdas la fiesta en el Estadio Olímpico este viernes 🎉. Lee la nota completa.",
+    "copy_instagram": "📅 Viernes 18:30 concentración en San Cayetano.\n🎶 DJs Uli, Samir Mendoza y Z + Tirri La Roca.\n🍽️ Menú completo y pista cubierta.\n¡Te esperamos! 🎈",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Juventud",
+     "#Promoción2026"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta (día del mes) del evento",
+     "Verificar si la pasarela al aire libre está prevista dentro del área techada del Estadio Olímpico"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-ultima-detalles-su-cena-blanca-n211044"
   }
  },
  "offset": 914302120,
@@ -14231,10 +14319,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "accidente buscan hombre palpala pelea testigos vida violento",
-  "ante arbitro concepcion final ida norte region rivero zapla",
-  "2027 jujuy momento palpala plazo presentar presupuesto vencio",
-  "concepcion domingo federal final norte recibe region zapla",
   "avanza causa conductor imputado jujuy maidana melinda muerte voz",
   "2027 ano anotarse dia hacer jujuy preinscripcion primer ultimo",
   "ajuste alerto cedems demora docente grilla impacto jujuy momento",
@@ -14630,7 +14714,11 @@
   "anses barrio jujuy llego momento movil palpala tipas",
   "000 700 compras extraviada hicieron jujuy momento palpala tarjeta",
   "avisamos camion incendio nadie palpala vecinos veian venir vino",
-  "ataco colmena denuncian enjambre mato nene peligrosa perro"
+  "ataco colmena denuncian enjambre mato nene peligrosa perro",
+  "2027 ano ingreso jujuy primer resultados sorteo tercer",
+  "2027 ano asignaron escuelas ingreso jujuy momentos primer siete",
+  "ano castracion jornada jujuy momento palpala realiza ultima",
+  "blanca cena detalles jujuy momento palpala ultima"
  ],
  "cola_redes": [],
  "manuales": {
