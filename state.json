@@ -14104,7 +14104,7 @@
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 6,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 16,
+  "assets/fondos/resumen/images (1).jpg": 17,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -14113,7 +14113,7 @@
   "assets/fondos/sociedad/images (4).jpg": 7,
   "assets/fondos/deportes/images (1).jpg": 4,
   "assets/fondos/sociedad/images.jpg": 7,
-  "assets/fondos/resumen/1764872970097.webp": 16,
+  "assets/fondos/resumen/1764872970097.webp": 17,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 8,
   "assets/fondos/sociedad/images (7).jpg": 7,
@@ -14864,7 +14864,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261210": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (jueves 10 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/10/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-10-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: jueves 10 de diciembre\n\n• Detuvieron a un joven de 29 años tras propinar un botellazo en la cabeza a un transeúnte\n• Investigan la caída de un hombre de 56 años desde el puente Espínola\n• Jujuy registra 93 ablaciones de órganos en lo que va del año\n• Listas de colegios secundarios con y sin sobredemanda ya disponibles\n• Una integrante de la ONU visita Maimará, pueblo jujeño premiado como destino turístico\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: jueves 10 de diciembre\n\n• Detuvieron a un joven de 29 años tras propinar un botellazo en la cabeza a un transeúnte\n• Investigan la caída de un hombre de 56 años desde el puente Espínola\n• Jujuy registra 93 ablaciones de órganos en lo que va del año\n• Listas de colegios secundarios con y sin sobredemanda ya disponibles\n• Una integrante de la ONU visita Maimará, pueblo jujeño premiado como destino turístico\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-09"
+ "resumen_redes": "2026-12-10"
 }
