@@ -13993,32 +13993,6 @@
    },
    "fuente": "https://www.lavozdejujuy.com/tags/escuelas-secundarias-con-sobredemanda"
   },
-  "f27114a2e8": {
-   "nota": {
-    "titulo": "Una integrante de la ONU visita Maimará, pueblo jujeño premiado como destino turístico",
-    "bajada": "Según Noticias de Bariloche, la visita destaca la estrategia de Maimará para generar empleo sin desplazar sus actividades tradicionales.",
-    "cuerpo": "Maimará, localidad ubicada en la provincia de Jujuy, recibió la visita de una representante de la Organización de las Naciones Unidas, quien recorrió el pueblo y constató los avances en turismo sostenible.\n\nEl municipio, recientemente galardonado como destino turístico, se diferencia de destinos más grandes por una estrategia que busca crear oportunidades económicas y empleo sin desplazar las actividades locales, según la información publicada por la fuente.",
-    "seccion": "cultura",
-    "copy_facebook": "Una integrante de la ONU estuvo en Maimará y destacó su modelo de turismo sostenible. El pueblo jujeño fue premiado por crear empleo sin desplazar sus actividades tradicionales. Conocé más detalles en el artículo completo. 🌎✨",
-    "copy_instagram": "👩‍💼 Una delegada de la ONU visita Maimará.\n🌟 Destino turístico premiado por su modelo de desarrollo.\nEmpleos y oportunidades sin desplazar la tradición.\nDescubrí más en nuestro sitio.",
-    "hashtags": [
-     "#Maimará",
-     "#Jujuy",
-     "#TurismoSostenible",
-     "#LaManchaDigital",
-     "#Argentina",
-     "#UN",
-     "#DestinoTurístico"
-    ],
-    "verificar": [
-     "Nombre y cargo exacto de la integrante de la ONU",
-     "Fecha precisa de la visita",
-     "Nombre del premio y entidad que lo otorgó",
-     "Detalles de la estrategia económica mencionada"
-    ]
-   },
-   "fuente": "https://www.noticiasdebariloche.com.ar/una-integrante-de-la-onu-visito-maimara-el-pueblo-de-jujuy-premiado-como-destino-turistico/"
-  },
   "a117534498": {
    "nota": {
     "titulo": "ISJ impulsa auditoría interna y nuevas medidas de control sobre prestaciones",
@@ -14067,7 +14041,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-4-49-0-joven-fue-agredido-con-una-piedra-en-la-cabeza-en-un-robo"
   }
  },
- "offset": 914302117,
+ "offset": 914302119,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14178,7 +14152,7 @@
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
   "assets/fondos/cultura/images (2).jpg": 3,
-  "assets/fondos/cultura/images.jpg": 2
+  "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
   "blanco conductor detuvieron involucrado maidana melinda muerte rio",
@@ -14582,7 +14556,26 @@
   "botellazo detenido jujuy propino transeunte tribuno",
   "agredido cabeza joven jujuy piedra robo tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Una integrante de la ONU visita Maimará, pueblo jujeño premiado como destino turístico",
+   "url": "https://lamanchadigital.github.io/2026/12/10/una-integrante-de-la-onu-visita-maimara-pueblo-jujeno-premia-93fe.html",
+   "imagen": "/assets/placas/2026-12-10-una-integrante-de-la-onu-visita-maimara-pueblo-jujeno-premia-93fe.jpg",
+   "copy_facebook": "Una integrante de la ONU estuvo en Maimará y destacó su modelo de turismo sostenible. El pueblo jujeño fue premiado por crear empleo sin desplazar sus actividades tradicionales. Conocé más detalles en el artículo completo. 🌎✨",
+   "copy_instagram": "👩‍💼 Una delegada de la ONU visita Maimará.\n🌟 Destino turístico premiado por su modelo de desarrollo.\nEmpleos y oportunidades sin desplazar la tradición.\nDescubrí más en nuestro sitio.",
+   "hashtags": [
+    "#Maimará",
+    "#Jujuy",
+    "#TurismoSostenible",
+    "#LaManchaDigital",
+    "#Argentina",
+    "#UN",
+    "#DestinoTurístico"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
