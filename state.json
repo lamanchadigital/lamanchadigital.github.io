@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:7002995182266123901",
-  "tag:google.com,2013:googlealerts/feed:16346490430596354521",
-  "tag:google.com,2013:googlealerts/feed:12706769150006420896",
-  "tag:google.com,2013:googlealerts/feed:11531704055569643580",
-  "tag:google.com,2013:googlealerts/feed:10577156576044743040",
-  "tag:google.com,2013:googlealerts/feed:8061862688435059219",
-  "tag:google.com,2013:googlealerts/feed:9973915705618203068",
-  "tag:google.com,2013:googlealerts/feed:18110436642883958917",
-  "tag:google.com,2013:googlealerts/feed:8894583409388063286",
-  "tag:google.com,2013:googlealerts/feed:13661820042627211371",
   "tag:google.com,2013:googlealerts/feed:1675876989587795620",
   "tag:google.com,2013:googlealerts/feed:4820666606042805776",
   "tag:google.com,2013:googlealerts/feed:5408554457884280190",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:9307846558727334952",
   "url:jujuyalmomento.com/jujuy/con-jujuy-la-agenda-duki-anuncio-su-gira-todo-el-pais-n210985",
   "tag:google.com,2013:googlealerts/feed:10755094649684942171",
-  "url:todojujuy.com/jujuy/ingreso-primer-ano-2027-estos-son-los-colegios-sobredemanda-la-tercera-etapa-n299942"
+  "url:todojujuy.com/jujuy/ingreso-primer-ano-2027-estos-son-los-colegios-sobredemanda-la-tercera-etapa-n299942",
+  "tag:google.com,2013:googlealerts/feed:1449143025589559343",
+  "url:todojujuy.com/jujuy/ataque-abejas-palpala-una-vecina-relato-que-los-ninos-no-salen-sus-casas-miedo-n299943",
+  "tag:google.com,2013:googlealerts/feed:2941319777277913280",
+  "url:quepasajujuy.com.ar/policiales/terrible-choque-en-el-centro-jujeno-una-moto-termino-en-la-vereda",
+  "tag:google.com,2013:googlealerts/feed:8756255430309372127",
+  "url:jujuyalmomento.com/hombre/investigan-que-ocurrio-el-puente-espindola-el-hallazgo-un-hombre-gravemente-herido-n211011",
+  "tag:google.com,2013:googlealerts/feed:1583643133208744667",
+  "url:elonce.com/temas/palpala",
+  "tag:google.com,2013:googlealerts/feed:18329342266647794389",
+  "url:lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes"
  ],
  "pendientes": {
   "a89a382273": {
@@ -13780,6 +13780,127 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/jujuy/con-jujuy-la-agenda-duki-anuncio-su-gira-todo-el-pais-n210985"
+  },
+  "8d25b2de69": {
+   "nota": {
+    "titulo": "Ataque de abejas en Palpalá deja a un niño hospitalizado y a vecinos con temor",
+    "bajada": "Un enjambre que atacó en la calle Pachi Gorriti hirió a un menor, mató a un perro y generó miedo entre las familias del barrio 18 de Noviembre.",
+    "cuerpo": "El lunes un grupo de abejas se abalanzó sobre transeúntes en la calle Pachi Gorriti, provocando picaduras en varios adultos y en un niño que tuvo que ser trasladado al Hospital Wenceslao Gallardo. Un perro del sector murió en el hecho.\n\nUna residente del barrio 18 de Noviembre señaló que no era la primera vez que ocurría algo similar; según su relato, el enjambre proviene de un panal ubicado en un poste y ya había atacado a otras familias con anterioridad.\n\nLos vecinos comentaron que habían alertado a Defensa Civil, Bomberos y la Policía, pero no recibieron respuesta antes del incidente. Ante el temor, muchos padres decidieron no dejar salir a sus hijos sin compañía.\n\nDurante la noche se realizaron labores para retirar los panales, aunque la vecina no pudo confirmar si la zona quedó libre de abejas. La información proviene de TodoJujuy.com.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un enjambre de abejas atacó en Palpalá, dejando a un niño hospitalizado y a una familia sin su perro 🐝🚑. Las familias del barrio 18 de Noviembre ahora temen salir. 👉 Leer más",
+    "copy_instagram": "🪰 En Palpalá un enjambre picó a varias personas y a un perro.\nUn niño fue llevado al hospital y los vecinos limitan las salidas de los niños.\nEl panal está en un poste y ya había atacado antes.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#abejas",
+     "#Barrio18deNoviembre",
+     "#sociedad",
+     "#TodoJujuy"
+    ],
+    "verificar": [
+     "Confirmar número exacto de adultos afectados",
+     "Verificar si alguna autoridad tomó medidas tras los reclamos a Defensa Civil, Bomberos y Policía",
+     "Confirmar si los panales fueron totalmente retirados después de la intervención nocturna"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/ataque-abejas-palpala-una-vecina-relato-que-los-ninos-no-salen-sus-casas-miedo-n299943"
+  },
+  "9312b0c14b": {
+   "nota": {
+    "titulo": "Choque entre auto y moto en el centro de Jujuy deja dos heridos",
+    "bajada": "Un Toyota Etios chocó contra una motocicleta en la esquina Otero y 19 de Abril, dejando a los dos ocupantes de la moto heridos y trasladados al hospital.",
+    "cuerpo": "Un siniestro vial se registró a eso de las 7:20 de la mañana del miércoles 9 de diciembre, en la concurrida intersección de la calle Otero y la avenida 19 de Abril, en pleno centro de San Salvador de Jujuy.\n\nSegún informa Que Pasa Jujuy, el vehículo era un Toyota Etios conducido por una mujer y colisionó con una motocicleta que transportaba a dos personas, quienes cayeron al asfalto tras el impacto.\n\nEl SAME envió dos ambulancias; los médicos atendieron a los ocupantes de la moto en el lugar y luego los trasladaron al Hospital Pablo Soria. Hasta el momento no se ha comunicado su estado de salud.\n\nLas autoridades continúan investigando el accidente; aún no se ha determinado quién tenía prioridad de paso ni la dirección exacta de cada vehículo.",
+    "seccion": "policiales",
+    "copy_facebook": "Un choque entre un auto y una moto dejó dos heridos en el centro de Jujuy. Los ocupantes de la moto fueron atendidos y trasladados al hospital. 📍🚑 Lee la nota completa.",
+    "copy_instagram": "Choque en el corazón de Jujuy 🚗💥🏍️\nDos personas resultaron heridas.\nLlegaron ambulancias del SAME y los llevaron al Hospital Pablo Soria.\nSeguimos la investigación.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#AccidenteVial",
+     "#LaManchaDigital",
+     "#Palpalá"
+    ],
+    "verificar": [
+     "Estado de salud de los heridos",
+     "Quién tenía prioridad de paso",
+     "Sentido de circulación de cada vehículo"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/terrible-choque-en-el-centro-jujeno-una-moto-termino-en-la-vereda/"
+  },
+  "1165fa84ed": {
+   "nota": {
+    "titulo": "Investigan el hallazgo de un hombre gravemente herido en el Puente Espíndola",
+    "bajada": "Una alerta de 911 llevó a la policía a encontrar a un hombre de 56 años gravemente herido en el Puente Espíndola, cuyo caso está bajo investigación.",
+    "cuerpo": "Alrededor de las 20:30 del martes, una mujer llamó al 911 y avisó que un hombre se habría arrojado desde el puente Espíndola, lo que provocó el desplazamiento inmediato de un móvil policial al sector.\n\nAl llegar, los agentes localizaron a un varón de 56 años, residente del barrio San Martín, con pérdida de sangre en la cabeza y múltiples lesiones. El SAME realizó las primeras curaciones y lo trasladó al Hospital Pablo Soria, donde se encuentra internado con asistencia mecánica, colapso pulmonar, fracturas de vértebra y de rodilla.\n\nLa Brigada de Investigaciones tomó la escena para reconstruir los hechos. Se hallaron rastros de sangre en una escalera cercana y dos lesiones en un brazo compatibles con una hoja de afeitar, que fue incautada. Los peritos revisan las cámaras de seguridad y realizan entrevistas a testigos y familiares para esclarecer el móvil y la dinámica del episodio.\n\nHasta el momento no se ha determinado si la caída fue intencional o el resultado de otra circunstancia, y la investigación continúa.",
+    "seccion": "policiales",
+    "copy_facebook": "Una alerta de 911 avisó a la policía sobre un hombre herido en el Puente Espíndola. El varón de 56 años está internado con lesiones graves y la Brigada de Investigaciones trabaja para esclarecer los hechos. 🕵️‍♂️🚑",
+    "copy_instagram": "⚠️ Alarma 911 en el Puente Espíndola.\n👨‍🦳 Hombre de 56 años con heridas graves.\n🚑 Traslado al Hospital Pablo Soria.\n🔍 Investigación policial en marcha.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PuenteEspíndola",
+     "#Investigación",
+     "#Policía",
+     "#SAME"
+    ],
+    "verificar": [
+     "Falta confirmar la causa exacta de la caída (suicidio, accidente o agresión).",
+     "Se necesita confirmar la identidad completa del víctima y los datos de sus familiares para la investigación."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/hombre/investigan-que-ocurrio-el-puente-espindola-el-hallazgo-un-hombre-gravemente-herido-n211011"
+  },
+  "0663ad9a81": {
+   "nota": {
+    "titulo": "Ataque de abejas deja a niño de 6 años hospitalizado y mata a un perro",
+    "bajada": "Un enjambre de abejas atacó a una familia en Palpalá, provocando la hospitalización de un niño y la muerte de su perro, según Elonce.com.",
+    "cuerpo": "Un enjambre de abejas se manifestó en un barrio de Palpalá, Jujuy, y alcanzó a una familia que se encontraba en la zona. Según informó Elonce.com, el suceso dejó a un niño de seis años con varias picaduras, lo que obligó a trasladarlo de urgencia a un centro de salud.\n\nEl menor fue ingresado en observación y recibió tratamiento para evitar una posible reacción alérgica. Las autoridades sanitarias indicaron que está estable y bajo control médico.\n\nDesafortunadamente, el perro de la familia no sobrevivió al ataque y falleció en el lugar. Los vecinos alertaron a los servicios de emergencias y colaboraron para aislar el área.\n\nLa policía y los bomberos de Palpalá fueron llamados al sitio para garantizar la seguridad y evaluar la procedencia del enjambre. Hasta el momento no se han divulgado más detalles sobre la causa del incidente.\n\nSe recomienda a la población estar atenta a posibles concentraciones de abejas y, en caso de picaduras, buscar atención médica inmediata.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un enjambre de abejas dejó hospitalizado a un niño de seis años y mató a su perro en Palpalá. Conocé los detalles y cómo la comunidad está reaccionando. 🐝🚑",
+    "copy_instagram": "🐝 Ataque de abejas en Palpalá\n👦 Niño de 6 años hospitalizado\n🐶 Perro falleció en el incidente\nMás info en el link en bio",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Sociedad",
+     "#Noticias"
+    ],
+    "verificar": [
+     "Lugar exacto del ataque dentro de Palpalá",
+     "Causa del enjambre de abejas",
+     "Nombre del centro de salud donde fue ingresado el niño",
+     "Identidad completa del menor",
+     "Procedencia del perro",
+     "Respuesta oficial de la municipalidad de Palpalá"
+    ]
+   },
+   "fuente": "https://www.elonce.com/temas/palpala"
+  },
+  "c4048b3300": {
+   "nota": {
+    "titulo": "Siete secundarias de Jujuy superan la oferta de vacantes en la preinscripción 2027",
+    "bajada": "Según datos oficiales, siete colegios secundarios de la provincia tienen más aspirantes que cupos disponibles en la fase final de preinscripción.",
+    "cuerpo": "La instancia de preinscripción 2027 concluyó el 6 de diciembre y permitió conocer la demanda en cada escuela de nivel secundario de Jujuy.\n\nLos datos oficiales indican que siete establecimientos presentan sobredemanda: Bachillerato Provincial N.º 22 “Héroes de Malvinas” (21 vacantes y 61 preinscriptos), Colegio Secundario de Artes N.º 42 (43 vacantes y 52 preinscriptos), Colegio Secundario N.º 34 (10 vacantes y 30 preinscriptos), Colegio Secundario N.º 47 “Dr. René Favaloro” (13 vacantes y 53 preinscriptos), Colegio Secundario N.º 5 (36 vacantes y 38 preinscriptos), Escuela Provincial de Comercio N.º 3 “José Manuel Estrada” (122 vacantes y 261 preinscriptos) y Escuela Provincial de Comercio N.º 7 “San Marcelino Champagnat” (20 vacantes y 27 preinscriptos).\n\nEn contraste, 63 instituciones no registran sobredemanda y disponen de cupos suficientes; los listados completos están publicados en la página del Ministerio de Educación.\n\nLas familias pueden consultar la información detallada en el sitio oficial del proceso de ingreso para el ciclo lectivo 2027.",
+    "seccion": "sociedad",
+    "copy_facebook": "Siete secundarias de Jujuy ya tienen más aspirantes que vacantes para 2027. Conocé cuáles son y qué opciones hay para las familias. 📚🔎",
+    "copy_instagram": "Siete colegios superan la oferta de cupos para 2027.\nMás de 260 preinscriptos en la escuela de comercio N.º 3.\nConsultá la lista completa en el sitio del Ministerio. 📖✨",
+    "hashtags": [
+     "#Jujuy",
+     "#Educación",
+     "#Preinscripción2027",
+     "#EscuelasSecundarias",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta información del cronograma de ingreso 2027 en la fuente."
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/preinscripcion-2027-siete-escuelas-secundarias-de-jujuy-ya-tienen-mas-aspirantes-que-vacantes"
   }
  },
  "offset": 914302104,
@@ -13896,11 +14017,6 @@
   "assets/fondos/cultura/images.jpg": 2
  },
  "titulos": [
-  "comenzo denuncias funcionar genero nueva oficina palpala violencia",
-  "concepcion confirmaron final horario jujuy pasa tucuman zapla",
-  "conductor imputaron joven motociclista muerte",
-  "accidente buscan dejo hombre intensiva jujuy palpala terapia testigos todo",
-  "altos concepcion domingo hornos jujuy recibira somos zapla",
   "carolina moises presupuesto rector reunio senadora universitario unju",
   "192 acto aniversario autonomia celebro jujuy politica serenata",
   "ate consejo continua directivo jujenas nacional recorrida seccionales",
@@ -14295,7 +14411,12 @@
   "2027 duki gira jujuy llega marco pais palpala pasa recorrera todo",
   "argentina desafio duki jujuy llegara musica precedentes",
   "agenda anuncio duki gira jujuy pais todo",
-  "2027 ano colegios etapa ingreso primer sobredemanda tercera"
+  "2027 ano colegios etapa ingreso primer sobredemanda tercera",
+  "abejas ataque casas miedo ninos palpala relato salen vecina",
+  "centro choque jujeno jujuy moto pasa termino terrible vereda",
+  "espindola gravemente hallazgo herido hombre investigan ocurrio puente",
+  "com elonce palpala",
+  "2027 aspirantes escuelas jujuy preinscripcion secundarias siete tienen vacantes"
  ],
  "cola_redes": [],
  "manuales": {
