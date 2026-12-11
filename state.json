@@ -14559,7 +14559,7 @@
   "assets/fondos/sociedad/images (6).jpg": 7,
   "assets/fondos/policiales/images (4).jpg": 6,
   "assets/fondos/deportes/images (6).jpg": 4,
-  "assets/fondos/resumen/images (1).jpg": 17,
+  "assets/fondos/resumen/images (1).jpg": 18,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
   "assets/fondos/deportes/images (4).jpg": 4,
@@ -14573,7 +14573,7 @@
   "assets/fondos/sociedad/images (5).jpg": 8,
   "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 7,
-  "assets/fondos/resumen/images.jpg": 16,
+  "assets/fondos/resumen/images.jpg": 17,
   "assets/fondos/policiales/images (2).jpg": 6,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 19,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -15319,7 +15319,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261211": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 11 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/11/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-11-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: viernes 11 de diciembre\n\n• Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio\n• Educación define los momentos de ingreso a primer año 2027 en siete secundarias\n• Gremios estatales de Jujuy rechazan bono de fin de año de $360.000\n• Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria\n• Lista Negra y Marrón disputan la conducción de la UTA en Jujuy\n• Poder Judicial de Jujuy firma tres convenios para gestión electrónica de oficios\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: viernes 11 de diciembre\n\n• Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio\n• Educación define los momentos de ingreso a primer año 2027 en siete secundarias\n• Gremios estatales de Jujuy rechazan bono de fin de año de $360.000\n• Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria\n• Lista Negra y Marrón disputan la conducción de la UTA en Jujuy\n• Poder Judicial de Jujuy firma tres convenios para gestión electrónica de oficios\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-10"
+ "resumen_redes": "2026-12-11"
 }
