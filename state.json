@@ -14491,51 +14491,9 @@
     "verificar": []
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88397267"
-  },
-  "127bfe9526": {
-   "nota": {
-    "titulo": "Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio",
-    "bajada": "El Gobierno provincial anunció el cronograma de inicio de clases, receso invernal y fin de ciclo lectivo para el próximo año.",
-    "cuerpo": "Jujuy oficializó su calendario escolar para el ciclo 2027. Según la información publicada, los docentes volverán a sus planteles el 15 de febrero y las clases para los alumnos comenzarán el lunes 1 de marzo.\n\nEl receso invernal está previsto entre el 19 y el 30 de julio, mientras que el ciclo lectivo concluirá el viernes 17 de diciembre.\n\nCon este esquema, la provincia busca cumplir el mínimo de 190 días efectivos de clases establecido por el Consejo Federal de Educación.\n\nJujuy se suma a otras ocho jurisdicciones que ya dieron a conocer sus fechas, entre ellas Ciudad de Buenos Aires, Córdoba, Mendoza, Chubut, Catamarca, Corrientes y Santa Cruz.",
-    "seccion": "sociedad",
-    "copy_facebook": "Jujuy anunció el calendario escolar 2027: las clases inician el 1 de marzo y el receso invernal será del 19 al 30 de julio. Con este cronograma se garantiza al menos 190 días de clase. Consultá los detalles en nuestro sitio. 📚✨",
-    "copy_instagram": "📅 Calendario 2027 de Jujuy: docentes vuelven 15 feb, clases 1 mar.\n❄️ Vacaciones de invierno del 19 al 30 julio; ciclo cierra 17 dic.\n#Educación #Jujuy",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Educación",
-     "#CalendarioEscolar",
-     "#2027",
-     "#Sociedad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyaldia.com.ar/2026/12/10/jujuy-definio-las-fechas-de-inicio-de-clases-y-vacaciones-de-invierno-para-2027/"
-  },
-  "9f2d88686e": {
-   "nota": {
-    "titulo": "Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria",
-    "bajada": "El conjunto jujeño ganó 87-73 en la Jaula de Santa Fe, reforzando su posición en la Liga Nacional 2026/27.",
-    "cuerpo": "Desde la provincia de Jujuy, el conjunto Jujuy Básquet obtuvo una victoria importante al derrotar a Amancay por 87-73 en la Jaula de la calle Santa Fe, en La Rioja, dentro de la jornada de la Liga Argentina 2026/27.\n\nEl partido se equilibró en el primer cuarto (20-18) a favor de los visitantes, y en el segundo período ampliaron la ventaja con un parcial de 28-21, llegando al descanso 48-39. Tras una reacción de Amancay en el tercer cuarto (21-18), Jujuy Básquet retomó el control en el último tramo con un parcial de 21-13, sellando el triunfo.\n\nLucas Di Muccio fue el máximo anotador del equipo jujeño con 20 puntos, seguido por Luciano Tambucci Yaben y Mateo Beigier, ambos con 15. Por Amancay, Fabricio Peralta destacó con 19 puntos. Con esta derrota, Amancay acumula su tercera derrota consecutiva y buscará recuperarse en su próximo compromiso como visitante.",
-    "seccion": "deportes",
-    "copy_facebook": "Jujuy Básquet se impuso 87-73 frente a Amancay en La Rioja 🏀. Lucas Di Muccio lideró con 20 puntos. Con la victoria, el equipo jujeño se consolida en la Liga Nacional.",
-    "copy_instagram": "🏀 Jujuy Básquet ganó 87-73 en La Rioja\n💪 Lucas Di Muccio anotó 20 puntos\n📈 Tres victorias seguidas en la Liga",
-    "hashtags": [
-     "#Jujuy",
-     "#LaRioja",
-     "#LigaNacional",
-     "#JujuyBasquet",
-     "#Deportes",
-     "#Amancay",
-     "#Basketball"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.laliganacional.com.ar/laligaargentina/noticia/54079/jujuy-basquet-se-hizo-fuerte-en-la-rioja-y-derroto-a-amancay"
   }
  },
- "offset": 914302139,
+ "offset": 914302141,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14563,7 +14521,7 @@
   "assets/fondos/sociedad/montaña1.jpg": 8,
   "assets/fondos/sociedad/plaza1.jpg": 2,
   "assets/fondos/economia/economía5.jpg": 6,
-  "assets/fondos/sociedad/autos4.jpg": 7,
+  "assets/fondos/sociedad/autos4.jpg": 8,
   "assets/fondos/sociedad/plaza.jpg": 8,
   "assets/fondos/economia/economía1.jpg": 6,
   "assets/fondos/deportes/deportes1.jpg": 2,
@@ -14609,7 +14567,7 @@
   "assets/fondos/sociedad/calle.jpg": 8,
   "assets/fondos/deportes/deportes3.jpg": 3,
   "assets/fondos/deportes/deportes5.jpg": 5,
-  "assets/fondos/deportes/deportes4.jpg": 4,
+  "assets/fondos/deportes/deportes4.jpg": 5,
   "assets/fondos/politica/politica5.jpg": 5,
   "assets/fondos/politica/politica8.jpg": 5,
   "assets/fondos/deportes/images (5).jpg": 4,
@@ -15050,7 +15008,44 @@
   "ahora inversion mega muerta norte nunca sumarnos vaca",
   "busca disputar jujuy lista negra representacion sindical tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria",
+   "url": "https://lamanchadigital.github.io/2026/12/11/jujuy-basquet-vence-a-amancay-en-la-rioja-y-suma-su-segunda-9166.html",
+   "imagen": "/assets/placas/2026-12-11-jujuy-basquet-vence-a-amancay-en-la-rioja-y-suma-su-segunda-9166.jpg",
+   "copy_facebook": "Jujuy Básquet se impuso 87-73 frente a Amancay en La Rioja 🏀. Lucas Di Muccio lideró con 20 puntos. Con la victoria, el equipo jujeño se consolida en la Liga Nacional.",
+   "copy_instagram": "🏀 Jujuy Básquet ganó 87-73 en La Rioja\n💪 Lucas Di Muccio anotó 20 puntos\n📈 Tres victorias seguidas en la Liga",
+   "hashtags": [
+    "#Jujuy",
+    "#LaRioja",
+    "#LigaNacional",
+    "#JujuyBasquet",
+    "#Deportes",
+    "#Amancay",
+    "#Basketball"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio",
+   "url": "https://lamanchadigital.github.io/2026/12/11/calendario-escolar-2027-de-jujuy-clases-inician-el-1-de-marz-b9d8.html",
+   "imagen": "/assets/placas/2026-12-11-calendario-escolar-2027-de-jujuy-clases-inician-el-1-de-marz-b9d8.jpg",
+   "copy_facebook": "Jujuy anunció el calendario escolar 2027: las clases inician el 1 de marzo y el receso invernal será del 19 al 30 de julio. Con este cronograma se garantiza al menos 190 días de clase. Consultá los detalles en nuestro sitio. 📚✨",
+   "copy_instagram": "📅 Calendario 2027 de Jujuy: docentes vuelven 15 feb, clases 1 mar.\n❄️ Vacaciones de invierno del 19 al 30 julio; ciclo cierra 17 dic.\n#Educación #Jujuy",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Educación",
+    "#CalendarioEscolar",
+    "#2027",
+    "#Sociedad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
