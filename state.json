@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:6361383516092554235",
-  "tag:google.com,2013:googlealerts/feed:8473047028156658022",
-  "tag:google.com,2013:googlealerts/feed:12249649968582145200",
-  "tag:google.com,2013:googlealerts/feed:13131489479141471897",
-  "tag:google.com,2013:googlealerts/feed:15086340746127310547",
-  "tag:google.com,2013:googlealerts/feed:17206476826716752043",
-  "tag:google.com,2013:googlealerts/feed:2872846741657374369",
-  "tag:google.com,2013:googlealerts/feed:6075150417352418742",
-  "tag:google.com,2013:googlealerts/feed:6980588484360178677",
-  "tag:google.com,2013:googlealerts/feed:766947586393338993",
   "tag:google.com,2013:googlealerts/feed:17306028361977380337",
   "tag:google.com,2013:googlealerts/feed:689709345003305767",
   "tag:google.com,2013:googlealerts/feed:18064601860393793157",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:12512817040738529961",
   "url:eltribuno.com/municipios/2026-12-10-22-40-0-para-el-norte-sumarnos-a-esta-mega-inversion-en-vaca-muerta-es-ahora-o-nunca",
   "tag:google.com,2013:googlealerts/feed:10971482717044692628",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-11-0-0-0-la-lista-negra-busca-disputar-la-representacion-sindical"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-11-0-0-0-la-lista-negra-busca-disputar-la-representacion-sindical",
+  "tag:google.com,2013:googlealerts/feed:11683479095239548334",
+  "url:jujuyaldia.com.ar/2026/12/10/jujuy-gastaron-700-mil-pesos-de-una-tarjeta-que-no-les-pertenecia-y-fueron-detenidas-en-palpala",
+  "tag:google.com,2013:googlealerts/feed:4641185483451970713",
+  "url:jujuyalmomento.com/palpala/detectaron-palpala-una-moto-el-motor-limado-un-control-n211032",
+  "tag:google.com,2013:googlealerts/feed:1182022352446102058",
+  "url:jujuyalmomento.com/sobremesa/sobremesa-dra-amelia-dios-apoderada-lista-generacion-valiente-n211015",
+  "tag:google.com,2013:googlealerts/feed:18289141061184496054",
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-realizo-el-cierre-anual-del-centro-de-dia-oscar-maestro-lopez-y-balance-de-inclusion-201347690",
+  "tag:google.com,2013:googlealerts/feed:3867929324794765538",
+  "url:eltribunodejujuy.com/opiniones/2026-12-10-17-3-0-reparacion-de-la-privatizacion"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14469,6 +14469,118 @@
     "verificar": []
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88397267"
+  },
+  "b8a7d63d30": {
+   "nota": {
+    "titulo": "Detuvieron a dos mujeres en Palpalá por usar una tarjeta ajena y gastar 700 mil pesos",
+    "bajada": "Según Jujuy al día, dos mujeres fueron detenidas en Palpalá por presuntamente gastar cerca de 700 mil pesos con una tarjeta de débito que no les pertenecía.",
+    "cuerpo": "Dos mujeres fueron demoradas por la policía en la localidad de Palpalá luego de que una vecina denunciara el uso no autorizado de su tarjeta de débito.\n\nLa denunciante informó haber perdido la tarjeta y detectó consumos por un monto cercano a los 700 mil pesos en distintos comercios.\n\nTras acompañar a la víctima a los locales y realizar las investigaciones, los efectivos identificaron a las sospechosas y las detuvieron el mismo día.\n\nDurante una requisa con autorización judicial y la presencia de testigos, la tarjeta de la denunciante fue hallada en poder de una de las detenidas.\n\nAmbas personas quedaron a disposición de la Justicia, a la espera de los trámites judiciales correspondientes.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos mujeres fueron detenidas en Palpalá por usar una tarjeta ajena y gastar cerca de 700 mil pesos. La policía halló la tarjeta de la víctima en poder de una de ellas. 👮‍♀️💳 Lee la nota completa.",
+    "copy_instagram": "🚨 Detuvieron a dos mujeres en Palpalá por usar una tarjeta ajena.\nGastarían unos 700 mil pesos en comercios locales.\nLa tarjeta de la denunciante fue encontrada en una de ellas.\nSe encuentran a disposición de la Justicia. #Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Justicia",
+     "#Delitos",
+     "#Tarjeta"
+    ],
+    "verificar": [
+     "Monto exacto gastado",
+     "Fecha precisa de los hechos",
+     "Identidad completa de las detenidas"
+    ]
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/10/jujuy-gastaron-700-mil-pesos-de-una-tarjeta-que-no-les-pertenecia-y-fueron-detenidas-en-palpala/"
+  },
+  "2872573518": {
+   "nota": {
+    "titulo": "Detectan moto con motor limado en control policial en Palpalá",
+    "bajada": "Durante un control preventivo en la feria del barrio 18 de Noviembre, la Brigada de Investigaciones de Palpalá incautó una motocicleta con la numeración del motor alterada y detuvo a un joven de 20 años.",
+    "cuerpo": "La Brigada de Investigaciones de Palpalá realizó un recorrido preventivo en la zona de la feria del barrio 18 de Noviembre alrededor de las 19:30 y, al inspeccionar una motocicleta Motomel negra, constató que la placa del motor estaba limada, lo que indica una posible adulteración de la identificación del vehículo (según Jujuy Al Momento).\n\nEn el lugar se presentó un joven de 20 años que se identificó como propietario del rodado. La consulta en el Sistema Federal de Comunicación Policial (Sifcop) no mostró pedidos de captura en su contra.\n\nA pesar de la ausencia de antecedentes, el ayudante fiscal del Ministerio Público de la Acusación ordenó el secuestro de la moto para un peritaje exhaustivo y el traslado del joven a la dependencia policial, medidas que se llevaron a cabo in situ.",
+    "seccion": "policiales",
+    "copy_facebook": "Una moto fue incautada en Palpalá por tener el número del motor limado durante un control preventivo. El joven que la presentó fue llevado a la comisaría para peritaje. 🚓🔍",
+    "copy_instagram": "🚔 Moto con motor limado detectada en control policial.\n👤 Joven de 20 años detenido y trasladado.\n🔎 Se ordenó peritaje de la motocicleta.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Moto",
+     "#ControlPolicial"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/detectaron-palpala-una-moto-el-motor-limado-un-control-n211032"
+  },
+  "bd4cd1ceda": {
+   "nota": {
+    "titulo": "Dra. Amelia De Dios analiza el bono que no alcanzó la demanda gremial en Sobremesa",
+    "bajada": "En el programa Sobremesa, la Dra. Amelia De Dios comentó el malestar por un bono muy por debajo del millón de pesos que reclaman los gremios, que ya avisan protestas.",
+    "cuerpo": "Sobremesa, el programa de análisis de la actualidad jujiense que se transmite por Canal 2 Jujuy – 102 HD de lunes a viernes a las 14:00, abordó en su edición del 9 de diciembre de 2026 la situación del bono anunciado por el gobierno provincial.\n\nEn la conversación participó la Dra. Amelia De Dios, apoderada de la lista política “Generación Valiente”, quien explicó que el monto entregado quedó muy lejos del millón de pesos que los gremios habían solicitado.\n\nAnte esa diferencia, los sindicatos expresaron un malestar generalizado y anunciaron que podrían organizar protestas para presionar la revisión del bono.\n\nLa información proviene del sitio web de Jujuy al Momento (según Jujuy al Momento).",
+    "seccion": "economia",
+    "copy_facebook": "La Dra. Amelia De Dios, de la lista Generación Valiente, habló en Sobremesa sobre el bono que quedó muy lejos del millón de pesos que piden los gremios. El malestar crece y ya se anticipan protestas. 📺🗣️",
+    "copy_instagram": "🗣️ La Dra. Amelia De Dios analizó el bono en Sobremesa.\n💰 El monto entregado está muy bajo frente al millón solicitado.\nSe pronostican protestas por el malestar gremial.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sobremesa",
+     "#GeneraciónValiente",
+     "#Economía"
+    ],
+    "verificar": [
+     "Confirmar cuál es el bono al que se refieren los gremios",
+     "Precisar el monto exacto solicitado por los gremios",
+     "Verificar si ya se produjeron protestas o solo se anticipan"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/sobremesa/sobremesa-dra-amelia-dios-apoderada-lista-generacion-valiente-n211015"
+  },
+  "ab3173534b": {
+   "nota": {
+    "titulo": "Cierre anual del Centro de Día Oscar Maestro López destaca la inclusión en Palpalá",
+    "bajada": "En la Casa de la Cultura se reunieron alumnos, familias y el equipo del centro para presentar el balance de actividades 2026 y reforzar la política de inclusión municipal.",
+    "cuerpo": "En la Casa de la Cultura se celebró el cierre de actividades 2026 del Centro de Día Oscar Maestro López, con la presencia de alumnos, familias y el equipo institucional. El evento sirvió para presentar un balance público de un año de contención, educación, recreación e integración, en línea con las políticas de inclusión impulsadas por la gestión del intendente Rubén Eduardo Rivarola.\n\nSe destacó la continuidad de propuestas orientadas a la autonomía, la socialización y el acceso a derechos, resaltando la importancia del acompañamiento cotidiano y la construcción de vínculos comunitarios. El centro se reafirma como un espacio de referencia para familias de Palpalá y de localidades cercanas como Perico, San Salvador y Alto Comedero, evidenciando su alcance regional.\n\nDurante el año se articularon actividades pedagógicas y recreativas con áreas municipales y actores sociales, lo que permitió ampliar oportunidades de encuentro y participación plena. La institución enfatiza una perspectiva de derechos que reconoce a cada participante como sujeto activo, con capacidades e intereses propios.\n\nEl cierre, ubicado en el marco cultural de la ciudad, subrayó la relación entre el trabajo del centro y la vida cultural de Palpalá, y dejó la expectativa de profundizar las líneas de integración, recreación y aprendizaje en los próximos años.",
+    "seccion": "cultura",
+    "copy_facebook": "El Centro de Día “Oscar Maestro López” cerró su ciclo 2026 en la Casa de la Cultura, resaltando la inclusión y el trabajo en comunidad. Familias y equipos compartieron logros y proyectaron nuevas acciones. 📚🤝",
+    "copy_instagram": "🔹 Cierre 2026 del Centro de Día Oscar Maestro López\n🔹 Familias, alumnos y equipo celebraron la inclusión\n🔹 Se reforzó la red regional y la cultura local 🌟",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Inclusión",
+     "#CulturaComunitaria",
+     "#CentroDeDía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-realizo-el-cierre-anual-del-centro-de-dia-oscar-maestro-lopez-y-balance-de-inclusion-201347690"
+  },
+  "996a89bd99": {
+   "nota": {
+    "titulo": "Reparación de la privatización de Altos Hornos Zapla: un llamado a la memoria",
+    "bajada": "El Tribuno de Jujuy recuerda los daños de la venta de AHZ en los 90 y propone un Fondo de Reparación Histórica.",
+    "cuerpo": "En los años 90 la Nación impulsó la enajenación y privatización de Altos Hornos Zapla (AHZ), uno de los motores industriales de Jujuy, según El Tribuno de Jujuy.\n\nLa planta llegaba a emplear hasta 8.000 operarios y sustentaba a familias de Palpalá y de toda la provincia, además de financiar servicios de salud, deporte y cultura.\n\nTras la venta, la comunidad palpaleña experimentó aumento de desempleo, subempleo y cuentapropismo; los programas anunciados como compensación no se concretaron y aún persisten conflictos.\n\nInvestigadoras de la UNJu señalaron en 2008 que la política no consideró a los trabajadores como sujetos activos, lo que dificultó la reconversión laboral.\n\nLa propuesta actual plantea crear un Fondo de Reparación Histórica, financiado mayormente por la Nación, y que las autoridades provinciales impulsen su discusión en el Congreso para buscar actividades productivas que compensen los efectos de la privatización.",
+    "seccion": "sociedad",
+    "copy_facebook": "La privatización de Altos Hornos Zapla dejó una huella profunda en Palpalá y Jujuy. Hoy se plantea un Fondo de Reparación Histórica para intentar reparar esos daños. Conoce más detalles en el artículo. 😔📚",
+    "copy_instagram": "🔧 La venta de AHZ marcó el fin de una era industrial en Jujuy.\n📉 Desempleo y falta de compensaciones siguen afectando a Palpalá.\n⚖️ Se propone un Fondo de Reparación Histórica para buscar soluciones.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#AltosHornosZapla",
+     "#ReparaciónHistórica",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "No se indica el monto propuesto para el Fondo de Reparación Histórica.",
+     "No se menciona si ya existen avances legislativos en el Congreso nacional."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/opiniones/2026-12-10-17-3-0-reparacion-de-la-privatizacion"
   }
  },
  "offset": 914302144,
@@ -14585,11 +14697,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "ambiental centro civico detalles ecocanje jornada olos realizara todos",
-  "busca derivacion grave infeccion jujena jujuy pasa pierna sufrir urgente",
-  "acompana deportes deportivas desarrollo escuelas gobierno jujuy",
-  "deportivo formacion impulsar kit leones ninas ninos palpala recibio",
-  "abdomen confuso episodio grave herida hombre investigan palpala sufrio",
   "barrio caballos dia estaban jujuy palpala secuestraron seis sueltos",
   "ante jujeno nubes perdio solar tren tribuno",
   "alimentos comprar credito jujuy recurren tribuno",
@@ -14984,7 +15091,12 @@
   "000 360 bono cuotas estatales gremios jujuy rechazaron tribuno",
   "convenios electronica gestion jujuy oficios tribuno",
   "ahora inversion mega muerta norte nunca sumarnos vaca",
-  "busca disputar jujuy lista negra representacion sindical tribuno"
+  "busca disputar jujuy lista negra representacion sindical tribuno",
+  "700 detenidas fueron gastaron jujuy mil palpala pertenecia pesos tarjeta",
+  "control detectaron durante jujuy limado momento moto motor palpala",
+  "amelia apoderada dios dra generacion jujuy lista momento sobremesa valiente",
+  "anual balance centro cierre dia inclusion lopez maestro oscar palpala realizo",
+  "jujuy privatizacion reparacion tribuno"
  ],
  "cola_redes": [],
  "manuales": {
