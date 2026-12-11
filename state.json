@@ -14495,26 +14495,6 @@
    },
    "fuente": "https://www.jujuyaldia.com.ar/2026/12/10/jujuy-gastaron-700-mil-pesos-de-una-tarjeta-que-no-les-pertenecia-y-fueron-detenidas-en-palpala/"
   },
-  "2872573518": {
-   "nota": {
-    "titulo": "Detectan moto con motor limado en control policial en Palpalá",
-    "bajada": "Durante un control preventivo en la feria del barrio 18 de Noviembre, la Brigada de Investigaciones de Palpalá incautó una motocicleta con la numeración del motor alterada y detuvo a un joven de 20 años.",
-    "cuerpo": "La Brigada de Investigaciones de Palpalá realizó un recorrido preventivo en la zona de la feria del barrio 18 de Noviembre alrededor de las 19:30 y, al inspeccionar una motocicleta Motomel negra, constató que la placa del motor estaba limada, lo que indica una posible adulteración de la identificación del vehículo (según Jujuy Al Momento).\n\nEn el lugar se presentó un joven de 20 años que se identificó como propietario del rodado. La consulta en el Sistema Federal de Comunicación Policial (Sifcop) no mostró pedidos de captura en su contra.\n\nA pesar de la ausencia de antecedentes, el ayudante fiscal del Ministerio Público de la Acusación ordenó el secuestro de la moto para un peritaje exhaustivo y el traslado del joven a la dependencia policial, medidas que se llevaron a cabo in situ.",
-    "seccion": "policiales",
-    "copy_facebook": "Una moto fue incautada en Palpalá por tener el número del motor limado durante un control preventivo. El joven que la presentó fue llevado a la comisaría para peritaje. 🚓🔍",
-    "copy_instagram": "🚔 Moto con motor limado detectada en control policial.\n👤 Joven de 20 años detenido y trasladado.\n🔎 Se ordenó peritaje de la motocicleta.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Moto",
-     "#ControlPolicial"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/detectaron-palpala-una-moto-el-motor-limado-un-control-n211032"
-  },
   "bd4cd1ceda": {
    "nota": {
     "titulo": "Dra. Amelia De Dios analiza el bono que no alcanzó la demanda gremial en Sobremesa",
@@ -14583,7 +14563,7 @@
    "fuente": "https://eltribunodejujuy.com/opiniones/2026-12-10-17-3-0-reparacion-de-la-privatizacion"
   }
  },
- "offset": 914302144,
+ "offset": 914302148,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14686,7 +14666,7 @@
   "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 7,
   "assets/fondos/resumen/images.jpg": 17,
-  "assets/fondos/policiales/images (2).jpg": 6,
+  "assets/fondos/policiales/images (2).jpg": 7,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 19,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 6,
@@ -15098,7 +15078,25 @@
   "anual balance centro cierre dia inclusion lopez maestro oscar palpala realizo",
   "jujuy privatizacion reparacion tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Detectan moto con motor limado en control policial en Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/11/detectan-moto-con-motor-limado-en-control-policial-en-palpal-4dd8.html",
+   "imagen": "/assets/placas/2026-12-11-detectan-moto-con-motor-limado-en-control-policial-en-palpal-4dd8.jpg",
+   "copy_facebook": "Una moto fue incautada en Palpalá por tener el número del motor limado durante un control preventivo. El joven que la presentó fue llevado a la comisaría para peritaje. 🚓🔍",
+   "copy_instagram": "🚔 Moto con motor limado detectada en control policial.\n👤 Joven de 20 años detenido y trasladado.\n🔎 Se ordenó peritaje de la motocicleta.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Moto",
+    "#ControlPolicial"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
