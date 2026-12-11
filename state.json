@@ -14228,30 +14228,6 @@
    },
    "fuente": "https://www.pregon.com.ar/nota/31403/2026/12/zapla-no-detiene-su-preparacion-y-sumo-minutos-ante-central-norte"
   },
-  "5e2d021681": {
-   "nota": {
-    "titulo": "SEOM Palpalá califica de “burla” el bono de $360.000 en dos cuotas",
-    "bajada": "El sindicato municipal de Palpalá rechazó el bono de fin de año de $360.000 dividido en dos pagos, considerándolo insuficiente frente al aumento del costo de vida.",
-    "cuerpo": "El SEOM Palpalá, que agrupa a los empleados municipales, manifestó un fuerte rechazo al bono de $360.000 anunciado por la Provincia, argumentando que la forma fraccionada lo convierte en una “burla”.\n\nGladys Paredes, delegada del sindicato, señaló que el pago en dos cuotas reduce el impacto real del beneficio durante las fiestas y no compensa la pérdida del poder adquisitivo de los trabajadores.\n\nLa gremial también recordó que las negociaciones salariales se han convertido en imposiciones unilaterales y reiteró sus reclamos: reapertura de paritarias, paso a planta permanente y recategorizaciones. Durante todo el año mantuvieron medidas de fuerza, radios abiertas y cartelazos.\n\nParedes invitó a los empleados a organizarse y a salir a la calle para frenar lo que califican como un ajuste salarial que penaliza a los trabajadores.",
-    "seccion": "sociedad",
-    "copy_facebook": "El SEOM Palpalá tildó de “burla” el bono de $360.000 en dos cuotas y pidió nuevas protestas. 🚩 Los trabajadores siguen reclamando salarios y paritarias. 👉 Lee la nota completa.",
-    "copy_instagram": "🔔 SEOM Palpalá califica de burla el bono de $360.000 en dos pagos.\nLos empleados municipales exigen reapertura de paritarias y planta permanente.\nSe avisan nuevas acciones en la calle. ✊",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#SEOM",
-     "#Bono",
-     "#Trabajo",
-     "#Sindicato"
-    ],
-    "verificar": [
-     "Cifras exactas de los bonos otorgados en otras jurisdicciones del norte argentino",
-     "Estado actual de las negociaciones para el pase a planta y recategorizaciones"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/municipales-palpala-dijeron-que-el-bono-cuotas-es-una-burla-n211054/amp"
-  },
   "67d723f3e2": {
    "nota": {
     "titulo": "Los siete salteños que impulsan a Zapla en la búsqueda del ascenso",
@@ -14652,7 +14628,7 @@
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-0-0-0-la-lista-negra-busca-disputar-la-representacion-sindical"
   }
  },
- "offset": 914302120,
+ "offset": 914302127,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14746,7 +14722,7 @@
   "assets/fondos/deportes/images (4).jpg": 4,
   "assets/fondos/sociedad/images (3).jpg": 8,
   "assets/fondos/sociedad/images (2).jpg": 7,
-  "assets/fondos/sociedad/images (4).jpg": 7,
+  "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 4,
   "assets/fondos/sociedad/images.jpg": 7,
   "assets/fondos/resumen/1764872970097.webp": 17,
@@ -15167,7 +15143,26 @@
   "ahora inversion mega muerta norte nunca sumarnos vaca",
   "busca disputar jujuy lista negra representacion sindical tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "SEOM Palpalá califica de “burla” el bono de $360.000 en dos cuotas",
+   "url": "https://lamanchadigital.github.io/2026/12/11/seom-palpala-califica-de-burla-el-bono-de-360-000-en-dos-cuo-45bf.html",
+   "imagen": "/assets/placas/2026-12-11-seom-palpala-califica-de-burla-el-bono-de-360-000-en-dos-cuo-45bf.jpg",
+   "copy_facebook": "El SEOM Palpalá tildó de “burla” el bono de $360.000 en dos cuotas y pidió nuevas protestas. 🚩 Los trabajadores siguen reclamando salarios y paritarias. 👉 Lee la nota completa.",
+   "copy_instagram": "🔔 SEOM Palpalá califica de burla el bono de $360.000 en dos pagos.\nLos empleados municipales exigen reapertura de paritarias y planta permanente.\nSe avisan nuevas acciones en la calle. ✊",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#SEOM",
+    "#Bono",
+    "#Trabajo",
+    "#Sindicato"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
