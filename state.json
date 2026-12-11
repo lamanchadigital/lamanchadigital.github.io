@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10521561335149923073",
-  "tag:google.com,2013:googlealerts/feed:12447890126315154761",
-  "tag:google.com,2013:googlealerts/feed:13586843878376403254",
-  "tag:google.com,2013:googlealerts/feed:6952161260977010095",
-  "tag:google.com,2013:googlealerts/feed:15047932269217374000",
-  "tag:google.com,2013:googlealerts/feed:9268267528385501082",
-  "tag:google.com,2013:googlealerts/feed:12617209255258196642",
-  "tag:google.com,2013:googlealerts/feed:12068975616979466780",
-  "tag:google.com,2013:googlealerts/feed:15824168267152148885",
-  "tag:google.com,2013:googlealerts/feed:4920616875166188952",
-  "tag:google.com,2013:googlealerts/feed:15320440640434093959",
-  "tag:google.com,2013:googlealerts/feed:4579206046483451195",
-  "tag:google.com,2013:googlealerts/feed:5518447814557760536",
-  "tag:google.com,2013:googlealerts/feed:16822462094302403264",
-  "tag:google.com,2013:googlealerts/feed:2024048839925652060",
-  "tag:google.com,2013:googlealerts/feed:4080961092226488499",
-  "tag:google.com,2013:googlealerts/feed:907490621602580112",
-  "tag:google.com,2013:googlealerts/feed:3176489061017361109",
-  "tag:google.com,2013:googlealerts/feed:8765272847036354582",
-  "tag:google.com,2013:googlealerts/feed:4652530601631176839",
   "tag:google.com,2013:googlealerts/feed:12065074608155444980",
   "tag:google.com,2013:googlealerts/feed:725921296287861763",
   "tag:google.com,2013:googlealerts/feed:3150451147243758776",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:11847974045226346530",
   "url:jujuyalmomento.com/castracion/se-realiza-la-ultima-jornada-castracion-del-ano-palpala-n211048",
   "tag:google.com,2013:googlealerts/feed:16639115727177255544",
-  "url:jujuyalmomento.com/palpala/palpala-ultima-detalles-su-cena-blanca-n211044"
+  "url:jujuyalmomento.com/palpala/palpala-ultima-detalles-su-cena-blanca-n211044",
+  "tag:google.com,2013:googlealerts/feed:13900090239019691946",
+  "url:pregon.com.ar/nota/31403/2026/12/zapla-no-detiene-su-preparacion-y-sumo-minutos-ante-central-norte",
+  "tag:google.com,2013:googlealerts/feed:3414613691932076396",
+  "url:jujuyalmomento.com/palpala/municipales-palpala-dijeron-que-el-bono-cuotas-es-una-burla-n211054/amp",
+  "tag:google.com,2013:googlealerts/feed:6733481342540873139",
+  "url:quepasasalta.com.ar/tiro-libre/los-siete-saltenos-que-buscan-el-ascenso-al-federal-a-con-zapla",
+  "tag:google.com,2013:googlealerts/feed:3204861052152612054",
+  "url:jujuyalmomento.com/palpala/egresados-palpala-tendran-su-gran-noche-y-sera-transmision-canal-2-n211068",
+  "tag:google.com,2013:googlealerts/feed:15940673851658399766",
+  "url:quepasajujuy.com.ar/deportes/zapla-empato-central-norte-salta-amistoso",
+  "tag:google.com,2013:googlealerts/feed:6437270283299997467",
+  "url:tn.com.ar/policiales/2026/12/10/jujuy-el-fiscal-revelo-que-investigan-un-posible-caso-de-violencia-de-genero-tras-el-crimen-cometido-por-un-policia",
+  "tag:google.com,2013:googlealerts/feed:8939020639650674786",
+  "url:eltribunodejujuy.com/policiales/2026-12-10-11-25-0-ruta-2-un-giro-en-u-provoco-un-choque-frontal",
+  "tag:google.com,2013:googlealerts/feed:3947958304473402524",
+  "url:examedia.com.ar/portada/post/88395617",
+  "tag:google.com,2013:googlealerts/feed:8500507840056990913",
+  "url:examedia.com.ar/portada/post/88395618",
+  "tag:google.com,2013:googlealerts/feed:16863975563138567271",
+  "url:examedia.com.ar/portada/post/88397257"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14203,6 +14203,232 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/palpala-ultima-detalles-su-cena-blanca-n211044"
+  },
+  "583c79c186": {
+   "nota": {
+    "titulo": "Zapla mantiene la preparación y empata ante Central Norte",
+    "bajada": "El equipo de Palpalá jugó un amistoso sin goles contra Central Norte, manteniendo el ritmo antes de la final del Torneo Regional Amateur.",
+    "cuerpo": "Altos Hornos Zapla sigue una intensa fase de preparación con el objetivo de ascender al Torneo Federal A, según informó Diario Pregon.\n\nEl miércoles por la noche el conjunto viajó a Salta y se midió frente a Central Norte, de la Primera Nacional, en el estadio Dr. Luis Güemes; el encuentro terminó 0-0.\n\nEl amistoso buscó dar continuidad al trabajo técnico, probar la reacción del plantel contra un rival de dos categorías superiores y afinar detalles tácticos.\n\nEl cuerpo técnico, dirigido por Martín Martos, considera esencial mantener el nivel competitivo y la carga física adecuada antes de la final única del Torneo Regional Amateur.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla siguió entrenando y se enfrentó a Central Norte sin conseguir goles, pero mostró buen desempeño. El amistoso sirvió para medir al equipo contra una categoría superior. 👉 Lee la nota completa en nuestro sitio. ⚽",
+    "copy_instagram": "🔹 Zapla entrenó sin pausa.\n🔹 Empate 0‑0 ante Central Norte.\n🔹 Busca el ascenso al Torneo Federal A. 💪",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Zapla",
+     "#CentralNorte",
+     "#Deportes",
+     "#Fútbol"
+    ],
+    "verificar": [
+     "Falta la fecha exacta de la final del Torneo Regional Amateur",
+     "No se especifican los minutos jugados por cada futbolista en el amistoso"
+    ]
+   },
+   "fuente": "https://www.pregon.com.ar/nota/31403/2026/12/zapla-no-detiene-su-preparacion-y-sumo-minutos-ante-central-norte"
+  },
+  "5e2d021681": {
+   "nota": {
+    "titulo": "SEOM Palpalá califica de “burla” el bono de $360.000 en dos cuotas",
+    "bajada": "El sindicato municipal de Palpalá rechazó el bono de fin de año de $360.000 dividido en dos pagos, considerándolo insuficiente frente al aumento del costo de vida.",
+    "cuerpo": "El SEOM Palpalá, que agrupa a los empleados municipales, manifestó un fuerte rechazo al bono de $360.000 anunciado por la Provincia, argumentando que la forma fraccionada lo convierte en una “burla”.\n\nGladys Paredes, delegada del sindicato, señaló que el pago en dos cuotas reduce el impacto real del beneficio durante las fiestas y no compensa la pérdida del poder adquisitivo de los trabajadores.\n\nLa gremial también recordó que las negociaciones salariales se han convertido en imposiciones unilaterales y reiteró sus reclamos: reapertura de paritarias, paso a planta permanente y recategorizaciones. Durante todo el año mantuvieron medidas de fuerza, radios abiertas y cartelazos.\n\nParedes invitó a los empleados a organizarse y a salir a la calle para frenar lo que califican como un ajuste salarial que penaliza a los trabajadores.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SEOM Palpalá tildó de “burla” el bono de $360.000 en dos cuotas y pidió nuevas protestas. 🚩 Los trabajadores siguen reclamando salarios y paritarias. 👉 Lee la nota completa.",
+    "copy_instagram": "🔔 SEOM Palpalá califica de burla el bono de $360.000 en dos pagos.\nLos empleados municipales exigen reapertura de paritarias y planta permanente.\nSe avisan nuevas acciones en la calle. ✊",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SEOM",
+     "#Bono",
+     "#Trabajo",
+     "#Sindicato"
+    ],
+    "verificar": [
+     "Cifras exactas de los bonos otorgados en otras jurisdicciones del norte argentino",
+     "Estado actual de las negociaciones para el pase a planta y recategorizaciones"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/municipales-palpala-dijeron-que-el-bono-cuotas-es-una-burla-n211054/amp"
+  },
+  "67d723f3e2": {
+   "nota": {
+    "titulo": "Los siete salteños que impulsan a Zapla en la búsqueda del ascenso",
+    "bajada": "Según una entrevista con Tiro Libre, el entrenador Martín Martos y seis jugadores de Salta conforman el plantel que persigue el ascenso al Federal A.",
+    "cuerpo": "Zapla, el club de Palpalá que compite por el ascenso al Federal A, ha construido gran parte de su proyecto con futbolistas de Salta. El técnico Martín Martos, radicado en Salta y que viaja diariamente a Jujuy, lidera un grupo que combina experiencia y juventud.\n\nEntre los seis jugadores salteños destacan Nahuel Carral, volante interno izquierdo con paso por Central Norte y formativas de Talleres de Córdoba; Raúl “Rata” Zelaya, atacante con trayectoria en varios clubes del interior; Maximiliano Vargas, volante central proveniente de Juventud Antoniana; Ricardo “Momoto” Gómez, delantero‑volante que ha jugado en Douglas Haig y La Merced; Jorge “Chato” Velazco, lateral izquierdo con experiencia en Juventud Antoniana; y Carlos Churquina, mediocampista que anotó el penal que selló la clasificación regional.\n\nMartos resaltó que conocer a estos jugadores de procesos anteriores facilitó la construcción del equipo y que el plantel ha crecido de “menor a mayor”. El objetivo colectivo es cerrar la campaña con el ascenso y compartir la alegría con la afición de Salta y de Palpalá.\n\nLa final del ascenso está programada para el domingo 20 de diciembre, aunque aún no se confirmó el rival ni el estadio donde se disputará el partido.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla cuenta con siete talentos salteños, entre ellos el técnico Martín Martos, para cerrar la campaña con el ascenso al Federal A. Conocé cómo se armó el equipo y quiénes son los protagonistas. 🔥⚽",
+    "copy_instagram": "⚽️ Zapla y su sueño de ascenso\n👥 Siete salteños, entre ellos Martín Martos y seis jugadores\n🏆 La campaña avanza de menor a mayor\n✨ Falta confirmar rival y estadio de la final",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Salta",
+     "#Zapla",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#Ascenso"
+    ],
+    "verificar": [
+     "Fecha exacta y año de la final de ascenso",
+     "Estadio donde se jugará la final",
+     "Confirmación oficial del rival en la final"
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/los-siete-saltenos-que-buscan-el-ascenso-al-federal-a-con-zapla/"
+  },
+  "7e48d54cc9": {
+   "nota": {
+    "titulo": "Egresados de Palpalá celebran la Cena Blanca 2026 con transmisión en Canal 2",
+    "bajada": "Más de 700 estudiantes de diez colegios de Palpalá festejarán su graduación el viernes 11 de diciembre en el Estadio Olímpico Municipal, con cena, desfile y transmisión en vivo por Canal 2.",
+    "cuerpo": "Palpalá se prepara para la Cena Blanca 2026, la tradicional celebración de los egresados del nivel secundario, que se realizará este viernes 11 de diciembre en el Estadio Olímpico Municipal.\n\nLa jornada comenzará a las 19:30 con una pasarela sobre la Avenida Martijena, donde los jóvenes lucirán sus atuendos y compartirán el momento con familiares y amigos. Luego la fiesta continuará en el estadio, con una cena que incluye pañuelito de ternera a los cuatro quesos, lomo a la crema con jamón y papas doradas, chocotorta y una hamburguesa con queso cheddar para la trasnoche, además de opciones para celíacos, vegetarianos y veganos.\n\nEl costo de la tarjeta de acceso es de $90.000. El municipio anunció apoyos como el Ropero Comunitario del Departamento de Juventud, que presta vestidos y brinda maquillaje y peinado gratuitos, y actividades de recaudación como funciones de cine y torneos de fútbol para aliviar el gasto de las familias.\n\nPara quienes no puedan asistir, Canal 2 de Jujuy transmitirá en vivo la celebración, permitiendo seguir los momentos destacados del evento.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 11 de diciembre los egresados de Palpalá vivirán su Cena Blanca 2026 en el Estadio Olímpico Municipal. Más de 700 jóvenes desfilarán, cenarán y la fiesta será transmitida por Canal 2 📺✨. ¡Seguí la celebración en vivo!",
+    "copy_instagram": "🍽️ Cena Blanca 2026 en Palpalá\n🗓️ Viernes 11/12, Estadio Olímpico\n🎉 Más de 700 egresados y desfile\n📺 En vivo por Canal 2",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Egresados",
+     "#Canal2"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/egresados-palpala-tendran-su-gran-noche-y-sera-transmision-canal-2-n211068"
+  },
+  "c38a42465d": {
+   "nota": {
+    "titulo": "Zapla empata sin goles ante Central Norte en amistoso sin público",
+    "bajada": "El Merengue de Palpalá quedó 0-0 ante Central Norte en un entrenamiento sin público, mientras se prepara para la final de ascenso del 20 de diciembre.",
+    "cuerpo": "Altos Hornos Zapla y Central Norte se enfrentaron en el estadio Dr. Luis Güemes de Salta en un amistoso que se jugó sin espectadores. El encuentro terminó sin goles, pese a que el conjunto de Palpalá contó con la experiencia de un rival que disputa la Primera Nacional.\n\nSegún el técnico Martín Martos, el partido sirvió para evaluar al plantel y mantenerlo activo mientras se acerca la fecha clave que definirá el futuro deportivo del club.\n\nEl calendario ya señala el domingo 20 de diciembre para la final única del ascenso al Federal A, que se jugará en cancha neutral y con la presencia de ambas hinchadas. Aún se desconoce el rival que acompañará a Zapla, información que se confirmará el 13 de diciembre tras los partidos de vuelta de las finales regionales.\n\nEn paralelo, Zapla sigue de cerca la serie de la Región Centro, donde General Paz Juniors logró una victoria mínima y deberá defenderla en Córdoba. Cada entrenamiento y amistoso, como el empate ante Central Norte, forman parte del objetivo del Merengue de llegar a la final con las mejores condiciones.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla se quedó sin goles frente a Central Norte en un amistoso sin público en Salta. El equipo de Martín Martos usa el empate para afinar su juego antes de la final de ascenso el 20 de diciembre ⚽️. Seguí la nota completa en nuestro sitio.",
+    "copy_instagram": "⚽️ Zapla y Central Norte se empataron 0‑0 en Salta.\nEntrenamiento sin público, pero con mucha intensidad.\nEl Merengue se prepara para la final del 20/12.\n¡A seguir trabajando! 💪",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Zapla",
+     "#CentralNorte",
+     "#FederalA",
+     "#TorneoRegional"
+    ],
+    "verificar": [
+     "Fecha exacta del amistoso (solo se indica ‘miércoles por la noche’)",
+     "Rival que enfrentará a Zapla en la final del 20 de diciembre (aún no definido)"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/zapla-empato-central-norte-salta-amistoso/"
+  },
+  "4c9c5560c4": {
+   "nota": {
+    "titulo": "Fiscal de Jujuy plantea violencia de género como hipótesis del ataque policial",
+    "bajada": "El fiscal regional de Jujuy indicó que el homicidio cometido por un policía podría estar vinculado a violencia de género, aunque no descarta otras hipótesis.",
+    "cuerpo": "San Salvador de Jujuy, capital de la provincia, fue escenario de un ataque en el que un policía disparó contra una pareja; la víctima masculina falleció y la mujer resultó herida. Según el fiscal regional Guillermo Beller, el hombre conducía su auto, adquirido recientemente y usado para trabajar como conductor de Uber, cuando ocurrió el hecho.\n\nLas autoridades investigan el caso como posible violencia de género, dado el vínculo previo entre la mujer y el presunto agresor, que habría sido su pareja. Se están analizando cámaras de seguridad, se incautó un arma que podría ser reglamentaria y se espera la declaración de la sobreviviente. El fiscal señaló que aún no se ha formalizado la imputación y solicitará prisión preventiva en la próxima audiencia.",
+    "seccion": "policiales",
+    "copy_facebook": "Un policía de la capital de Jujuy disparó contra una pareja, dejando a la mujer herida. El fiscal apunta a una posible violencia de género como motivación. 🔍 Lee la nota completa.",
+    "copy_instagram": "🚔 Ataque policial en San Salvador de Jujuy.\n👩‍⚖️ Fiscal investiga violencia de género.\n📹 Se analizan cámaras y se busca al agresor.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#ViolenciaDeGenero"
+    ],
+    "verificar": [
+     "Confirmar la hipótesis de violencia de género como motivación principal",
+     "Verificar si el arma incautada era reglamentaria"
+    ]
+   },
+   "fuente": "https://tn.com.ar/policiales/2026/12/10/jujuy-el-fiscal-revelo-que-investigan-un-posible-caso-de-violencia-de-genero-tras-el-crimen-cometido-por-un-policia/"
+  },
+  "0d12af82d1": {
+   "nota": {
+    "titulo": "Choque frontal en la Ruta Provincial 2 tras un giro en U",
+    "bajada": "Una maniobra de giro en U provocó un choque frontal cerca del puente Paraguay, sin que la salud de los conductores corriera riesgo.",
+    "cuerpo": "El siniestro se produjo alrededor de las 11:45 en la Ruta Provincial 2, a la altura del puente Paraguay, cuando una mujer que venía de sur a norte realizó un giro en U y chocó de frente contra un auto que circulaba en sentido contrario. Según El Tribuno de Jujuy, los airbags del Fiat se activaron y el conductor del Gol fue trasladado al Hospital Pablo Soria por una dificultad respiratoria, aunque su estado no representó un riesgo grave.\n\nBomberos y personal del SAME atendieron el lugar mientras Seguridad Vial reguló la circulación y levantó un acta a la conductora por la maniobra. Los controles de alcoholemia fueron negativos y la calzada quedó bloqueada más de una hora hasta que se retiraron los vehículos a las 12:42. Las autoridades recomiendan reducir la velocidad y respetar las indicaciones del personal de tránsito en ese tramo de alta circulación.",
+    "seccion": "policiales",
+    "copy_facebook": "Un giro en U provocó un choque frontal en la Ruta 2 cerca del puente Paraguay. Afortunadamente, los conductores no corren riesgo grave. Lee la nota completa en nuestro sitio. 🚗🛣️",
+    "copy_instagram": "Choque frontal en la Ruta 2 por un giro en U 🚗\nLugar: puente Paraguay, Jujuy.\nSin lesiones graves, pero se activaron airbags.\nConduce con precaución y sigue las indicaciones. ⚠️",
+    "hashtags": [
+     "#Jujuy",
+     "#Ruta2",
+     "#ElTribunoDeJujuy",
+     "#Policiales",
+     "#SeguridadVial",
+     "#PalpaláDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-10-11-25-0-ruta-2-un-giro-en-u-provoco-un-choque-frontal"
+  },
+  "237cf948eb": {
+   "nota": {
+    "titulo": "Alnuwais y Scioli visitan Maimará y Purmamarca antes de los Best Tourism Villages",
+    "bajada": "La secretaria general de ONU Turismo y el secretario de Turismo nacional recorrieron Maimará y Purmamarca, impulsando la promoción del destino en la agenda internacional.",
+    "cuerpo": "Maimará y Purmamarca, en la Quebrada de Jujuy, fueron escenario de la visita de la secretaria general de ONU Turismo, Shaikha Alnuwais, acompañada por el secretario de Turismo, Ambiente y Deportes de la Nación, Daniel Scioli. Fueron recibidos por la intendente de Maimará, Susana Prieto, y participaron en el lanzamiento de la temporada turística de verano.\n\nDurante el acto, la intendente resaltó el trabajo municipal para posicionar a Maimará como destino internacional y recordó que el pueblo había sido distinguido a nivel mundial. Alnuwais destacó un crecimiento del 50 % en Maimará y elogió las iniciativas locales, mientras Scioli reiteró su apoyo al turismo argentino.\n\nLuego, la comitiva tomó el Tren Solar hasta Purmamarca, donde el intendente Humberto López los recibió en el Cabildo histórico y compartieron empanadas, quinua y choclo. Recorrieron la plaza central, la iglesia y el cerro de los siete colores, reforzando la proyección internacional del turismo de la Quebrada.",
+    "seccion": "cultura",
+    "copy_facebook": "Shaikha Alnuwais y Daniel Scioli recorrieron Maimará y Purmamarca, reforzando la proyección internacional del turismo jujeño. La visita incluyó la apertura de la temporada de verano y un paseo en el Tren Solar. 🚂🌄",
+    "copy_instagram": "Maimará y Purmamarca recibieron a la secretaria general de ONU Turismo y a Daniel Scioli.\nLanzaron la temporada de turismo de verano y viajaron en el Tren Solar.\nSe destacó un 50 % de crecimiento en Maimará. 🌍🚂",
+    "hashtags": [
+     "#Jujuy",
+     "#Maimará",
+     "#Purmamarca",
+     "#Turismo",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Verificar el dato de crecimiento del 50 % en Maimará."
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88395617"
+  },
+  "928282358a": {
+   "nota": {
+    "titulo": "Convocan a marcha por dos años de acefalía en Adep",
+    "bajada": "Docentes de la Adep convocan una marcha este viernes en la Casa Central para exigir democracia sindical y mejores condiciones laborales, según Examedia.",
+    "cuerpo": "La agrupación docente \"Hormiguero Docente\" organizó una movilización para el viernes 11 de noviembre a las 19 hs en la Casa Central de la Asociación de Educadores Provinciales (Adep), ubicada en la calle Lamadrid 348, en la ciudad de Jujuy. La convocatoria responde a los dos años sin directiva electa en la entidad y busca resguardar la democracia sindical, según informa Examedia.\n\nLos docentes también presentarán reclamos salariales, como la equiparación del sueldo a la canasta básica y la petición de un bono extraordinario de dos millones de pesos por la multiplicidad de funciones que desempeñan, además de solicitar escuelas en condiciones adecuadas y entornos seguros de trabajo.\n\nParalelamente, el sector está lanzando un relevamiento anónimo para recoger propuestas que se presentarán en la última mesa paritaria del año, con el objetivo de sumar las voces de los trabajadores de la educación.",
+    "seccion": "sociedad",
+    "copy_facebook": "Docentes de la Adep convocan una marcha este viernes en la Casa Central para defender la democracia sindical y exigir mejores salarios y condiciones laborales. 📢🗓️ No te pierdas los detalles y la agenda completa en nuestro sitio.",
+    "copy_instagram": "🗓️ Viernes 11, 19 hs en la Casa Central de Adep (Lamadrid 348, Jujuy)\n✊ Docentes piden democracia sindical y mejores salarios\n💬 Participá del relevamiento de propuestas para la paritaria",
+    "hashtags": [
+     "#Jujuy",
+     "#Adep",
+     "#Docentes",
+     "#Educación",
+     "#LaManchaDigital",
+     "#Sindicato"
+    ],
+    "verificar": [
+     "No se ha confirmado oficialmente el bono extraordinario de $2.000.000 solicitado por el gremio."
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88395618"
+  },
+  "ef19df35b3": {
+   "nota": {
+    "titulo": "Jueves con 90% de probabilidad de lluvias en San Salvador de Jujuy",
+    "bajada": "El Servicio Meteorológico Nacional advierte tormentas aisladas y temperaturas entre 14 y 26 °C en la capital jujeña.",
+    "cuerpo": "San Salvador de Jujuy amaneció nublado y el SMN pronostica un día con alta probabilidad de lluvias, alrededor del 90 %, con cielo cubierto y tormentas aisladas durante la mañana y la tarde. Para la noche se esperan tormentas con un 70 % de probabilidad y la temperatura máxima podría alcanzar los 26 °C.\n\nMañana la temperatura mínima descenderá a 14 °C y la máxima será de 24 °C, manteniéndose la posibilidad de tormentas aisladas en la madrugada, la tarde y la noche, según el mismo servicio.\n\nFuente: según Examedia.",
+    "seccion": "sociedad",
+    "copy_facebook": "Hoy se esperan lluvias intensas en San Salvador de Jujuy, con probabilidad del 90 % y máximas de hasta 26 °C. El SMN alerta sobre tormentas aisladas durante todo el día. 🌧️ Lee la nota completa en el enlace.",
+    "copy_instagram": "☔️ San Salvador de Jujuy con 90 % de lluvias hoy.\n🌡️ Máximas de 26 °C y tormentas aisladas.\nMañana: mínimas de 14 °C y máximas de 24 °C.\n#Clima",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#LaManchaDigital",
+     "#Clima",
+     "#Lluvias",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar la temperatura máxima prevista para hoy (24 °C vs 26 °C)"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88397257"
   }
  },
  "offset": 914302120,
@@ -14319,16 +14545,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "avanza causa conductor imputado jujuy maidana melinda muerte voz",
-  "2027 ano anotarse dia hacer jujuy preinscripcion primer ultimo",
-  "ajuste alerto cedems demora docente grilla impacto jujuy momento",
-  "agresiones amateur arbitro final futbol jujuy pinas termino",
-  "argentina auditores chinas controlar estados instalar inversiones quiere unidos",
-  "condenado envenenar hija jujuy matar perpetua prision tribuno",
-  "gallardo ganar jujuy salir sostuvo tribuno vamos",
-  "500 adicciones centro firmas jujuy rehabilitacion tribuno",
-  "agredio honda ojo perdio vecino",
-  "agradable jujuy salvador san viernes",
   "audiencia caso juicio jujuy jurados luz maria preliminar tribuno",
   "agravan atropello conductor imputacion jujuy tribuno",
   "jujuy listo regional todo tribuno",
@@ -14718,7 +14934,17 @@
   "2027 ano ingreso jujuy primer resultados sorteo tercer",
   "2027 ano asignaron escuelas ingreso jujuy momentos primer siete",
   "ano castracion jornada jujuy momento palpala realiza ultima",
-  "blanca cena detalles jujuy momento palpala ultima"
+  "blanca cena detalles jujuy momento palpala ultima",
+  "ante central detiene diario minutos norte pregon preparacion sumo zapla",
+  "bono burla cuotas dijeron jujuy momento municipales palpala",
+  "ascenso buscan jugadores martos saltenos siete zapla",
+  "canal egresados gran jujuy momento noche palpala tendran transmision",
+  "amistoso asi central goles jujuy norte pasa salta zapla",
+  "ataque cual detras fiscal hipotesis jujuy mato policia principal revelo",
+  "choque frontal giro jujuy provoco ruta tribuno",
+  "alnuwais antes best examedia jujuy scioli tourism villages",
+  "acefalia adep anos convocan dos examedia marcha",
+  "examedia jueves lluvias probabilidades"
  ],
  "cola_redes": [],
  "manuales": {
