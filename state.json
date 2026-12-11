@@ -14406,28 +14406,6 @@
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88397257"
   },
-  "d0dda84eba": {
-   "nota": {
-    "titulo": "Educación define los momentos de ingreso a primer año 2027 en siete secundarias",
-    "bajada": "El Ministerio de Educación asignó, el 10 de diciembre, los horarios exactos de preinscripción para siete colegios con alta demanda, y publicará las vacantes el 12 de diciembre.",
-    "cuerpo": "El 10 de diciembre el Ministerio de Educación realizó la tercera asignación de \"momentos\" para el ingreso a primer año del ciclo lectivo 2027. La actividad se desarrolló en la sede de INPROJUY y contó con la presencia del director de Sistemas, Martín Miranda, y del jefe de Desarrollo de Software, Héctor Segovia.\n\nSe asignaron horarios precisos, con día, hora, minutos y segundos, a siete instituciones que presentaron sobredemanda de preinscriptos: Bachillerato Provincial Nº 22 Héroes de Malvinas (Palpalá) – 05/12/2026 10:39:51; Colegio Secundario de Artes Nº 42 (San Salvador de Jujuy) – 03/12/2026 15:52:18; Colegio Secundario Nº 34 (San Salvador de Jujuy) – 03/12/2026 12:09:50; Colegio Secundario Nº 47 Dr. René Favaloro (Libertador General San Martín) – 05/12/2026 15:53:51; Colegio Secundario Nº 5 (Palpalá) – 06/12/2026 19:56:25; Escuela Provincial de Comercio Nº 3 José Manuel Estrada (San Salvador de Jujuy) – 05/12/2026 19:13:50; y Escuela Provincial de Comercio Nº 7 San Marcelino Champagnat (San Pedro) – 06/12/2026 00:32:41.\n\nCon estos momentos, cada estudiante podrá presentar su preinscripción en el instante asignado, lo que permitirá ordenar el acceso a las plazas. Las vacantes efectivas para cada centro se darán a conocer el próximo 12 de diciembre, según informó la autoridad educativa.\n\nEsta medida busca garantizar transparencia y equidad en el proceso de ingreso a la educación secundaria, frente a la alta demanda registrada en las instituciones mencionadas (según la fuente).",
-    "seccion": "sociedad",
-    "copy_facebook": "El 10/12 el Ministerio de Educación asignó los horarios de inscripción para siete secundarias con alta demanda. Las vacantes se conocerán el 12 de diciembre. 📅🔎",
-    "copy_instagram": "📆 10 de dic: tercera asignación de momentos para ingreso 2027.\n🏫 Siete colegios de Jujuy recibirán su horario exacto.\n🔜 Vacantes oficiales el 12 de dic.\n",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Educación",
-     "#IngresoSecundario",
-     "#CicloLectivo2027"
-    ],
-    "verificar": [
-     "Faltan los números exactos de vacantes que serán asignadas a cada institución, los cuales se publicarán el 12 de diciembre."
-    ]
-   },
-   "fuente": "https://prensa.jujuy.gob.ar/educacion/educacion-realizo-la-tercera-asignacion-momentos-el-ingreso-primer-ano-2027-n126277"
-  },
   "30dd73f74f": {
    "nota": {
     "titulo": "Última asignación de vacantes para ingreso a primer año en siete colegios de Jujuy",
@@ -14493,7 +14471,7 @@
    "fuente": "https://www.examedia.com.ar/portada/post/88397267"
   }
  },
- "offset": 914302141,
+ "offset": 914302144,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14593,7 +14571,7 @@
   "assets/fondos/resumen/1764872970097.webp": 17,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 8,
-  "assets/fondos/sociedad/images (7).jpg": 7,
+  "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 7,
   "assets/fondos/resumen/images.jpg": 16,
   "assets/fondos/policiales/images (2).jpg": 6,
@@ -15008,7 +14986,25 @@
   "ahora inversion mega muerta norte nunca sumarnos vaca",
   "busca disputar jujuy lista negra representacion sindical tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Educación define los momentos de ingreso a primer año 2027 en siete secundarias",
+   "url": "https://lamanchadigital.github.io/2026/12/11/educacion-define-los-momentos-de-ingreso-a-primer-ano-2027-e-eee5.html",
+   "imagen": "/assets/placas/2026-12-11-educacion-define-los-momentos-de-ingreso-a-primer-ano-2027-e-eee5.jpg",
+   "copy_facebook": "El 10/12 el Ministerio de Educación asignó los horarios de inscripción para siete secundarias con alta demanda. Las vacantes se conocerán el 12 de diciembre. 📅🔎",
+   "copy_instagram": "📆 10 de dic: tercera asignación de momentos para ingreso 2027.\n🏫 Siete colegios de Jujuy recibirán su horario exacto.\n🔜 Vacantes oficiales el 12 de dic.\n",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Educación",
+    "#IngresoSecundario",
+    "#CicloLectivo2027"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
