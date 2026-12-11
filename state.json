@@ -14628,7 +14628,7 @@
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-0-0-0-la-lista-negra-busca-disputar-la-representacion-sindical"
   }
  },
- "offset": 914302127,
+ "offset": 914302132,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -15143,7 +15143,25 @@
   "ahora inversion mega muerta norte nunca sumarnos vaca",
   "busca disputar jujuy lista negra representacion sindical tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: viernes 11 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-11-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 11 de diciembre:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 11 de diciembre:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -15472,23 +15490,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261211": {
-   "titulo": "El tiempo en Palpalá: viernes 11 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-11-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 11 de diciembre:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 11 de diciembre:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
