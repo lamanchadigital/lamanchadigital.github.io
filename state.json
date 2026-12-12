@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15634143938788150938",
-  "tag:google.com,2013:googlealerts/feed:3195037691206848539",
-  "tag:google.com,2013:googlealerts/feed:14712286515007800751",
-  "tag:google.com,2013:googlealerts/feed:15628455039475983876",
-  "tag:google.com,2013:googlealerts/feed:14328341980185594902",
-  "tag:google.com,2013:googlealerts/feed:18229486019966119895",
-  "tag:google.com,2013:googlealerts/feed:9679633986508395617",
-  "tag:google.com,2013:googlealerts/feed:8867385848388817164",
-  "tag:google.com,2013:googlealerts/feed:15256812141791630362",
-  "tag:google.com,2013:googlealerts/feed:14783887637960641959",
-  "tag:google.com,2013:googlealerts/feed:98302568476355729",
-  "tag:google.com,2013:googlealerts/feed:12467706210861618975",
-  "tag:google.com,2013:googlealerts/feed:17730205932787136855",
-  "tag:google.com,2013:googlealerts/feed:13574391466127213577",
-  "tag:google.com,2013:googlealerts/feed:15716419086783687976",
-  "tag:google.com,2013:googlealerts/feed:14835289285792397239",
-  "tag:google.com,2013:googlealerts/feed:8093412172310166147",
-  "tag:google.com,2013:googlealerts/feed:323030825544457121",
-  "tag:google.com,2013:googlealerts/feed:233556851284564393",
-  "tag:google.com,2013:googlealerts/feed:11364272657746125829",
   "tag:google.com,2013:googlealerts/feed:6950217050144689174",
   "tag:google.com,2013:googlealerts/feed:18115039967398982279",
   "tag:google.com,2013:googlealerts/feed:7811940548296219126",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:1736897110049997190",
   "url:eltribunodejujuy.com/informacion-general/2026-12-11-17-41-0-la-promo-2027-inicia-los-festejos-con-su-primer-banderazo",
   "tag:google.com,2013:googlealerts/feed:6048952722897905661",
-  "url:eltribunodejujuy.com/nacionales/2026-12-11-17-45-0-denuncian-a-tiktok-por-material-de-abuso-sexual-infantil"
+  "url:eltribunodejujuy.com/nacionales/2026-12-11-17-45-0-denuncian-a-tiktok-por-material-de-abuso-sexual-infantil",
+  "tag:google.com,2013:googlealerts/feed:7767538168145666328",
+  "url:todojujuy.com/jujuy/minuto-minuto-la-cena-blanca-2026-palpala-n300055",
+  "tag:google.com,2013:googlealerts/feed:15730064424212859197",
+  "url:todojujuy.com/cena-blanca-palpala-2026-el-emotivo-mensaje-una-egresada-discapacidad-n300064",
+  "tag:google.com,2013:googlealerts/feed:13100525553140651382",
+  "url:jujuyalmomento.com/cena-blanca/la-sorpresa-canal-2-los-egresados-palpala-su-noche-especial-n211129",
+  "tag:google.com,2013:googlealerts/feed:2889962450661814226",
+  "url:jujuyalmomento.com/jujuy/desde-adentro-la-intimidad-la-cena-blanca-el-estadio-olimpico-n211130",
+  "tag:google.com,2013:googlealerts/feed:6810887717215635433",
+  "url:educacion.jujuy.gob.ar/2026/12/11/%F0%9D%9F%B4%F0%9D%9F%AC%F0%9D%9F%AC-%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%B0%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B0",
+  "tag:google.com,2013:googlealerts/feed:12315549376546429503",
+  "url:lavozdejujuy.com/grilla-2/el-dique-la-cienaga-se-prepara-para-recibir-a-200-atletas-en-el-triatlon-jujuy",
+  "tag:google.com,2013:googlealerts/feed:5870524963623792091",
+  "url:eltribuno.com/nacionales/2026-12-11-22-10-0-el-pj-de-jujuy-no-ira-a-internas-ruben-rivarola-encabezara-la-conduccion-tras-la-proclamacion-de-su-lista",
+  "tag:google.com,2013:googlealerts/feed:7422041954770109214",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-junta-electoral-proclamo-a-la-celeste-y-blanca-como-conduccion-del-pj",
+  "tag:google.com,2013:googlealerts/feed:2652317075078464192",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-voces-de-los-familiares-de-serapio-soria-y-del-municipio",
+  "tag:google.com,2013:googlealerts/feed:11183377016736327343",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14689,6 +14689,223 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-17-41-0-la-promo-2027-inicia-los-festejos-con-su-primer-banderazo"
+  },
+  "0108b4d478": {
+   "nota": {
+    "titulo": "Así fue la Cena Blanca 2026 de Palpalá: pasarela, música y momentos emotivos",
+    "bajada": "El viernes 11 de diciembre la Promo 2026 celebró su tradicional Cena Blanca con desfile en la avenida Martijena, gala en el Estadio Olímpico y una serie de actividades que incluyeron mensajes de inclusión, juegos y música.",
+    "cuerpo": "La Cena Blanca de Palpalá 2026 se realizó el viernes 11 de diciembre, con la típica pasarela sobre la avenida Martijena y la gala posterior en el Estadio Olímpico Municipal, donde los egresados mostraron sus mejores looks y disfrutaron de la noche.\n\nDurante el evento una estudiante con discapacidad compartió un emotivo mensaje de aliento e inclusión, recordando que “cuando uno lo tiene en el corazón, sí se puede”. Un docente también dirigió palabras a los jóvenes, invitándolos a perseguir sus sueños y a ayudar al prójimo.\n\nLos juegos fueron una de las señas de identidad de la celebración: la clásica silla con variaciones, la carrera para encontrar y calzar los zapatitos de una compañera y la divertida prueba de buscar objetos antes de sentarse, que culminó con la consigna de “sentarse con una profe”. Algunas jóvenes optaron por Crocs en lugar de tacones, y el colegio Sagrado Corazón se llevó el premio en la prueba de los zapatitos.\n\nDestacaron también los momentos familiares, como la presencia de primitas llegadas desde Bolivia, y la variedad del menú, que incluyó chipá, sándwiches de miga y un trago de bienvenida. Un estudiante sorprendió en la pasarela con un traje inspirado en el afro‑caporal, añadiendo ritmo e identidad a la noche.",
+    "seccion": "sociedad",
+    "copy_facebook": "La Cena Blanca 2026 de Palpalá brilló con una pasarela colorida, mensajes de inclusión y juegos que sacaron risas 🎉. Reviví los mejores momentos de esta noche inolvidable en el Estadio Olímpico Municipal. #Palpalá",
+    "copy_instagram": "🎓 Pasarela, música y amistades en la Cena Blanca 2026.\n🤝 Mensajes de esperanza de una estudiante con discapacidad.\nJuegos, Crocs y familia desde Bolivia hicieron la noche única.\n¡Revive la fiesta en nuestro sitio!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Promo2026",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "No se indica el nombre de la estudiante que cantó la balada.\nNo se especifican los artistas o la lista completa de la música que acompañó la gala.\nEl menú se menciona parcialmente; falta el detalle completo del “panaché de te”.\nNo se brinda el nombre del docente que dirigió el mensaje a los egresados."
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/minuto-minuto-la-cena-blanca-2026-palpala-n300055"
+  },
+  "d4626c67ed": {
+   "nota": {
+    "titulo": "Cena Blanca de Palpalá 2026: egresada con discapacidad inspira con mensaje de inclusión",
+    "bajada": "En la Cena Blanca de Palpalá, una joven egresada con discapacidad animó a sus compañeros a perseguir sus sueños y resaltó la importancia de la inclusión, según Todo Jujuy.",
+    "cuerpo": "La Cena Blanca de Palpalá, celebración tradicional que reúne a los estudiantes que finalizan el secundario, se realizó este viernes 11 de diciembre con la pasarela en la avenida Martijena y la gala en el Estadio Olímpico Municipal.\n\nDurante el acto, una egresada con discapacidad tomó la palabra para dirigirse a otros jóvenes en situación similar y alentarlos a confiar en sus posibilidades, recordándoles que \"sí se puede\" cuando se intenta.\n\nEn su discurso también destacó el valor de la fe y la convicción personal, diciendo que con el apoyo de Dios y el corazón se pueden lograr cosas maravillosas.\n\nEl mensaje puso de relieve la importancia de que todas las personas, sin importar sus capacidades, participen plenamente de estas celebraciones, reforzando la inclusión en la comunidad educativa de Palpalá, según Todo Jujuy.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una egresada con discapacidad sorprendió en la Cena Blanca de Palpalá 2026 con un mensaje lleno de esperanza e inclusión. Sus palabras invitan a todos los jóvenes a confiar en sus posibilidades. ✨👩‍🎓 Lee la nota completa.",
+    "copy_instagram": "🎓 Una graduada con discapacidad habló en la Cena Blanca de Palpalá.\nSu mensaje: \"sí se puede\" y la fe nos guía.\nInclusión y esperanza para la promo 2026.\n#Palpalá #Inclusión",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Inclusión",
+     "#Egresados",
+     "#Educación"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/cena-blanca-palpala-2026-el-emotivo-mensaje-una-egresada-discapacidad-n300064"
+  },
+  "aa7500d2f4": {
+   "nota": {
+    "titulo": "Canal 2 sorprendió a los egresados de Palpalá con abanicos en su noche especial",
+    "bajada": "El multimedio entregó abanicos a la Promo 2026 para que disfrutaran la graduación y el calor.",
+    "cuerpo": "Canal 2 realizó un gesto solidario con la promoción 2026 de Palpalá, entregando abanicos a los estudiantes que celebraban su graduación.\n\nLos abanicos, de uso práctico y original, fueron pensados para aliviar las altas temperaturas durante la cena y el baile.\n\nEl detalle fue recibido con alegría y los jóvenes lo mostraron mientras disfrutaban de una de las noches más importantes de sus vidas.",
+    "seccion": "cultura",
+    "copy_facebook": "Canal 2 regaló abanicos a los egresados de la Promo 2026 de Palpalá para que disfruten su noche de graduación. El gesto fue recibido con mucha alegría y se vio en la pista de baile. 🎉🌀",
+    "copy_instagram": "🎓 Canal 2 entregó abanicos a la Promo 2026 de Palpalá.\nUna ayuda fresca para la noche de graduación.\nLos egresados los usaron en la cena y el baile.\n¡Una sorpresa que se llevó todos los aplausos! 🎉",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Canal2",
+     "#Egresados",
+     "#Promo2026"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/cena-blanca/la-sorpresa-canal-2-los-egresados-palpala-su-noche-especial-n211129"
+  },
+  "2ef50a5905": {
+   "nota": {
+    "titulo": "Cena Blanca en el Estadio Olímpico: la despedida de la promo 2026",
+    "bajada": "Los estudiantes de la promo 2026 de la ciudad siderúrgica celebraron su último año con una cena y baile en el Estadio Olímpico, según Jujuy Al Momento.",
+    "cuerpo": "El Estadio Olímpico se transformó en un salón de gala, con luces, música y un ambiente festivo que recibió a los jóvenes de la promo 2026.\n\nDurante la cena, los egresados disfrutaron del menú elegido, se tomaron fotos y compartieron risas y anécdotas mientras brindaban entre compañeros.\n\nAntes de abrir la pista de baile, se organizaron juegos como el baile de la silla y concursos de baile con la participación de profesores, entregándose premios a los ganadores.\n",
+    "seccion": "cultura",
+    "copy_facebook": "Los alumnos de la promo 2026 cerraron el secundario con una Cena Blanca en el Estadio Olímpico, entre música, comida y bailes. La noche incluyó juegos, selfies y premios para los ganadores 🎉📸. Leé la nota completa.",
+    "copy_instagram": "🎓 Cena Blanca en el Estadio Olímpico\n📸 Fotos, risas y bailes con la promo 2026\n🤹‍♀️ Juegos y premios para todos\n¡Una despedida inolvidable!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Promo2026",
+     "#EstadioOlímpico",
+     "#Graduación"
+    ],
+    "verificar": [
+     "fecha del evento no especificada",
+     "número exacto de asistentes no mencionado"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/desde-adentro-la-intimidad-la-cena-blanca-el-estadio-olimpico-n211130"
+  },
+  "51a29f78ac": {
+   "nota": {
+    "titulo": "900 docentes y directivos se capacitan en Palpalá sobre responsabilidad penal",
+    "bajada": "El Ministerio de Educación de Jujuy organizó en Palpalá una jornada de capacitación para 900 docentes y directivos, centrada en la responsabilidad penal y el deber de denunciar y proteger a menores, según la propia página del ministerio.",
+    "cuerpo": "El viernes pasado el Ministerio de Educación de Jujuy llevó a cabo en el Cine Altos Hornos Zapla de Palpalá una jornada de capacitación que reunió a alrededor de 900 docentes, directivos, supervisores y asistentes de los niveles Inicial y Primario.\n\nEn la apertura participaron la ministra Daniela Teseira, la jueza de la Suprema Corte Emma María Mercedes Arias, el director de Despacho y Asuntos Jurídicos Fernando Aparicio y la asesora pedagógica Marcela Gámez, junto a las coordinadoras de la Oficina de Niñas, Niños y Adolescentes, Ana Carolina Bidondo y Lucrecia Oviedo Mañas.\n\nLa exposición principal, a cargo de la magistrada Arias, trató la responsabilidad penal en el ámbito educativo y el deber de actuar, denunciar y proteger. Se resaltaron las obligaciones pedagógicas, éticas y legales de docentes y directivos, los alcances del Régimen Penal Juvenil y la necesidad de comunicar y registrar cualquier vulneración de derechos sin revictimizar a los menores.\n\nLa jornada concluyó con análisis de casos hipotéticos y la reiteración de los principios “Conocer para actuar” y “Actuar para proteger”, reforzando la articulación entre el Ministerio de Educación y el Poder Judicial para ofrecer herramientas concretas a la gestión educativa y garantizar la protección integral de niñas, niños y adolescentes.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes el Ministerio de Educación reunió a 900 docentes y directivos en Palpalá para una capacitación sobre responsabilidad penal en escuelas. 👩‍🏫 Se ofrecieron herramientas para denunciar y proteger a menores. 🔍 Lee la nota completa en nuestro sitio.",
+    "copy_instagram": "📚 Capacitación en Palpalá para 900 docentes y directivos.\n🛡️ Herramientas para denunciar y proteger a menores.\n👩‍⚖️ La jueza Arias explicó responsabilidades penales en la escuela.\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#Docentes",
+     "#DerechosInfancia"
+    ],
+    "verificar": [
+     "Confirmar número exacto de participantes (800 o 900)",
+     "Revisar el título completo y posibles caracteres especiales en la fuente"
+    ]
+   },
+   "fuente": "https://educacion.jujuy.gob.ar/2026/12/11/%F0%9D%9F%B4%F0%9D%9F%AC%F0%9D%9F%AC-%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%B0%F0%9D%97%B2%F0%9D%97%BB%F0%9D%98%81%F0%9D%97%B2%F0%9D%98%80-%F0%9D%97%B1%F0%9D%97%B6%F0%9D%97%BF%F0%9D%97%B2%F0%9D%97%B0/"
+  },
+  "55006f72a5": {
+   "nota": {
+    "titulo": "Triatlón Jujuy 2024 se disputará en el Dique La Ciénaga con 200 atletas",
+    "bajada": "El domingo 13 de diciembre, el Dique La Ciénaga será el escenario de la nueva edición del Triatlón Jujuy, organizada por la Secretaría de Deportes provincial.",
+    "cuerpo": "El Dique La Ciénaga, ubicado en la zona norte de la provincia, será el punto de encuentro este domingo 13 de diciembre para la edición 2024 del Triatlón Jujuy. Según La Voz de Jujuy, alrededor de 200 deportistas provenientes de distintas localidades de Jujuy y de provincias vecinas se inscribieron para competir.\n\nLa prueba forma parte del programa Desafío TTT (Trekking, Trail y Triatlón) impulsado por el Gobierno de Jujuy a través de la Secretaría de Deportes, que busca difundir estas disciplinas y fortalecer la práctica deportiva. Se disputarán dos distancias: el Súper Sprint (350 m de natación, 10 km de ciclismo y 2,5 km de pie) y el Sprint/Posta (750 m, 20 km y 5 km respectivamente).\n\nEl evento cuenta con un operativo de seguridad integrado por Defensa Civil, SAME, la Policía de Jujuy y otras entidades municipales. Las acreditaciones se realizarán el sábado 12 de diciembre en la Plaza Ricardo Vilca, en el centro de San Salvador de Jujuy, presentando DNI y certificado médico.",
+    "seccion": "deportes",
+    "copy_facebook": "Este domingo el Dique La Ciénaga acoge al Triatlón Jujuy con cerca de 200 atletas 🚴‍♂️. La Secretaría de Deportes impulsó el evento para fomentar el deporte regional. Leé la nota completa.",
+    "copy_instagram": "🏊‍♂️ Triatlón Jujuy en el Dique La Ciénaga\n📅 Domingo 13/12\n200 atletas de Jujuy y la región compiten en dos distancias\n¡Vení a vivir la emoción del deporte!",
+    "hashtags": [
+     "#Jujuy",
+     "#Triatlón",
+     "#Deporte",
+     "#DesafíoTTT",
+     "#LaCiénaga",
+     "#LaVozDeJujuy",
+     "#GobiernoDeJujuy"
+    ],
+    "verificar": [
+     "Confirmar la ubicación exacta del Dique La Ciénaga dentro de la provincia"
+    ]
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/el-dique-la-cienaga-se-prepara-para-recibir-a-200-atletas-en-el-triatlon-jujuy"
+  },
+  "b325f453b3": {
+   "nota": {
+    "titulo": "Rubén Rivarola lidera la conducción del PJ de Jujuy tras la proclamación de la Lista 2",
+    "bajada": "La Junta Electoral del PJ de Jujuy proclamó la Lista 2 “Celeste y Blanca”, encabezada por Rubén Rivarola, como única opción para los cargos internos, anulando la competencia prevista para el domingo 13 de diciembre.",
+    "cuerpo": "En la provincia de Jujuy, la Junta Electoral del Partido Justicialista (PJ) proclamó la Lista N.º 2 “Celeste y Blanca”, encabezada por Rubén Armando Rivarola, para ocupar la totalidad de los cargos partidarios en disputa. La decisión, oficializada con la Resolución N.º 51/2026, excluyó a la lista N.º 10 “Generación Valiente” por no presentar las boletas testigo exigidas, dejando sin efecto la interna programada para el 13 de diciembre.\n\nCon la Lista 2 como única nómina habilitada, se definieron los integrantes de la conducción provincial: Rubén Rivarola presidirá el Consejo Provincial, acompañado por María Lidia Amalia Uriondo, el exgobernador Eduardo Fellner, Daniela del Carmen Vélez, Juan Sebastián Jenefes Quevedo y Verónica Virginia Valente, entre otros. Además, Ernesto Cristian Rivarola encabezará la representación de congresales nacionales, y se nombraron a Guillermo Raúl Jenefes y Omar Ariel Martínez para los departamentos Manuel Belgrano y la capital, respectivamente. Según El Tribuno, la proclamación completa los órganos de conducción del justicialismo en los 16 departamentos de la provincia.",
+    "seccion": "politica",
+    "copy_facebook": "Rubén Rivarola encabezará la conducción del PJ de Jujuy tras la proclamación de la Lista 2, la única habilitada para los cargos internos. La competencia interna del 13 de diciembre quedó anulada. 🗳️✨ Lee más en el enlace.",
+    "copy_instagram": "✅ Rubén Rivarola lidera la Lista 2 del PJ de Jujuy.\n🗳️ Se definieron los cargos provinciales y departamentales.\nSin competencia interna para el 13/12.",
+    "hashtags": [
+     "#Jujuy",
+     "#PJ",
+     "#RubénRivarola",
+     "#Lista2",
+     "#Política",
+     "#EleccionesInternas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.eltribuno.com/nacionales/2026-12-11-22-10-0-el-pj-de-jujuy-no-ira-a-internas-ruben-rivarola-encabezara-la-conduccion-tras-la-proclamacion-de-su-lista"
+  },
+  "615e18e418": {
+   "nota": {
+    "titulo": "Junta Electoral del PJ de Jujuy proclama lista “Celeste y Blanca” como conducción única",
+    "bajada": "La Junta Electoral del Partido Justicialista de Jujuy declaró oficial a la lista Nº2 “Celeste y Blanca” para todos los cargos internos tras excluir a la lista “Generación Valiente”.",
+    "cuerpo": "En la capital de la provincia de Jujuy, la Junta Electoral del Partido Justicialista (PJ) del Distrito Jujuy formalizó ayer la proclamación de la Lista Nº2 “Celeste y Blanca” para ocupar la totalidad de los cargos partidarios en disputa, según la Resolución Nº51/2026. La decisión siguió a la Resolución Nº50/2026, que excluyó a la lista “Generación Valiente” por no presentar las 200 boletas testigo y los nombres de autoridades de mesa requeridos por la normativa interna.\n\nCon la exclusión quedó “Celeste y Blanca” como única opción y la Junta la proclamó directamente en todas las categorías, sin pasar a la urnas. Rubén Armando Rivarola, encabezando la conducción ejecutiva del Consejo Provincial, expresó su satisfacción en redes sociales, agradeciendo a la militancia por el trabajo en equipo.\n\nEl anexo de la resolución detalla una larga nómina de dirigentes para el Consejo Provincial, el Congreso Nacional y Provincial, y los Consejos Departamentales de los 16 departamentos de la provincia, entre los que se destacan nombres como María Lidia Amalia Uriondo, Eduardo Alfredo Fellner y Guillermo Mario Eugenio Snopek. (Fuente: El Tribuno de Jujuy).",
+    "seccion": "politica",
+    "copy_facebook": "La lista “Celeste y Blanca” quedó como única opción tras la exclusión de “Generación Valiente”. La Junta Electoral del PJ de Jujuy la proclamó directamente para todos los cargos internos. 👥🔵 Lee la nota completa.",
+    "copy_instagram": "🚩 La Junta Electoral del PJ de Jujuy proclamó a la lista “Celeste y Blanca”.\nSin boletas testigo, la lista “Generación Valiente” fue excluida.\nRubén Armando Rivarola agradeció a la militancia.\n#Jujuy #Política",
+    "hashtags": [
+     "#Jujuy",
+     "#PartidoJusticialista",
+     "#Política",
+     "#EleccionesInternas",
+     "#LaManchaDigital",
+     "#CelesteYBlanca"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-junta-electoral-proclamo-a-la-celeste-y-blanca-como-conduccion-del-pj"
+  },
+  "b978812f11": {
+   "nota": {
+    "titulo": "San Pedro rinde tributo centenario a Serapio Soria, pionero del periodismo jujeno",
+    "bajada": "En San Pedro, la municipalidad entregó la distinción de Ciudadano Ilustre póstumo a Serapio Soria, fundador del primer periódico de la región, en una ceremonia donde participaron su familia y autoridades locales.",
+    "cuerpo": "San Pedro, Jujuy – La municipalidad de San Pedro recibió a la familia de Serapio Soria para rendirle un homenaje por los cien años de su fallecimiento. La nieta Herminia Rosa Soria, entre lágrimas, agradeció el reconocimiento y la declaración de Ciudadano Ilustre Post Mortem. El intendente Julio César Bravo y el presidente del Concejo, Marcelo Castro, entregaron la ordenanza, el decreto de adhesión del Ejecutivo y una placa conmemorativa; también se otorgaron menciones a organizaciones locales y una distinción “Duende de Oro”.\n\nSerapio Soria fundó en 1911 el primer periódico sampedreño, El Progreso del Norte, que luego pasó a llamarse El Progreso Radical. Su labor periodística defendió la justicia social y los derechos de los trabajadores, lo que, según la autoridad municipal, pudo haber motivado su asesinato en 1926 a manos de un comisario de la policía. En la jornada se proyectó un video sobre su vida y obra, elaborado con inteligencia artificial, para cerrar la emotiva sesión.",
+    "seccion": "cultura",
+    "copy_facebook": "Familiares y autoridades honraron en San Pedro el centenario de Serapio Soria, pionero del periodismo jujeno. Se entregó la distinción de Ciudadano Ilustre y se proyectó un video creado con IA. 📜✨ Lee la nota completa.",
+    "copy_instagram": "📍San Pedro, Jujuy\nSe rindió homenaje a Serapio Soria, fundador del primer periódico de la región.\nSu familia recibió la ordenanza de Ciudadano Ilustre.\nUn video con IA cerró la jornada. 🎥",
+    "hashtags": [
+     "#Jujuy",
+     "#SanPedro",
+     "#SerapioSoria",
+     "#LaManchaDigital",
+     "#Cultura",
+     "#Historia",
+     "#CiudadanoIlustre"
+    ],
+    "verificar": [
+     "Confirmar el municipio exacto donde se realizó la entrega de la ordenanza",
+     "Confirmar la fecha exacta de la ceremonia"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-voces-de-los-familiares-de-serapio-soria-y-del-municipio"
+  },
+  "4efa84bca4": {
+   "nota": {
+    "titulo": "San Pedro rinde tributo a Serapio Soria, pionero del periodismo regional",
+    "bajada": "En la sala de teatro Hugo del Carril se celebró el centenario de la muerte del fundador de \"El Progreso del Norte\", con la participación de su familia, autoridades y la revista Grito Verde.",
+    "cuerpo": "San Pedro, Jujuy, fue el escenario del homenaje al periodista Serapio Serafín Soria en la sala de teatro Hugo del Carril de la Casa Municipal de la Cultura, con motivo del primer centenario de su fallecimiento (1926‑2026). El acto contó con la presencia de sus descendientes, autoridades municipales, concejales, representantes de la revista cultural Grito Verde, delegaciones escolares y vecinos, según El Tribuno de Jujuy.\n\nDurante la ceremonia se izó una bandera de prensa junto a enseñas escolares, se cantó el Himno Nacional, se realizó un minuto de silencio y se escuchó la invocación religiosa del padre Daniel Baca. La directora de Grito Verde, Nora del Rosario Ruiz, explicó que la jornada incluyó la incorporación del retrato de Soria a la Sala de Periodistas del Museo Macedonio Graz, la solicitud de un cartel histórico en la intersección de la calle que lleva su nombre y la aprobación, por unanimidad del Concejo Deliberante, de la ordenanza que lo declara Ciudadano Ilustre Post Mortem.",
+    "seccion": "cultura",
+    "copy_facebook": "En San Pedro, la comunidad cultural honró a Serapio Soria, primer periodista de la región, con una ceremonia en la Casa Municipal de la Cultura. La familia, autoridades y Grito Verde estuvieron presentes, y se aprobó la ordenanza que lo declara Ciudadano Ilustre. 📚✨ Lee la nota completa.",
+    "copy_instagram": "📍 San Pedro, Jujuy – Homenaje a Serapio Soria\n📰 Primer periodista de la zona recibe reconocimiento oficial\n🎓 Familia, autoridades y Grito Verde celebran su legado",
+    "hashtags": [
+     "#SanPedro",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Cultura",
+     "#SerapioSoria",
+     "#ElTribuno"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
   }
  },
  "offset": 914302159,
@@ -14805,16 +15022,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "colectivo escaparon fuego jujuy pasa pasajeros prendio ventanillas",
-  "ante concepcion cuanto cuesta jugara partido publico streaming ver visitante zapla",
-  "altos ante ascenso concepcion empieza hornos jugarse sueno zapla",
-  "gano gimnasia jujuy madryn morbo olor revancha saco serie ventaja",
-  "calcinado detenidos dos hallado hombre jujuy muerte tribuno",
-  "circulaban ebriedad estado jujuy tribuno",
-  "arruino haga jujuy justicia nos porque quiero tribuno vida",
-  "atlanta empate ganaron gimnasia hubo jujuy nacional primera reducido",
-  "205 coca dos hojas jujuy kilos operativos secuestran tribuno",
-  "atlanta bolivar colon derrota juegan moron nacional primera reducido",
   "colectivo evacuaron incendio jujuy pasajeros tribuno",
   "bajar balazos jujuy mato musica tribuno vecino volumen",
   "catedral emergencia jujuy obras sadir superviso",
@@ -15204,7 +15411,17 @@
   "2027 banderazo jujuy pre primer promo vive",
   "blanca celebro celeste jujuy lista proclamacion rivarola tribuno",
   "2027 banderazo festejos inicia jujuy primer promo tribuno",
-  "abuso denuncian infantil jujuy material sexual tiktok tribuno"
+  "abuso denuncian infantil jujuy material sexual tiktok tribuno",
+  "2026 blanca cena jujuy minuto palpala todo",
+  "2026 blanca cena discapacidad egresada emotivo jujuy mensaje palpala todo",
+  "canal egresados especial jujuy momento noche palpala sorpresa",
+  "adentro blanca cena estadio intimidad jujuy momento olimpico",
+  "800 directivos docentes educacion jujuy ministerio supervisores",
+  "200 atletas cienaga dique jujuy prepara recibir triatlon",
+  "conduccion encabezara internas ira jujuy rivarola ruben",
+  "blanca celeste conduccion electoral junta proclamo",
+  "familiares jujuy municipio serapio soria tribuno voces",
+  "homenaje jujuy periodismo pionero regional sentido tribuno"
  ],
  "cola_redes": [],
  "manuales": {
