@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:7349757857328878750",
-  "tag:google.com,2013:googlealerts/feed:5383500414272886477",
-  "tag:google.com,2013:googlealerts/feed:6860779123888911443",
-  "tag:google.com,2013:googlealerts/feed:9839057903703763550",
-  "tag:google.com,2013:googlealerts/feed:2510734219410521665",
-  "tag:google.com,2013:googlealerts/feed:3263769153697657045",
-  "tag:google.com,2013:googlealerts/feed:13826526133744394824",
-  "tag:google.com,2013:googlealerts/feed:16069362456567687483",
-  "tag:google.com,2013:googlealerts/feed:11412062034268213477",
-  "tag:google.com,2013:googlealerts/feed:1503301826306431779",
   "tag:google.com,2013:googlealerts/feed:12225892424445441672",
   "tag:google.com,2013:googlealerts/feed:16916877710277714907",
   "tag:google.com,2013:googlealerts/feed:6986668615843004055",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:15541555268524218372",
   "url:eltribunodejujuy.com/municipios/2026-12-12-0-0-0-palpala-vivio-una-noche-magica-en-su-cena-blanca",
   "tag:google.com,2013:googlealerts/feed:10799198642653861858",
-  "url:radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso"
+  "url:radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso",
+  "tag:google.com,2013:googlealerts/feed:10450018321803357361",
+  "url:jujuyalmomento.com/zapla/zapla-conoce-sede-y-donde-saldra-su-rival-la-final-el-ascenso-al-federal-a-n211120",
+  "tag:google.com,2013:googlealerts/feed:3860827268889038992",
+  "url:las24horasdejujuy.com.ar/capacitaron-a-directivos-y-supervisores-sobre-responsabilidad-penal-en-el-ambito-educativo",
+  "tag:google.com,2013:googlealerts/feed:4654913629075727395",
+  "url:diariopanorama.com/noticia/575946/santiago-estero-sera-sede-de-finales-ascenso-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:2967978159231208810",
+  "url:ascensodelinterior.com.ar/noticias/37098/torneo-regional:-cruces-y-sedes-de-las-finales-por-los-4-ascensos-al-federal-a-2027",
+  "tag:google.com,2013:googlealerts/feed:17361296835196078508",
+  "url:lapostadelnoroeste.com.ar/quedaron-definidos-los-cruces-por-los-ascensos-al-federal-a"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14926,6 +14926,121 @@
     ]
    },
    "fuente": "https://www.radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso"
+  },
+  "227ea108c1": {
+   "nota": {
+    "titulo": "Zapla conoce sede y rival para la final del ascenso al Federal A",
+    "bajada": "Zapla jugará la final del ascenso al Federal A el 20 de diciembre en el Tito Molinari, mientras espera al ganador del cruce entre Villa Cubas y General Paz Juniors.",
+    "cuerpo": "Zapla, también conocido como el Merengue, se clasificó como campeón de la Región Norte y ahora se prepara para la fase definitiva del ascenso a la tercera categoría del fútbol argentino, según Jujuy al Momento.\n\nEl rival que enfrentará será el equipo que salga vencedor del choque entre Villa Cubas de Catamarca y General Paz Juniors de Córdoba, encuentros que se disputarán este fin de semana.\n\nLa finalísima está programada para el domingo 20 de diciembre en el estadio Roberto Osvaldo Molinari, popularmente llamado Tito Molinari, del Club Atlético Unión de Santiago del Estero.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla ya tiene fecha y sede para la final del ascenso al Federal A. El duelo será el 20/12 en el Tito Molinari y el rival será el ganador de Villa Cubas vs. General Paz Juniors. 📅⚽",
+    "copy_instagram": "Zapla listo para la final del ascenso 🏆\nSe jugará el 20/12 en el Tito Molinari\nRival será quien venza a Villa Cubas y General Paz Juniors\n¡Vamos!",
+    "hashtags": [
+     "#Zapla",
+     "#FederalA",
+     "#SantiagoDelEstero",
+     "#Jujuy",
+     "#Fútbol",
+     "#Ascenso"
+    ],
+    "verificar": [
+     "Falta confirmar el horario exacto del partido",
+     "No se indica quién será el árbitro",
+     "Resultado del cruce entre Villa Cubas y General Paz Juniors aún pendiente"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/zapla/zapla-conoce-sede-y-donde-saldra-su-rival-la-final-el-ascenso-al-federal-a-n211120"
+  },
+  "93e1973baf": {
+   "nota": {
+    "titulo": "Capacitaron a directivos y supervisores sobre responsabilidad penal en la educación",
+    "bajada": "El Ministerio de Educación y el Poder Judicial de Jujuy capacitaron a directivos y supervisores de nivel Inicial y Primario sobre sus deberes y responsabilidades penales en la protección de niños y adolescentes, en un encuentro realizado en Palpalá.",
+    "cuerpo": "El viernes 11 de diciembre se realizó en el Cine Altos Hornos Zapla de Palpalá una capacitación para directivos y supervisores de los niveles Inicial y Primario, en el marco del Seminario Ministerial “Profesionalización de la Gestión Educativa Institucional: Dirección y Supervisión”, organizado por el Ministerio de Educación.\n\nLa charla fue impartida por la jueza de la Suprema Corte de Justicia y directora de la Oficina de Niñas, Niños y Adolescentes (ONNA), Dra. Emma María Mercedes Arias, quien abordó la responsabilidad penal en el ámbito educativo, el deber de actuar, denunciar y proteger, y explicó los alcances del nuevo Régimen Penal Juvenil.\n\nParticiparon la ministra de Educación, Mg. Daniela Teseira, el director de Despacho y Asuntos Jurídicos, Dr. Fernando Aparicio, la asesora pedagógica Mg. Marcela Gámez, y las coordinadoras de la ONNA, Dra. Ana Carolina Bidondo y la Esp. Lucrecia Oviedo Mañas, quienes resaltaron la importancia del trabajo interinstitucional y la aplicación de protocolos para la protección integral de niñas, niños y adolescentes.\n\nLa jornada incluyó análisis de casos hipotéticos y destacó seis acciones clave frente a situaciones de violencia: escuchar, contener, proteger, registrar, denunciar y comunicar, con el objetivo de dotar a la comunidad educativa de herramientas prácticas para diferenciar conflictos escolares de posibles delitos.\n\nBajo los principios “Conocer para actuar” y “Actuar para proteger”, la capacitación fortaleció la colaboración entre el Poder Judicial y el Ministerio de Educación, promoviendo una cultura de prevención y responsabilidad en el sector educativo (según Las 24 Horas de Jujuy).",
+    "seccion": "sociedad",
+    "copy_facebook": "📚 Directivos y supervisores de educación recibieron una capacitación sobre responsabilidad penal y protección infantil en Palpalá. La iniciativa, fruto del trabajo conjunto entre el Ministerio de Educación y el Poder Judicial, brinda herramientas jurídicas y prácticas. 👀 Lee la nota completa.",
+    "copy_instagram": "🎓 Capacitación en Palpalá sobre responsabilidad penal en la educación.\nJueza Arias y autoridades explicaron deberes y protocolos.\n🛡️ Herramientas para proteger a niñas, niños y adolescentes.\n#Educación #ProtecciónInfantil",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Educación",
+     "#ResponsabilidadPenal",
+     "#Niñez",
+     "#MinisterioDeEducación"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/capacitaron-a-directivos-y-supervisores-sobre-responsabilidad-penal-en-el-ambito-educativo/"
+  },
+  "19ff1d8a52": {
+   "nota": {
+    "titulo": "Santiago del Estero será sede de una final de ascenso al Federal A",
+    "bajada": "El estadio Roberto Osvaldo Molinari será escenario del partido decisivo del Torneo Regional Federal Amateur 2026 el 20 de diciembre, según Diario Panorama.",
+    "cuerpo": "El estadio de Unión Santiago, llamado Roberto Osvaldo Molinari, fue elegido como una de las sedes de las finales del Torneo Regional Federal Amateur 2026. El Consejo Federal de la AFA dispuso que el encuentro por el ascenso al Torneo Federal A 2027 se dispute el domingo 20 de diciembre en ese recinto.\n\nUno de los equipos que jugará será Altos Hornos Zapla, de Palpalá, Jujuy. El club se medirá frente al ganador de la Región Centro, que se definirá entre General Paz Juniors (Córdoba) y Villa Cubas (Catamarca).\n\nPara el fútbol santiagueño representa una oportunidad importante, ya que el estadio recibirá a dos escuadras que luchan por subir a la tercera categoría del fútbol argentino.\n\nLa designación del Roberto Osvaldo Molinari refuerza la presencia de Santiago del Estero en las definiciones federales y genera expectativa entre la afición local, según informó Diario Panorama.",
+    "seccion": "deportes",
+    "copy_facebook": "El estadio de Unión Santiago será sede de una de las finales del ascenso al Federal A este domingo. Altos Hornos Zapla de Palpalá buscará el pase ante el ganador de la Región Centro. ⚽️📅 Lee la nota completa.",
+    "copy_instagram": "Santiago del Estero recibe la final del ascenso al Federal A.\n🗓️ Domingo 20/12, Roberto Osvaldo Molinari.\nAltos Hornos Zapla medirá fuerzas con el campeón de la Región Centro.\n¡Un gran día para el fútbol local! ⚽️",
+    "hashtags": [
+     "#SantiagoDelEstero",
+     "#FederalA",
+     "#TorneoRegional",
+     "#AltosHornosZapla",
+     "#LaManchaDigital",
+     "#Jujuy",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.diariopanorama.com/noticia/575946/santiago-estero-sera-sede-de-finales-ascenso-al-federal-a"
+  },
+  "6d6b984f89": {
+   "nota": {
+    "titulo": "Se confirmaron cruces y sedes de las finales por los 4 ascensos al Federal A 2027",
+    "bajada": "Los partidos definitivos se jugarán el 20 de diciembre de 2026 y ya están definidos los enfrentamientos y tres de sus sedes.",
+    "cuerpo": "El viernes 11 de noviembre se dieron a conocer los cruces de las finales por los cuatro ascensos al Torneo Federal A 2027, según informó Ascenso del Interior. Los partidos serán el domingo 20 de diciembre de 2026, aunque el horario todavía está por confirmar.\n\nLos partidos definidos son: Pampeana Sur contra Patagonia (estadio a confirmar); Centro contra Norte, que se disputará en el estadio Roberto Osvaldo Molinari de Unión Santiago, Santiago del Estero; Cuyo contra Pampeana Norte, con sede en el estadio 9 de Julio de Atenas, Río Cuarto; y Litoral Norte contra Litoral Sur, en el estadio Leoncio Benítez de Boca Unidos, Corrientes.\n\nSe prevé una reunión el lunes a las 15 h entre los presidentes de los clubes finalistas y el Consejo Federal para acordar los detalles logísticos.",
+    "seccion": "deportes",
+    "copy_facebook": "Se revelaron los cruces y sedes de las finales por los 4 ascensos al Federal A 2027 ⚽. Los partidos serán el 20 de diciembre de 2026; ya sabés quiénes se enfrentarán y dónde jugarán. Entrá al artículo para conocer todos los detalles.",
+    "copy_instagram": "📅 20/12/2026 – finales del Federal A 2027\n🆚 Cruces confirmados: Pampeana Sur vs Patagonia, Centro vs Norte, Cuyo vs Pampeana Norte, Litoral Norte vs Litoral Sur\n🏟️ Tres sedes definidas, una pendiente\n🔎 Más info en nuestro sitio",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FederalA2027",
+     "#Fútbol",
+     "#Deportes",
+     "#AscensoDelInterior"
+    ],
+    "verificar": [
+     "Inconsistencia en la fecha de la publicación (se menciona 11 de noviembre y 11 de diciembre de 2026)",
+     "Horario de los partidos no confirmado",
+     "Estadio del encuentro Pampeana Sur vs Patagonia aún pendiente"
+    ]
+   },
+   "fuente": "https://ascensodelinterior.com.ar/noticias/37098/torneo-regional:-cruces-y-sedes-de-las-finales-por-los-4-ascensos-al-federal-a-2027"
+  },
+  "c580b11e06": {
+   "nota": {
+    "titulo": "Definidos los cruces por los ascensos al Federal A 2026",
+    "bajada": "Ya se conocen los emparejamientos de las finales del Regional Federal Amateur que decidirán los cuatro ascensos al Torneo Federal A 2027.",
+    "cuerpo": "El Torneo Regional Federal Amateur 2026 está a punto de cerrar sus fases finales; se jugarán cuatro finales a partido único en canchas neutrales, y en caso de empate tras los 90 minutos se decidirá por penales.\n\nEn la llave 1, aún por confirmar sede, se enfrentarán Huracán de Ingeniero White y el ganador de la serie entre Alianza de Cutral Có y Escorpión. La llave 2 se definirá en el estadio de Atenas de Río Cuarto entre el vencedor de General Paz Juniors y Villa Cubas contra Altos Hornos Zapla de Palpalá. La llave 3 se jugará en la cancha de Unión de Santiago del Estero, donde Pacífico de General Alvear esperará al ganador de la revancha entre la Academia Javier Mascherano y Paraná de San Nicolás, programada para este domingo a las 17:00. Finalmente, la llave 4 tendrá lugar en el estadio de Boca Unidos de Corrientes, con Municipal de Misión Laishí contra Juventud Unida de Gualeguaychú.\n\nLos cuatro triunfadores obtendrán el ascenso al Torneo Federal A 2027; la Academia Javier Mascherano está a solo dos partidos de lograrlo.",
+    "seccion": "deportes",
+    "copy_facebook": "Los cruces de los ascensos al Federal A ya están definidos. Conocé quiénes se enfrentarán en cada llave y los escenarios de juego. ⚽️📅",
+    "copy_instagram": "🔹 Cruces definidos para los ascensos al Federal A.\n🔹 Cuatro finales a partido único en canchas neutrales.\n🔹 Los ganadores subirán a la competición 2027. ⚽️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FederalA",
+     "#RegionalAmateur",
+     "#Fútbol",
+     "#Ascenso"
+    ],
+    "verificar": [
+     "Confirmar la sede de la llave 1",
+     "Verificar el resultado actual de la serie Academia Javier Mascherano vs Paraná (1-0)"
+    ]
+   },
+   "fuente": "https://lapostadelnoroeste.com.ar/quedaron-definidos-los-cruces-por-los-ascensos-al-federal-a/"
   }
  },
  "offset": 914302168,
@@ -15042,11 +15157,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "840 estafa internet jujuy mil ofrecieron siendo termino trabajo transfirio victima",
-  "ahora concepcion final jujuy norte pasa region transmite vivo zapla",
-  "accidente atropellados diario exigen justicia palpala panorama peregrinos",
-  "aca apunto arbitral concepcion contra cosas extranas palpala pasan terna",
-  "adentro asi concepcion final ganaron plantel sorteo viajaron vivieron",
   "apuntaron arbitraje concepcion contra cosas extranas final gaceta",
   "cayo concepcion define mantiene palpala pero sur todo vida",
   "congreso dara diego economia eje gestion informe primer principal santilli",
@@ -15441,7 +15551,12 @@
   "2026 argentina blanca cena inspirado jujuy look palpala sorprendio todo todos",
   "blanca cena egresados emocion hicieron mamas palpala pasarela",
   "blanca cena jujuy magica noche palpala tribuno vivio",
-  "ascenso estadio final lv11 prepara radio santiago union vale"
+  "ascenso estadio final lv11 prepara radio santiago union vale",
+  "ascenso conoce donde federal final rival saldra sede zapla",
+  "ambito capacitaron directivos educativo penal responsabilidad supervisores",
+  "ascenso estero federal finales santiago sede",
+  "2027 ascensos cruces federal finales sedes",
+  "ascensos cruces definidos federal noroeste posta quedaron"
  ],
  "cola_redes": [],
  "manuales": {
