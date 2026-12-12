@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:6950217050144689174",
-  "tag:google.com,2013:googlealerts/feed:18115039967398982279",
-  "tag:google.com,2013:googlealerts/feed:7811940548296219126",
-  "tag:google.com,2013:googlealerts/feed:1236622229589381917",
-  "tag:google.com,2013:googlealerts/feed:4523156239703068027",
-  "tag:google.com,2013:googlealerts/feed:4678752010652628355",
-  "tag:google.com,2013:googlealerts/feed:11081635760759848721",
-  "tag:google.com,2013:googlealerts/feed:14360164133649903466",
-  "tag:google.com,2013:googlealerts/feed:9263532105877887034",
-  "tag:google.com,2013:googlealerts/feed:68836699693370503",
   "tag:google.com,2013:googlealerts/feed:7349757857328878750",
   "tag:google.com,2013:googlealerts/feed:5383500414272886477",
   "tag:google.com,2013:googlealerts/feed:6860779123888911443",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:2652317075078464192",
   "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-voces-de-los-familiares-de-serapio-soria-y-del-municipio",
   "tag:google.com,2013:googlealerts/feed:11183377016736327343",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional",
+  "tag:google.com,2013:googlealerts/feed:15162036847468266119",
+  "url:quepasajujuy.com.ar/deportes/cuanto-cuesta-viajar-final-zapla-santiago-del-estero",
+  "tag:google.com,2013:googlealerts/feed:11227438640814095722",
+  "url:todojujuy.com/cena-blanca-palpala-2026-un-look-inspirado-argentina-que-sorprendio-todos-n300061",
+  "tag:google.com,2013:googlealerts/feed:12382113313868812190",
+  "url:todojujuy.com/jujuy/cena-blanca-palpala-la-emocion-los-egresados-que-hicieron-la-pasarela-sus-mamas-n300057",
+  "tag:google.com,2013:googlealerts/feed:15541555268524218372",
+  "url:eltribunodejujuy.com/municipios/2026-12-12-0-0-0-palpala-vivio-una-noche-magica-en-su-cena-blanca",
+  "tag:google.com,2013:googlealerts/feed:10799198642653861858",
+  "url:radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14839,6 +14839,117 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
+  },
+  "59b16c91ea": {
+   "nota": {
+    "titulo": "Costos y horarios de viaje desde Palpalá a la final de Zapla en Santiago del Estero",
+    "bajada": "Los boletos de colectivo desde Palpalá parten desde $50.000, pero los horarios pueden complicar llegar a tiempo a la final del 20 de diciembre.",
+    "cuerpo": "Este viernes se confirmó que la final del ascenso al Federal A entre Altos Hornos Zapla y el campeón de la Región Centro se jugará el domingo 20 de diciembre en el Club Unión de Santiago del Estero, según Quépasa Jujuy.\n\nLos pasajes en colectivo desde Palpalá inician en $50.000 en semicama con Flecha Bus (salida 6:45, llegada 15:10). El mismo operador ofrece cama por $59.000. Otras opciones son Balut (7:15‑16:45, $61.000 semicama, $74.000 cama) y La Veloz del Norte (7:45‑17:20, $52.000 semicama, $66.000 cama).\n\nEl horario del encuentro aún no está confirmado; si se programa en la tarde, el viaje del mismo día podría ser insuficiente, pues el primer bus llega después de las 15:00. Viajar el sábado 19 implicaría una noche de alojamiento y mayores gastos, lo que muchos hinchas podrían no asumir.\n\nAntes de comprar, conviene esperar la hora oficial del partido y comparar los horarios de los servicios para asegurarse de llegar con tiempo al estadio Roberto Osvaldo Molinari.",
+    "seccion": "deportes",
+    "copy_facebook": "Los hinchas de Zapla pueden viajar desde Palpalá a la final del 20/12 en colectivo desde $50.000. Los horarios varían y podrían no llegar a tiempo si el partido es por la tarde. 🚌⚽",
+    "copy_instagram": "✈️ Viaje desde Palpalá a Santiago del Estero\n💸 Boletos desde $50.000 en semicama\n🕒 Salidas entre 6:45 y 7:45, llegada después de las 15:00\n🔎 Verifica el horario del partido antes de comprar",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#SantiagoDelEstero",
+     "#LaManchaDigital",
+     "#Deportes"
+    ],
+    "verificar": [
+     "Horario definitivo del partido y si será en la tarde",
+     "Disponibilidad y precios exactos de los pasajes en la fecha, ya que pueden variar",
+     "Costos de alojamiento si se decide viajar el sábado"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/cuanto-cuesta-viajar-final-zapla-santiago-del-estero/"
+  },
+  "cd65faf115": {
+   "nota": {
+    "titulo": "Look de Maia en la Cena Blanca de Palpalá 2026: traje inspirado en la Albiceleste",
+    "bajada": "La estudiante de la Escuela Técnica N° 1 General Savio lució un traje hecho por su madre y con temática de la Selección Argentina en la pasarela de la Cena Blanca de Palpalá 2026.",
+    "cuerpo": "La Cena Blanca de Palpalá 2026 se vivió con una pasarela llena de looks originales entre los egresados.\n\nUna de las protagonistas fue Maia, estudiante de la Escuela Técnica N° 1 General Savio, que eligió un traje con la temática de la Selección Argentina y el Mundial 2026.\n\nEl diseño, confeccionado por su madre, combinó la pasión futbolera con un estilo juvenil; durante el desfile la joven estuvo acompañada por su papá.\n\nLa transmisión especial de Canal 4 mostró el momento y las entrevistas, resaltando cómo la propuesta de Maia se destacó por su originalidad y el sentido familiar que la rodeó.",
+    "seccion": "cultura",
+    "copy_facebook": "Maia sorprendió en la Cena Blanca de Palpalá 2026 con un look inspirado en la Albiceleste 🇦🇷. Su mamá diseñó el traje y su papá la acompañó en la pasarela. Conocé más detalles en el enlace.",
+    "copy_instagram": "✨ Maia brilló en la Cena Blanca 2026 con un traje de la Selección.\n👗 Diseñado por su mamá, homenaje al Mundial.\nUna despedida única en Palpalá.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Moda",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/cena-blanca-palpala-2026-un-look-inspirado-argentina-que-sorprendio-todos-n300061"
+  },
+  "6f77c918f1": {
+   "nota": {
+    "titulo": "Cena Blanca de Palpalá 2026: egresados desfilan con sus mamás",
+    "bajada": "Este viernes 11 de diciembre, la tradicional pasarela de la Cena Blanca reunió a los graduados de secundaria y sus familias en una emotiva celebración.",
+    "cuerpo": "La Cena Blanca de Palpalá 2026 se llevó a cabo el viernes 11 de diciembre, con la clásica pasarela sobre la avenida Martijena que marcó el cierre de la etapa secundaria para cientos de jóvenes.\n\nEn esta edición, muchos egresados caminaron acompañados por sus madres y padres, lo que dio un sentido especial al desfile y generó momentos de mucha emoción, según TodoJujuy.\n\nLos estudiantes lucieron sus mejores looks mientras compartían la alegría de haber llegado al último año, y los familiares pudieron acompañarlos en este paso importante.\n\nCanal 4 ofreció una transmisión en vivo exclusiva para los clientes de El Cuatro, mostrando los momentos destacados de la pasarela y la celebración, según la misma fuente.",
+    "seccion": "sociedad",
+    "copy_facebook": "La tradicional Cena Blanca de Palpalá reunió a egresados y sus familias en una emotiva pasarela 🎓✨. ¿Querés saber más? Leé la nota completa en el enlace.",
+    "copy_instagram": "Egresados desfilan con sus mamás en la Cena Blanca de Palpalá 🎓\nUna noche de emociones y looks elegantes\nCanal 4 transmitió en vivo para los seguidores de El Cuatro 📺",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Egresados",
+     "#Familia"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/cena-blanca-palpala-la-emocion-los-egresados-que-hicieron-la-pasarela-sus-mamas-n300057"
+  },
+  "2577295d08": {
+   "nota": {
+    "titulo": "Palpalá celebró la Cena Blanca 2026 con más de 600 egresados",
+    "bajada": "Más de 600 estudiantes de la promoción 2026 disfrutaron de una noche de desfile, vals y fiesta organizada por el municipio.",
+    "cuerpo": "Desde temprano la ciudad se vistió de gala: peluquerías, comercios y hogares ultimaban los detalles para la Cena Blanca. La avenida Martijena se convirtió en el escenario de la pasarela, donde los egresados desfilaron uno a uno bajo aplausos y flashes.\n\nEl momento más emotivo fue el vals, cuando los jóvenes abrazaron a padres, madres y abuelos al compás de la música. Lágrimas y sonrisas acompañaron ese cierre de etapa.\n\nDespués, la celebración continuó en el Estadio Olímpico Municipal con una oferta gastronómica que incluyó chipá, sándwiches de miga, panaché, lomo al jamón, chocotorta y hamburguesas. La pista se llenó de ritmos de Uli Deejay, Samir Mendoza RMX, Zeta Sonando y Tirri La Roca, manteniendo la fiesta hasta la madrugada.",
+    "seccion": "cultura",
+    "copy_facebook": "Más de 600 jóvenes de Palpalá vivieron una noche mágica en la Cena Blanca 2026 🎉. Desfile, vals y fiesta en el Estadio Olímpico fueron el cierre de una etapa. Leé la nota completa en nuestro sitio.",
+    "copy_instagram": "✨ Desfile de la promoción 2026 en la avenida Martijena.\n💃 Vals emotivo con familiares.\n🎶 Fiesta y música en el Estadio Olímpico.\n",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Egresados2026",
+     "#CulturaLocal"
+    ],
+    "verificar": [
+     "No se indica la fecha exacta del evento, solo se menciona que ocurrió 'ayer'.",
+     "La cifra de asistentes se indica como 'más de 600 egresados', sin número preciso."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-12-0-0-0-palpala-vivio-una-noche-magica-en-su-cena-blanca"
+  },
+  "3130ded469": {
+   "nota": {
+    "titulo": "El estadio de Unión Santiago será sede de la final interregional que abre paso al Federal A",
+    "bajada": "El estadio Roberto Osvaldo “Tito” Molinari acogerá el domingo 20 de diciembre la final del Torneo Regional Federal Amateur, que decidirá un ascenso al Federal A 2027.",
+    "cuerpo": "El estadio Roberto Osvaldo “Tito” Molinari, del Club Atlético Unión Santiago, fue elegido para recibir una de las finales interregionales del Torneo Regional Federal Amateur, lo que reconoce las mejoras de infraestructura realizadas recientemente, según Radio LV11.\n\nAltos Hornos Zapla, de Palpalá, llegó a la final tras imponerse en la definición de la Región Norte, superando a Talleres de Perico en penales y luego a Concepción FC de Tucumán.\n\nSu rival será el ganador del cruce entre General Paz Juniors (Córdoba) y Sportivo Villa Cubas (Catamarca), que se decidirá en el segundo capítulo de la serie el domingo 13 de diciembre en Córdoba.\n\nEl encuentro será a partido único; de producirse empate al término de los 90 minutos, el ascenso se definirá mediante una tanda de penales. La fecha está prevista para el 20 de diciembre, aunque el horario todavía no está confirmado.\n\nAdemás del estadio de Unión Santiago, otras sedes confirmadas para las finales interregionales son Río Cuarto (cancha de Atenas) y Corrientes (estadio de Boca Unidos). Falta definir el escenario de la final entre Pampeana Sur y Patagonia.",
+    "seccion": "deportes",
+    "copy_facebook": "El estadio de Unión Santiago será el escenario de la final que decide el ascenso al Federal A 2027. Altos Hornos Zapla de Palpalá buscará el pase, mientras que el rival aún se definirá. 🏟️⚽",
+    "copy_instagram": "⚽ La final del Regional Amateur se jugará en el “Tito” Molinari.\nAltos Hornos Zapla llega tras vencer a Concepción FC.\nEl encuentro será a partido único, con penales si empata.\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#SantiagoDelEstero",
+     "#FederalA",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar el horario exacto del partido final del 20 de diciembre",
+     "Confirmar cuál será el rival de Altos Hornos Zapla en la final interregional",
+     "Definir el escenario de la final entre Pampeana Sur y Patagonia"
+    ]
+   },
+   "fuente": "https://www.radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso"
   }
  },
  "offset": 914302165,
@@ -14955,11 +15066,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "colectivo evacuaron incendio jujuy pasajeros tribuno",
-  "bajar balazos jujuy mato musica tribuno vecino volumen",
-  "catedral emergencia jujuy obras sadir superviso",
-  "arca clausura comercio depositos dos fiscales paralizo parte salta",
-  "acefalia anos barrio jujuy momento palpala reclama seguridad sufre",
   "840 estafa internet jujuy mil ofrecieron siendo termino trabajo transfirio victima",
   "ahora concepcion final jujuy norte pasa region transmite vivo zapla",
   "accidente atropellados diario exigen justicia palpala panorama peregrinos",
@@ -15354,7 +15460,12 @@
   "conduccion encabezara internas ira jujuy rivarola ruben",
   "blanca celeste conduccion electoral junta proclamo",
   "familiares jujuy municipio serapio soria tribuno voces",
-  "homenaje jujuy periodismo pionero regional sentido tribuno"
+  "homenaje jujuy periodismo pionero regional sentido tribuno",
+  "cuanto cuesta estero final palpala santiago ver viajar zapla",
+  "2026 argentina blanca cena inspirado jujuy look palpala sorprendio todo todos",
+  "blanca cena egresados emocion hicieron mamas palpala pasarela",
+  "blanca cena jujuy magica noche palpala tribuno vivio",
+  "ascenso estadio final lv11 prepara radio santiago union vale"
  ],
  "cola_redes": [],
  "manuales": {
