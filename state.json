@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:14394576244548491987",
-  "tag:google.com,2013:googlealerts/feed:7016209358477690531",
-  "tag:google.com,2013:googlealerts/feed:8851183122086127478",
-  "tag:google.com,2013:googlealerts/feed:14761572370914475882",
-  "tag:google.com,2013:googlealerts/feed:2583896343584265816",
-  "tag:google.com,2013:googlealerts/feed:17147535807000917660",
-  "tag:google.com,2013:googlealerts/feed:11931288149477945722",
-  "tag:google.com,2013:googlealerts/feed:5995110284148102712",
-  "tag:google.com,2013:googlealerts/feed:9912390187203001338",
-  "tag:google.com,2013:googlealerts/feed:17273709979202293722",
-  "tag:google.com,2013:googlealerts/feed:11172600428838177327",
-  "tag:google.com,2013:googlealerts/feed:17192464213095016479",
-  "tag:google.com,2013:googlealerts/feed:6131322928103553456",
-  "tag:google.com,2013:googlealerts/feed:16771392105943650101",
-  "tag:google.com,2013:googlealerts/feed:6535922309230984226",
-  "tag:google.com,2013:googlealerts/feed:3771541480167617133",
-  "tag:google.com,2013:googlealerts/feed:12436898774108881707",
-  "tag:google.com,2013:googlealerts/feed:4528506087879471603",
-  "tag:google.com,2013:googlealerts/feed:5810198281436616642",
-  "tag:google.com,2013:googlealerts/feed:12854156069826962401",
   "tag:google.com,2013:googlealerts/feed:15634143938788150938",
   "tag:google.com,2013:googlealerts/feed:3195037691206848539",
   "tag:google.com,2013:googlealerts/feed:14712286515007800751",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:6431514876374351315",
   "url:todojujuy.com/cena-blanca-palpala-2026-horarios-la-pasarela-y-cortes-transito-n300040",
   "tag:google.com,2013:googlealerts/feed:11243247054295234825",
-  "url:jujuyalmomento.com/operativo/operativo-especial-transito-la-cena-blanca-palpala-n211100"
+  "url:jujuyalmomento.com/operativo/operativo-especial-transito-la-cena-blanca-palpala-n211100",
+  "tag:google.com,2013:googlealerts/feed:15776601054248283272",
+  "url:todojujuy.com/jujuy/cena-blanca-palpala-2026-los-egresados-se-divirtieron-el-set-canal-4-n300062",
+  "tag:google.com,2013:googlealerts/feed:15288458613689191665",
+  "url:jujuyalmomento.com/jujuy/destacados-la-pasarela-los-mejores-looks-la-cena-blanca-palpala-2026-n211128",
+  "tag:google.com,2013:googlealerts/feed:7743397653547934687",
+  "url:jujuyalmomento.com/jujuy/cena-blanca-palpala-los-egresados-ya-viven-pleno-su-gran-noche-gala-n211125",
+  "tag:google.com,2013:googlealerts/feed:7055038982480626263",
+  "url:jujuyalmomento.com/jujuy/mucha-emocion-el-vals-los-egresados-palpalenos-n211126",
+  "tag:google.com,2013:googlealerts/feed:12557847011070451849",
+  "url:todojujuy.com/cena-blanca-palpala-los-looks-los-egresados-2026-que-marcaron-la-noche-gala-n300058",
+  "tag:google.com,2013:googlealerts/feed:12314233041694746482",
+  "url:tn.com.ar/policiales/2026/12/11/brutal-ataque-en-jujuy-buscan-a-un-hombre-acusado-de-golpear-y-mantener-cautiva-a-su-expareja-durante-mas-de-17-horas",
+  "tag:google.com,2013:googlealerts/feed:6763540434333912413",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-11-18-41-0-la-pre-promo-2027-vive-su-primer-banderazo-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:1383997983574559805",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-11-18-41-0-rivarola-celebro-la-proclamacion-de-la-lista-celeste-y-blanca",
+  "tag:google.com,2013:googlealerts/feed:1736897110049997190",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-11-17-41-0-la-promo-2027-inicia-los-festejos-con-su-primer-banderazo",
+  "tag:google.com,2013:googlealerts/feed:6048952722897905661",
+  "url:eltribunodejujuy.com/nacionales/2026-12-11-17-45-0-denuncian-a-tiktok-por-material-de-abuso-sexual-infantil"
  ],
  "pendientes": {
   "a89a382273": {
@@ -14561,6 +14561,225 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/opiniones/2026-12-10-17-3-0-reparacion-de-la-privatizacion"
+  },
+  "692764b3c2": {
+   "nota": {
+    "titulo": "Cena Blanca 2026 de Palpalá: egresados posan en el set de Canal 4",
+    "bajada": "Los estudiantes de la promoción 2026 celebraron su despedida con desfile, gala y una visita al set de Canal 4, donde se divirtieron posando para fotos.",
+    "cuerpo": "La Cena Blanca de Palpalá 2026 se realizó el viernes 11 de diciembre con la tradicional pasarela por la avenida Martijena y la gala en el Estadio Olímpico Municipal. Los egresados, vestidos con sus mejores looks, disfrutaron de una noche de alegría y emociones compartiendo momentos especiales.\n\nDurante la celebración, la promoción tuvo la oportunidad de visitar el set de Canal 4. Allí, entre risas y ocurrencias, los jóvenes se fotografiaron tanto de manera individual como grupal, creando recuerdos diferentes a los habituales de la fiesta.\n\nLas imágenes capturadas reflejan la complicidad y energía de los estudiantes, mostrando gestos espontáneos y poses divertidas que resaltan el entusiasmo de la promo 2026 por cerrar su etapa escolar.\n\nEl evento reunió a alumnos de varios establecimientos de la zona, consolidando una despedida que combina tradición, música y ahora, un toque televisivo en Canal 4.",
+    "seccion": "cultura",
+    "copy_facebook": "Los graduados de Palpalá vivieron una noche llena de risas y fotos en el set de Canal 4 durante la Cena Blanca 2026. 🎉📸 Descubrí cómo celebraron su último año escolar en nuestro artículo.",
+    "copy_instagram": "✨ Cena Blanca 2026 en Palpalá ✨\nEgresados desfilan y posan en el set de Canal 4.\nRisas, fotos y recuerdos para la promo.\n¡Una despedida inolvidable! 🎓📸",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#CenaBlanca",
+     "#Promo2026",
+     "#LaManchaDigital",
+     "#Canal4"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/cena-blanca-palpala-2026-los-egresados-se-divirtieron-el-set-canal-4-n300062"
+  },
+  "b87c20b8c2": {
+   "nota": {
+    "titulo": "Los looks más llamativos de la Cena Blanca Palpalá 2026",
+    "bajada": "Egresados y familiares deslumbraron con propuestas coloridas, gauchescas y con brillos en la pasarela.",
+    "cuerpo": "Los egresados y sus familiares fueron el centro de atención en la pasarela de la Cena Blanca Palpalá 2026, recibiendo el aplauso del público presente.\n\nLos atuendos presentados se destacaron por su creatividad y el uso de colores vivos, marcando una tendencia audaz para la noche.\n\nAlgunos optaron por la tradicional indumentaria gaucha, combinando elegancia y raíces locales.\n\nLos brillos, las transparencias y las coronas fueron elementos recurrentes que aportaron un toque de glamour a muchos de los looks.",
+    "seccion": "cultura",
+    "copy_facebook": "Los egresados de Palpalá se lucieron en la pasarela de la Cena Blanca 2026 con outfits llenos de color y tradición. 🎉 Descubrí los looks que robaron todas las miradas.",
+    "copy_instagram": "✨ Looks que brillaron en la Cena Blanca\n🌈 Color y tradición en la pasarela\n👗 Transparencias y coronas fueron el toque final",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Moda",
+     "#Cultura",
+     "#Estilo"
+    ],
+    "verificar": [
+     "Faltan los nombres de los egresados y de los diseñadores de los looks"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/destacados-la-pasarela-los-mejores-looks-la-cena-blanca-palpala-2026-n211128"
+  },
+  "c6656c7657": {
+   "nota": {
+    "titulo": "Cena Blanca en Palpalá: egresados celebran su noche de gala",
+    "bajada": "Según Jujuy Al Momento, alrededor de 650 estudiantes de los colegios de Palpalá desfilaron en la avenida Martijena y culminaron la noche en el Estadio Olímpico con música y baile.",
+    "cuerpo": "La tradicional Cena Blanca volvió a iluminar la avenida Martijena, que se transformó en una pasarela de gala para los egresados de los colegios del departamento de Palpalá.\n\nAproximadamente a las 20 hs comenzó el desfile, iniciado por los alumnos de la Escuela Técnica N.º 1 “General Savío”, quienes caminaron acompañados de familiares y amigos, luciendo trajes y vestidos elegantes.\n\nEn torno a 650 jóvenes continuaron la celebración en el Estadio Olímpico, donde la música y el baile acompañaron a los presentes en una noche llena de emociones.\n\nEl evento, que reúne a la comunidad local, se dio como una oportunidad para que los graduados compartan un momento memorable antes de iniciar sus próximos pasos, según informó Jujuy Al Momento.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los egresados de Palpalá celebraron su Cena Blanca con una pasarela en la avenida Martijena y una fiesta en el Estadio Olímpico. 🎉 Una noche de brillo, música y baile que quedará en la memoria de la comunidad. 🌟",
+    "copy_instagram": "✨ Pasarela de gala en la avenida Martijena.\n👗 Más de 600 egresados desfilan con familia.\n🎶 Fiesta en el Estadio Olímpico con música y baile.\n🤩 Una noche inolvidable para Palpalá.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Egresados",
+     "#Martijena"
+    ],
+    "verificar": [
+     "Confirmar número exacto de egresados participantes",
+     "Verificar presencia de autoridades o invitados oficiales"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/cena-blanca-palpala-los-egresados-ya-viven-pleno-su-gran-noche-gala-n211125"
+  },
+  "701e85fdec": {
+   "nota": {
+    "titulo": "Emoción y brillo en el vals de los egresados de Palpalá",
+    "bajada": "Durante la Cena Blanca de Palpalá, los graduados y sus familias celebraron el tradicional vals, uno de los momentos más sentidos de la noche.",
+    "cuerpo": "Según Jujuy al Momento, la Cena Blanca de la ciudad siderúrgica volvió a incluir el vals, una tradición que reúne a egresados y familiares en un ambiente de gran emotividad.\\n\\nAntes de desfilar por la avenida Martijena, los colegios de la zona vivieron un instante cargado de sentimientos, entre abrazos, sonrisas y numerosas fotografías que marcaron la despedida de una etapa importante.\\n\\nEn el trayecto hacia el Estadio Olímpico, los jóvenes lucieron trajes y vestidos de colores y brillos variados, resaltando la alegría y el orgullo de cerrar su ciclo escolar.",
+    "seccion": "cultura",
+    "copy_facebook": "Los egresados de Palpalá vivieron un vals lleno de emoción en la Cena Blanca 🎓. Familiares y amigos compartieron abrazos, sonrisas y fotos inolvidables. Conocé más detalles en el enlace.",
+    "copy_instagram": "Vals que emocionó a toda la ciudad 🎶\nAbrazos y sonrisas entre familiares\nGalerías de trajes coloridos rumbo al Estadio Olímpico\n¡Un cierre memorable!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#ValsEgresados"
+    ],
+    "verificar": [
+     "No se indica cuántas escuelas participaron",
+     "Falta el número exacto de egresados presentes",
+     "No se especifica la hora de inicio del vals"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/mucha-emocion-el-vals-los-egresados-palpalenos-n211126"
+  },
+  "708c557453": {
+   "nota": {
+    "titulo": "Los looks que marcaron la Cena Blanca de Palpalá 2026",
+    "bajada": "La tradicional Cena Blanca reunió a los egresados 2026, que deslumbraron con vestidos y trajes clásicos en la pasarela.",
+    "cuerpo": "La tradicional Cena Blanca de Palpalá reunió a los egresados 2026, que llegaron acompañados de familiares para el desfile por la pasarela. Entre abrazos y fotografías, los jóvenes iniciaron una noche que celebra el cierre de su etapa escolar.\n\nLa elegancia predominó: la mayoría optó por vestidos largos y trajes de gala con diseños tradicionales y detalles delicados, combinando glamour y personalidad.\n\nLa pasarela mostró una variedad de estilos, donde cada outfit se convirtió en una postal de la celebración, y el acompañamiento de las familias reforzó la alegría del momento.\n\nMás allá de la moda, la Cena Blanca representa un hito simbólico para los egresados, marcando el fin de años de aprendizajes y amistades, y dejando recuerdos imborrables.",
+    "seccion": "cultura",
+    "copy_facebook": "Los egresados 2026 brillaron con vestidos y trajes clásicos en la Cena Blanca de Palpalá. La pasarela se llenó de glamour y emociones. 📸✨ Lee la nota completa.",
+    "copy_instagram": "✨ Desfile de elegancia en la Cena Blanca 2026\nVestidos largos y trajes de gala deslumbraron\nFamilias acompañaron cada paso de los egresados\nUn recuerdo que quedará para siempre 📸",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CenaBlanca",
+     "#Egresados2026"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/cena-blanca-palpala-los-looks-los-egresados-2026-que-marcaron-la-noche-gala-n300058"
+  },
+  "b0418821c3": {
+   "nota": {
+    "titulo": "Buscan a hombre acusado de golpear y retener a expareja en San Pedro de Jujuy",
+    "bajada": "La Brigada de Investigaciones de la Unidad Regional 2 busca al hombre que, según la denuncia, retuvo y agredió a su expareja durante más de 17 horas en San Pedro de Jujuy.",
+    "cuerpo": "San Pedro de Jujuy fue el escenario de un grave episodio de violencia de género denunciado por una mujer de 45 años. La agresión comenzó alrededor de las 3 a.m. del martes, cuando la víctima regresó a su casa en el barrio Prolongación Divino Niño y se encontró con su expareja en la puerta.\n\nSegún su testimonio, el hombre la alcanzó a pocos metros de una plaza, la llevó a su domicilio bajo amenazas de muerte y la mantuvo cautiva entre golpes, amordazamiento y ataduras durante más de 17 horas, hasta alrededor de las 20:30. Cuando la víctima comenzó a desvanecerse por la violencia y la deshidratación, el agresor la trasladó al Hospital Guillermo C. Paterson, la abandonó allí y huyó.\n\nLa denuncia se presentó en el Centro de Violencia de Género 2 de San Pedro. El ayudante fiscal zonal solicitó al Juzgado de Violencia de Género la detención inmediata del sospechoso por privación ilegítima de libertad y violencia de género; el acusado continúa prófugo.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer denunció haber sido retenida, golpeada y amordazada por su expareja durante más de 17 horas en San Pedro de Jujuy. La Brigada de Investigaciones lo busca y el agresor sigue prófugo. 📌👮 Lee la nota completa.",
+    "copy_instagram": "🔎 Denuncia de violencia de género en San Pedro de Jujuy\n⏰ Más de 17 horas de cautiverio y agresiones\n🚑 Abandonada en el Hospital Guillermo C. Paterson\n👤 El agresor sigue prófugo",
+    "hashtags": [
+     "#Jujuy",
+     "#SanPedroDeJujuy",
+     "#ViolenciaDeGenero",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Falta el nombre y datos de identificación del acusado",
+     "No se especifican las lesiones exactas más allá de \"politraumatismos\"",
+     "No se indica si existen testigos o grabaciones del hecho"
+    ]
+   },
+   "fuente": "https://tn.com.ar/policiales/2026/12/11/brutal-ataque-en-jujuy-buscan-a-un-hombre-acusado-de-golpear-y-mantener-cautiva-a-su-expareja-durante-mas-de-17-horas/"
+  },
+  "1bc07ee82c": {
+   "nota": {
+    "titulo": "Pre‑promo 2027 celebra su primer banderazo en la capital jujeña",
+    "bajada": "Estudiantes de secundaria realizaron una colorida caravana desde la Plaza Belgrano hasta Ciudad Cultural para marcar el inicio de su último año escolar.",
+    "cuerpo": "El viernes 11 de diciembre la pre‑promo 2027 de los colegios de la ciudad de San Salvador de Jujuy inició su primer banderazo, una tradición que marca la transición al último año de secundaria, según informa El Tribuno de Jujuy.\n\nLa caravana partió a las 17 hs desde la Plaza Belgrano, recorrió las calles Belgrano y Sarmiento y llegó hasta el predio de Alto Padilla, para concluir en la Ciudad Cultural con música, fotos y festejos.\n\nDurante el recorrido hubo presencia de bandas, batucadas, banderas e hinchadas, y se informó que el tránsito y los vehículos en la zona se verían afectados, por lo que se pidió circular con precaución.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los estudiantes de la pre‑promo 2027 realizaron su primer banderazo en la capital jujeña, con una colorida caravana que recorrió el centro y culminó en la Ciudad Cultural. 🎉🚩 Lee la nota completa en nuestro sitio.",
+    "copy_instagram": "📣 Pre‑promo 2027 celebra su primer banderazo en Jujuy\n🚶‍♀️ Caravana desde Plaza Belgrano hasta Ciudad Cultural\n🎶 Música, banderas y mucha alegría",
+    "hashtags": [
+     "#Jujuy",
+     "#prepromo2027",
+     "#banderazo",
+     "#CiudadCultural",
+     "#LaManchaDigital",
+     "#sociedad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-18-41-0-la-pre-promo-2027-vive-su-primer-banderazo-en-jujuy"
+  },
+  "1fcad069e6": {
+   "nota": {
+    "titulo": "Rivarola celebra la proclamación de la Lista Celeste y Blanca en Jujuy",
+    "bajada": "La Junta Electoral del Partido Justicialista de Jujuy proclamó la Lista N.º 2 “Celeste y Blanca”, encabezada por Rubén Armando Rivarola, y el dirigente celebró el acuerdo en sus redes sociales.",
+    "cuerpo": "En la provincia de Jujuy, la Junta Electoral del Partido Justicialista proclamó la Lista N.º 2 “Celeste y Blanca” para ocupar la totalidad de los cargos partidarios en disputa, tras resolver la exclusión de la nómina N.º 10 “Generación Valiente”.\n\nRubén Armando Rivarola agradeció a los militantes en sus redes sociales, destacando que el resultado corresponde al esfuerzo colectivo y a la unidad del peronismo. En sus palabras, “ganó el compromiso, ganó el trabajo en equipo”.\n\nLa lista proclamada incluye a María Lidia Amalia Uriondo, el exgobernador Eduardo Alfredo Fellner, Daniela del Carmen Vélez, Juan Sebastián Jenefes Quevedo, Verónica Virginia Valente, entre otros, y define la nueva estructura del PJ en los 16 departamentos de la provincia.",
+    "seccion": "politica",
+    "copy_facebook": "📢 Rubén Armando Rivarola agradeció a militantes tras la proclamación de la Lista Celeste y Blanca del PJ en Jujuy. La nueva conformación incluye a figuras como Eduardo Fellner y Guillermo Jenefes. 👉 Lee la nota completa.",
+    "copy_instagram": "✔️ La Lista 2 “Celeste y Blanca” fue proclamada en Jujuy.\n🗳️ Rubén Rivarola agradeció a los militantes.\nNueva conducción del PJ con Fellner, Uriondo y más.",
+    "hashtags": [
+     "#Jujuy",
+     "#PartidoJusticialista",
+     "#ListaCelesteBlanca",
+     "#RubénRivarola",
+     "#Política",
+     "#Elecciones"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta de la publicación del artículo",
+     "Verificar en qué red social Rubén Rivarola expresó su agradecimiento"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-18-41-0-rivarola-celebro-la-proclamacion-de-la-lista-celeste-y-blanca"
+  },
+  "5bacfa6aea": {
+   "nota": {
+    "titulo": "Promo 2027 arranca sus festejos con el primer banderazo en San Salvador de Jujuy",
+    "bajada": "Este viernes 11 de diciembre, los estudiantes de la Promo 2027 se reunieron en Plaza Belgrano y marcharon a la Ciudad Cultural para iniciar las celebraciones de su último año.",
+    "cuerpo": "San Salvador de Jujuy – Este viernes 11 de diciembre, los estudiantes de la Promo 2027 se congregaron a las 18 hs en la Plaza Belgrano para dar el primer banderazo del año, señalando el inicio de las actividades de su último año de secundaria.\n\nPosteriormente, marcharon hacia la Ciudad Cultural acompañados de bombos y banderas, y muchos prepararon looks especiales para el festejo. (según El Tribuno de Jujuy).",
+    "seccion": "sociedad",
+    "copy_facebook": "Los jóvenes de la Promo 2027 dieron inicio a sus celebraciones con el primer banderazo del año en Plaza Belgrano y una marcha hacia la Ciudad Cultural. 🎉 Vení a conocer cómo arrancan los festejos de egresados. Lee la nota completa.",
+    "copy_instagram": "📍 Plaza Belgrano, San Salvador de Jujuy\n🚩 Primer banderazo de la Promo 2027\nJóvenes marchan a la Ciudad Cultural con bombos y banderas\n¡Arrancan los festejos de egresados!",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Promo2027",
+     "#Festejos",
+     "#LaManchaDigital",
+     "#Educación"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-11-17-41-0-la-promo-2027-inicia-los-festejos-con-su-primer-banderazo"
+  },
+  "2c3cbad99f": {
+   "nota": {
+    "titulo": "Diputado Trotta presenta denuncia penal contra TikTok por abuso sexual infantil",
+    "bajada": "El legislador presentó ante la fiscal federal una denuncia que busca que la justicia investigue la difusión de material de abuso sexual infantil en TikTok y la posible responsabilidad de la plataforma.",
+    "cuerpo": "En la provincia de Jujuy, el diputado nacional Nicolás Trotta, de Unión por la Patria y exministro de Educación, presentó este jueves una denuncia penal contra la red social TikTok ante la fiscal federal María Alejandra Mángano, cotitular de la Procuraduría de Trata y Explotación de Personas (PROTEX).\n\nLa presentación incluyó 147 páginas de documentación y un pedido de nueve medidas de prueba, basándose en una investigación periodística realizada en España que identificó 1.183 videos de abuso sexual infantil, con 48 millones de visualizaciones y más de 26.000 perfiles sospechosos.\n\nTrotta solicitó que se investigue la posible obtención de beneficios económicos por parte de TikTok y pidió la intervención de la UIF, el Banco Central, la ARCA y otras entidades, así como la colaboración de organismos nacionales e internacionales para preservar la evidencia digital y proteger a las víctimas.",
+    "seccion": "policiales",
+    "copy_facebook": "El diputado Nicolás Trotta llevó ante la fiscal federal una denuncia contra TikTok por la difusión de material de abuso sexual infantil. La iniciativa incluye 147 páginas de pruebas y solicita la intervención de varias entidades para investigar posibles ganancias de la plataforma. 👉 Lee la nota completa 🔎",
+    "copy_instagram": "📢 Trotta denuncia a TikTok por abuso sexual infantil.\n🔎 La fiscal María Alejandra Mángano iniciará la investigación.\n🛑 Se buscan medidas para frenar la circulación de este material.",
+    "hashtags": [
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#TikTok",
+     "#AbusoSexualInfantil",
+     "#DerechosInfantiles",
+     "#Política",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Verificar la localidad exacta dentro de la provincia de Jujuy donde se presentó la denuncia",
+     "Confirmar si la fiscal ya dio inicio formal a la investigación"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-11-17-45-0-denuncian-a-tiktok-por-material-de-abuso-sexual-infantil"
   }
  },
  "offset": 914302153,
@@ -14677,16 +14896,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "gorriti jujuy pabellon penitenciaria reinauguraron tribuno",
-  "cocaina colectivo incautaron jujuy kilos ocultos tribuno",
-  "animal armas jujuy motociclistas muerto silvestre tenian tribuno",
-  "acusado atacar honda imputan vecino",
-  "basta ella hijo jujuy mato privilegios tener tribuno",
-  "aprehendidos dos jujuy robos sujetos tribuno",
-  "denuncian deuda industria jujuy millonaria momento obreros zapla",
-  "cilindro hospital jujuy oxigeno palpala pasa perdida tension",
-  "abdomen grave herida hombre investigan jujuy punzante sufrio",
-  "47o aniversario barrio beagle canal conmemoro jujuy tribuno",
   "colectivo escaparon fuego jujuy pasa pasajeros prendio ventanillas",
   "ante concepcion cuanto cuesta jugara partido publico streaming ver visitante zapla",
   "altos ante ascenso concepcion empieza hornos jugarse sueno zapla",
@@ -15076,7 +15285,17 @@
   "000 anticipan bono gremios lejos pedido protestas quedo",
   "blanca celebracion cena instituciones jujuy palpala participaran somos tradicional",
   "2026 blanca cena cortes horarios jujuy palpala pasarela todo transito",
-  "blanca cena especial jujuy momento operativo palpala transito"
+  "blanca cena especial jujuy momento operativo palpala transito",
+  "2026 blanca canal cena divirtieron egresados jujuy palpala set todo",
+  "2026 blanca cena destacados jujuy looks mejores momento palpala pasarela",
+  "blanca cena egresados gala gran jujuy momento noche palpala pleno viven",
+  "egresados emocion jujuy momento mucha palpalenos vals",
+  "2026 blanca cena egresados gala looks marcaron noche palpala",
+  "acusado ataque brutal buscan cautiva golpear hombre jujuy mantener",
+  "2027 banderazo jujuy pre primer promo vive",
+  "blanca celebro celeste jujuy lista proclamacion rivarola tribuno",
+  "2027 banderazo festejos inicia jujuy primer promo tribuno",
+  "abuso denuncian infantil jujuy material sexual tiktok tribuno"
  ],
  "cola_redes": [],
  "manuales": {
