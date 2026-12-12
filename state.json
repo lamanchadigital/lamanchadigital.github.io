@@ -14863,30 +14863,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-junta-electoral-proclamo-a-la-celeste-y-blanca-como-conduccion-del-pj"
   },
-  "b978812f11": {
-   "nota": {
-    "titulo": "San Pedro rinde tributo centenario a Serapio Soria, pionero del periodismo jujeno",
-    "bajada": "En San Pedro, la municipalidad entregó la distinción de Ciudadano Ilustre póstumo a Serapio Soria, fundador del primer periódico de la región, en una ceremonia donde participaron su familia y autoridades locales.",
-    "cuerpo": "San Pedro, Jujuy – La municipalidad de San Pedro recibió a la familia de Serapio Soria para rendirle un homenaje por los cien años de su fallecimiento. La nieta Herminia Rosa Soria, entre lágrimas, agradeció el reconocimiento y la declaración de Ciudadano Ilustre Post Mortem. El intendente Julio César Bravo y el presidente del Concejo, Marcelo Castro, entregaron la ordenanza, el decreto de adhesión del Ejecutivo y una placa conmemorativa; también se otorgaron menciones a organizaciones locales y una distinción “Duende de Oro”.\n\nSerapio Soria fundó en 1911 el primer periódico sampedreño, El Progreso del Norte, que luego pasó a llamarse El Progreso Radical. Su labor periodística defendió la justicia social y los derechos de los trabajadores, lo que, según la autoridad municipal, pudo haber motivado su asesinato en 1926 a manos de un comisario de la policía. En la jornada se proyectó un video sobre su vida y obra, elaborado con inteligencia artificial, para cerrar la emotiva sesión.",
-    "seccion": "cultura",
-    "copy_facebook": "Familiares y autoridades honraron en San Pedro el centenario de Serapio Soria, pionero del periodismo jujeno. Se entregó la distinción de Ciudadano Ilustre y se proyectó un video creado con IA. 📜✨ Lee la nota completa.",
-    "copy_instagram": "📍San Pedro, Jujuy\nSe rindió homenaje a Serapio Soria, fundador del primer periódico de la región.\nSu familia recibió la ordenanza de Ciudadano Ilustre.\nUn video con IA cerró la jornada. 🎥",
-    "hashtags": [
-     "#Jujuy",
-     "#SanPedro",
-     "#SerapioSoria",
-     "#LaManchaDigital",
-     "#Cultura",
-     "#Historia",
-     "#CiudadanoIlustre"
-    ],
-    "verificar": [
-     "Confirmar el municipio exacto donde se realizó la entrega de la ordenanza",
-     "Confirmar la fecha exacta de la ceremonia"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-voces-de-los-familiares-de-serapio-soria-y-del-municipio"
-  },
   "4efa84bca4": {
    "nota": {
     "titulo": "San Pedro rinde tributo a Serapio Soria, pionero del periodismo regional",
@@ -14908,7 +14884,7 @@
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
   }
  },
- "offset": 914302159,
+ "offset": 914302163,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -14987,7 +14963,7 @@
   "assets/fondos/politica/politica8.jpg": 5,
   "assets/fondos/deportes/images (5).jpg": 4,
   "assets/fondos/cultura/1794528060383.jpg": 3,
-  "assets/fondos/cultura/images (1).jpg": 2,
+  "assets/fondos/cultura/images (1).jpg": 3,
   "assets/fondos/deportes/images (2).jpg": 5,
   "assets/fondos/cultura/images (7).jpg": 3,
   "assets/fondos/policiales/images (3).jpg": 6,
@@ -15423,7 +15399,26 @@
   "familiares jujuy municipio serapio soria tribuno voces",
   "homenaje jujuy periodismo pionero regional sentido tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "San Pedro rinde tributo centenario a Serapio Soria, pionero del periodismo jujeno",
+   "url": "https://lamanchadigital.github.io/2026/12/12/san-pedro-rinde-tributo-centenario-a-serapio-soria-pionero-d-947a.html",
+   "imagen": "/assets/placas/2026-12-12-san-pedro-rinde-tributo-centenario-a-serapio-soria-pionero-d-947a.jpg",
+   "copy_facebook": "Familiares y autoridades honraron en San Pedro el centenario de Serapio Soria, pionero del periodismo jujeno. Se entregó la distinción de Ciudadano Ilustre y se proyectó un video creado con IA. 📜✨ Lee la nota completa.",
+   "copy_instagram": "📍San Pedro, Jujuy\nSe rindió homenaje a Serapio Soria, fundador del primer periódico de la región.\nSu familia recibió la ordenanza de Ciudadano Ilustre.\nUn video con IA cerró la jornada. 🎥",
+   "hashtags": [
+    "#Jujuy",
+    "#SanPedro",
+    "#SerapioSoria",
+    "#LaManchaDigital",
+    "#Cultura",
+    "#Historia",
+    "#CiudadanoIlustre"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
