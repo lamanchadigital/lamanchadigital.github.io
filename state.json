@@ -14840,30 +14840,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-0-0-0-sentido-homenaje-a-pionero-del-periodismo-regional"
   },
-  "59b16c91ea": {
-   "nota": {
-    "titulo": "Costos y horarios de viaje desde Palpalá a la final de Zapla en Santiago del Estero",
-    "bajada": "Los boletos de colectivo desde Palpalá parten desde $50.000, pero los horarios pueden complicar llegar a tiempo a la final del 20 de diciembre.",
-    "cuerpo": "Este viernes se confirmó que la final del ascenso al Federal A entre Altos Hornos Zapla y el campeón de la Región Centro se jugará el domingo 20 de diciembre en el Club Unión de Santiago del Estero, según Quépasa Jujuy.\n\nLos pasajes en colectivo desde Palpalá inician en $50.000 en semicama con Flecha Bus (salida 6:45, llegada 15:10). El mismo operador ofrece cama por $59.000. Otras opciones son Balut (7:15‑16:45, $61.000 semicama, $74.000 cama) y La Veloz del Norte (7:45‑17:20, $52.000 semicama, $66.000 cama).\n\nEl horario del encuentro aún no está confirmado; si se programa en la tarde, el viaje del mismo día podría ser insuficiente, pues el primer bus llega después de las 15:00. Viajar el sábado 19 implicaría una noche de alojamiento y mayores gastos, lo que muchos hinchas podrían no asumir.\n\nAntes de comprar, conviene esperar la hora oficial del partido y comparar los horarios de los servicios para asegurarse de llegar con tiempo al estadio Roberto Osvaldo Molinari.",
-    "seccion": "deportes",
-    "copy_facebook": "Los hinchas de Zapla pueden viajar desde Palpalá a la final del 20/12 en colectivo desde $50.000. Los horarios varían y podrían no llegar a tiempo si el partido es por la tarde. 🚌⚽",
-    "copy_instagram": "✈️ Viaje desde Palpalá a Santiago del Estero\n💸 Boletos desde $50.000 en semicama\n🕒 Salidas entre 6:45 y 7:45, llegada después de las 15:00\n🔎 Verifica el horario del partido antes de comprar",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Zapla",
-     "#SantiagoDelEstero",
-     "#LaManchaDigital",
-     "#Deportes"
-    ],
-    "verificar": [
-     "Horario definitivo del partido y si será en la tarde",
-     "Disponibilidad y precios exactos de los pasajes en la fecha, ya que pueden variar",
-     "Costos de alojamiento si se decide viajar el sábado"
-    ]
-   },
-   "fuente": "https://www.quepasajujuy.com.ar/deportes/cuanto-cuesta-viajar-final-zapla-santiago-del-estero/"
-  },
   "cd65faf115": {
    "nota": {
     "titulo": "Look de Maia en la Cena Blanca de Palpalá 2026: traje inspirado en la Albiceleste",
@@ -14952,7 +14928,7 @@
    "fuente": "https://www.radiolv11.com.ar/noticia/el-estadio-de-union-santiago-se-prepara-para-una-final-que-vale-un-ascenso"
   }
  },
- "offset": 914302165,
+ "offset": 914302168,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 6,
@@ -15043,7 +15019,7 @@
   "assets/fondos/resumen/images (1).jpg": 18,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 4,
-  "assets/fondos/deportes/images (4).jpg": 4,
+  "assets/fondos/deportes/images (4).jpg": 5,
   "assets/fondos/sociedad/images (3).jpg": 8,
   "assets/fondos/sociedad/images (2).jpg": 8,
   "assets/fondos/sociedad/images (4).jpg": 8,
@@ -15467,7 +15443,25 @@
   "blanca cena jujuy magica noche palpala tribuno vivio",
   "ascenso estadio final lv11 prepara radio santiago union vale"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Costos y horarios de viaje desde Palpalá a la final de Zapla en Santiago del Estero",
+   "url": "https://lamanchadigital.github.io/2026/12/12/costos-y-horarios-de-viaje-desde-palpala-a-la-final-de-zapla-48ee.html",
+   "imagen": "/assets/placas/2026-12-12-costos-y-horarios-de-viaje-desde-palpala-a-la-final-de-zapla-48ee.jpg",
+   "copy_facebook": "Los hinchas de Zapla pueden viajar desde Palpalá a la final del 20/12 en colectivo desde $50.000. Los horarios varían y podrían no llegar a tiempo si el partido es por la tarde. 🚌⚽",
+   "copy_instagram": "✈️ Viaje desde Palpalá a Santiago del Estero\n💸 Boletos desde $50.000 en semicama\n🕒 Salidas entre 6:45 y 7:45, llegada después de las 15:00\n🔎 Verifica el horario del partido antes de comprar",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Zapla",
+    "#SantiagoDelEstero",
+    "#LaManchaDigital",
+    "#Deportes"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
