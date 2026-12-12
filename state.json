@@ -14938,12 +14938,12 @@
   "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 4,
   "assets/fondos/sociedad/images.jpg": 8,
-  "assets/fondos/resumen/1764872970097.webp": 17,
+  "assets/fondos/resumen/1764872970097.webp": 18,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 8,
   "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 7,
-  "assets/fondos/resumen/images.jpg": 17,
+  "assets/fondos/resumen/images.jpg": 18,
   "assets/fondos/policiales/images (2).jpg": 7,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 20,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -15367,23 +15367,6 @@
   }
  },
  "pendientes_redes": {
-  "c20261127": {
-   "titulo": "El tiempo en Palpalá: viernes 27 de noviembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-11-27-clima.jpg",
-   "copy_facebook": "🌧️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 27 de noviembre:\n\n🌡️ Mínima 15° · Máxima 24°\nCielo con lluvia\n☔ Probabilidad de lluvia: 100%",
-   "copy_instagram": "🌧️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 27 de noviembre:\n\n🌡️ Mínima 15° · Máxima 24°\nCielo con lluvia\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261128": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 28 de noviembre)",
    "tipo": "foto",
@@ -15706,7 +15689,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261212": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 12 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/12/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-12-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: sábado 12 de diciembre\n\n• 900 docentes y directivos se capacitan en Palpalá sobre responsabilidad penal\n• Buscan a hombre acusado de golpear y retener a expareja en San Pedro de Jujuy\n• Diputado Trotta presenta denuncia penal contra TikTok por abuso sexual infantil\n• Junta Electoral del PJ de Jujuy proclama lista “Celeste y Blanca” como conducción única\n• Pre‑promo 2027 celebra su primer banderazo en la capital jujeña\n• Rivarola celebra la proclamación de la Lista Celeste y Blanca en Jujuy\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: sábado 12 de diciembre\n\n• 900 docentes y directivos se capacitan en Palpalá sobre responsabilidad penal\n• Buscan a hombre acusado de golpear y retener a expareja en San Pedro de Jujuy\n• Diputado Trotta presenta denuncia penal contra TikTok por abuso sexual infantil\n• Junta Electoral del PJ de Jujuy proclama lista “Celeste y Blanca” como conducción única\n• Pre‑promo 2027 celebra su primer banderazo en la capital jujeña\n• Rivarola celebra la proclamación de la Lista Celeste y Blanca en Jujuy\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-11"
+ "resumen_redes": "2026-12-12"
 }
