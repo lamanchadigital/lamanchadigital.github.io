@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:7194163086492870419",
-  "tag:google.com,2013:googlealerts/feed:2136896850959353581",
   "tag:google.com,2013:googlealerts/feed:15761342938602468979",
   "tag:google.com,2013:googlealerts/feed:4800426797152404541",
   "tag:google.com,2013:googlealerts/feed:2558804475870361846",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:610052013700940548",
   "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-cambio-de-autoridades-en-regimiento-de-infanteria-20",
   "tag:google.com,2013:googlealerts/feed:10525457520802503443",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-que-modelo-de-pais-queremos"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-que-modelo-de-pais-queremos",
+  "tag:google.com,2013:googlealerts/feed:932607577129266003",
+  "url:las24horasdejujuy.com.ar/palpala-demoraron-a-conductores-por-maniobras-peligrosas-y-secuestraron-vehiculos"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15112,6 +15112,29 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado"
+  },
+  "4f06284eac": {
+   "nota": {
+    "titulo": "Policía de Palpalá retuvo conductores y confiscó vehículos por maniobras peligrosas",
+    "bajada": "Durante la madrugada, la Unidad Regional Ocho detuvo a varios conductores y se incautaron dos motos Honda, una Motomel y un Peugeot 207, según informó Las 24 Horas de Jujuy.",
+    "cuerpo": "En la madrugada de hoy, efectivos de la Unidad Regional Ocho de Palpalá llevaron a cabo operativos contra la conducción peligrosa, bajo la coordinación del Área Contravencional y del Grupo de Operaciones Motorizadas (GOM).\n\nComo parte de los controles preventivos, se demoraron a varios conductores y se les trasladó a la comisaría correspondiente, donde se levantaron actas contravencionales.\n\nEn el proceso se incautaron dos motocicletas Honda Tornado 250 cc rojas, una Motomel Skua 200 cc negra con número de cuadro limado y un automóvil Peugeot 207 negro.\n\nLos operativos forman parte de la política de la Policía de Jujuy para desalentar conductas de alto riesgo y reforzar la seguridad vial en Palpalá.",
+    "seccion": "policiales",
+    "copy_facebook": "Esta madrugada la policía de Palpalá detuvo a varios conductores por maniobras peligrosas y confiscó dos motos Honda, una Motomel y un Peugeot 207. Los hechos forman parte de los controles preventivos para mejorar la seguridad vial. 🚔🚦",
+    "copy_instagram": "🚓 Operativos nocturnos en Palpalá: detenciones y confiscaciones por conducción peligrosa.\n🛵 Se incautaron dos Honda Tornado, una Motomel y un Peugeot 207.\n👮‍♂️ La medida busca reforzar la seguridad vial.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#SeguridadVial",
+     "#Contravencional"
+    ],
+    "verificar": [
+     "No se indica la cantidad exacta de conductores demorados.",
+     "No se especifican sanciones o multas aplicadas a los infractores."
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-demoraron-a-conductores-por-maniobras-peligrosas-y-secuestraron-vehiculos/"
   }
  },
  "offset": 914302182,
@@ -15228,7 +15251,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "489 bancos jujuy preinscripcion sumaron tribuno",
   "100 cud digital jujuy oficialmente presentado tribuno",
   "concepcion corregir debe dejo gaceta lecciones palpala tiene",
   "buscan desaparecieron intensamente jornada jovenes jujuy trekking tres",
@@ -15627,7 +15649,8 @@
   "agotaron dijo instancias jujuy junta todas tribuno",
   "dejaron haberla jujuy matado morir tribuno yamila",
   "autoridades cambio infanteria jujuy regimiento tribuno",
-  "jujuy modelo pais queremos tribuno"
+  "jujuy modelo pais queremos tribuno",
+  "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos"
  ],
  "cola_redes": [],
  "manuales": {
