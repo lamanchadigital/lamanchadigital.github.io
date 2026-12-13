@@ -68,7 +68,8 @@ REGLAS:
 - Si es un hecho policial: no identifiques a menores ni a víctimas, y usá presunto o según la policía. Nunca afirmes culpabilidad.
 - Si algo es dudoso o falta un dato clave, anotalo en verificar.
 - El titulo tiene como máximo 90 caracteres. La bajada es una sola oración.
-- copy_facebook: 2 o 3 oraciones que resuman la nota e inviten a leerla completa en el enlace. Sin inventar datos y con 2 emojis como máximo.
+- copy_facebook: 2 o 3 oraciones que resuman la nota. Sin inventar datos y con 2 emojis como máximo.
+- gancho: un titular corto y atractivo para Facebook, de máximo 90 caracteres, que despierte curiosidad sin engañar, exagerar ni inventar datos. Sin mayúsculas sostenidas y con un signo de exclamación como máximo.
 - copy_instagram: 2 a 4 líneas cortas, con un par de emojis y sin enlaces.
 - hashtags: de 5 a 8, cada uno empieza con # (por ejemplo #Palpalá #Jujuy #LaManchaDigital).
 {regla_cuerpo}
