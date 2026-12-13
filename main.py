@@ -272,7 +272,7 @@ def enviar_borrador(nid, nota, fuente, alcance='palpala', medios=1):
         cobertura = 'la publican ' + str(medios) + ' medios'
     texto = NL.join([
         '📰 ' + nota['titulo'], '', nota['bajada'], '', nota['cuerpo'], '',
-        '📘 Facebook: ' + str(nota.get('copy_facebook') or nota['bajada']),
+        '📘 Facebook: ' + str(nota.get('gancho') or nota['titulo']),
         '📸 Instagram: ' + str(nota.get('copy_instagram') or nota['bajada']) + ' ' + str(et),
         '',
         '📍 Alcance: ' + donde,
