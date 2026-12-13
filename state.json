@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12225892424445441672",
-  "tag:google.com,2013:googlealerts/feed:16916877710277714907",
-  "tag:google.com,2013:googlealerts/feed:6986668615843004055",
-  "tag:google.com,2013:googlealerts/feed:10834874186622592846",
-  "tag:google.com,2013:googlealerts/feed:6062672965795011581",
-  "tag:google.com,2013:googlealerts/feed:11610057506577593253",
-  "tag:google.com,2013:googlealerts/feed:8054189021116834127",
-  "tag:google.com,2013:googlealerts/feed:7286533137487305647",
-  "tag:google.com,2013:googlealerts/feed:7569170459576381853",
-  "tag:google.com,2013:googlealerts/feed:5212639570077584628",
-  "tag:google.com,2013:googlealerts/feed:15317963711577729728",
-  "tag:google.com,2013:googlealerts/feed:110215904893738651",
   "tag:google.com,2013:googlealerts/feed:13702999677081017990",
   "tag:google.com,2013:googlealerts/feed:6900240016566102677",
   "tag:google.com,2013:googlealerts/feed:17403415660316659581",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:2967978159231208810",
   "url:ascensodelinterior.com.ar/noticias/37098/torneo-regional:-cruces-y-sedes-de-las-finales-por-los-4-ascensos-al-federal-a-2027",
   "tag:google.com,2013:googlealerts/feed:17361296835196078508",
-  "url:lapostadelnoroeste.com.ar/quedaron-definidos-los-cruces-por-los-ascensos-al-federal-a"
+  "url:lapostadelnoroeste.com.ar/quedaron-definidos-los-cruces-por-los-ascensos-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:8836887238133926287",
+  "url:jujuyaldia.com.ar/2026/12/12/recuperaron-un-televisor-robado-y-demoraron-a-un-sospechoso-en-palpala",
+  "tag:google.com,2013:googlealerts/feed:2654233004411598808",
+  "url:elexpresodejujuy.com.ar/contenido/22522/dictaron-prision-preventiva-para-el-policia-acusado-por-el-crimen-en-el-centro",
+  "tag:google.com,2013:googlealerts/feed:2487150404659845332",
+  "url:eltribunodejujuy.com/nota/2026-12-12-17-49-0-river-plate-se-consagro-campeon-del-torneo-clausura",
+  "tag:google.com,2013:googlealerts/feed:3292473445048738554",
+  "url:somosjujuy.com.ar/jujuy/crimen-calle-lavalle-imputaron-policia-acusado-asesinar-hombre-n128570",
+  "tag:google.com,2013:googlealerts/feed:13252920027675022132",
+  "url:examedia.com.ar/portada/post/88413580",
+  "tag:google.com,2013:googlealerts/feed:15102926746617563469",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-15-22-0-imputan-al-policia-que-acribillo-a-un-hombre"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15041,6 +15041,160 @@
     ]
    },
    "fuente": "https://lapostadelnoroeste.com.ar/quedaron-definidos-los-cruces-por-los-ascensos-al-federal-a/"
+  },
+  "e2fb473546": {
+   "nota": {
+    "titulo": "Recuperan televisor robado y detienen a sospechoso en Palpalá",
+    "bajada": "Policía recuperó el televisor sustraído y detuvo al presunto autor tras una denuncia en Palpalá.",
+    "cuerpo": "La investigación inició tras la denuncia de la damnificada, lo que permitió a la policía de Palpalá comenzar averiguaciones para identificar al responsable del robo.\n\nLos efectivos localizaron al sospechoso en las inmediaciones del barrio 18 de Noviembre y lo aprehendieron.\n\nPosteriormente, los investigadores descubrieron el paradero del televisor y se dirigieron a una vivienda de la calle Autónoma Jujeña, donde el morador entregó el electrodoméstico de forma voluntaria.\n\nEl televisor fue devuelto a su propietaria y el detenido sigue bajo investigación.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá recuperó un televisor robado y detuvo al presunto autor del hurto. El electrodoméstico fue entregado voluntariamente por el propietario de una casa en la calle Autónoma Jujeña. 🚓📺",
+    "copy_instagram": "🕵️‍♂️ Tras la denuncia de la víctima, la policía halló al sospechoso en el barrio 18 de Noviembre.\n📺 El televisor robado fue devuelto tras la entrega voluntaria en la calle Autónoma Jujeña.\n✅ El detenido continúa bajo investigación.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Robos",
+     "#Televisor"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/12/recuperaron-un-televisor-robado-y-demoraron-a-un-sospechoso-en-palpala/"
+  },
+  "68f344d480": {
+   "nota": {
+    "titulo": "Presunto policía detenido preventivamente por homicidio doble en el centro de Jujuy",
+    "bajada": "La jueza confirmó la prisión preventiva de 45 días para el agente policial acusado de homicidio doblemente calificado y femicidio tentativa en el centro de la capital jujeña.",
+    "cuerpo": "El hecho se produjo en el centro de la ciudad de San Salvador de Jujuy, donde el miércoles 9 de diciembre presuntamente ocurrió un ataque perpetrado por un miembro de la fuerza policial.\n\nEn la audiencia imputativa del sábado 12 de diciembre, la magistrada aceptó la solicitud del fiscal Aldo Lozano y ordenó la prisión preventiva por 45 días, mientras se investigan los cargos de homicidio doblemente calificado por alevosía y carácter transversal, en concurso con femicidio en grado de tentativa. La víctima fatal falleció y la segunda permanece internada y sedada, sin haber podido declarar.\n\nEl abogado defensor señaló que el imputado es un hombre casado, padre de familia y sin antecedentes, y que atraviesa un fuerte impacto emocional. Se continúan las pericias, entre ellas la apertura del celular incautado, informes psicológicos y la reinspección de un vehículo Fiat Cronos blanco.",
+    "seccion": "policiales",
+    "copy_facebook": "Un policía fue puesto en prisión preventiva por presunto homicidio doble y femicidio tentativa en el centro de Jujuy. La medida será de 45 días, según la magistrada. ⚖️🕒",
+    "copy_instagram": "👮‍♂️ Policía bajo prisión preventiva\n🗓️ 45 días por homicidio doble y femicidio tentativa\n📍 Centro de Jujuy\n🕵️‍♀️ Investigación en marcha",
+    "hashtags": [
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Justicia",
+     "#SanSalvadorDeJujuy",
+     "#Derecho"
+    ],
+    "verificar": [
+     "No se indica la ciudad exacta del centro donde ocurrió el hecho",
+     "Aún no se dispone de la declaración de la segunda víctima, que permanece sedada"
+    ]
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22522/dictaron-prision-preventiva-para-el-policia-acusado-por-el-crimen-en-el-centro"
+  },
+  "dd2daa80da": {
+   "nota": {
+    "titulo": "River Plate se consagró campeón del Torneo Clausura",
+    "bajada": "River venció a Rosario Central en penales y aseguró el título del Clausura, informó El Tribuno de Jujuy.",
+    "cuerpo": "Desde San Salvador de Jujuy, El Tribuno de Jujuy informó que River Plate se alzó campeón del Torneo Clausura tras superar a Rosario Central en la definición por penales. En la serie, los tucumanos marcaron cuatro goles desde los doce pasos, mientras que los rosarinos anotaron dos.\n\nLos goles de River fueron convertidos por Ángel Correa, Lucas Beltrán, Nicolás Otamendi y Thiago Almada; el intento de Rafael Santos Borré fue detenido por Werner. Para Rosario Central anotaron Gastón Ávila y Juan Giménez, y sus disparos de Jáminton Campaz y Enzo Copetti fueron atajados por Beltrán.",
+    "seccion": "deportes",
+    "copy_facebook": "River Plate se coronó campeón del Clausura tras vencer a Rosario Central en penales. La definición terminó 4-2 y los goles de Correa, Beltrán, Otamendi y Almada fueron clave. ⚽🏆",
+    "copy_instagram": "🏆 River Plate, campeón del Clausura\n⚽ 4-2 en penales contra Rosario Central\nCorrea, Beltrán, Otamendi y Almada anotaron\n¡Una noche de tensión!",
+    "hashtags": [
+     "#Jujuy",
+     "#RiverPlate",
+     "#RosarioCentral",
+     "#TorneoClausura",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta confirmar el estadio donde se disputó la tanda de penales."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-12-12-17-49-0-river-plate-se-consagro-campeon-del-torneo-clausura"
+  },
+  "81a43aca7b": {
+   "nota": {
+    "titulo": "Imputan al sargento Víctor Medina por homicidio en Lavalle, San Salvador",
+    "bajada": "La jueza de control ordenó 45 días de prisión preventiva mientras avanza la investigación.",
+    "cuerpo": "San Salvador de Jujuy fue el escenario del hecho ocurrido el pasado miércoles en la calle Lavalle, cuando el sargento de la Policía de Jujuy Víctor Luis Medina (47) disparó contra el automóvil donde se encontraban Fernando Gastón C´Söngedy y su expareja Cecilia Benítez. El hombre perdió la vida y la mujer resultó herida.\n\nSegún la audiencia de imputación, la jueza Ana Carolina Pérez Rojas dispuso que Medina cumpla 45 días de prisión preventiva y solicitó que sea imputado por homicidio doblemente calificado, homicidio transversal y tentativa de femicidio, tal como informó Somos Jujuy.\n\nLos fiscales siguen investigando si el sargento planificó el ataque, analizando si esperó la llegada del vehículo o actuó al instante. La hipótesis de homicidio transversal sostiene que la muerte de C´Söngedy buscaba causar sufrimiento a Benítez, quien mantenía una relación con la víctima.",
+    "seccion": "policiales",
+    "copy_facebook": "Un sargento de la Policía de Jujuy fue imputado por el homicidio de Fernando C´Söngedy y el intento de femicidio a Cecilia Benítez. La justicia dictó 45 días de prisión preventiva mientras se investiga el caso. 🚔🔍",
+    "copy_instagram": "🔎 Sargento Víctor Medina imputado por homicidio en Lavalle.\n⏳ 45 días de prisión preventiva.\n👥 Investigación sobre posible premeditación.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#SomosJujuy",
+     "#ViolenciaDeGenero"
+    ],
+    "verificar": [
+     "Falta confirmar si el sargento planificó el ataque"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/crimen-calle-lavalle-imputaron-policia-acusado-asesinar-hombre-n128570"
+  },
+  "282b597e00": {
+   "nota": {
+    "titulo": "Convención radical en Bajo La Viña evidencia divisiones internas",
+    "bajada": "En la convención del radicalismo celebrada en Bajo La Viña, el presidente Gerardo Morales planteó internas para definir candidatos a gobernador y a intendente.",
+    "cuerpo": "La convención del radicalismo se realizó este mediodía en Bajo La Viña, localidad del sur de Jujuy, y dejó al descubierto tensiones internas dentro del partido.\n\nEl presidente del radical, el ex gobernador Gerardo Morales, indicó que aún no hay candidato oficial del Frente Jujuy Crece para la gobernación, desmintiendo los rumores sobre una reelección de Carlos Sadir, y propuso la realización de internas para elegir al postulante. También sugirió internas en la capital para decidir entre el diputado provincial Adriano Morone y el actual intendente Raúl Jorge quién será la candidatura a intendente.\n\nMorales criticó duramente al ministro de Cultura y Turismo, Federico Posadas, y a la ministra de Planificación Estratégica e Modernización, Isolda Calsina, y anunció que el lunes a las 11 se reunirá con el bloque oficialista en la Cámara de Diputados. El gobernador Carlos Sadir y el intendente Raúl Jorge no asistieron a la convención.",
+    "seccion": "politica",
+    "copy_facebook": "Gerardo Morales propuso internas para definir candidatos a gobernador y a intendente tras la convención radical en Bajo La Viña. 🤝 Seis partidos se mostraron divididos y los líderes provinciales no asistieron. ⚖️",
+    "copy_instagram": "Convención radical en Bajo La Viña\nGerardo Morales propone internas para gobernador e intendente\nSeñaló ausencia de candidatos oficiales y criticó a dos ministros\n🤝⚖️",
+    "hashtags": [
+     "#Jujuy",
+     "#BajoLaViña",
+     "#Radical",
+     "#Política",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88413580"
+  },
+  "ca7a66fa9d": {
+   "nota": {
+    "title": "Juez Lijo descarta nulidad de audios en la causa ANDIS",
+    "bajada": "El magistrado Ariel Lijo rechazó la exclusión de los audios atribuidos a Diego Spagnuolo y negó su sobreseimiento en la investigación por presuntas irregularidades en la adquisición de medicamentos de la ANDIS.",
+    "cuerpo": "En la provincia de Jujuy, el juez federal Ariel Lijo resolvió que los audios atribuidos al exfuncionario Diego Orlando Spagnuolo no serán anulados ni se concederá su sobreseimiento en la causa que investiga presuntas irregularidades en la contratación y suministro de medicamentos de la Agencia Nacional de Discapacidad (ANDIS).\n\nSegún la resolución, el peritaje de la Gendarmería Nacional detectó posibles ediciones y cortes en los archivos, pero no logró determinar con certeza su origen, integridad o la identidad de las voces, ni si fueron alterados mediante inteligencia artificial. El magistrado consideró que esas limitaciones técnicas no invalidan el resto de la investigación y, por ello, mantuvo los demás elementos probatorios y eximió a Spagnuolo del pago de costas.\n\nLa defensa había pedido la exclusión de los audios y el sobreseimiento, argumentando que el informe pericial mostraba discontinuidades y cuestionando los allanamientos y secuestros realizados al inicio de la pesquisa. El fiscal federal Franco Picardi se opuso al pedido, señalando que los audios formaron parte del contexto informativo aunque no fueron utilizados para imputar al acusado, y la Dirección General de Investigaciones y Apoyo Tecnológico a la Investigación Penal indicó que no se realizó una comparación forense de voces adicional.",
+    "seccion": "politica",
+    "copy_facebook": "El juez Ariel Lijo negó la nulidad de los audios vinculados a Diego Spagnuolo y mantuvo el proceso contra la ANDIS. El peritaje mostró posibles ediciones, pero no se determinó su origen. ⚖️📁",
+    "copy_instagram": "🔍 Juez Lijo mantiene los audios en la causa ANDIS\n🚫 No se anulan ni se sobreseerá a Spagnuolo\n🗂️ El peritaje detectó irregularidades técnicas pero la investigación sigue",
+    "hashtags": [
+     "#Jujuy",
+     "#ANDIS",
+     "#Justicia",
+     "#Política",
+     "#Argentina",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la ciudad exacta donde se dictó la resolución del juez Ariel Lijo.",
+     "Verificar si el peritaje de la Gendarmería concluyó definitivamente sobre la posible alteración por IA.",
+     "Confirmar si Karina Milei fue mencionada en los audios."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-12-10-51-0-lijo-rechazo-anular-los-audios-de-spagnuolo-en-la-causa-andis"
+  },
+  "823b7b8832": {
+   "nota": {
+    "titulo": "Imputan a sargento de la Policía de Jujuy por homicidio doblemente calificado",
+    "bajada": "El sargento Víctor Luis Medina fue imputado por el asesinato de Fernando Gastón C´Söngedy y la tentativa contra Cecilia Benítez, ocurrido en la calle Lavalle del centro de San Salvador de Jujuy.",
+    "cuerpo": "El hecho tuvo lugar en la calle Lavalle, en el microcentro de San Salvador de Jujuy, cuando, según la investigación policial, el sargento Víctor Luis Medina (47) disparó contra el automóvil que conducía Fernando Gastón C´Söngedy, matando al conductor y hiriendo a su acompañante, Cecilia Benítez.\n\nEn la audiencia de imputación ante la jueza Ana Carolina Pérez Rojas, el fiscal Aldo Hernán Lozano solicitó la acusación de homicidio doblemente calificado por alevosía, homicidio transversal y femicidio en grado de tentativa, y el tribunal decretó 45 días de prisión preventiva mientras avanza la investigación, según informó El Tribuno de Jujuy.\n\nLos investigadores continúan evaluando si Medina esperó al vehículo o lo siguió hasta el momento del tiroteo, una cuestión clave para determinar la existencia de premeditación.",
+    "seccion": "policiales",
+    "copy_facebook": "Un sargento de la Policía de Jujuy fue imputado por el asesinato de Fernando Gastón C´Söngedy y la tentativa contra Cecilia Benítez en la calle Lavalle. La fiscalía lo acusa de homicidio doblemente calificado y femicidio en grado de tentativa. 🕵️‍♂️⚖️",
+    "copy_instagram": "⚖️ Imputan al sargento Víctor Luis Medina por homicidio doblemente calificado.\n🗺️ El tiroteo ocurrió en Lavalle, centro de Jujuy.\nLa causa sigue investigándose para esclarecer la premeditación.\n#Jujuy #Policía",
+    "hashtags": [
+     "#Jujuy",
+     "#Policía",
+     "#Homicidio",
+     "#Femicidio",
+     "#LaManchaDigital",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": [
+     "Se desconoce si Medina esperó al vehículo o lo siguió, aspecto clave para la premeditación.",
+     "No se ha publicado la declaración de la familia de la víctima."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-12-15-22-0-imputan-al-policia-que-acribillo-a-un-hombre"
   }
  },
  "offset": 914302168,
@@ -15157,12 +15311,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "apuntaron arbitraje concepcion contra cosas extranas final gaceta",
-  "cayo concepcion define mantiene palpala pero sur todo vida",
-  "congreso dara diego economia eje gestion informe primer principal santilli",
-  "desarrollo finalizo jujuy tribuno",
-  "alla ganar intentar pellerano",
-  "entrada jujuy minima pego saco tribuno ventaja zapla",
   "escala jujuy tribuno viajan viernes",
   "agasajo gigantes guerreros jujuy palpala pequenos tribuno vida",
   "acopio chico habilito huaico municipio nuevo punto reciclables",
@@ -15556,7 +15704,13 @@
   "ambito capacitaron directivos educativo penal responsabilidad supervisores",
   "ascenso estero federal finales santiago sede",
   "2027 ascensos cruces federal finales sedes",
-  "ascensos cruces definidos federal noroeste posta quedaron"
+  "ascensos cruces definidos federal noroeste posta quedaron",
+  "demoraron dia jujuy palpala recuperaron robado sospechoso televisor",
+  "acusado crimen dictaron policia preventiva prision",
+  "campeon clausura consagro jujuy plate river torneo tribuno",
+  "acusado asesinar calle crimen hombre imputaron jujuy lavalle policia somos",
+  "convencion dejo diferencias evidencia moralistas radical sadiristas",
+  "acribillo hombre imputan jujuy policia tribuno"
  ],
  "cola_redes": [],
  "manuales": {
