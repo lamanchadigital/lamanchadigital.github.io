@@ -15211,12 +15211,12 @@
   "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 8,
-  "assets/fondos/resumen/1764872970097.webp": 18,
+  "assets/fondos/resumen/1764872970097.webp": 19,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 8,
   "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 7,
-  "assets/fondos/resumen/images.jpg": 18,
+  "assets/fondos/resumen/images.jpg": 19,
   "assets/fondos/policiales/images (2).jpg": 7,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 21,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -15640,23 +15640,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261129": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 29 de noviembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/11/29/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-11-29-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: domingo 29 de noviembre\n\n• Desapareció una adolescente de 16 años en San Salvador de Jujuy\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: domingo 29 de noviembre\n\n• Desapareció una adolescente de 16 años en San Salvador de Jujuy\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261129": {
    "titulo": "El tiempo en Palpalá: domingo 29 de noviembre",
    "tipo": "foto",
@@ -15979,7 +15962,24 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261213": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 13 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/13/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-13-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: domingo 13 de diciembre\n\n• Convención radical en Bajo La Viña evidencia divisiones internas\n• Excluyen a la lista “Generación Valiente” por no presentar boletas testigo\n• Familia de Yamila Chávez reclama justicia por su muerte en la capital\n• Imputan a sargento de la Policía de Jujuy por homicidio doblemente calificado\n• Imputan al sargento Víctor Medina por homicidio en Lavalle, San Salvador\n• Mauricio Obella y Mariano Losito asumen la jefatura del Regimiento 20\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: domingo 13 de diciembre\n\n• Convención radical en Bajo La Viña evidencia divisiones internas\n• Excluyen a la lista “Generación Valiente” por no presentar boletas testigo\n• Familia de Yamila Chávez reclama justicia por su muerte en la capital\n• Imputan a sargento de la Policía de Jujuy por homicidio doblemente calificado\n• Imputan al sargento Víctor Medina por homicidio en Lavalle, San Salvador\n• Mauricio Obella y Mariano Losito asumen la jefatura del Regimiento 20\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-12"
+ "resumen_redes": "2026-12-13"
 }
