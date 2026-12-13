@@ -15195,7 +15195,7 @@
   "assets/fondos/policiales/images (1).jpg": 7,
   "assets/fondos/resumen/images.jpg": 18,
   "assets/fondos/policiales/images (2).jpg": 7,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 20,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 21,
   "assets/fondos/deportes/images (7).jpg": 4,
   "assets/fondos/policiales/images (8).jpg": 7,
   "assets/fondos/policiales/images (6).jpg": 7,
@@ -15617,23 +15617,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261128": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 28 de noviembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/11/28/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-11-28-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: sábado 28 de noviembre\n\n• Prohibieron el ingreso de hinchas visitantes y neutrales para la final de Zapla en Tucumán\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: sábado 28 de noviembre\n\n• Prohibieron el ingreso de hinchas visitantes y neutrales para la final de Zapla en Tucumán\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261129": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 29 de noviembre)",
    "tipo": "foto",
@@ -15952,6 +15935,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261213": {
+   "titulo": "El tiempo en Palpalá: domingo 13 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-13-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, domingo 13 de diciembre:\n\n🌡️ Mínima 16° · Máxima 30°\nCielo con tormentas\n☔ Probabilidad de lluvia: 57%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, domingo 13 de diciembre:\n\n🌡️ Mínima 16° · Máxima 30°\nCielo con tormentas\n☔ Probabilidad de lluvia: 57%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
