@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13702999677081017990",
-  "tag:google.com,2013:googlealerts/feed:6900240016566102677",
-  "tag:google.com,2013:googlealerts/feed:17403415660316659581",
-  "tag:google.com,2013:googlealerts/feed:8813442061144789584",
-  "tag:google.com,2013:googlealerts/feed:10229833066784643881",
-  "tag:google.com,2013:googlealerts/feed:4854612132074752418",
-  "tag:google.com,2013:googlealerts/feed:15540288838990296058",
-  "tag:google.com,2013:googlealerts/feed:18183375255621416289",
-  "tag:google.com,2013:googlealerts/feed:8551332777289464311",
-  "tag:google.com,2013:googlealerts/feed:16342103755544281632",
   "tag:google.com,2013:googlealerts/feed:7194163086492870419",
   "tag:google.com,2013:googlealerts/feed:2136896850959353581",
   "tag:google.com,2013:googlealerts/feed:15761342938602468979",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:13252920027675022132",
   "url:examedia.com.ar/portada/post/88413580",
   "tag:google.com,2013:googlealerts/feed:15102926746617563469",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-12-15-22-0-imputan-al-policia-que-acribillo-a-un-hombre"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-12-15-22-0-imputan-al-policia-que-acribillo-a-un-hombre",
+  "tag:google.com,2013:googlealerts/feed:5270029154135679399",
+  "url:eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado",
+  "tag:google.com,2013:googlealerts/feed:14830289368427453039",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-se-agotaron-todas-las-instancias-dijo-junta-del-pj",
+  "tag:google.com,2013:googlealerts/feed:10910900862621770392",
+  "url:eltribunodejujuy.com/policiales/2026-12-13-0-0-0-a-yamila-la-dejaron-morir-y-es-como-haberla-matado",
+  "tag:google.com,2013:googlealerts/feed:610052013700940548",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-cambio-de-autoridades-en-regimiento-de-infanteria-20",
+  "tag:google.com,2013:googlealerts/feed:10525457520802503443",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-que-modelo-de-pais-queremos"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15089,6 +15089,121 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-12-10-51-0-lijo-rechazo-anular-los-audios-de-spagnuolo-en-la-causa-andis"
+  },
+  "1c8c8751fd": {
+   "nota": {
+    "titulo": "Médico de 62 años condenado a ocho años por abuso sexual a su esposa",
+    "bajada": "El juzgador de Salta confirmó una pena de ocho años de prisión para Ricardo Javier Fernández, tras más de seis años de investigación.",
+    "cuerpo": "En la provincia de Salta, el médico cardiólogo Ricardo Javier Fernández, de 62 años, fue sentenciado a ocho años de prisión por abuso sexual con acceso carnal reiterado contra su esposa, según informó El Tribuno de Jujuy.\n\nLa condena se produjo en una audiencia de cesura el pasado miércoles, donde el juez Eduardo Raúl Sángari rechazó la solicitud de la defensa de cumplir la pena bajo modalidad domiciliaria, por lo que el condenado deberá permanecer en una unidad penitenciaria.\n\nEl proceso se inició tras la denuncia de la víctima, Constanza Lee, presentada en 2020 por hechos ocurridos entre 2002 y 2019, y contó con testimonios, pericias psicológicas y una declaración de casi cinco horas que, según el juez, demostró la ausencia de consentimiento.",
+    "seccion": "policiales",
+    "copy_facebook": "Un médico de 62 años fue condenado a ocho años de prisión por abuso sexual a su esposa, tras una investigación de seis años en Salta. El juez descartó la prisión domiciliaria y ordenó su ingreso a una unidad penitenciaria. ⚖️🕊️",
+    "copy_instagram": "🩺 Médico de 62 años condenado a 8 años por abuso sexual.\nSentencia dictada en Salta tras denuncia de su esposa.\nEl juez negó la prisión domiciliaria; cumplirá la pena en cárcel.\n#Justicia",
+    "hashtags": [
+     "#Jujuy",
+     "#Salta",
+     "#LaManchaDigital",
+     "#policiales",
+     "#violenciadegénero",
+     "#justicia"
+    ],
+    "verificar": [
+     "Falta la fecha exacta de la audiencia de cesura",
+     "No se indica la fecha de inicio de la condena"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado"
+  },
+  "42a41a8ef7": {
+   "nota": {
+    "titulo": "Excluyen a la lista “Generación Valiente” por no presentar boletas testigo",
+    "bajada": "La Junta Electoral del PJ de Jujuy anunció que la Lista N° 10 fue descartada del proceso interno por no entregar las boletas testigo, a pesar de prórrogas y facilidades concedidas.",
+    "cuerpo": "En la capital jujeña, San Salvador de Jujuy, la Junta Electoral del Partido Justicialista (PJ)‑Distrito Jujuy publicó un comunicado oficial el 11 de diciembre de 2026, según informó el diario El Tribuno de Jujuy.\n\nEl organismo explicó que, tras agotar todas las instancias administrativas y operativas, la lista N° 10, denominada “Generación Valiente”, fue excluida porque no presentó las boletas testigo requeridas. A pesar de haber recibido una prórroga extraordinaria hasta el mediodía del 10 de diciembre y de la reducción del requisito a 200 boletas, la lista no entregó la documentación, lo que, según la Junta, imposibilita que la autoridad de mesa verifique la validez de las papeletas.\n\nLa Junta también desmintió acusaciones sobre irregularidades en la logística del comicio, asegurando la disponibilidad de urnas, credenciales y demás materiales, y que el traslado de las urnas estuvo a cargo de la empresa SG SRL, sin vínculo con los candidatos. Concluyó reiterando su compromiso con la democracia interna del partido y la necesidad de respetar las reglas.",
+    "seccion": "politica",
+    "copy_facebook": "La Junta Electoral del PJ de Jujuy descartó a la lista “Generación Valiente” por no entregar las boletas testigo, aun con prórrogas concedidas. El comunicado también negó irregularidades en la logística del comicio. 📑🗳️",
+    "copy_instagram": "🗳️ La Junta Electoral del PJ de Jujuy excluyó a la lista “Generación Valiente”.\nNo entregó las boletas testigo pese a la prórroga.\nSe confirmó que la logística electoral estuvo garantizada.\n#Jujuy #Política",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#PJ",
+     "#Elecciones2026",
+     "#LaManchaDigital",
+     "#Política"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del comunicado (11 de diciembre de 2026)",
+     "Verificar la existencia y datos de la empresa SG SRL encargada del traslado de urnas"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-se-agotaron-todas-las-instancias-dijo-junta-del-pj"
+  },
+  "8ce3757a6c": {
+   "nota": {
+    "titulo": "Familia de Yamila Chávez reclama justicia por su muerte en la capital",
+    "bajada": "Seis meses después de su fallecimiento, la familia sigue exigiendo que se esclarezcan las presuntas irregularidades médicas y se avance la investigación penal.",
+    "cuerpo": "En la ciudad de San Salvador de Jujuy, la joven Yamila Chávez, de 27 años, ingresó el 31 de mayo en la maternidad \"Dra. Josefina Scaro\" por un embarazo ectópico y falleció horas después. Según su tía, Mariela Suárez, la familia considera que \"la dejaron morir\", lo que equiparan a un homicidio. Dos médicos, Juan Martín Mita y Estela Maris Méndez, fueron imputados por presunto homicidio culposo.\n\nLa Fiscalía Especializada en Delitos contra la Propiedad e Integridad de las Personas solicitó la conformación de una junta médica para analizar las actuaciones profesionales. Esa junta fue pospuesta dos veces (del 27 de octubre al 11 de noviembre y nuevamente) por supuestas irregularidades en la historia clínica, que habría sido alterada con tachones y correcciones. Se pidió una pericia caligráfica para determinar los cambios y volver a reunir a los peritos.\n\nMientras tanto, la familia mantiene protestas semanales frente a la Casa de Gobierno provincial, pidiendo una nueva fecha para la junta médica, la realización de la pericia y la definición de las próximas acciones de la Fiscalía. La demora coincide con la cercanía de la feria judicial, lo que complica la continuidad de la investigación. (Fuente: El Tribuno de Jujuy)",
+    "seccion": "policiales",
+    "copy_facebook": "La familia de Yamila Chávez sigue pidiendo justicia tras su muerte en la capital, mientras la junta médica se ha pospuesto dos veces. 🕊️ La investigación se complica por supuestas alteraciones en su historia clínica.",
+    "copy_instagram": "👩‍⚕️ Familia de Yamila Chávez reclama respuestas.\n🕰️ Junta médica pospuesta y pericia caligráfica pendiente.\n🔎 La investigación penal sigue en pausa.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Justicia",
+     "#YamilaChávez"
+    ],
+    "verificar": [
+     "Fecha exacta del fallecimiento de Yamila Chávez",
+     "Resultados de la pericia caligráfica solicitada",
+     "Decisión final de la Fiscalía sobre la imputación de los médicos"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-a-yamila-la-dejaron-morir-y-es-como-haberla-matado"
+  },
+  "a16a1ad373": {
+   "nota": {
+    "titulo": "Mauricio Obella y Mariano Losito asumen la jefatura del Regimiento 20",
+    "bajada": "El teniente coronel Mauricio Obella y el mayor Mariano Losito tomaron el mando del Regimiento de Infantería de Montaña 20 en una ceremonia en la Plaza de Armas de la capital jujeña.",
+    "cuerpo": "El cambio de autoridades se realizó en la Plaza de Armas del histórico Regimiento de Infantería de Montaña 20, ubicado en la capital de la provincia, con la presencia de autoridades militares, provinciales y municipales. El teniente coronel Mauricio Obella quedó al frente del regimiento y el mayor Mariano Losito lo acompañará como segundo jefe.\n\nObella declaró su intención de dar continuidad al trabajo institucional, enfocándose en la preparación profesional y operativa de los soldados y en reforzar los lazos con la comunidad jujeña. Asimismo, señaló que buscará una gestión eficiente de los recursos y acompañará las transformaciones que atraviesa la ciudad.\n\nEl coronel Julián Rojo, quien dejó la conducción del RIM 20, agradeció la oportunidad de haber dirigido dos regimientos y el apoyo de sus superiores y de las autoridades locales. Tras el acto, el gobernador Carlos Sadir y los representantes castrenses compartieron un refrigerio en el Casino de Oficiales del regimiento.",
+    "seccion": "sociedad",
+    "copy_facebook": "El teniente coronel Mauricio Obella y el mayor Mariano Losito asumieron la jefatura del Regimiento de Infantería de Montaña 20 en la Plaza de Armas de la capital. El nuevo mando destacó la capacitación de sus tropas y el vínculo con la comunidad. 🤝🇦🇷",
+    "copy_instagram": "🔹 Obella y Losito toman el mando del RIM 20\n🔹 Compromiso con la formación y la comunidad\n🔹 Gobernador Sadir celebra el cambio con un refrigerio",
+    "hashtags": [
+     "#Jujuy",
+     "#Regimiento20",
+     "#EjércitoArgentino",
+     "#MauricioObella",
+     "#MarianoLosito",
+     "#Sociedad",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la ciudad exacta donde está ubicado el Regimiento de Infantería de Montaña 20"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-cambio-de-autoridades-en-regimiento-de-infanteria-20"
+  },
+  "5c24de64c4": {
+   "nota": {
+    "titulo": "¿Qué modelo de país queremos? debate en Jujuy",
+    "bajada": "En una charla‑debate organizada por diputadas y la Red Política de Mujeres, se cuestionó la relación entre ideología, lealtad y propósito para definir el modelo de país que la provincia desea.",
+    "cuerpo": "En la provincia de Jujuy se celebró la charla‑debate “Pensar el futuro desde Jujuy”, organizada por la diputada nacional Marcela Pagano, la diputada provincial Noemí Isasmendi y la Red Política de Mujeres. La fuente no indica la ciudad ni el recinto exactos del encuentro.\n\nDurante el encuentro se abordó la tensión entre la lealtad a una ideología y el compromiso con el propósito que la motivó, cuestionando cómo las pertenencias políticas pueden convertirse en filtros que limitan el debate. Se recordó que la política debe articular conocimiento científico con valores éticos para definir qué modelo de país se busca, evitando que la identidad partidaria reemplace la reflexión crítica.",
+    "seccion": "politica",
+    "copy_facebook": "Una charla‑debate en Jujuy reunió a la diputada nacional Marcela Pagano, la diputada provincial Noemí Isasmendi y la Red Política de Mujeres para reflexionar sobre el modelo de país que queremos. Se debatió la diferencia entre lealtad ideológica y compromiso con los principios. 🤔💭",
+    "copy_instagram": "Leyó el futuro de Jujuy en una mesa redonda con Marcela Pagano y Noemí Isasmendi.\nSe puso en cuestión la lealtad a la ideología vs el propósito.\n🤝🔍",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Debate",
+     "#Política",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "Falta precisar la ciudad o recinto donde se realizó la charla‑debate",
+     "No se indica la fecha exacta del evento"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-que-modelo-de-pais-queremos"
   }
  },
  "offset": 914302176,
@@ -15205,11 +15320,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "escala jujuy tribuno viajan viernes",
-  "agasajo gigantes guerreros jujuy palpala pequenos tribuno vida",
-  "acopio chico habilito huaico municipio nuevo punto reciclables",
-  "calendario cierre clapier jujuy podio tribuno",
-  "camara comercio exterior jujuy mealla preside",
   "489 bancos jujuy preinscripcion sumaron tribuno",
   "100 cud digital jujuy oficialmente presentado tribuno",
   "concepcion corregir debe dejo gaceta lecciones palpala tiene",
@@ -15604,7 +15714,12 @@
   "campeon clausura consagro jujuy plate river torneo tribuno",
   "acusado asesinar calle crimen hombre imputaron jujuy lavalle policia somos",
   "convencion dejo diferencias evidencia moralistas radical sadiristas",
-  "acribillo hombre imputan jujuy policia tribuno"
+  "acribillo hombre imputan jujuy policia tribuno",
+  "abuso anos condenado durante esposa jujuy tribuno",
+  "agotaron dijo instancias jujuy junta todas tribuno",
+  "dejaron haberla jujuy matado morir tribuno yamila",
+  "autoridades cambio infanteria jujuy regimiento tribuno",
+  "jujuy modelo pais queremos tribuno"
  ],
  "cola_redes": [],
  "manuales": {
