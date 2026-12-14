@@ -67,7 +67,8 @@ REGLAS:
 - Tono claro, cercano y neutral, en español rioplatense, sin sensacionalismo.
 - Si es un hecho policial: no identifiques a menores ni a víctimas, y usá presunto o según la policía. Nunca afirmes culpabilidad.
 - Si algo es dudoso o falta un dato clave, anotalo en verificar.
-- El titulo tiene como máximo 90 caracteres. La bajada es una sola oración.
+- El titulo tiene como máximo 90 caracteres. La bajada es una sola - El titulo tiene como máximo 90 caracteres y menciona el lugar (Palpalá, Jujuy u otra localidad) dentro de los primeros 60 caracteres. Si la nota es de servicio (cortes, obras, clima, tránsito, trámites, eventos) y afecta a la gente hoy o en los próximos días, escribilo con tono de utilidad y urgencia real, por ejemplo: Atención vecinos de Palpalá: dónde se trasladan las paradas desde hoy. Nunca inventes urgencia ni exageres. Si no hay nada urgente, usá un titulo claro y concreto.
+- La bajada es una sola oración.
 - copy_facebook: 2 o 3 oraciones que resuman la nota. Sin inventar datos y con 2 emojis como máximo.
 - gancho: un titular corto y atractivo para Facebook, de máximo 90 caracteres, que despierte curiosidad sin engañar, exagerar ni inventar datos. Sin mayúsculas sostenidas y con un signo de exclamación como máximo.
 - copy_instagram: 2 a 4 líneas cortas, con un par de emojis y sin enlaces.
