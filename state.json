@@ -15198,25 +15198,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/nota/2026-12-13-16-56-0-buscan-a-una-adolescente-de-16-anos-en-bariloche"
   },
-  "bac85a5104": {
-   "nota": {
-    "titulo": "Secuestran tres motos y un auto en Palpalá por conducción peligrosa",
-    "bajada": "Durante la madrugada, efectivos de la Unidad Regional Ocho incautaron dos motos Honda, una Motomel y un Peugeot 207 tras detectar conducción peligrosa.",
-    "cuerpo": "En la madrugada de este lunes, el Área Contravencional y el Grupo de Operaciones Motorizadas (GOM) de la Unidad Regional Ocho realizaron operativos en Palpalá, según Jujuy al día.\\n\\nComo resultado, se confiscaron dos motocicletas Honda Tornado de 250 cc, ambas rojas, y una Motomel Skua de 200 cc, negra, cuyo número de cuadro estaba limado.\\n\\nTambién fue incautado un automóvil Peugeot 207 negro.\\n\\nLos conductores fueron detenidos, trasladados a la comisaría y se les levantaron actas contravencionales por las infracciones detectadas.",
-    "seccion": "policiales",
-    "copy_facebook": "🚓 En Palpalá, la policía confiscó dos Honda Tornado, una Motomel y un Peugeot 207 tras una operación contra la conducción peligrosa. 🛑 Los conductores fueron retenidos y se les registraron actas contravencionales.",
-    "copy_instagram": "🚔 Operativo nocturno en Palpalá\\nSe incautaron 2 Honda y 1 Motomel + un Peugeot 207\\nLos conductores fueron llevados a la comisaría\\n#Seguridad",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Seguridad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyaldia.com.ar/2026/12/14/palpala-secuestraron-tres-motos-y-un-automovil-por-conduccion-peligrosa/"
-  },
   "707e9c61a7": {
    "nota": {
     "titulo": "Alianza de Cutral Có se perfila para ascender al Torneo Federal A",
@@ -15264,7 +15245,7 @@
    "fuente": "https://altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a/"
   }
  },
- "offset": 914302194,
+ "offset": 914302197,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 7,
@@ -15316,7 +15297,7 @@
   "assets/fondos/politica/politica3.jpg": 5,
   "assets/fondos/cultura/musica.jpg": 2,
   "assets/fondos/sociedad/plaza3.jpg": 2,
-  "assets/fondos/policiales/policía6.jpg": 7,
+  "assets/fondos/policiales/policía6.jpg": 8,
   "assets/fondos/policiales/policia5.jpg": 3,
   "assets/fondos/sociedad/autos2.jpg": 2,
   "assets/fondos/politica/politica.jpg": 5,
@@ -15779,7 +15760,24 @@
   "ascenso fuerza petroleo poder sindicato verte",
   "ascenso cuarto cuatro federal finales rio sede"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Secuestran tres motos y un auto en Palpalá por conducción peligrosa",
+   "url": "https://lamanchadigital.github.io/2026/12/14/secuestran-tres-motos-y-un-auto-en-palpala-por-conduccion-pe-42f0.html",
+   "imagen": "/assets/placas/2026-12-14-secuestran-tres-motos-y-un-auto-en-palpala-por-conduccion-pe-42f0.jpg",
+   "copy_facebook": "🚓 En Palpalá, la policía confiscó dos Honda Tornado, una Motomel y un Peugeot 207 tras una operación contra la conducción peligrosa. 🛑 Los conductores fueron retenidos y se les registraron actas contravencionales.",
+   "copy_instagram": "🚔 Operativo nocturno en Palpalá\\nSe incautaron 2 Honda y 1 Motomel + un Peugeot 207\\nLos conductores fueron llevados a la comisaría\\n#Seguridad",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Seguridad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
