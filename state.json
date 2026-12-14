@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:2558804475870361846",
-  "tag:google.com,2013:googlealerts/feed:8078857634463087153",
-  "tag:google.com,2013:googlealerts/feed:17696823947859908961",
-  "tag:google.com,2013:googlealerts/feed:5220339444106812776",
-  "tag:google.com,2013:googlealerts/feed:1454629160755173903",
-  "tag:google.com,2013:googlealerts/feed:8487698141610613918",
-  "tag:google.com,2013:googlealerts/feed:6640724750342352180",
-  "tag:google.com,2013:googlealerts/feed:6562851331912131332",
-  "tag:google.com,2013:googlealerts/feed:14693785236720647949",
-  "tag:google.com,2013:googlealerts/feed:15386083344559852522",
   "tag:google.com,2013:googlealerts/feed:3236834703948098001",
   "tag:google.com,2013:googlealerts/feed:17979851312031544479",
   "tag:google.com,2013:googlealerts/feed:4694867380768123793",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:932607577129266003",
   "url:las24horasdejujuy.com.ar/palpala-demoraron-a-conductores-por-maniobras-peligrosas-y-secuestraron-vehiculos",
   "tag:google.com,2013:googlealerts/feed:14212072154123994769",
-  "url:mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a"
+  "url:mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a",
+  "tag:google.com,2013:googlealerts/feed:3735927388514372877",
+  "url:eltribunodejujuy.com/policiales/2026-12-13-13-33-0-denuncio-que-su-expareja-entro-a-su-casa-y-le-robo",
+  "tag:google.com,2013:googlealerts/feed:7899125204516948696",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-14-44-0-la-municipalidad-presento-la-colonia-de-vacaciones-verano-2027",
+  "tag:google.com,2013:googlealerts/feed:4913642789508189952",
+  "url:bardeo.news/sociedad/policiales/muerte-por-embarazo-ectopico-en-jujuy---la-dejaron-morir-_a6b1e7b2be6321e9f3854e7d3",
+  "tag:google.com,2013:googlealerts/feed:8773997215385878128",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-13-11-4-0-estado-de-las-rutas-para-este-domingo-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:14578072564813394647",
+  "url:eltribunodejujuy.com/deportes/2026-12-12-23-46-0-leandro-pipi-romagnoli-es-el-nuevo-director-tecnico-de-gimnasia-y-esgrima"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15112,6 +15112,123 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado"
+  },
+  "25c5a6402f": {
+   "nota": {
+    "titulo": "Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín",
+    "bajada": "Una mujer de Libertador General San Martín denunció que su expareja le quitó la llave y, tras devolverla, ingresó a su casa y sustrajo varios electrodomésticos, según la policía.",
+    "cuerpo": "Una vecina de la ciudad de Libertador General San Martín informó que su expareja le quitó la llave de su domicilio y, una hora después, la devolvió para poder entrar nuevamente. Al abrir la puerta, la mujer constató la ausencia de un televisor de 50 pulgadas, un secador de cabello y un parlante grande.\n\nSegún su relato en la Seccional 11°, la víctima denunció el hecho alrededor de las 14 hs y señaló que no se hallaron indicios de violencia o forzamiento en el ingreso, lo que sugiere que la puerta se abrió con la propia llave.\n\nEl caso quedó bajo investigación policial y la denunciante espera que se aclare la responsabilidad del presunto autor, según informó El Tribuno de Jujuy.",
+    "seccion": "policiales",
+    "copy_facebook": "Una vecina de Libertador General San Martín informó que su expareja le robó electrodomésticos tras quitarle la llave de su casa. La víctima denunció el hecho en la Seccional 11° y la policía no encontró señales de violencia en el ingreso. 🏠🔑",
+    "copy_instagram": "🔑 Le quitaron la llave y volvió a ingresar a la casa.\n📺 Se llevaron TV, secador y parlante.\n🚓 La denuncia se realizó en la Seccional 11°.",
+    "hashtags": [
+     "#Jujuy",
+     "#LibertadorGeneralSanMartín",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Robos",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del hecho y si existen testigos adicionales",
+     "Verificar el estado actual de la investigación y si se ha emitido orden de captura"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-13-33-0-denuncio-que-su-expareja-entro-a-su-casa-y-le-robo"
+  },
+  "2ff6ee313f": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy lanza la colonia de vacaciones verano 2027",
+    "bajada": "El municipio dio a conocer una agenda de actividades recreativas, deportivas y culturales para niños, adolescentes y adultos mayores, con inscripción a partir del 15 de diciembre.",
+    "cuerpo": "San Salvador de Jujuy presentó la Colonia de Vacaciones Verano 2027. El intendente Raúl “Chuli” Jorge resaltó la coordinación entre distintas áreas municipales para ampliar la participación, promover la inclusión y crear espacios de encuentro para la comunidad.\n\nLas actividades se iniciarán el primer día hábil de enero y se desarrollarán durante todo el mes. Para niños y niñas de 6 a 13 años, la inscripción en el Parque San Martín comenzará el 15 de diciembre de 8:30 a 12:30, y se solicitará la donación de un juguete en buen estado, que será entregado a familias vulnerables para el Día de Reyes. En los barrios, los centros deportivos abrirán inscripciones por la tarde hasta completar cupos.\n\nLos adultos mayores contarán con propuestas descentralizadas en Villa Jardín de Reyes, Alto Comedero, CPV Santa Ana y el Parque San Martín, con horarios de martes a viernes. También se habilita una colonia para adolescentes de 12 a 18 años, por segundo año consecutivo. La iniciativa reúne a los equipos de Deporte, Cultura, Desarrollo Humano, Obras, Hacienda y otros, con el objetivo de fortalecer la comunidad saludable y la cohesión social.",
+    "seccion": "sociedad",
+    "copy_facebook": "San Salvador de Jujuy presentó la Colonia de Vacaciones Verano 2027, con actividades para niños, adolescentes y adultos mayores. Las inscripciones arrancan el 15 de diciembre y se pide un juguete solidario 🎁. La propuesta busca inclusión y espacios de encuentro.",
+    "copy_instagram": "✨ Nueva colonia de vacaciones 2027 en San Salvador de Jujuy\n🧒👵 Actividades para niños, jóvenes y mayores en parques y centros\nInscripciones desde el 15/12, ¡traé tu juguete para donar!\n¡Un verano lleno de deporte y cultura!",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Vacaciones2027",
+     "#ColoniaDeVerano",
+     "#Inclusión",
+     "#Deporte",
+     "#Cultura"
+    ],
+    "verificar": [
+     "Falta el nombre completo de la coordinadora de la colonia para adolescentes (texto cortado)",
+     "No se indica la fecha exacta de finalización de la colonia, solo \"durante todo el mes\"",
+     "No se especifica el número total de plazas disponibles"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-13-14-44-0-la-municipalidad-presento-la-colonia-de-vacaciones-verano-2027"
+  },
+  "753ba7fb6d": {
+   "nota": {
+    "titulo": "Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia",
+    "bajada": "Una mujer de 27 años falleció tras un embarazo ectópico en la maternidad Scaro de Alto Comedero y la Fiscalía sigue investigando a dos médicos mientras la familia reclama justicia.",
+    "cuerpo": "El 31 de mayo de 2024 Yamila Chávez, de 27 años y madre de dos hijos, ingresó a la maternidad Dra. Josefina Scaro del Hospital Carlos Snopek en Alto Comedero, la zona más poblada de San Salvador de Jujuy, con un diagnóstico de embarazo ectópico; pocas horas después falleció.\n\nLa Fiscalía Especializada en Delitos contra la Integridad de las Personas, a cargo del fiscal Aldo Hernán Lozano, imputó a los médicos Ana Laura Molina y Pedro Bernabé Guzmán por homicidio culposo y solicitó una junta médica para evaluar la atención recibida. Las convocatorias, previstas para octubre y noviembre, fueron suspendidas alegando que la historia clínica presenta tachaduras y sobreescrituras; la familia exige una pericia caligráfica para determinar las alteraciones.\n\nMientras tanto, los familiares se plantan semanalmente frente a la Casa de Gobierno provincial con un cartel que dice \"Justicia por Yamila\", reclamando respuestas y una fecha para la junta médica y la pericia requerida.",
+    "seccion": "policiales",
+    "copy_facebook": "Yamila Chávez, de 27 años, murió el 31 de mayo por un embarazo ectópico en la maternidad Scaro de Alto Comedero. La familia acusa una posible negligencia y exige que se haga justicia, mientras la causa sigue sin una junta médica definitiva. ⚖️🩺",
+    "copy_instagram": "🔹 Yamila Chávez, 27 años, falleció por embarazo ectópico en Alto Comedero.\n🔹 Familia pide justicia y pericia caligráfica.\n🔹 Dos médicos investigados por homicidio culposo.",
+    "hashtags": [
+     "#Jujuy",
+     "#AltoComedero",
+     "#MaternidadScaro",
+     "#JusticiaPorYamila",
+     "#Policiales",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "fecha exacta de la convocatoria definitiva de la junta médica",
+     "resultado de la pericia caligráfica solicitada",
+     "detalles específicos de la supuesta adulteración de la historia clínica"
+    ]
+   },
+   "fuente": "https://bardeo.news/sociedad/policiales/muerte-por-embarazo-ectopico-en-jujuy---la-dejaron-morir-_a6b1e7b2be6321e9f3854e7d3"
+  },
+  "ac97673255": {
+   "nota": {
+    "titulo": "Estado de las rutas en Jujuy para este domingo: obras y precauciones",
+    "bajada": "La Policía de Jujuy informó sobre obras, baches y deslizamientos que afectan varios tramos de rutas nacionales y provinciales, y pidió circular con precaución.",
+    "cuerpo": "En la provincia de Jujuy, la Policía comunicó hoy los sectores donde es necesario conducir con cuidado debido a obras, acumulación de arena, baches y desmoronamientos. Entre los tramos advertidos se encuentran la RN 9 y RP 8 en Los Alisos, la RN 34 en el km 1246 (acceso norte a Libertador General San Martín) y entre RP 43 y RP 61 en Manantiales, la RN 66 en la zona de la Federación Gaucha, la RP 79 en Abra Laite, la RP 11 en Río Las Burras, la RP 35 hacia Tilquiza, la RN 52 en el paraje Ronqui Angosto y diversos tramos de las rutas nacionales 40, 52 y 70.\n\nLa autoridad recomendó a los conductores mantener una velocidad moderada, respetar la señalización y permanecer informados ante posibles cambios en la transitabilidad de las vías. (Fuente: El Tribuno de Jujuy)",
+    "seccion": "sociedad",
+    "copy_facebook": "La Policía de Jujuy advirtió sobre obras y baches en RN 9, RN 34, RN 66 y otras rutas 🛣️. Se recomienda circular con precaución y respetar la señalización 🚗.",
+    "copy_instagram": "🚧 Tránsito en Jujuy: obras y baches en varias rutas.\n⚠️ Conducí con velocidad moderada.\n📢 Atendé las señalizaciones y mantente informado.",
+    "hashtags": [
+     "#Jujuy",
+     "#Rutas",
+     "#Tránsito",
+     "#PolicíaJujuy",
+     "#ElTribuno",
+     "#SeguridadVial"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-13-11-4-0-estado-de-las-rutas-para-este-domingo-en-jujuy"
+  },
+  "a52dd180f8": {
+   "nota": {
+    "titulo": "Leandro “Pipi” Romagnoli asume la dirección técnica de Gimnasia y Esgrima",
+    "bajada": "El exmediocampista llega al club albiceleste respaldado por una amplia trayectoria en el fútbol argentino y sudamericano.",
+    "cuerpo": "En la provincia de Jujuy, el club Gimnasia y Esgrima anunció que Leandro “Pipi” Romagnoli será su nuevo director técnico, según informó El Tribuno de Jujuy.\n\nRomagnoli, exmediocampista de élite, cuenta con una extensa trayectoria dentro del fútbol argentino y sudamericano. En San Lorenzo de Almagro desempeñó cargos de mánager, director deportivo, coordinador, dirigió la reserva y ejerció como entrenador interino antes de pasar a ser técnico del primer equipo.\n\nPosteriormente dirigió a San Martín de San Juan en 2025 y, en 2026, estuvo al frente del club paraguayo Guaraní. Con esta experiencia, llega al “Lobo” con la intención de imprimir su sello al equipo de cara a la próxima competencia oficial.",
+    "seccion": "deportes",
+    "copy_facebook": "Leandro “Pipi” Romagnoli es el nuevo DT de Gimnasia y Esgrima. El exmediocampista llega con paso por San Lorenzo, San Martín de SJ y Guaraní. 🟦⚽",
+    "copy_instagram": "Leandro “Pipi” Romagnoli tomó las riendas de Gimnasia y Esgrima. 👔⚽\nUna carrera que pasó por San Lorenzo y Guaraní.\nListo para dejar su marca en el “Lobo”.",
+    "hashtags": [
+     "#Jujuy",
+     "#GimnasiaYEsgrima",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#Romagnoli",
+     "#Fútbol",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar la sede exacta del club en Jujuy",
+     "Verificar la fecha oficial de inicio de Romagnoli como director técnico"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/deportes/2026-12-12-23-46-0-leandro-pipi-romagnoli-es-el-nuevo-director-tecnico-de-gimnasia-y-esgrima"
   }
  },
  "offset": 914302185,
@@ -15228,11 +15345,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "concepcion corregir debe dejo gaceta lecciones palpala tiene",
-  "buscan desaparecieron intensamente jornada jovenes jujuy trekking tres",
-  "buenas encontraron extraviado habian informate jovenes jujuy noticias salta",
-  "acto amarillas concientizar estrellas provincial realizara siniestros viales",
-  "asi chicas encontraron fuerte jujuy operativo perdidas tres",
   "corre cuarta edicion jujuy participantes record tuvo",
   "altos ascenso cuando hornos juega necesita sueno tucuman zapla",
   "buen encontraron escaleras estado extraviadas personas salud",
@@ -15627,7 +15739,12 @@
   "autoridades cambio infanteria jujuy regimiento tribuno",
   "jujuy modelo pais queremos tribuno",
   "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos",
-  "alvear ascenso federal final mendoza pacifico post rival tiene"
+  "alvear ascenso federal final mendoza pacifico post rival tiene",
+  "casa denuncio entro expareja jujuy robo tribuno",
+  "2027 colonia jujuy municipalidad presento tribuno vacaciones verano",
+  "bardeo dejaron ectopico embarazo jujuy morir muerte news",
+  "domingo estado jujuy rutas",
+  "director esgrima gimnasia leandro nuevo pipi romagnoli tecnico"
  ],
  "cola_redes": [],
  "manuales": {
