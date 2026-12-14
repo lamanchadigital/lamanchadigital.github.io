@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:3788974374377108063",
-  "tag:google.com,2013:googlealerts/feed:819329408348631343",
-  "tag:google.com,2013:googlealerts/feed:7403067388405258232",
-  "tag:google.com,2013:googlealerts/feed:14265663203061853447",
-  "tag:google.com,2013:googlealerts/feed:9197480963600797249",
-  "tag:google.com,2013:googlealerts/feed:6845056220059994138",
   "tag:google.com,2013:googlealerts/feed:3415790950838577801",
   "tag:google.com,2013:googlealerts/feed:4770771926636983774",
   "tag:google.com,2013:googlealerts/feed:11049787676124949444",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:15694580075798927433",
   "url:eltribunodejujuy.com/nota/2026-12-13-18-10-0-independiente-define-a-su-nueva-comision-directiva",
   "tag:google.com,2013:googlealerts/feed:559485770853174871",
-  "url:eltribunodejujuy.com/nota/2026-12-13-16-56-0-buscan-a-una-adolescente-de-16-anos-en-bariloche"
+  "url:eltribunodejujuy.com/nota/2026-12-13-16-56-0-buscan-a-una-adolescente-de-16-anos-en-bariloche",
+  "tag:google.com,2013:googlealerts/feed:14219649439951470905",
+  "url:jujuyaldia.com.ar/2026/12/14/palpala-secuestraron-tres-motos-y-un-automovil-por-conduccion-peligrosa",
+  "tag:google.com,2013:googlealerts/feed:9481545588971579064",
+  "url:verte.tv/deportes/2026-12-14-9-35-49-el-poder-del-petroleo-o-la-fuerza-de-un-sindicato-por-un-ascenso",
+  "tag:google.com,2013:googlealerts/feed:10767999568698228058",
+  "url:altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15197,6 +15197,71 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/nota/2026-12-13-16-56-0-buscan-a-una-adolescente-de-16-anos-en-bariloche"
+  },
+  "bac85a5104": {
+   "nota": {
+    "titulo": "Secuestran tres motos y un auto en Palpalá por conducción peligrosa",
+    "bajada": "Durante la madrugada, efectivos de la Unidad Regional Ocho incautaron dos motos Honda, una Motomel y un Peugeot 207 tras detectar conducción peligrosa.",
+    "cuerpo": "En la madrugada de este lunes, el Área Contravencional y el Grupo de Operaciones Motorizadas (GOM) de la Unidad Regional Ocho realizaron operativos en Palpalá, según Jujuy al día.\\n\\nComo resultado, se confiscaron dos motocicletas Honda Tornado de 250 cc, ambas rojas, y una Motomel Skua de 200 cc, negra, cuyo número de cuadro estaba limado.\\n\\nTambién fue incautado un automóvil Peugeot 207 negro.\\n\\nLos conductores fueron detenidos, trasladados a la comisaría y se les levantaron actas contravencionales por las infracciones detectadas.",
+    "seccion": "policiales",
+    "copy_facebook": "🚓 En Palpalá, la policía confiscó dos Honda Tornado, una Motomel y un Peugeot 207 tras una operación contra la conducción peligrosa. 🛑 Los conductores fueron retenidos y se les registraron actas contravencionales.",
+    "copy_instagram": "🚔 Operativo nocturno en Palpalá\\nSe incautaron 2 Honda y 1 Motomel + un Peugeot 207\\nLos conductores fueron llevados a la comisaría\\n#Seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/14/palpala-secuestraron-tres-motos-y-un-automovil-por-conduccion-peligrosa/"
+  },
+  "707e9c61a7": {
+   "nota": {
+    "titulo": "Alianza de Cutral Có se perfila para ascender al Torneo Federal A",
+    "bajada": "El equipo de Cutral Có, campeón de la Región Patagónica, medirá fuerzas con Huracán de Ingeniero White por el ascenso, según Verte.",
+    "cuerpo": "Alianza de Cutral Có ganó la Región Patagónica del Torneo Federal Amateur tras vencer 4-0 a Escorpión de Río Gallegos, con un global de 7-0.\n\nCon esa victoria será su rival de Huracán de Ingeniero White en el partido que decidirá el ascenso al Torneo Federal “A”, según la información de Verte.\n\nHasta ahora ya se definieron tres de las cuatro sedes y siete de los ocho finalistas para los cuatro ascensos, y se espera una reunión entre los presidentes de los clubes y el Consejo Federal el lunes a las 15 para acordar la logística.\n\nEl duelo entre el ganador de la Pampeana Sur y la Patagónica todavía no tiene sede definida; por su parte, otros partidos se jugarán en los estadios Roberto Osvaldo Molinari (Santiago del Estero), 9 de Julio (Río Cuarto) y Leoncio Benítez (Corrientes).",
+    "seccion": "deportes",
+    "copy_facebook": "Alianza de Cutral Có se consagró campeón de la Región Patagónica y ahora medirá fuerzas con Huracán de Ingeniero White por el ascenso al Federal A. El encuentro se jugará próximamente, aunque aún falta definir la sede. ⚽️📍",
+    "copy_instagram": "⚽️ Alianza de Cutral Có, campeón patagónico, busca el ascenso.\n🔜 Enfrentará a Huracán de Ingeniero White en la definitiva.\n🏟️ La sede del duelo aún no está definida.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#TorneoFederalA",
+     "#CutralCó",
+     "#Ascenso"
+    ],
+    "verificar": [
+     "sede del duelo entre la Pampeana Sur y la Patagónica aún no está definida",
+     "fecha exacta del partido por el ascenso"
+    ]
+   },
+   "fuente": "https://www.verte.tv/deportes/2026-12-14-9-35-49-el-poder-del-petroleo-o-la-fuerza-de-un-sindicato-por-un-ascenso"
+  },
+  "654b2f34d5": {
+   "nota": {
+    "titulo": "Río Cuarto será sede de una de las finales de ascenso al Federal A",
+    "bajada": "El estadio 9 de Julio de Atenas recibirá el duelo entre Pacífico de General Alvear y Academia Mascherano de Lincoln, que decidirá uno de los cuatro cupos al Federal A 2027.",
+    "cuerpo": "El Torneo Regional Federal Amateur 2026 ya definió tres de los cuatro cruces que otorgan ascenso al Federal A 2027, y uno de ellos se jugará en Río Cuarto. El estadio “9 de Julio” de Sportivo y Biblioteca Atenas será la cancha donde Pacífico de General Alvear (Mendoza) y Academia Mascherano de Lincoln (Buenos Aires) se enfrentarán el domingo 20 de diciembre, según informó Al Toque Deportes.\n\nEl conjunto mendocino llegó a la final tras vencer a Sportivo Desamparados (San Juan) y se quedó con la Región Cuyo, mientras que la academia bonaerense conquistó la Región Pampeana Norte al eliminar a Paraná de San Nicolás.\n\nEste no es la primera vez que Atenas recibe una definición a nivel nacional; el 2 de agosto de 1998 el mismo estadio fue sede neutral del desempate entre Concepción FC (Tucumán) y Liniers (Bahía Blanca). Además, los otros tres encuentros también se disputarán el 20 de diciembre en distintas sedes del país.\n\nEn la Región Pampeana Sur‑Patagonia se medirá Huracán de Ingeniero White contra Alianza de Cutral Co; en la Región Centro‑Norte, Altos Hornos Zapla de Palpalá (Jujuy) esperará al ganador entre General Paz Juniors y Villa Cubas; y en la Región Litoral Norte‑Sur, Municipal de San Francisco de Laishi (Formosa) se enfrentará a Juventud Unida de Gualeguaychú (Entre Ríos).",
+    "seccion": "deportes",
+    "copy_facebook": "Río Cuarto será escenario de una de las cuatro finales por el ascenso al Federal A 2027. Pacífico de General Alvear y Academia Mascherano de Lincoln se enfrentarán este domingo en el 9 de Julio. ⚽️📅",
+    "copy_instagram": "🏟️ Río Cuarto acoge una final de ascenso al Federal A\nPacífico (Mendoza) vs Academia Mascherano (Lincoln) el 20/12\nUno de los cuatro cupos para 2027\n¡No te lo pierdas! ⚽️",
+    "hashtags": [
+     "#RíoCuarto",
+     "#FederalA",
+     "#TorneoRegional",
+     "#FútbolArgentino",
+     "#Jujuy",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta confirmar el horario exacto del partido."
+    ]
+   },
+   "fuente": "https://altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a/"
   }
  },
  "offset": 914302194,
@@ -15313,9 +15378,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "encontraron habian haciendo jovenes jujuy perdido trekking tres",
-  "buscan desaparecieron escaleras hacia haciendo jovenes trekking tres",
-  "ascenso dio final jujuy momento paso primer quedo triunfo zapla",
   "amplia anos cumplio gran integracion jujuy territorial",
   "escaleras extraviaron jujuy personas rescatan seis tribuno",
   "blanca celeste jujuy lista provincia representacion tribuno",
@@ -15712,7 +15774,10 @@
   "anos celebro historia hizo jujuy mana musica river tribuno",
   "jornada jujuy martin papel parque reciclaje san tribuno",
   "comision define directiva independiente jujuy nueva tribuno",
-  "adolescente anos bariloche buscan jujuy tribuno"
+  "adolescente anos bariloche buscan jujuy tribuno",
+  "automovil conduccion dia jujuy motos palpala peligrosa secuestraron tres",
+  "ascenso fuerza petroleo poder sindicato verte",
+  "ascenso cuarto cuatro federal finales rio sede"
  ],
  "cola_redes": [],
  "manuales": {
