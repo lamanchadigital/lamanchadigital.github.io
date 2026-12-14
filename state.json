@@ -15760,24 +15760,7 @@
   "ascenso fuerza petroleo poder sindicato verte",
   "ascenso cuarto cuatro federal finales rio sede"
  ],
- "cola_redes": [
-  {
-   "titulo": "Secuestran tres motos y un auto en Palpalá por conducción peligrosa",
-   "url": "https://lamanchadigital.github.io/2026/12/14/secuestran-tres-motos-y-un-auto-en-palpala-por-conduccion-pe-42f0.html",
-   "imagen": "/assets/placas/2026-12-14-secuestran-tres-motos-y-un-auto-en-palpala-por-conduccion-pe-42f0.jpg",
-   "copy_facebook": "🚓 En Palpalá, la policía confiscó dos Honda Tornado, una Motomel y un Peugeot 207 tras una operación contra la conducción peligrosa. 🛑 Los conductores fueron retenidos y se les registraron actas contravencionales.",
-   "copy_instagram": "🚔 Operativo nocturno en Palpalá\\nSe incautaron 2 Honda y 1 Motomel + un Peugeot 207\\nLos conductores fueron llevados a la comisaría\\n#Seguridad",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#Policiales",
-    "#Seguridad"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16132,6 +16115,6 @@
  "resumen_redes": "2026-12-14",
  "ig_dia": {
   "fecha": "2026-12-14",
-  "n": 4
+  "n": 5
  }
 }
