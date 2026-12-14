@@ -15112,33 +15112,9 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado"
-  },
-  "11f2bc8953": {
-   "nota": {
-    "titulo": "Pacífico de Alvear ya tiene rival para la final de ascenso al Federal A",
-    "bajada": "El Lobo alvearense jugará el domingo 20 de diciembre la final contra Academia Mascherano por el ascenso al Federal A, según informó Mendoza Post.",
-    "cuerpo": "Pacífico de Alvear se aseguró un puesto en la fase final del Torneo Regional Federal Amateur tras vencer a Desamparados de San Juan y quedó a la espera del vencedor de la Región Bonaerense Pampeana Norte.\n\nAcademia Mascherano, de Lincoln, ganó el partido de ida 1‑0 contra Paraná de San Nicolás y empató 1‑1 como visitante, lo que le permite sumarse a la final de ascenso.\n\nEl duelo entre ambos equipos se jugará el domingo 20 de diciembre en el estadio Atenas de Río Cuarto; el horario aún no está definido. En esa fecha se decidirán también otras tres finales del torneo.\n\nFuente: Mendoza Post (https://www.mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a/).",
-    "seccion": "deportes",
-    "copy_facebook": "El Lobo de Alvear se medirá con Academia Mascherano en la final del Regional Amateur para subir al Federal A. El encuentro será el domingo 20 en Río Cuarto. ⚽️🚀",
-    "copy_instagram": "🟢 Pacífico de Alvear y Academia Mascherano se enfrentan por el ascenso.\n🟠 La final será el 20/12 en Río Cuarto.\n🔜 Horario pendiente.\n#VamosAlvear",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Deportes",
-     "#Fútbol",
-     "#FederalA",
-     "#Alvear",
-     "#MendozaPost"
-    ],
-    "verificar": [
-     "Horario del partido aún no confirmado"
-    ]
-   },
-   "fuente": "https://www.mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a/"
   }
  },
- "offset": 914302183,
+ "offset": 914302185,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 7,
@@ -15228,7 +15204,7 @@
   "assets/fondos/deportes/images (6).jpg": 4,
   "assets/fondos/resumen/images (1).jpg": 18,
   "assets/fondos/deportes/images (3).jpg": 4,
-  "assets/fondos/deportes/images.jpg": 4,
+  "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 5,
   "assets/fondos/sociedad/images (3).jpg": 8,
   "assets/fondos/sociedad/images (2).jpg": 8,
@@ -15653,7 +15629,27 @@
   "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos",
   "alvear ascenso federal final mendoza pacifico post rival tiene"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Pacífico de Alvear ya tiene rival para la final de ascenso al Federal A",
+   "url": "https://lamanchadigital.github.io/2026/12/13/pacifico-de-alvear-ya-tiene-rival-para-la-final-de-ascenso-a-4653.html",
+   "imagen": "/assets/placas/2026-12-13-pacifico-de-alvear-ya-tiene-rival-para-la-final-de-ascenso-a-4653.jpg",
+   "copy_facebook": "El Lobo de Alvear se medirá con Academia Mascherano en la final del Regional Amateur para subir al Federal A. El encuentro será el domingo 20 en Río Cuarto. ⚽️🚀",
+   "copy_instagram": "🟢 Pacífico de Alvear y Academia Mascherano se enfrentan por el ascenso.\n🟠 La final será el 20/12 en Río Cuarto.\n🔜 Horario pendiente.\n#VamosAlvear",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Deportes",
+    "#Fútbol",
+    "#FederalA",
+    "#Alvear",
+    "#MendozaPost"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
