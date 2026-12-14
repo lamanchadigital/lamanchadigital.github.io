@@ -15287,7 +15287,7 @@
   "assets/fondos/sociedad/images (6).jpg": 8,
   "assets/fondos/policiales/images (4).jpg": 7,
   "assets/fondos/deportes/images (6).jpg": 5,
-  "assets/fondos/resumen/images (1).jpg": 18,
+  "assets/fondos/resumen/images (1).jpg": 19,
   "assets/fondos/deportes/images (3).jpg": 4,
   "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 5,
@@ -15301,7 +15301,7 @@
   "assets/fondos/sociedad/images (5).jpg": 8,
   "assets/fondos/sociedad/images (7).jpg": 8,
   "assets/fondos/policiales/images (1).jpg": 8,
-  "assets/fondos/resumen/images.jpg": 19,
+  "assets/fondos/resumen/images.jpg": 20,
   "assets/fondos/policiales/images (2).jpg": 7,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 22,
   "assets/fondos/deportes/images (7).jpg": 4,
@@ -15725,23 +15725,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261130": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 30 de noviembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/11/30/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-11-30-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: lunes 30 de noviembre\n\n• Altos Hornos Zapla se clasifica a la final del ascenso al Federal A\n• Altos Hornos Zapla se coronó campeón de la Región Norte y avanzó a la final del ascenso\n• Palpalá intensifica limpieza de cauces y alumbrado tras fuerte tormenta\n• Sofía “Jujuy” Jiménez anuncia que será madre de una niña\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: lunes 30 de noviembre\n\n• Altos Hornos Zapla se clasifica a la final del ascenso al Federal A\n• Altos Hornos Zapla se coronó campeón de la Región Norte y avanzó a la final del ascenso\n• Palpalá intensifica limpieza de cauces y alumbrado tras fuerte tormenta\n• Sofía “Jujuy” Jiménez anuncia que será madre de una niña\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261130": {
    "titulo": "El tiempo en Palpalá: lunes 30 de noviembre",
    "tipo": "foto",
@@ -16064,9 +16047,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261214": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 14 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/14/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-14-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: lunes 14 de diciembre\n\n• 900 docentes y asistentes se capacitaron en responsabilidad y protección infantil\n• Candlelight: tributo multisensorial a Coldplay y Ed Sheeran en el Teatro Mitre\n• Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín\n• Jornada de reciclaje de papel en el Parque San Martín\n• Leandro “Pipi” Romagnoli asume la dirección técnica de Gimnasia y Esgrima\n• Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: lunes 14 de diciembre\n\n• 900 docentes y asistentes se capacitaron en responsabilidad y protección infantil\n• Candlelight: tributo multisensorial a Coldplay y Ed Sheeran en el Teatro Mitre\n• Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín\n• Jornada de reciclaje de papel en el Parque San Martín\n• Leandro “Pipi” Romagnoli asume la dirección técnica de Gimnasia y Esgrima\n• Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-13",
+ "resumen_redes": "2026-12-14",
  "ig_dia": {
   "fecha": "2026-12-14",
   "n": 4
