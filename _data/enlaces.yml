@@ -1,0 +1,6 @@
+- termino: pronóstico
+  url: /clima/
+- termino: dólar
+  url: /dolar/
+- termino: servicios y teléfonos útiles
+  url: /servicios/
