@@ -15629,27 +15629,7 @@
   "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos",
   "alvear ascenso federal final mendoza pacifico post rival tiene"
  ],
- "cola_redes": [
-  {
-   "titulo": "Pacífico de Alvear ya tiene rival para la final de ascenso al Federal A",
-   "url": "https://lamanchadigital.github.io/2026/12/13/pacifico-de-alvear-ya-tiene-rival-para-la-final-de-ascenso-a-4653.html",
-   "imagen": "/assets/placas/2026-12-13-pacifico-de-alvear-ya-tiene-rival-para-la-final-de-ascenso-a-4653.jpg",
-   "copy_facebook": "El Lobo de Alvear se medirá con Academia Mascherano en la final del Regional Amateur para subir al Federal A. El encuentro será el domingo 20 en Río Cuarto. ⚽️🚀",
-   "copy_instagram": "🟢 Pacífico de Alvear y Academia Mascherano se enfrentan por el ascenso.\n🟠 La final será el 20/12 en Río Cuarto.\n🔜 Horario pendiente.\n#VamosAlvear",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#Deportes",
-    "#Fútbol",
-    "#FederalA",
-    "#Alvear",
-    "#MendozaPost"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16001,5 +15981,9 @@
    "intentos": 0
   }
  },
- "resumen_redes": "2026-12-13"
+ "resumen_redes": "2026-12-13",
+ "ig_dia": {
+  "fecha": "2026-12-13",
+  "n": 1
+ }
 }
