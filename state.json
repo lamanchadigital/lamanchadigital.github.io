@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13817570387582297917",
-  "tag:google.com,2013:googlealerts/feed:12951901950294575056",
   "tag:google.com,2013:googlealerts/feed:15812684812235035709",
   "tag:google.com,2013:googlealerts/feed:6997169735648778110",
   "tag:google.com,2013:googlealerts/feed:5467968310615095793",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:13633384826923032816",
   "url:jujuyalmomento.com/san-cayetano/25-anos-la-asociacion-civil-san-cayetano-muestra-anual-y-pedido-aval-educativo-n211183",
   "tag:google.com,2013:googlealerts/feed:6409215127254834734",
-  "url:noticiasd.com/argentina/jujuy/palpala/se-viene-la-velada-de-boxeo-palpala-tierra-de-campeones-2026-en-el-olimpico-201348116"
+  "url:noticiasd.com/argentina/jujuy/palpala/se-viene-la-velada-de-boxeo-palpala-tierra-de-campeones-2026-en-el-olimpico-201348116",
+  "tag:google.com,2013:googlealerts/feed:15517469616557988498",
+  "url:las24horasdejujuy.com.ar/el-gran-jujuy-busca-incorporarse-a-la-red-de-gobernanza-latinoamericana"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15293,6 +15293,30 @@
     ]
    },
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/se-viene-la-velada-de-boxeo-palpala-tierra-de-campeones-2026-en-el-olimpico-201348116"
+  },
+  "a452b9e0eb": {
+   "nota": {
+    "titulo": "Palpalá se suma al proyecto de la Red de Gobernanza Latinoamericana",
+    "bajada": "El intendente Rubén Rivarola y autoridades locales se reunieron con el ministro brasileño Augusto Nardes para impulsar la incorporación del Gran Jujuy a la Red de Gobernanza Latinoamericana.",
+    "cuerpo": "Según La 24 Horas de Jujuy, el intendente de San Salvador de Jujuy, Raúl “Chuli” Jorge, recibió la visita institucional del ministro del Tribunal de Cuentas de la Unión de Brasil y presidente de la Red de Gobernanza, Augusto Nardes, con el objetivo de avanzar la integración del Gran Jujuy a dicha red.\n\nEn la reunión también estuvieron presentes el intendente de Palpalá, Rubén Rivarola, y el presidente del Concejo Deliberante de Yala, Juan Gabriel Cabezas, junto a autoridades municipales y académicos locales.\n\nSe presentó el Programa de Formación Internacional en Gobernanza Pública, que se lanzará el próximo año a nivel latinoamericano y busca transferir metodologías y herramientas para mejorar la gestión pública, el control y la transparencia en municipios y provincias.\n\nRivarola resaltó que el municipio lleva trabajando en temas de gobernanza desde 2022 y manifestó su disposición a participar activamente en la iniciativa junto a otras localidades del Gran Jujuy.\n\nNardes enfatizó la necesidad de cooperación regional, el uso de nuevas tecnologías como la inteligencia artificial y la ética como pilares para una gestión pública más eficiente.",
+    "seccion": "politica",
+    "copy_facebook": "El intendente de Palpalá, Rubén Rivarola, avanzó en la incorporación del Gran Jujuy a la Red de Gobernanza Latinoamericana. Se prevé un programa de formación internacional para municipios el próximo año. 🚀🤝",
+    "copy_instagram": "🤝 Reunión clave en Palpalá\nIntendente Rivarola y ministro Nardes hablan de la Red de Gobernanza\nObjetivo: modernizar la gestión municipal\n#JujuyAvanza",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Gobernanza",
+     "#RedLatinoamericana",
+     "#GestiónPública"
+    ],
+    "verificar": [
+     "No se indica la fecha exacta del encuentro",
+     "No se detallan los contenidos específicos del Programa de Formación Internacional",
+     "No se menciona cuántos municipios se esperan integrar a la red"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/el-gran-jujuy-busca-incorporarse-a-la-red-de-gobernanza-latinoamericana/"
   }
  },
  "offset": 914302203,
@@ -15409,7 +15433,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "altos concepcion dio final gano hornos jujuy paso primer regional todo zapla",
   "camino cebil centenario escuela examedia hacia planta",
   "empresas pais perdieron promedio saltenas todo tribuno",
   "celular destruyo expareja golpear intento jujuy tribuno",
@@ -15808,7 +15831,8 @@
   "afectados agua anunciaron corte cuales palpala programado sectores seran",
   "detener intento jujuy momento palpala pistola suicidio taser utilizaron",
   "anos anual asociacion aval cayetano civil educativo muestra pedido san",
-  "2026 argentina boxeo campeones olimpico palpala tierra velada viene"
+  "2026 argentina boxeo campeones olimpico palpala tierra velada viene",
+  "busca gobernanza gran incorporarse jujuy latinoamericana red"
  ],
  "cola_redes": [],
  "manuales": {
