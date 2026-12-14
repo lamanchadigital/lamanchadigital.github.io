@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15761342938602468979",
-  "tag:google.com,2013:googlealerts/feed:4800426797152404541",
   "tag:google.com,2013:googlealerts/feed:2558804475870361846",
   "tag:google.com,2013:googlealerts/feed:8078857634463087153",
   "tag:google.com,2013:googlealerts/feed:17696823947859908961",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:10525457520802503443",
   "url:eltribunodejujuy.com/informacion-general/2026-12-13-0-0-0-que-modelo-de-pais-queremos",
   "tag:google.com,2013:googlealerts/feed:932607577129266003",
-  "url:las24horasdejujuy.com.ar/palpala-demoraron-a-conductores-por-maniobras-peligrosas-y-secuestraron-vehiculos"
+  "url:las24horasdejujuy.com.ar/palpala-demoraron-a-conductores-por-maniobras-peligrosas-y-secuestraron-vehiculos",
+  "tag:google.com,2013:googlealerts/feed:14212072154123994769",
+  "url:mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15112,6 +15112,30 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-13-0-0-0-abuso-de-su-esposa-durante-17-anos-y-fue-condenado"
+  },
+  "11f2bc8953": {
+   "nota": {
+    "titulo": "Pacífico de Alvear ya tiene rival para la final de ascenso al Federal A",
+    "bajada": "El Lobo alvearense jugará el domingo 20 de diciembre la final contra Academia Mascherano por el ascenso al Federal A, según informó Mendoza Post.",
+    "cuerpo": "Pacífico de Alvear se aseguró un puesto en la fase final del Torneo Regional Federal Amateur tras vencer a Desamparados de San Juan y quedó a la espera del vencedor de la Región Bonaerense Pampeana Norte.\n\nAcademia Mascherano, de Lincoln, ganó el partido de ida 1‑0 contra Paraná de San Nicolás y empató 1‑1 como visitante, lo que le permite sumarse a la final de ascenso.\n\nEl duelo entre ambos equipos se jugará el domingo 20 de diciembre en el estadio Atenas de Río Cuarto; el horario aún no está definido. En esa fecha se decidirán también otras tres finales del torneo.\n\nFuente: Mendoza Post (https://www.mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a/).",
+    "seccion": "deportes",
+    "copy_facebook": "El Lobo de Alvear se medirá con Academia Mascherano en la final del Regional Amateur para subir al Federal A. El encuentro será el domingo 20 en Río Cuarto. ⚽️🚀",
+    "copy_instagram": "🟢 Pacífico de Alvear y Academia Mascherano se enfrentan por el ascenso.\n🟠 La final será el 20/12 en Río Cuarto.\n🔜 Horario pendiente.\n#VamosAlvear",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Deportes",
+     "#Fútbol",
+     "#FederalA",
+     "#Alvear",
+     "#MendozaPost"
+    ],
+    "verificar": [
+     "Horario del partido aún no confirmado"
+    ]
+   },
+   "fuente": "https://www.mendozapost.com/deportes/pacifico-alvear-tiene-rival-para-final-ascenso-federal-a/"
   }
  },
  "offset": 914302183,
@@ -15228,7 +15252,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "100 cud digital jujuy oficialmente presentado tribuno",
   "concepcion corregir debe dejo gaceta lecciones palpala tiene",
   "buscan desaparecieron intensamente jornada jovenes jujuy trekking tres",
   "buenas encontraron extraviado habian informate jovenes jujuy noticias salta",
@@ -15627,7 +15650,8 @@
   "dejaron haberla jujuy matado morir tribuno yamila",
   "autoridades cambio infanteria jujuy regimiento tribuno",
   "jujuy modelo pais queremos tribuno",
-  "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos"
+  "conductores demoraron maniobras palpala peligrosas secuestraron vehiculos",
+  "alvear ascenso federal final mendoza pacifico post rival tiene"
  ],
  "cola_redes": [],
  "manuales": {
