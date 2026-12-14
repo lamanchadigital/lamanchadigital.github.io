@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:3415790950838577801",
-  "tag:google.com,2013:googlealerts/feed:4770771926636983774",
-  "tag:google.com,2013:googlealerts/feed:11049787676124949444",
-  "tag:google.com,2013:googlealerts/feed:10790492966191170090",
-  "tag:google.com,2013:googlealerts/feed:18388687876009535963",
-  "tag:google.com,2013:googlealerts/feed:1842628192570183086",
-  "tag:google.com,2013:googlealerts/feed:574135996155311030",
-  "tag:google.com,2013:googlealerts/feed:12709551107262140975",
   "tag:google.com,2013:googlealerts/feed:13817570387582297917",
   "tag:google.com,2013:googlealerts/feed:12951901950294575056",
   "tag:google.com,2013:googlealerts/feed:15812684812235035709",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:9481545588971579064",
   "url:verte.tv/deportes/2026-12-14-9-35-49-el-poder-del-petroleo-o-la-fuerza-de-un-sindicato-por-un-ascenso",
   "tag:google.com,2013:googlealerts/feed:10767999568698228058",
-  "url:altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a"
+  "url:altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:6562668348172880362",
+  "url:somosjujuy.com.ar/jujuy/anunciaron-corte-programado-agua-palpala-cuales-seran-sectores-afectados-n128638",
+  "tag:google.com,2013:googlealerts/feed:3550507265442995695",
+  "url:jujuyalmomento.com/intento-suicidio/utilizaron-una-pistola-taser-detener-un-intento-suicidio-palpala-n211173",
+  "tag:google.com,2013:googlealerts/feed:13633384826923032816",
+  "url:jujuyalmomento.com/san-cayetano/25-anos-la-asociacion-civil-san-cayetano-muestra-anual-y-pedido-aval-educativo-n211183",
+  "tag:google.com,2013:googlealerts/feed:6409215127254834734",
+  "url:noticiasd.com/argentina/jujuy/palpala/se-viene-la-velada-de-boxeo-palpala-tierra-de-campeones-2026-en-el-olimpico-201348116"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15243,6 +15243,103 @@
     ]
    },
    "fuente": "https://altoquedeportes.com.ar/rio-cuarto-sera-sede-de-una-de-las-cuatro-finales-por-el-ascenso-al-federal-a/"
+  },
+  "6bf79561f4": {
+   "nota": {
+    "titulo": "Corte programado de agua en Palpalá afectará a varios barrios este lunes",
+    "bajada": "El suministro se interrumpirá de 15:30 a 21:00 en nueve sectores para obras de emergencia.",
+    "cuerpo": "Agua Potable de Jujuy comunicó que el lunes 14 de diciembre habrá una interrupción programada del servicio de agua en Palpalá, a causa de reparaciones de emergencia en la red.\n\nEl corte está previsto entre las 15:30 y las 21:00 horas, con una duración aproximada de cinco horas y media.\n\nLos barrios que quedarán sin suministro son La Merced, Alto Palpalá, San Ignacio de Loyola, Loma Golf, Virgen del Valle, Constitución, Forestal, Carahunco y Florida.\n\nLa autoridad recomendó a los vecinos de esas áreas reservar agua y tomar los recaudos necesarios para cubrir sus necesidades básicas durante la interrupción.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este lunes habrá un corte programado de agua en Palpalá de 15:30 a 21:00. Afectará a nueve barrios, por lo que se aconseja reservar agua. 🚱⚠️",
+    "copy_instagram": "Lunes 14: corte de agua en Palpalá 🚱\nDe 15:30 a 21:00 sin suministro.\nAfecta a 9 barrios.\nReservá agua para lo esencial. 💧",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AguaPotable",
+     "#CorteDeAgua",
+     "#LaManchaDigital",
+     "#Comunidades"
+    ],
+    "verificar": [
+     "Confirmar si el horario del corte se mantiene tal como se anunció",
+     "Verificar si existen comunicados adicionales de Agua Potable de Jujuy sobre áreas afectadas"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/anunciaron-corte-programado-agua-palpala-cuales-seran-sectores-afectados-n128638"
+  },
+  "6005d2de12": {
+   "nota": {
+    "titulo": "Intento de suicidio en Palpalá detenido con pistola Taser, según la policía",
+    "bajada": "Un hombre en estado de ebriedad fue inmovilizado con un Taser por efectivos policiales después de atrincherarse en la vivienda de su pareja durante la madrugada del domingo.",
+    "cuerpo": "El comisario Marcos Coronel informó que, en la madrugada del domingo, un hombre embriagado se encerró en la casa de su pareja con intención de autolesionarse. Al llegar al lugar, el personal del GOM inició el abordaje y luego se incorporó el grupo especializado CIOP, bajo el mando del subcomisario Valdivieso, para intentar dialogar.\n\nTras casi una hora sin lograr que el hombre desistiera, y con autorización fiscal, los efectivos ingresaron por la fuerza. Para evitar que se hiciera daño, se utilizó una pistola Taser; el hombre sufrió cortes en un brazo al intentar salir de la vivienda y fue trasladado al hospital Pablo Soria para recibir atención.\n\nEl mismo fin de semana la policía de Palpalá realizó operativos de control de tránsito y de zonas recreativas, además de inspecciones en ríos, arroyos y represas, con el objetivo de regular el acceso y la venta de bebidas alcohólicas durante la temporada de mayor afluencia.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá usó una pistola Taser para inmovilizar a un hombre en estado de ebriedad que intentaba suicidarse en la madrugada del domingo. El individuo fue trasladado al hospital Pablo Soria. ⚡🚑",
+    "copy_instagram": "🚨 intento de suicidio detenido con Taser en Palpalá\n👮‍♂️ efectivos del GOM y CIOP intervinieron\n🩹 el hombre fue llevado al hospital Pablo Soria\n#seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#SuicidioPreventivo",
+     "#Taser"
+    ],
+    "verificar": [
+     "No se indica la edad del hombre",
+     "Falta la hora exacta del incidente",
+     "No se detalla el estado de salud posterior al traslado"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/intento-suicidio/utilizaron-una-pistola-taser-detener-un-intento-suicidio-palpala-n211173"
+  },
+  "91853af49e": {
+   "nota": {
+    "titulo": "Palpalá celebra 25 años de la Asociación Civil San Cayetano",
+    "bajada": "La entidad realizó su muestra anual, formó a más de 200 personas y renovó el pedido de aval educativo ante la provincia.",
+    "cuerpo": "La Asociación Civil San Cayetano cumplió 25 años y presentó su muestra anual en Palpalá, Jujuy, según informó Estela Tolaba, referente de la institución.\n\nDurante el año, más de 200 personas completaron cursos de oficios rápidos de tres, seis y nueve meses, con comisiones que superaron los 30 alumnos en áreas como acompañamiento, camillero, soldadura, panadería, pastelería y peluquería.\n\nEl jardín de infantes ya cuenta con resolución ministerial y el centro de formación tiene aval del Ministerio de Trabajo, pero la asociación sigue a la espera de la aprobación del Ministerio de Educación para poder otorgar certificaciones oficiales.\n\nPara el receso estival se organizarán colonias de vacaciones gratuitas para los niños que asisten al comedor Luquita y abiertas a toda la comunidad, con actividades de educación física, pileta y caminatas.\n\nTolaba señaló que ha aumentado la demanda alimentaria, especialmente de personas en situación de calle y con problemas de salud que solicitan raciones diariamente, y advirtió que los recursos disponibles a veces resultan insuficientes.",
+    "seccion": "sociedad",
+    "copy_facebook": "La Asociación Civil San Cayetano celebró 25 años con su muestra anual en Palpalá. Más de 200 vecinos completaron cursos de oficios y la entidad renovó su pedido de aval educativo. 🍞👷‍♀️",
+    "copy_instagram": "🎉 25 años de San Cayetano en Palpalá\n+200 personas formadas en oficios rápidos\nEsperamos aval del Ministerio de Educación\nColonias de verano gratuitas para la comunidad 🌞",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SanCayetano",
+     "#Educación",
+     "#Trabajo"
+    ],
+    "verificar": [
+     "Confirmar que la Asociación Civil San Cayetano está ubicada en Palpalá, Jujuy.",
+     "Verificar el año al que corresponden las capacitaciones mencionadas (se indica 2026)."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/san-cayetano/25-anos-la-asociacion-civil-san-cayetano-muestra-anual-y-pedido-aval-educativo-n211183"
+  },
+  "94fceacf73": {
+   "nota": {
+    "titulo": "Palpalá, Jujuy: llega la velada de boxeo “Tierra de Campeones 2026”",
+    "bajada": "El viernes 18 de diciembre se disputarán ocho combates, entre amateurs y una pelea profesional, en el Estadio Olímpico Municipal de Palpalá.",
+    "cuerpo": "El viernes 18 de diciembre, a partir de las 21 hs, el Estadio Olímpico Municipal será el escenario de la velada “Palpalá Tierra de Campeones 2026”, con ocho combates programados hasta cerca de las 2 de la madrugada.\\n\\nEl evento, organizado por la Asociación Guantes de Acero, la Escuela Municipal de Boxeo y la Municipalidad de Palpalá, cuenta ya con la venta de entradas anticipadas a un precio “popular y accesible”, según informó la presentación oficial.\\n\\nLas autoridades municipales resaltaron que la iniciativa forma parte de una política pública orientada a la inclusión, usando el deporte como herramienta para la formación en valores y el desarrollo social de niños y jóvenes.\\n\\nLa fiscalización de los combates amateurs estará a cargo de la recién creada Comisión Municipal de Boxeo, que verificará licencias, controles médicos y cumplimiento de la normativa vigente; la pelea profesional será supervisada por la Comisión Normalizadora de Jujuy vinculada a la Federación Argentina de Box (FAB).\\n\\nSegún la Asociación Guantes de Acero, la convocatoria incluye a escuelas de boxeo y entrenadores de Palpalá y de distintas localidades de la provincia, con árbitros y jueces designados para garantizar la seguridad y el correcto desarrollo del espectáculo. (Fuente: El Tribuno de Jujuy)",
+    "seccion": "deportes",
+    "copy_facebook": "Este viernes 18 de diciembre arranca la noche de boxeo “Palpalá Tierra de Campeones 2026” en el Olímpico. Serán ocho combates, entre amateurs y una pelea profesional, con entradas accesibles. 🥊✨",
+    "copy_instagram": "📅 Viernes 18/12, 21 hs\n🏟️ Estadio Olímpico Municipal\n🥊 8 combates: 7 amateurs y 1 profesional\n🎟️ Entradas anticipadas a precio popular",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Boxeo",
+     "#Deporte",
+     "#LaManchaDigital",
+     "#TierraDeCampeones",
+     "#Eventos",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Precio exacto de las entradas anticipadas",
+     "Identidad y confirmación de los boxeadores de la pelea profesional",
+     "Horario preciso de cierre del evento (aprox. 2 am)",
+     "Presencia confirmada de autoridades y jueces durante la velada"
+    ]
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/se-viene-la-velada-de-boxeo-palpala-tierra-de-campeones-2026-en-el-olimpico-201348116"
   }
  },
  "offset": 914302197,
@@ -15359,10 +15456,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "amplia anos cumplio gran integracion jujuy territorial",
-  "escaleras extraviaron jujuy personas rescatan seis tribuno",
-  "blanca celeste jujuy lista provincia representacion tribuno",
-  "argentina cidef consecutivas copa jujuy logro todo tres victorias voley",
   "altos concepcion dio final gano hornos jujuy paso primer regional todo zapla",
   "camino cebil centenario escuela examedia hacia planta",
   "empresas pais perdieron promedio saltenas todo tribuno",
@@ -15758,7 +15851,11 @@
   "adolescente anos bariloche buscan jujuy tribuno",
   "automovil conduccion dia jujuy motos palpala peligrosa secuestraron tres",
   "ascenso fuerza petroleo poder sindicato verte",
-  "ascenso cuarto cuatro federal finales rio sede"
+  "ascenso cuarto cuatro federal finales rio sede",
+  "afectados agua anunciaron corte cuales palpala programado sectores seran",
+  "detener intento jujuy momento palpala pistola suicidio taser utilizaron",
+  "anos anual asociacion aval cayetano civil educativo muestra pedido san",
+  "2026 argentina boxeo campeones olimpico palpala tierra velada viene"
  ],
  "cola_redes": [],
  "manuales": {
