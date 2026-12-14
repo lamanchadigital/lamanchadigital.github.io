@@ -15665,8 +15665,11 @@
     "#Fútbol",
     "#Argentina"
    ],
-   "hecho": {},
-   "intentos": 0
+   "hecho": {
+    "fb": true
+   },
+   "intentos": 1,
+   "fb_post": "1407320265800613_122119002141541200"
   },
   {
    "titulo": "Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia",
@@ -15682,8 +15685,11 @@
     "#Policiales",
     "#LaManchaDigital"
    ],
-   "hecho": {},
-   "intentos": 0
+   "hecho": {
+    "fb": true
+   },
+   "intentos": 1,
+   "fb_post": "1407320265800613_122119002183541200"
   },
   {
    "titulo": "San Salvador de Jujuy lanza la colonia de vacaciones verano 2027",
@@ -15701,8 +15707,11 @@
     "#Deporte",
     "#Cultura"
    ],
-   "hecho": {},
-   "intentos": 0
+   "hecho": {
+    "fb": true
+   },
+   "intentos": 1,
+   "fb_post": "1407320265800613_122119002213541200"
   },
   {
    "titulo": "Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín",
@@ -15718,8 +15727,11 @@
     "#Robos",
     "#Seguridad"
    ],
-   "hecho": {},
-   "intentos": 0
+   "hecho": {
+    "fb": true
+   },
+   "intentos": 1,
+   "fb_post": "1407320265800613_122119002243541200"
   }
  ],
  "manuales": {
@@ -16075,7 +16087,7 @@
  },
  "resumen_redes": "2026-12-13",
  "ig_dia": {
-  "fecha": "2026-12-13",
-  "n": 1
+  "fecha": "2026-12-14",
+  "n": 0
  }
 }
