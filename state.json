@@ -15312,7 +15312,7 @@
    "fuente": "https://www.instagram.com/p/Dg8m561EUY5/"
   }
  },
- "offset": 914302220,
+ "offset": 914302223,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 7,
@@ -16166,5 +16166,13 @@
  "ig_dia": {
   "fecha": "2026-12-15",
   "n": 6
+ },
+ "media_espera": {
+  "fotos": [
+   "AgACAgEAAxkBAAIKuGshJe0vcmbpVLvdvctSg53d3xM0AAK7DWsb7RMRRYjxKWWKtMw3AQADAgADeQADPQQ"
+  ],
+  "video": "",
+  "video_tam": 0,
+  "ts": 1797334519.6898956
  }
 }
