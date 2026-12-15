@@ -15827,77 +15827,7 @@
   "blanca celeste formalizo jujuy justicialista lista partido proclamacion",
   "alojamientos anual jujuy menos rodrigo subieron torres"
  ],
- "cola_redes": [
-  {
-   "titulo": "Demoran conductores por maniobras peligrosas en Palpalá",
-   "url": "https://lamanchadigital.github.io/2026/12/15/demoran-conductores-por-maniobras-peligrosas-en-palpala-38bc.html",
-   "imagen": "/assets/placas/2026-12-15-demoran-conductores-por-maniobras-peligrosas-en-palpala-38bc.jpg",
-   "copy_facebook": "Policía de Palpalá detuvo a varios conductores por maniobras peligrosas y confiscó tres motos y un auto. Los infractores fueron llevados a la comisaría y se les registraron actas. 🚔🔧",
-   "copy_instagram": "🚔 Operativos nocturnos en Palpalá\n🔧 Se incautaron 3 motos y 1 auto\n👮‍♂️ Conductores demorados y actas levantadas",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Policiales",
-    "#ManiobrasPeligrosas",
-    "#LaManchaDigital",
-    "#SeguridadVial",
-    "#UnidadRegionalOcho"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá y San Salvador de Jujuy: lluvia breve y sensación de frescor",
-   "url": "https://lamanchadigital.github.io/2026/12/15/palpala-y-san-salvador-de-jujuy-lluvia-breve-y-sensacion-de-e99d.html",
-   "imagen": "/assets/placas/2026-12-15-palpala-y-san-salvador-de-jujuy-lluvia-breve-y-sensacion-de-e99d.jpg",
-   "copy_facebook": "Hoy llovió brevemente en San Salvador de Jujuy y Palpalá, trayendo un poco de frescor después del calor del fin de semana. El agua pasó rápido y la temperatura descendió. 🌦️☀️",
-   "copy_instagram": "Lluvia corta en Palpalá y la capital 🌧️\nTemperaturas bajaron un poco.\nEl Servicio Meteorológico avisa más lluvia para hoy.\n¡Aprovechá el frescor!",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Clima",
-    "#LaManchaDigital",
-    "#ServicioMeteorológico",
-    "#Tiempo",
-    "#Argentina"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: “Uluncha” González ganó la primera fecha del mini torneo de ciclismo",
-   "url": "https://lamanchadigital.github.io/2026/12/15/palpala-uluncha-gonzalez-gano-la-primera-fecha-del-mini-torn-8f4c.html",
-   "imagen": "/assets/placas/2026-12-15-palpala-uluncha-gonzalez-gano-la-primera-fecha-del-mini-torn-8f4c.jpg",
-   "copy_facebook": "Ramón “Uluncha” González, a los 65 años, se impuso en el sprint final del mini torneo de ciclismo en Palpalá. El evento, que homenajea a Humberto Benacchio, continuará con dos fechas más. 🚴‍♂️🏆",
-   "copy_instagram": "Ramón “Uluncha” González volvió a la victoria en Palpalá 🚴‍♂️\nPrimer fecha del mini torneo homenaje a Benacchio.\n¡Aún quedan dos carreras este mes! 🏆",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Ciclismo",
-    "#Deportes",
-    "#LaManchaDigital",
-    "#Uluncha"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: 1.000 entradas para la final de Zapla",
-   "url": "https://lamanchadigital.github.io/2026/12/15/palpala-1-000-entradas-para-la-final-de-zapla-b16e.html",
-   "imagen": "/assets/placas/2026-12-15-palpala-1-000-entradas-para-la-final-de-zapla-b16e.jpg",
-   "copy_facebook": "Los hinchas de Zapla podrán adquirir 1.000 entradas en Palpalá para la final del ascenso al Torneo Federal A. La venta arranca esta semana, aunque aún no se define el rival del Merengue. ⚽️🚍",
-   "copy_instagram": "🟡⚪️ 1.000 entradas en venta en Palpalá\nViaje a la final en Santiago del Estero\nCompra tu boleto esta semana\n¡Vamos Zapla!",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Zapla",
-    "#Deporte",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16235,6 +16165,6 @@
  "resumen_redes": "2026-12-14",
  "ig_dia": {
   "fecha": "2026-12-15",
-  "n": 4
+  "n": 6
  }
 }
