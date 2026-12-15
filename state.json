@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15357953896274218003",
-  "tag:google.com,2013:googlealerts/feed:15643612732925602846",
-  "tag:google.com,2013:googlealerts/feed:14303667182954901765",
-  "tag:google.com,2013:googlealerts/feed:8736597903501330401",
-  "tag:google.com,2013:googlealerts/feed:9564051628401069206",
-  "tag:google.com,2013:googlealerts/feed:9305880418853211106",
-  "tag:google.com,2013:googlealerts/feed:13329474536847768280",
-  "tag:google.com,2013:googlealerts/feed:1397444410661555457",
-  "tag:google.com,2013:googlealerts/feed:7845774679337489815",
-  "tag:google.com,2013:googlealerts/feed:6916772629825734779",
   "tag:google.com,2013:googlealerts/feed:12385035987773817237",
   "tag:google.com,2013:googlealerts/feed:12543924165721729638",
   "tag:google.com,2013:googlealerts/feed:7569636443959483333",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:15068176466800817322",
   "url:eltribunodejujuy.com/informacion-general/2026-12-14-12-33-0-rodrigo-torres-los-alojamientos-en-jujuy-subieron-menos-del-20-anual",
   "tag:google.com,2013:googlealerts/feed:10625173781075404137",
-  "url:jujuyalmomento.com/brutal/brutal-agresion-palpala-estado-ebriedad-golpeo-su-padre-70-anos-n211215"
+  "url:jujuyalmomento.com/brutal/brutal-agresion-palpala-estado-ebriedad-golpeo-su-padre-70-anos-n211215",
+  "tag:google.com,2013:googlealerts/feed:13542875420550347038",
+  "url:jujuyalmomento.com/palpala/palpala-se-declaro-interes-un-festival-boxeo-y-se-avanzo-barrio-las-tipas-n211233",
+  "tag:google.com,2013:googlealerts/feed:6658568652183054039",
+  "url:quepasasalta.com.ar/tiro-libre/con-el-corazon-en-la-mano-la-espera-llena-de-ilusion-de-zapla-por-volver-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:7648351615238300429",
+  "url:jujuyalmomento.com/robo/aprehendieron-un-sujeto-el-robo-un-televisor-palpala-n211237",
+  "tag:google.com,2013:googlealerts/feed:14117105634618396293",
+  "url:elsubmarinojujuy.com.ar/zapla-va-por-el-titulo-regional-en-cancha-de-union-santiago",
+  "tag:google.com,2013:googlealerts/feed:8433783568328781763",
+  "url:noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15310,6 +15310,115 @@
     ]
    },
    "fuente": "https://www.instagram.com/p/Dg8m561EUY5/"
+  },
+  "53dd1fb1d5": {
+   "nota": {
+    "titulo": "Palpalá declara de interés un festival de boxeo y nombra barrio Las Tipas",
+    "bajada": "El concejo municipal aprobó el evento deportivo y la denominación oficial del barrio Las Tipas.",
+    "cuerpo": "El lunes, el concejo de Palpalá declaró de interés municipal el festival de boxeo programado para el viernes 18 de diciembre, donde competirán jóvenes deportistas locales. La autoridad invitó a la comunidad de la provincia a asistir y resaltó la importancia de fomentar el boxeo y demás disciplinas deportivas.\n\nEn la misma sesión se aprobó, mediante ordenanza, la denominación oficial del barrio Las Tipas, paso clave del proceso de normalización y regularización de barrios en la ciudad. El concejal solicitó al Gobierno provincial, a través de la Dirección Provincial de Inmuebles, acelerar los trámites de regularización dominial y catastral.\n\nDurante la charla, el edil también criticó las recientes declaraciones del ex gobernador Gerardo Morales en la Legislatura, calificándolas de desacertadas y dañinas para el gobierno actual. Asimismo pidió renovaciones dentro del radicalismo y justicialismo, señalando la falta de diálogo interno.\n\nLa medida busca fortalecer la participación ciudadana y la infraestructura urbana, mientras la comunidad se prepara para el evento deportivo que promete reunir a vecinos y visitantes.",
+    "seccion": "sociedad",
+    "copy_facebook": "Palpalá celebrará un festival de boxeo el 18/12 y, al mismo tiempo, se oficializó el nombre del barrio Las Tipas. Una buena noticia para el deporte y la comunidad. 🎉🥊",
+    "copy_instagram": "📅 viernes 18 de diciembre: festival de boxeo en Palpalá\n🏆 jóvenes locales competirán en la pista\n🔔 también se reconoce oficialmente el barrio Las Tipas\n¡Te esperamos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Boxeo",
+     "#LasTipas",
+     "#Municipal"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-se-declaro-interes-un-festival-boxeo-y-se-avanzo-barrio-las-tipas-n211233"
+  },
+  "1c1dc5e423": {
+   "nota": {
+    "titulo": "Palpalá espera rival y sueña con el ascenso de Zapla al Federal A",
+    "bajada": "Zapla aguarda la definición del rival tras la suspensión del cruce cordobés y mantiene el domingo a las 20 h como fecha tentativa para la final.",
+    "cuerpo": "Los dirigentes de los ocho clubes finalistas se reunieron en el Consejo Federal para fijar los aspectos organizativos de las finales del fin de semana. La suspensión del encuentro entre General Paz Juniors y Sportivo Villa Cubas en la Región Centro sigue sin resolverse, y el Tribunal de Disciplina analizará si dicta un fallo o dispone la reanudación del partido.\n\nMientras tanto, la programación provisional sitúa el duelo de Altos Hornos Zapla para el domingo a las 20 h en el estadio de Unión de Santiago del Estero. La falta de certeza sobre el rival y la fecha del fallo dificulta la organización de viajes, entrenamientos y alojamiento para el plantel y sus seguidores.\n\nEn Palpalá, la hinchada está movilizada: se realizan rifas, ventas de comidas y se organizan colectivos para cubrir los costos del traslado, que estiman en unas siete u ocho horas de camino. El equipo, dirigido por Martín Martos, evalúa viajar el viernes por la noche para entrenar el sábado y llegar concentrado el domingo.\n\nEl Consejo Federal ratificó que el horario de Zapla se mantiene sin cambios, y que la decisión del Tribunal se espera para el martes 15 de diciembre o, a primera hora del miércoles. Cada parcialidad contará con 1.000 entradas populares.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla de Palpalá sigue con la ilusión de volver al Federal A. La final se jugará este domingo a las 20 h en el estadio de Unión (Santiago del Estero), pendiente del fallo del Tribunal de Disciplina. ⚽️📅",
+    "copy_instagram": "⚽️ Zapla se prepara para la final del domingo\n🕗 Hora prevista: 20 h en Unión (SDE)\n🤞 Hinchas organizan rifas y viajes\n#VamosZapla",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#FederalA",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar rival definitivo de Zapla tras el fallo del Tribunal de Disciplina",
+     "Confirmar si la fecha del domingo a las 20 h se mantiene sin cambios"
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/con-el-corazon-en-la-mano-la-espera-llena-de-ilusion-de-zapla-por-volver-al-federal-a/"
+  },
+  "5ccd450273": {
+   "nota": {
+    "titulo": "Detienen a presunto ladrón de televisor en Palpalá",
+    "bajada": "Según la policía, el sospechoso fue detenido en el barrio 18 de Noviembre y el televisor fue devuelto tras la entrega voluntaria del propietario de una vivienda en calle Autónoma Jujeña.",
+    "cuerpo": "La denuncia fue presentada por la mujer que perdió el televisor, lo que desencadenó una investigación del Centro de Gestión para la Seguridad Ciudadana de la Unidad Regional Nº 8.\n\nLas pesquisas permitieron localizar al presunto autor en el barrio 18 de Noviembre, donde la fuerza policial lo retuvo.\n\nSimultáneamente, los agentes determinaron el paradero del electrodoméstico y se dirigieron a una casa de la calle Autónoma Jujeña.\n\nEl morador de esa vivienda entregó el televisor de forma voluntaria, facilitando su restitución al afectado dentro del marco de las actuaciones de rigor.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá detuvo al sospechoso del robo de un televisor tras la denuncia de la víctima. El aparato fue recuperado y entregado voluntariamente por el dueño de una casa en la calle Autónoma Jujeña. 📺🚔",
+    "copy_instagram": "🚨 Detuvieron al presunto ladrón de un televisor en Palpalá.\n🔎 La investigación lo ubicó en el barrio 18 de Noviembre.\n📦 El electrodoméstico fue devuelto tras la entrega voluntaria en calle Autónoma Jujeña.\n🤝 La víctima recuperó su televisor.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#RoboDeTelevisor",
+     "#SeguridadCiudadana",
+     "#Noticias"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/robo/aprehendieron-un-sujeto-el-robo-un-televisor-palpala-n211237"
+  },
+  "cd5d7868e6": {
+   "nota": {
+    "titulo": "Palpalá: Zapla busca el título regional en Santiago del Estero",
+    "bajada": "Zapla jugará el decisivo encuentro por el ascenso al Federal A 2027 en el estadio de Unión Santiago.",
+    "cuerpo": "Altos Hornos Zapla se enfrentará a su rival en el estadio de Unión Santiago el domingo a las 20:00, disputando la consagración de las regiones Norte y Centro del Torneo Federal B 2026‑27, con el premio de ascender al Federal A 2027.\n\nLa capacidad habilitada para el cruce será de 2.200 espectadores, dividida en partes iguales entre los dos clubes; para los hinchas de Palpalá se anunció que habrá 2.100 entradas disponibles a $25.000 cada una.\n\nLos socios de Zapla tendrán prioridad en la venta anticipada en la sede del club; la dirigencia comunicará próximamente fechas, horarios y sectores de retiro. El resto de las localidades se venderá en Santiago del Estero.\n\nEl Tribunal de Disciplina aún debe pronunciarse sobre el partido suspendido entre General Paz Juniors y Sportivo Villa Cubas, decisión que podría afectar la continuidad del campeonato mientras Zapla afina los últimos detalles para el título y la celebración con su gente en Palpalá.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla jugará este domingo en Santiago del Estero por el título regional y el ascenso al Federal A 2027. Los palpaleneños podrán comprar 2.100 entradas a $25.000 cada una. ⚽️🎟️",
+    "copy_instagram": "⚽️ Zapla se enfrenta al título regional este domingo en Santiago del Estero.\nEntradas para palpaleneños: 2.100 unidades a $25.000.\n¡Vamos con la gente de Palpalá!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#Deporte",
+     "#TorneoFederal",
+     "#SantiagoDelEstero",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta y los horarios de la venta anticipada de tickets en la sede del club",
+     "Verificar si el precio de $25.000 incluye impuestos u otros cargos",
+     "Confirmar la fecha en que el Tribunal de Disciplina emitirá su fallo sobre el partido suspendido"
+    ]
+   },
+   "fuente": "https://elsubmarinojujuy.com.ar/zapla-va-por-el-titulo-regional-en-cancha-de-union-santiago/"
+  },
+  "5be380ef71": {
+   "nota": {
+    "titulo": "Palpalá: merendero Nolasco pide colaboraciones para su campaña navideña",
+    "bajada": "El comedor y merendero Nolasco de Las Tipas busca aportes para mantener la asistencia alimentaria y la entrega de regalos del 23 de diciembre.",
+    "cuerpo": "Susana Bejarano, referente del merendero Nolasco, lanzó un llamado a la comunidad para sumar donaciones que permitan seguir brindando la asistencia alimentaria y la colecta navideña prevista para el 23 de diciembre.\n\nEl inicio del 2026 fue crítico: la escasez de aportes obligó a suspender temporalmente la entrega de viandas y a limitar el comedor solo a la merienda, según explicó Bejarano en entrevista con FM Sol de El Tribuno de Jujuy.\n\nActualmente el espacio, ubicado en la calle Caimancito, manzana 17, lote 9 del barrio Las Tipas, prepara entre 120 y 135 platos dos veces por semana, lo que equivale a unas 260 porciones semanales y cerca de mil al mes, destinadas a niños, familias vulnerables y adultos mayores con discapacidad.\n\nLos costos fijos, especialmente el de la energía eléctrica para mantener heladeras y freezers, superan la mínima colaboración recibida de la provincia, por lo que el merendero depende también de la ayuda de feriantes y de la comunidad.\n\nPara la campaña navideña, que lleva ocho años, se solicitan donaciones de pan dulce, jugos, gaseosas, pizzas o pan, además de los padrinos que ya cubren las cartas de los niños. Quienes quieran colaborar pueden acercarse al barrio Las Tipas o llamar al 388 469 1580.",
+    "seccion": "sociedad",
+    "copy_facebook": "El merendero Nolasco de Palpalá convoca a la comunidad para que aporte alimentos y regalos antes del 23 de diciembre 🎁. Con su ayuda pueden seguir sirviendo alrededor de mil porciones mensuales a niños, familias vulnerables y adultos mayores 😊.",
+    "copy_instagram": "🤝 El merendero Nolasco necesita tu colaboración para la campaña navideña.\n🍞 Aportá pan dulce, jugos, pizzas o lo que puedas.\n📞 Contacto: 388 469 1580 (barrio Las Tipas).",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#MerenderoNolasco",
+     "#AyudaSocial",
+     "#Navidad2026"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275"
   }
  },
  "offset": 914302235,
@@ -15426,11 +15535,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "alborozo examedia humahuaqueno interior jujuy recorrera",
-  "amarillas controles estrellas jujuy pidio tragedias viales",
-  "anegamientos calles inundadas jujuy momento palpala provoco temporal tormentas",
-  "basto bocas chaparron colapsaron fuerte lluvia palpala primera tormenta",
-  "agua aledanas alisos alto comedero corte jujuy momento total zonas",
   "ano extienden fin jujuy momento palpala presupuesto reclaman sesiones",
   "300 atenciones dos especialidades jornadas jujuy movil prensa realizo sanitario",
   "casa danos graves municipio palpala pidio respuestas sufrio vecina",
@@ -15825,7 +15929,12 @@
   "anos fallecidos gendarmes homenajearon ruta tragedia",
   "blanca celeste formalizo jujuy justicialista lista partido proclamacion",
   "alojamientos anual jujuy menos rodrigo subieron torres",
-  "agresion anos brutal ebriedad estado golpeo padre palpala"
+  "agresion anos brutal ebriedad estado golpeo padre palpala",
+  "avanzo barrio boxeo declaro festival interes palpala tipas",
+  "ascenso crece espera final ilusion palpala rival suena zapla",
+  "aprehendieron jujuy momento palpala robo sujeto televisor",
+  "cancha jujuy regional santiago submarino titulo union zapla",
+  "ayuda campana colaboracion merendero navidena nolasco palpala pide sostener"
  ],
  "cola_redes": [],
  "manuales": {
