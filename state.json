@@ -15310,29 +15310,9 @@
     ]
    },
    "fuente": "https://www.instagram.com/p/Dg8m561EUY5/"
-  },
-  "7f1ea0aa43": {
-   "nota": {
-    "titulo": "Brutal agresión en Palpalá: hijo ebrio golpea a su padre de 70 años",
-    "bajada": "Según Jujuy al Momento, un hombre de 34 años en estado de ebriedad agredió con puños a su padre de 70 años en el barrio San José de Palpalá.",
-    "cuerpo": "En el último fin de semana la policía de Palpalá detuvo a un hombre de 34 años tras una agresión contra su propio padre, de 70 años, dentro de una vivienda del barrio San José.\n\nSegún la denuncia, el agresor se encontraba en estado de ebriedad y golpeó a puños al adulto mayor, obligándolo a abandonar el domicilio y buscar ayuda policial.\n\nLa víctima pudo comunicarse con la autoridad, que acudió al lugar; el hombre fue trasladado a la Seccional Nº 47, donde se le tomó declaración.\n\nEl padre presentó la denuncia formal contra su hijo; el caso sigue bajo investigación y se mantiene a la espera de la decisión judicial.",
-    "seccion": "policiales",
-    "copy_facebook": "Un hombre de 34 años, en estado de ebriedad, agredió a puños a su padre de 70 años en San José, Palpalá. La víctima llamó a la policía y el agresor fue puesto bajo arresto. 🚔",
-    "copy_instagram": "🔴 agresión en Palpalá\n👨‍🦳 padre de 70 años agredido\n🚔 agresor de 34 años detenido",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Agresión",
-     "#SanJosé"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/brutal/brutal-agresion-palpala-estado-ebriedad-golpeo-su-padre-70-anos-n211215"
   }
  },
- "offset": 914302227,
+ "offset": 914302235,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 7,
@@ -15395,7 +15375,7 @@
   "assets/fondos/cultura/cultura1.jpg": 3,
   "assets/fondos/sociedad/montaña2.jpg": 1,
   "assets/fondos/sociedad/escuela3.jpg": 2,
-  "assets/fondos/policiales/policía7.jpg": 7,
+  "assets/fondos/policiales/policía7.jpg": 8,
   "assets/fondos/cultura/cultura4.jpg": 3,
   "assets/fondos/policiales/policía.jpg": 3,
   "assets/fondos/politica/politica1.jpg": 5,
@@ -15847,7 +15827,25 @@
   "alojamientos anual jujuy menos rodrigo subieron torres",
   "agresion anos brutal ebriedad estado golpeo padre palpala"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Brutal agresión en Palpalá: hijo ebrio golpea a su padre de 70 años",
+   "url": "https://lamanchadigital.github.io/2026/12/15/brutal-agresion-en-palpala-hijo-ebrio-golpea-a-su-padre-de-7-386a.html",
+   "imagen": "/assets/placas/2026-12-15-brutal-agresion-en-palpala-hijo-ebrio-golpea-a-su-padre-de-7-386a.jpg",
+   "copy_facebook": "Un hombre de 34 años, en estado de ebriedad, agredió a puños a su padre de 70 años en San José, Palpalá. La víctima llamó a la policía y el agresor fue puesto bajo arresto. 🚔",
+   "copy_instagram": "🔴 agresión en Palpalá\n👨‍🦳 padre de 70 años agredido\n🚔 agresor de 34 años detenido",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Agresión",
+    "#SanJosé"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
