@@ -15420,7 +15420,7 @@
   "assets/fondos/sociedad/images (6).jpg": 8,
   "assets/fondos/policiales/images (4).jpg": 8,
   "assets/fondos/deportes/images (6).jpg": 5,
-  "assets/fondos/resumen/images (1).jpg": 19,
+  "assets/fondos/resumen/images (1).jpg": 20,
   "assets/fondos/deportes/images (3).jpg": 5,
   "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 5,
@@ -15429,7 +15429,7 @@
   "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 9,
-  "assets/fondos/resumen/1764872970097.webp": 19,
+  "assets/fondos/resumen/1764872970097.webp": 20,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 9,
@@ -16180,9 +16180,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261215": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (martes 15 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/15/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-15-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: martes 15 de diciembre\n\n• Demoran conductores por maniobras peligrosas en Palpalá\n• JUJUY | COMUNIDAD KOLLA DE GUERRERO: A DOS AÑOS DEL DESALOJO, PERSISTEN LAS DENUNCIAS POR EL TERRITORIO Y EL PATRIMONIO ANCESTRAL\n• Jujuy: precios de alojamientos subieron menos del 20% anual\n• Jujuy: veedor nacional Máximo Rodríguez convoca a todo el peronismo\n• Palpalá: 1.000 entradas para la final de Zapla\n• Palpalá: “Uluncha” González ganó la primera fecha del mini torneo de ciclismo\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: martes 15 de diciembre\n\n• Demoran conductores por maniobras peligrosas en Palpalá\n• JUJUY | COMUNIDAD KOLLA DE GUERRERO: A DOS AÑOS DEL DESALOJO, PERSISTEN LAS DENUNCIAS POR EL TERRITORIO Y EL PATRIMONIO ANCESTRAL\n• Jujuy: precios de alojamientos subieron menos del 20% anual\n• Jujuy: veedor nacional Máximo Rodríguez convoca a todo el peronismo\n• Palpalá: 1.000 entradas para la final de Zapla\n• Palpalá: “Uluncha” González ganó la primera fecha del mini torneo de ciclismo\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-14",
+ "resumen_redes": "2026-12-15",
  "ig_dia": {
   "fecha": "2026-12-15",
   "n": 6
