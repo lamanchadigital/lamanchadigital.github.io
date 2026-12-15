@@ -15375,31 +15375,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/robo/aprehendieron-un-sujeto-el-robo-un-televisor-palpala-n211237"
   },
-  "cd5d7868e6": {
-   "nota": {
-    "titulo": "Palpalá: Zapla busca el título regional en Santiago del Estero",
-    "bajada": "Zapla jugará el decisivo encuentro por el ascenso al Federal A 2027 en el estadio de Unión Santiago.",
-    "cuerpo": "Altos Hornos Zapla se enfrentará a su rival en el estadio de Unión Santiago el domingo a las 20:00, disputando la consagración de las regiones Norte y Centro del Torneo Federal B 2026‑27, con el premio de ascender al Federal A 2027.\n\nLa capacidad habilitada para el cruce será de 2.200 espectadores, dividida en partes iguales entre los dos clubes; para los hinchas de Palpalá se anunció que habrá 2.100 entradas disponibles a $25.000 cada una.\n\nLos socios de Zapla tendrán prioridad en la venta anticipada en la sede del club; la dirigencia comunicará próximamente fechas, horarios y sectores de retiro. El resto de las localidades se venderá en Santiago del Estero.\n\nEl Tribunal de Disciplina aún debe pronunciarse sobre el partido suspendido entre General Paz Juniors y Sportivo Villa Cubas, decisión que podría afectar la continuidad del campeonato mientras Zapla afina los últimos detalles para el título y la celebración con su gente en Palpalá.",
-    "seccion": "deportes",
-    "copy_facebook": "Zapla jugará este domingo en Santiago del Estero por el título regional y el ascenso al Federal A 2027. Los palpaleneños podrán comprar 2.100 entradas a $25.000 cada una. ⚽️🎟️",
-    "copy_instagram": "⚽️ Zapla se enfrenta al título regional este domingo en Santiago del Estero.\nEntradas para palpaleneños: 2.100 unidades a $25.000.\n¡Vamos con la gente de Palpalá!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Zapla",
-     "#Deporte",
-     "#TorneoFederal",
-     "#SantiagoDelEstero",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Confirmar la fecha exacta y los horarios de la venta anticipada de tickets en la sede del club",
-     "Verificar si el precio de $25.000 incluye impuestos u otros cargos",
-     "Confirmar la fecha en que el Tribunal de Disciplina emitirá su fallo sobre el partido suspendido"
-    ]
-   },
-   "fuente": "https://elsubmarinojujuy.com.ar/zapla-va-por-el-titulo-regional-en-cancha-de-union-santiago/"
-  },
   "5be380ef71": {
    "nota": {
     "titulo": "Palpalá: merendero Nolasco pide colaboraciones para su campaña navideña",
@@ -15421,7 +15396,7 @@
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275"
   }
  },
- "offset": 914302235,
+ "offset": 914302236,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 7,
@@ -15512,7 +15487,7 @@
   "assets/fondos/resumen/images (1).jpg": 20,
   "assets/fondos/deportes/images (3).jpg": 5,
   "assets/fondos/deportes/images.jpg": 5,
-  "assets/fondos/deportes/images (4).jpg": 5,
+  "assets/fondos/deportes/images (4).jpg": 6,
   "assets/fondos/sociedad/images (3).jpg": 8,
   "assets/fondos/sociedad/images (2).jpg": 8,
   "assets/fondos/sociedad/images (4).jpg": 8,
@@ -15936,7 +15911,26 @@
   "cancha jujuy regional santiago submarino titulo union zapla",
   "ayuda campana colaboracion merendero navidena nolasco palpala pide sostener"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: Zapla busca el título regional en Santiago del Estero",
+   "url": "https://lamanchadigital.github.io/2026/12/15/palpala-zapla-busca-el-titulo-regional-en-santiago-del-ester-270b.html",
+   "imagen": "/assets/placas/2026-12-15-palpala-zapla-busca-el-titulo-regional-en-santiago-del-ester-270b.jpg",
+   "copy_facebook": "Zapla jugará este domingo en Santiago del Estero por el título regional y el ascenso al Federal A 2027. Los palpaleneños podrán comprar 2.100 entradas a $25.000 cada una. ⚽️🎟️",
+   "copy_instagram": "⚽️ Zapla se enfrenta al título regional este domingo en Santiago del Estero.\nEntradas para palpaleneños: 2.100 unidades a $25.000.\n¡Vamos con la gente de Palpalá!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Zapla",
+    "#Deporte",
+    "#TorneoFederal",
+    "#SantiagoDelEstero",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
