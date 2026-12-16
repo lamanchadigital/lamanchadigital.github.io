@@ -15614,45 +15614,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-16-0-14-0-condenaron-a-cinco-anos-de-prision-a-un-peligroso-sujeto"
   },
-  "b17d276747": {
-   "nota": {
-    "titulo": "Zapla jugará la final por el ascenso al Federal A 2027 en Palpalá",
-    "bajada": "El Tribunal de Disciplina del Consejo Federal sancionó a General Paz Juniors y otorgó la llave a Altos Hornos Zapla, que disputará la final del ascenso contra Sportivo Villa Cubas el 20 de diciembre.",
-    "cuerpo": "El Tribunal de Disciplina del Consejo Federal sancionó a General Paz Juniors y le retiró la llave del torneo, concediéndola a Altos Hornos Zapla, el club catamarqueño de Jujuy.\n\nAsí, Zapla disputará la final de ascenso al Torneo Federal A 2027 frente a Sportivo Villa Cubas de Catamarca. El encuentro será único, se jugará el domingo 20 de diciembre a las 20:00 en una sede neutral y, de persistir el empate, se decidirá por penales. Cada parcialidad recibirá 1.000 entradas populares y el ganador ascendirá, mientras el perdedor pasará al nuevo Torneo Argentino del Interior.\n\nEn Palpalá la ilusión es palpable tras cinco años de intentos frustrados; los hinchas organizan rifas, venta de comida y movilizan fondos para el viaje de siete u ocho horas que les permitirá seguir al equipo en la final.\n\nLa transmisión de las cuatro finales por LPF Play, decisión de la AFA, generó malestar entre medios del interior que habían cubierto el certamen desde sus inicios.",
-    "seccion": "deportes",
-    "copy_facebook": "Altos Hornos Zapla confirmó su lugar en la final de ascenso al Federal A 2027 tras la sanción a General Paz Juniors. El duelo contra Sportivo Villa Cubas será el domingo 20 de diciembre a las 20:00 en cancha neutral. ⚽🚍",
-    "copy_instagram": "⚽ Zapla vs Villa Cubas en la final de ascenso.\n🗓️ Domingo 20/12, 20:00, cancha neutral.\n📍 Palpalá vibra con la ilusión de volver al Federal A.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Zapla",
-     "#SportivoVillaCubas",
-     "#FederalA",
-     "#LaManchaDigital"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/confirmado-zapla-jugara-la-final-por-el-ascenso-ante-sportivo-villa-cubas/"
-  },
-  "f1e8d0b9a8": {
-   "nota": {
-    "titulo": "Palpalá: detenido hombre de 30 años con dos pedidos judiciales",
-    "bajada": "Durante una patrulla preventiva en el barrio San José, la Policía de Palpalá detuvo a un hombre de 30 años que tenía dos comparendos judiciales por robo y lesiones agravadas por violencia de género.",
-    "cuerpo": "El operativo, a cargo del Cuerpo de Infantería de la Unidad Regional 8, se desarrolló alrededor de las 00:33 en las calles Yavi y Huacalera. \n\nLos agentes observaron al individuo deambulando y, al ser interrogado, mostró nerviosismo sin poder justificar su presencia. \n\nTras trasladarlo a la dependencia policial, se consultó el Sistema Federal de Comunicaciones Policiales y se confirmó la existencia de dos requerimientos judiciales: robo en poblado y en banda, y lesiones agravadas por violencia de género. \n\nEl fiscal de turno ordenó su permanencia en la comisaría local, quedando a disposición de la justicia.",
-    "seccion": "policiales",
-    "copy_facebook": "La policía detuvo a un hombre de 30 años en el barrio San José tras verificar dos pedidos judiciales pendientes. Se trata de casos de robo en banda y lesiones agravadas por violencia de género. 🚓👮",
-    "copy_instagram": "👮‍♂️ Detención nocturna en Palpalá\nHombre de 30 años con dos comparendos\nRobo en banda y lesiones por violencia de género\nA la espera de la Justicia",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policiales",
-     "#Seguridad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://las24horasdejujuy.com.ar/palpala-cayo-un-hombre-con-dos-pedidos-de-comparendo-judicial/"
-  },
   "39e400fac0": {
    "nota": {
     "titulo": "Palpalá brinda tres espacios gratuitos para actos de fin de año",
@@ -15722,7 +15683,7 @@
    "fuente": "https://www.quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play/"
   }
  },
- "offset": 914302254,
+ "offset": 914302260,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 8,
@@ -15827,8 +15788,8 @@
   "assets/fondos/resumen/images.jpg": 20,
   "assets/fondos/policiales/images (2).jpg": 8,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 23,
-  "assets/fondos/deportes/images (7).jpg": 5,
-  "assets/fondos/policiales/images (8).jpg": 8,
+  "assets/fondos/deportes/images (7).jpg": 6,
+  "assets/fondos/policiales/images (8).jpg": 9,
   "assets/fondos/policiales/images (6).jpg": 8,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
@@ -16237,7 +16198,41 @@
   "amateur ascensos busca cuatro federal finales regional",
   "ascenso chiqui final lpf pasarla play quieren raro zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Zapla jugará la final por el ascenso al Federal A 2027 en Palpalá",
+   "url": "https://lamanchadigital.github.io/2026/12/16/zapla-jugara-la-final-por-el-ascenso-al-federal-a-2027-en-pa-2ff5.html",
+   "imagen": "/assets/placas/2026-12-16-zapla-jugara-la-final-por-el-ascenso-al-federal-a-2027-en-pa-2ff5.jpg",
+   "copy_facebook": "Altos Hornos Zapla confirmó su lugar en la final de ascenso al Federal A 2027 tras la sanción a General Paz Juniors. El duelo contra Sportivo Villa Cubas será el domingo 20 de diciembre a las 20:00 en cancha neutral. ⚽🚍",
+   "copy_instagram": "⚽ Zapla vs Villa Cubas en la final de ascenso.\n🗓️ Domingo 20/12, 20:00, cancha neutral.\n📍 Palpalá vibra con la ilusión de volver al Federal A.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Zapla",
+    "#SportivoVillaCubas",
+    "#FederalA",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Palpalá: detenido hombre de 30 años con dos pedidos judiciales",
+   "url": "https://lamanchadigital.github.io/2026/12/16/palpala-detenido-hombre-de-30-anos-con-dos-pedidos-judiciale-e615.html",
+   "imagen": "/assets/placas/2026-12-16-palpala-detenido-hombre-de-30-anos-con-dos-pedidos-judiciale-e615.jpg",
+   "copy_facebook": "La policía detuvo a un hombre de 30 años en el barrio San José tras verificar dos pedidos judiciales pendientes. Se trata de casos de robo en banda y lesiones agravadas por violencia de género. 🚓👮",
+   "copy_instagram": "👮‍♂️ Detención nocturna en Palpalá\nHombre de 30 años con dos comparendos\nRobo en banda y lesiones por violencia de género\nA la espera de la Justicia",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policiales",
+    "#Seguridad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
