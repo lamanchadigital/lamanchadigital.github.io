@@ -15703,7 +15703,7 @@
   "assets/fondos/sociedad/images (6).jpg": 8,
   "assets/fondos/policiales/images (4).jpg": 8,
   "assets/fondos/deportes/images (6).jpg": 5,
-  "assets/fondos/resumen/images (1).jpg": 20,
+  "assets/fondos/resumen/images (1).jpg": 21,
   "assets/fondos/deportes/images (3).jpg": 5,
   "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 6,
@@ -15712,7 +15712,7 @@
   "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 9,
-  "assets/fondos/resumen/1764872970097.webp": 20,
+  "assets/fondos/resumen/1764872970097.webp": 21,
   "assets/fondos/sociedad/images (1).jpg": 8,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 9,
@@ -16463,9 +16463,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261216": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 16 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/16/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-16-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: miércoles 16 de diciembre\n\n• Detenido en Palpalá un hombre buscado por robo en banda y violencia de género\n• Entregan a un adolescente vinculado al tiroteo que dejó muerto a Ramiro Sosa en San Fernando\n• Jujuy destina más de $4.300 millones a proyectos productivos\n• Operativos contra el narcomenudeo en Jujuy dejan 27 detenidos\n• Presidencia Roque Sáenz Peña: avanzan en la admisión de pruebas del caso Herrera\n• Presunto abuso sexual en La Quiaca: detienen a tres adolescentes\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: miércoles 16 de diciembre\n\n• Detenido en Palpalá un hombre buscado por robo en banda y violencia de género\n• Entregan a un adolescente vinculado al tiroteo que dejó muerto a Ramiro Sosa en San Fernando\n• Jujuy destina más de $4.300 millones a proyectos productivos\n• Operativos contra el narcomenudeo en Jujuy dejan 27 detenidos\n• Presidencia Roque Sáenz Peña: avanzan en la admisión de pruebas del caso Herrera\n• Presunto abuso sexual en La Quiaca: detienen a tres adolescentes\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-15",
+ "resumen_redes": "2026-12-16",
  "ig_dia": {
   "fecha": "2026-12-16",
   "n": 6
