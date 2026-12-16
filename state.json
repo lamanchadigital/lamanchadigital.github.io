@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12385035987773817237",
-  "tag:google.com,2013:googlealerts/feed:12543924165721729638",
-  "tag:google.com,2013:googlealerts/feed:7569636443959483333",
-  "tag:google.com,2013:googlealerts/feed:13454423296606248342",
-  "tag:google.com,2013:googlealerts/feed:8265240505863611755",
-  "tag:google.com,2013:googlealerts/feed:11570231659924361285",
-  "tag:google.com,2013:googlealerts/feed:686098693273299357",
-  "tag:google.com,2013:googlealerts/feed:10092819015052437480",
-  "tag:google.com,2013:googlealerts/feed:11452956799713178317",
-  "tag:google.com,2013:googlealerts/feed:4690263181673939907",
-  "tag:google.com,2013:googlealerts/feed:7176646048075429014",
-  "tag:google.com,2013:googlealerts/feed:8334425624031916744",
-  "tag:google.com,2013:googlealerts/feed:8980498971036973259",
-  "tag:google.com,2013:googlealerts/feed:11702700696005783227",
-  "tag:google.com,2013:googlealerts/feed:6435736261130541984",
-  "tag:google.com,2013:googlealerts/feed:17957020869481402078",
-  "tag:google.com,2013:googlealerts/feed:230339752095776223",
-  "tag:google.com,2013:googlealerts/feed:17858173644181506503",
-  "tag:google.com,2013:googlealerts/feed:6570879290235624737",
-  "tag:google.com,2013:googlealerts/feed:9945264785317159880",
   "tag:google.com,2013:googlealerts/feed:3467844346368304740",
   "tag:google.com,2013:googlealerts/feed:1823745554216977449",
   "tag:google.com,2013:googlealerts/feed:914448654168746277",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:14117105634618396293",
   "url:elsubmarinojujuy.com.ar/zapla-va-por-el-titulo-regional-en-cancha-de-union-santiago",
   "tag:google.com,2013:googlealerts/feed:8433783568328781763",
-  "url:noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275"
+  "url:noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275",
+  "tag:google.com,2013:googlealerts/feed:6838015886128508035",
+  "url:unjudiario.unju.edu.ar/mas/deportes/se-viene-la-noche-de-las-distinciones-del-atletismo-jujeno",
+  "tag:google.com,2013:googlealerts/feed:17490432513332297820",
+  "url:jujuyalmomento.com/cedems/cedems-ratifico-las-jornadas-protesta-rechazo-al-bono-n211249",
+  "tag:google.com,2013:googlealerts/feed:3476346955614278876",
+  "url:jujuyalmomento.com/jam-mascotero/centro-capitalino-felino-busca-sus-duenos-n211257",
+  "tag:google.com,2013:googlealerts/feed:1228842691547533807",
+  "url:jujuyalmomento.com/jam-mascotero/palpala-william-es-buscado-intensamente-n211259",
+  "tag:google.com,2013:googlealerts/feed:2116825589160768160",
+  "url:jujuyalmomento.com/palpala/cayo-palpala-un-hombre-buscado-robo-banda-y-violencia-genero-n211253",
+  "tag:google.com,2013:googlealerts/feed:15009170951288771923",
+  "url:examedia.com.ar/portada/post/88426427",
+  "tag:google.com,2013:googlealerts/feed:7170234930848227293",
+  "url:eltribunodejujuy.com/policiales/2026-12-15-12-36-0-operativos-contra-el-narcomenudeo-en-jujuy-dejan-27-detenidos",
+  "tag:google.com,2013:googlealerts/feed:10655800271255208351",
+  "url:instagram.com/p/Dg-1UUUEscx",
+  "tag:google.com,2013:googlealerts/feed:12794580630630456891",
+  "url:eltribunodejujuy.com/policiales/2026-12-15-10-33-0-presunto-abuso-sexual-detienen-a-tres-adolescentes",
+  "tag:google.com,2013:googlealerts/feed:3758359752364710619",
+  "url:quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15394,6 +15394,228 @@
     "verificar": []
    },
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/el-merendero-nolasco-de-palpala-pide-colaboracion-para-sostener-la-ayuda-y-la-campana-navidena-201348275"
+  },
+  "1eead1c661": {
+   "nota": {
+    "titulo": "Palpalá y Jujuy: noche de distinciones del atletismo jujeño el 16/12",
+    "bajada": "La Federación Jujeña de Atletismo entregará esta noche de distinciones a instituciones, entrenadores y atletas en la Ciudad Cultural.",
+    "cuerpo": "El 16 de diciembre, a partir de las 18:45, la Federación Jujeña de Atletismo llevará a cabo la noche de distinciones en la Ciudad Cultural.\n\nSe reconocerá a instituciones, empresas, reparticiones y personas que han apoyado la labor de la federación, así como a entrenadores, jueces y dirigentes que contribuyeron a una temporada exitosa.\n\nEntre los galardones estarán escuelas deportivas y docentes de la Escuela de Atletismo de la Municipalidad de Palpalá, del C.E.A. Meraki, del CPDAT, de la I.E.S. Nº 4 “Maktasu”, la Escuela de Comercio Nº 1 “José Manuel Estrada” de Perico, la EMDEI y la Escuela de Atletismo de la Municipalidad de San Pedro, además de los auspiciantes estatales y medios de comunicación.\n\nTambién se premiará la participación en competencias locales, regionales, nacionales e internacionales, los medallistas en esas pruebas, y se entregará el reconocimiento al atleta del año 2026.",
+    "seccion": "deportes",
+    "copy_facebook": "Este viernes se entregan distinciones del atletismo jujeño a escuelas, entrenadores y atletas 🏅🎉. La ceremonia arranca a las 18:45 en la Ciudad Cultural. #Palpalá #Jujuy",
+    "copy_instagram": "🏃‍♂️ Noche de distinciones del atletismo jujeño\n📍 Ciudad Cultural, 16/12, 18:45\n🏆 Premian a escuelas, entrenadores y atletas de Palpalá y la provincia\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Atletismo",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#FederaciónJujeña",
+     "#CiudadCultural"
+    ],
+    "verificar": [
+     "Confirmar la ciudad exacta donde se ubica la Ciudad Cultural",
+     "Verificar si el premio ‘atleta del año 2026’ corresponde al año actual o es un error"
+    ]
+   },
+   "fuente": "https://unjudiario.unju.edu.ar/mas/deportes/se-viene-la-noche-de-las-distinciones-del-atletismo-jujeno"
+  },
+  "d26ce0f446": {
+   "nota": {
+    "titulo": "Palpalá: CEDEMS ratifica jornadas de protesta contra el bono insuficiente",
+    "bajada": "El sindicato docente confirmó una jornada de permanencia en Plaza Belgrano para denunciar la insuficiencia del bono y la falta de negociaciones paritarias.",
+    "cuerpo": "CEDEMS confirmó que este miércoles, entre las 10:00 y las 20:30, se realizará una jornada de permanencia en Plaza Belgrano, con olla popular, clases de apoyo, feria docente y un panel de economistas, para visibilizar la situación del sector educativo y estatal, según informa Jujuy al Momento.\n\nLa gremialista argumentó que el bono anunciado por el Gobierno provincial resulta insuficiente frente a los aumentos de transporte, servicios, alimentos e indumentaria, y recordó que la última negociación paritaria se llevó a cabo en septiembre, con la expectativa oficial de retomarla en febrero.\n\nDavid Pizarro, delegado de CEDEMS en Palpalá, criticó la propuesta de bono de fin de año y la ausencia de convocatoria a paritarias, confirmó dos jornadas de protesta y advirtió que no hay novedades sobre la apertura de negociaciones.\n\nAsimismo, la titular del sindicato cuestionó la intervención del ex gobernador Gerardo Morales en la Legislatura, señalando que su iniciativa excluye a docentes de nivel secundario, técnico y superior, y anunció que CEDEMS impulsará su propia propuesta legislativa para crear una ley de financiamiento educativo.",
+    "seccion": "sociedad",
+    "copy_facebook": "CEDEMS confirmó una jornada de protesta en Plaza Belgrano este miércoles, con olla popular y panel de economistas. El sindicato reclama un bono de fin de año que consideran insuficiente y exige la reanudación de negociaciones paritarias. 🚩",
+    "copy_instagram": "📢 CEDEMS ratifica protestas en Palpalá este miércoles.\n🕙 De 10 a 20:30 habrá olla popular y panel de economistas.\n💬 Se reclama un bono insuficiente y la apertura de paritarias.\n#Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CEDEMS",
+     "#Educación",
+     "#Protesta",
+     "#Bono"
+    ],
+    "verificar": [
+     "Fecha exacta del miércoles de la jornada",
+     "Monto concreto del bono propuesto por el Gobierno",
+     "Número de familias en endeudamiento según el sindicato"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/cedems/cedems-ratifico-las-jornadas-protesta-rechazo-al-bono-n211249"
+  },
+  "af9ca50a01": {
+   "nota": {
+    "titulo": "Jujuy: felino hallado en el centro busca a sus dueños",
+    "bajada": "Un gato de porte mediano y pelaje marrón atigrado fue encontrado en la esquina de Güemes y Senador Pérez y se pide ayuda para ubicar a sus dueños.",
+    "cuerpo": "Un gato de tamaño medio fue hallado en la zona céntrica de la capital, en la intersección de la calle Güemes y casi Senador Pérez.\n\nEl animal presenta un pelaje marrón atigrado y un porte medianamente robusto, lo que facilita su identificación.\n\nSe solicita a la comunidad que, si ha visto al felino o reconoce al dueño, llame a los números 3884042210 o 3884150551 para brindar información.\n\nMientras tanto, el gato permanece bajo cuidado temporal a la espera de su familia.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un gato de tamaño medio fue hallado en la zona céntrica de Jujuy, en la intersección de Güemes y Senador Pérez. La comunidad puede ayudar llamando a los números 3884042210 o 3884150551. 🐱📞",
+    "copy_instagram": "🐾 Gato hallado en el centro de Jujuy.\n🗺️ En Güemes y casi Senador Pérez.\n📞 Si lo viste, llamá 3884042210 o 3884150551.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Palpalá",
+     "#LaManchaDigital",
+     "#Mascotas",
+     "#Gatos"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/jam-mascotero/centro-capitalino-felino-busca-sus-duenos-n211257"
+  },
+  "6a230a1b55": {
+   "nota": {
+    "titulo": "Palpalá: familia busca al gato William en Las Tipas",
+    "bajada": "Los dueños de William, un gato de pelaje anaranjado y blanco, lo extravió en el barrio Las Tipas y continúan su búsqueda.",
+    "cuerpo": "Según informa Jujuy al Momento, una familia de Palpalá está buscando intensamente a su gato llamado William, que se perdió en el barrio Las Tipas.\n\nWilliam es de porte mediano, con pelaje anaranjado y blanco y lleva un collar celeste y blanco.\n\nLos propietarios piden a quien lo haya visto que llame al 3884531825 para avisar.\n\nLa familia está consternada y agradece cualquier información que ayude a encontrar al felino.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una familia de Palpalá está buscando a su gato William, que se perdió en el barrio Las Tipas. Si lo viste, llamá al 3884531825. 🐱📞",
+    "copy_instagram": "🐾 William desapareció en Las Tipas.\n¿Lo viste? Llamá al 3884531825.\nGracias por ayudar a la familia.\n",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#William",
+     "#GatoPerdido",
+     "#LasTipas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/jam-mascotero/palpala-william-es-buscado-intensamente-n211259"
+  },
+  "211a613102": {
+   "nota": {
+    "titulo": "Detenido en Palpalá un hombre buscado por robo en banda y violencia de género",
+    "bajada": "Según la policía, el hombre fue detenido durante un patrullaje nocturno en el barrio San José y puesto a disposición de la Justicia.",
+    "cuerpo": "El martes, alrededor de las 00:33, efectivos de la Unidad Regional Nº 8 de la Infantería realizaron recorridos preventivos por las calles Yavi y Huacalera, en el barrio San José, y avistaron a un hombre que deambulaba por la zona.\n\nAl ser abordado, el individuo mostró nerviosismo y no pudo justificar su presencia, por lo que fue llevado a la dependencia policial para identificarlo.\n\nUna consulta al Sistema Federal de Comunicaciones Policiales reveló que le pesaban dos comparendos judiciales activos: uno por “robo en poblado y en banda” y otro por “lesiones agravadas por violencia de género”.\n\nCon base en esos antecedentes, el fiscal de turno ordenó que el detenido permaneciera alojado en la comisaría, a disposición de la autoridad judicial interviniente. Fuente: Jujuy Al Momento.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de la unidad regional 8 detuvo a un hombre buscado por robo en banda y violencia de género en el barrio San José de Palpalá. El detenido quedó a disposición de la justicia. 🚓",
+    "copy_instagram": "🔍 Operativo nocturno en Palpalá\nDetuvieron a un presunto ladrón buscado por robo en banda y violencia de género\nEl hombre quedó a disposición del juzgado\n🚨",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#policía",
+     "#seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/cayo-palpala-un-hombre-buscado-robo-banda-y-violencia-genero-n211253"
+  },
+  "f402906cec": {
+   "nota": {
+    "titulo": "Jujuy destina más de $4.300 millones a proyectos productivos",
+    "bajada": "El Ministerio de Desarrollo Económico y Producción anunció una inversión de $4.312.960.232,52 para financiar iniciativas en 30 localidades de la provincia.",
+    "cuerpo": "En la provincia de Jujuy, el Ministerio de Desarrollo Económico y Producción, a través del Consejo de la Microempresa, reveló un balance anual con una inversión total de $4.312.960.232,52 destinada a proyectos productivos en 30 localidades.\n\nEl programa benefició a 217 emprendedores y a 96 grupos solidarios, lo que representa un aumento del 50,7 % respecto al año anterior. El ministro de Producción, Juan Carlos Abud, destacó la necesidad de mantener el acompañamiento estatal en un contexto económico complejo, mientras la gerente del Consejo, Noelia Portales, informó que se entregaron 217 certificados de crédito por ese mismo monto.\n\nEsta inyección de recursos busca fortalecer a las micro y pequeñas unidades económicas como motor de crecimiento y generación de empleo genuino en la región.",
+    "seccion": "economia",
+    "copy_facebook": "El Estado jujeño puso a disposición más de $4.300 millones para impulsar a emprendedores y grupos solidarios. La medida beneficia a 217 emprendedores y 96 cooperativas en 30 localidades. 📈💼",
+    "copy_instagram": "🚀 Jujuy invierte $4.300 millones en proyectos productivos.\n🤝 217 emprendedores y 96 grupos solidarios reciben apoyo.\n💡 Más oportunidades para la economía local.\n#LaManchaDigital",
+    "hashtags": [
+     "#Jujuy",
+     "#Economía",
+     "#Emprendedores",
+     "#LaManchaDigital",
+     "#Microempresa",
+     "#DesarrolloEconómico"
+    ],
+    "verificar": [
+     "Confirmar cifra exacta de la inversión (4.312.960.232,52) y su equivalencia en millones",
+     "Verificar si el número de beneficiarios incluye tanto emprendedores como grupos solidarios según la fuente"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88426427"
+  },
+  "a92f73e510": {
+   "nota": {
+    "titulo": "Operativos contra el narcomenudeo en Jujuy dejan 27 detenidos",
+    "bajada": "Del 4 al 10 de diciembre, la policía provincial realizó 22 operativos en varios municipios, detuvo a 27 personas y confiscó drogas, armas y equipos.",
+    "cuerpo": "Entre el 4 y el 10 de diciembre la Dirección General de Narcotráfico y la Agencia Provincial de Delitos Complejos, junto al Servicio Penitenciario, ejecutaron 22 procedimientos en San Salvador de Jujuy, San Pedro, Monterrico, Perico, Alto Comedero y Libertador General San Martín.\n\nLos operativos culminaron con la detención de 27 personas y el decomiso de 299,68 g de clorhidrato de cocaína o pasta base (cerca de 1.500 dosis), 150,90 g de cannabis sativa (aprox. 157 dosis), siete teléfonos móviles, cuatro balanzas, un arma de fuego y una motocicleta.\n\nLas actuaciones se enmarcan en causas por infracción a la Ley Nacional N° 23.737 contra el narcomenudeo.",
+    "seccion": "policiales",
+    "copy_facebook": "Los operativos contra el narcomenudeo en Jujuy dejaron 27 detenidos y una importante incautación de drogas 🚔. Se realizaron en seis municipios y también se confiscaron armas y equipos. #Jujuy #Seguridad",
+    "copy_instagram": "🚔 Operativos contra el narcomenudeo en Jujuy\n27 detenidos y gran decomiso de drogas\nSeñales de control en seis municipios\n#Jujuy #Seguridad",
+    "hashtags": [
+     "#Jujuy",
+     "#Narcomenudeo",
+     "#Policía",
+     "#LaManchaDigital",
+     "#SanSalvadorDeJujuy",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se indica la edad de los detenidos",
+     "No se especifican los cargos que se les imputarán"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-15-12-36-0-operativos-contra-el-narcomenudeo-en-jujuy-dejan-27-detenidos"
+  },
+  "924d908563": {
+   "nota": {
+    "titulo": "Deporte en Jujuy celebra sus logros, según publicación de El Tribuno",
+    "bajada": "El Tribuno de Jujuy compartió en Instagram un mensaje que destaca una nueva celebración del deporte provincial.",
+    "cuerpo": "En la provincia de Jujuy, el deporte volvió a ser motivo de celebración, según informó el diario El Tribuno a través de su cuenta oficial de Instagram. La publicación, fechada en 2026, señala que el deporte jujeño celebra sus grandes ...\n\nEl post se limita a la frase citada y no ofrece más detalles sobre los eventos o logros específicos. La información proviene del perfil de Instagram de El Tribuno (https://www.instagram.com/p/Dg-1UUUEscx/).",
+    "seccion": "deportes",
+    "copy_facebook": "El Tribuno de Jujuy anunció en Instagram que el deporte provincial vuelve a celebrar sus éxitos. La publicación, de 2026, no detalla qué logros se destacan. ⚽️📣",
+    "copy_instagram": "📣 El deporte jujeño celebra nuevamente\n📰 Post de El Tribuno en Instagram\n2026, sin más datos",
+    "hashtags": [
+     "#Jujuy",
+     "#Deporte",
+     "#LaManchaDigital",
+     "#ElTribuno",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Faltan detalles sobre qué logros celebra el deporte jujeño",
+     "No se indica la naturaleza exacta de la celebración ni fechas de eventos",
+     "No hay información sobre quiénes participan o qué disciplinas deportivas se incluyen"
+    ]
+   },
+   "fuente": "https://www.instagram.com/p/Dg-1UUUEscx/"
+  },
+  "4ddbc5bf5c": {
+   "nota": {
+    "titulo": "Presunto abuso sexual en La Quiaca: detienen a tres adolescentes",
+    "bajada": "Según El Tribuno de Jujuy, tres adolescentes de 15 años fueron detenidos en La Quiaca bajo sospecha de participar en un abuso sexual contra una menor.",
+    "cuerpo": "En La Quiaca, Jujuy, la policía detuvo a tres adolescentes de 15 años bajo sospecha de haber participado en un abuso sexual contra una menor de edad, según informó El Tribuno de Jujuy.\n\nLa detención se realizó dentro del nuevo Régimen Penal Juvenil, y los jóvenes fueron trasladados a la Seccional 17 a disposición de la justicia; la investigación está a cargo de la Fiscalía Especializada en Violencia de Género, Violencia Sexual e Intrafamiliar.\n\nHasta el momento no se han divulgado más detalles sobre los hechos y la identidad de los menores involucrados permanece reservada.",
+    "seccion": "policiales",
+    "copy_facebook": "Tres adolescentes de 15 años fueron detenidos en La Quiaca bajo sospecha de abuso sexual contra una menor. La medida se dio en el marco del nuevo Régimen Penal Juvenil y la causa sigue bajo investigación. 🚔👤",
+    "copy_instagram": "🔎 Detuvieron a tres adolescentes de 15 años en La Quiaca por presunto abuso sexual.\n🔹 La acción se realizó bajo el nuevo Régimen Penal Juvenil.\n🔹 La investigación continúa y los datos siguen reservados.",
+    "hashtags": [
+     "#LaQuiaca",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#AbusoSexual",
+     "#Juventud"
+    ],
+    "verificar": [
+     "Faltan detalles sobre las circunstancias del hecho denunciado.",
+     "No se ha revelado la identidad de los menores involucrados."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-15-10-33-0-presunto-abuso-sexual-detienen-a-tres-adolescentes"
+  },
+  "a1ed13f90b": {
+   "nota": {
+    "titulo": "Palpalá: hombre de 34 años golpeó a su padre de 70 años bajo los efectos del alcohol",
+    "bajada": "Según informó la policía, un hombre de 34 años, en estado de ebriedad, agredió a su padre de 70 años en el barrio San José de Palpalá y fue detenido.",
+    "cuerpo": "El incidente ocurrió el pasado fin de semana, alrededor de las 20:30, en una vivienda del barrio San José, en la ciudad de Palpalá. Según el informe policial, el hijo de 34 años llegó a la casa visiblemente alcoholizado, empezó a recriminarle a su padre de 70 años y, tras una primera salida, volvió minutos después y le propinó una trompada que lo dejó en el suelo; continuó golpeándolo mientras el adulto intentaba defenderse.\n\nEl padre logró incorporarse, salir a la calle y avisar a una patrulla policial que patrullaba la zona. Los efectivos se desplazaron al domicilio, detuvieron al presunto agresor y lo trasladaron a la Seccional 47°, quedando a disposición de la justicia. La víctima realizó la denuncia correspondiente.\n\nLas autoridades recuerdan que, ante situaciones de violencia familiar, se puede llamar al 911 o a la línea gratuita 144 en casos de violencia de género. (Según El Tribuno de Jujuy, fuente: https://www.quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso/)",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre de 34 años, bajo los efectos del alcohol, agredió a su padre de 70 años en el barrio San José de Palpalá. La víctima logró escapar y llamar a la policía, que detuvo al agresor. 🚔",
+    "copy_instagram": "⚠️ En Palpalá, un hijo de 34 años, bajo los efectos del alcohol, golpeó a su padre de 70 años.\nLa víctima escapó y solicitó ayuda a la policía.\nEl agresor fue detenido y puesto a disposición de la justicia.\nSi vivís una situación similar, llamá al 911. 📞",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#ViolenciaFamiliar",
+     "#Policiales",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "fecha exacta del hecho",
+     "confirmar si la víctima presentó denuncia formal"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso/"
   }
  },
  "offset": 914302236,
@@ -15510,16 +15732,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "ano extienden fin jujuy momento palpala presupuesto reclaman sesiones",
-  "300 atenciones dos especialidades jornadas jujuy movil prensa realizo sanitario",
-  "casa danos graves municipio palpala pidio respuestas sufrio vecina",
-  "choques fin jujenas muertos rutas semana tragico tres",
-  "fuerte jujuy pasa temporal",
-  "afectada anegadas calles escuela intensas jujuy lluvias temporal",
-  "agua clases comunicado corte jujuy potable suspenden",
-  "caida electrico jujuy lluvias localidades postes provocaron tendido varias",
-  "alerta bajo estara jujuy lluvias miercoles siguen tiempo zonas",
-  "detenidos dosis droga golpe jujuy mil narcomenudeo",
   "corredor estrategico exportacion foro jujuy nodo posiciona sadir viii",
   "afectada escuela infobae jujuy temporal",
   "calles canales desbordados escuela fuerte golpeo inundadas jujuy temporal",
@@ -15909,7 +16121,17 @@
   "ascenso crece espera final ilusion palpala rival suena zapla",
   "aprehendieron jujuy momento palpala robo sujeto televisor",
   "cancha jujuy regional santiago submarino titulo union zapla",
-  "ayuda campana colaboracion merendero navidena nolasco palpala pide sostener"
+  "ayuda campana colaboracion merendero navidena nolasco palpala pide sostener",
+  "atletismo diario distinciones jujeno noche unju viene",
+  "bono cedems jornadas jujuy momento protesta ratifico rechazo",
+  "busca capitalino centro duenos felino jujuy momento",
+  "buscado intensamente jujuy momento palpala william",
+  "banda buscado cayo genero hombre jujuy momento palpala robo violencia",
+  "300 examedia jujuy millones productivos proyectos",
+  "contra dejan detenidos jujuy narcomenudeo operativos",
+  "celebrar deporte grandes instagram jujeno jujuy tribuno vuelve",
+  "abuso adolescentes detienen jujuy presunto sexual tres tribuno",
+  "anos borracho casa empezo jujeno llego papa pegarle piedad"
  ],
  "cola_redes": [],
  "manuales": {
