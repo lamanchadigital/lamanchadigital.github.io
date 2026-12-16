@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12422681872706922688",
-  "tag:google.com,2013:googlealerts/feed:1606723866865604630",
-  "tag:google.com,2013:googlealerts/feed:1575346957633766595",
-  "tag:google.com,2013:googlealerts/feed:13724060997028269937",
-  "tag:google.com,2013:googlealerts/feed:8118950917636473996",
-  "tag:google.com,2013:googlealerts/feed:6894463996954358622",
-  "tag:google.com,2013:googlealerts/feed:7048804232387818720",
-  "tag:google.com,2013:googlealerts/feed:15511895833616441668",
-  "tag:google.com,2013:googlealerts/feed:11179529010309419833",
-  "tag:google.com,2013:googlealerts/feed:9985002695276223925",
   "tag:google.com,2013:googlealerts/feed:17631199945465189039",
   "tag:google.com,2013:googlealerts/feed:6085727414882195678",
   "tag:google.com,2013:googlealerts/feed:6619705469599249585",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:8889982371320219229",
   "url:eltribunodejujuy.com/policiales/2026-12-16-0-17-0-caso-maria-luz-herrera-definen-las-ultimas-pruebas",
   "tag:google.com,2013:googlealerts/feed:1527272258908271303",
-  "url:eltribunodejujuy.com/nacionales/2026-12-15-19-39-0-se-entrego-un-adolescente-por-el-tiroteo-donde-murio-ramiro-sosa"
+  "url:eltribunodejujuy.com/nacionales/2026-12-15-19-39-0-se-entrego-un-adolescente-por-el-tiroteo-donde-murio-ramiro-sosa",
+  "tag:google.com,2013:googlealerts/feed:12814919819087901084",
+  "url:quepasasalta.com.ar/tiro-libre/confirmado-zapla-jugara-la-final-por-el-ascenso-ante-sportivo-villa-cubas",
+  "tag:google.com,2013:googlealerts/feed:5209266622267875286",
+  "url:las24horasdejujuy.com.ar/palpala-cayo-un-hombre-con-dos-pedidos-de-comparendo-judicial",
+  "tag:google.com,2013:googlealerts/feed:1919259120613566361",
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-habilita-gratis-tres-espacios-para-actos-de-fin-de-ano-201348207",
+  "tag:google.com,2013:googlealerts/feed:17307685793962208936",
+  "url:vermouth-deportivo.com.ar/regional-amateur-las-cuatro-finales-en-busca-de-los-ascensos-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:1028687382096426083",
+  "url:quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15613,6 +15613,113 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-16-0-14-0-condenaron-a-cinco-anos-de-prision-a-un-peligroso-sujeto"
+  },
+  "b17d276747": {
+   "nota": {
+    "titulo": "Zapla jugará la final por el ascenso al Federal A 2027 en Palpalá",
+    "bajada": "El Tribunal de Disciplina del Consejo Federal sancionó a General Paz Juniors y otorgó la llave a Altos Hornos Zapla, que disputará la final del ascenso contra Sportivo Villa Cubas el 20 de diciembre.",
+    "cuerpo": "El Tribunal de Disciplina del Consejo Federal sancionó a General Paz Juniors y le retiró la llave del torneo, concediéndola a Altos Hornos Zapla, el club catamarqueño de Jujuy.\n\nAsí, Zapla disputará la final de ascenso al Torneo Federal A 2027 frente a Sportivo Villa Cubas de Catamarca. El encuentro será único, se jugará el domingo 20 de diciembre a las 20:00 en una sede neutral y, de persistir el empate, se decidirá por penales. Cada parcialidad recibirá 1.000 entradas populares y el ganador ascendirá, mientras el perdedor pasará al nuevo Torneo Argentino del Interior.\n\nEn Palpalá la ilusión es palpable tras cinco años de intentos frustrados; los hinchas organizan rifas, venta de comida y movilizan fondos para el viaje de siete u ocho horas que les permitirá seguir al equipo en la final.\n\nLa transmisión de las cuatro finales por LPF Play, decisión de la AFA, generó malestar entre medios del interior que habían cubierto el certamen desde sus inicios.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla confirmó su lugar en la final de ascenso al Federal A 2027 tras la sanción a General Paz Juniors. El duelo contra Sportivo Villa Cubas será el domingo 20 de diciembre a las 20:00 en cancha neutral. ⚽🚍",
+    "copy_instagram": "⚽ Zapla vs Villa Cubas en la final de ascenso.\n🗓️ Domingo 20/12, 20:00, cancha neutral.\n📍 Palpalá vibra con la ilusión de volver al Federal A.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#SportivoVillaCubas",
+     "#FederalA",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/confirmado-zapla-jugara-la-final-por-el-ascenso-ante-sportivo-villa-cubas/"
+  },
+  "f1e8d0b9a8": {
+   "nota": {
+    "titulo": "Palpalá: detenido hombre de 30 años con dos pedidos judiciales",
+    "bajada": "Durante una patrulla preventiva en el barrio San José, la Policía de Palpalá detuvo a un hombre de 30 años que tenía dos comparendos judiciales por robo y lesiones agravadas por violencia de género.",
+    "cuerpo": "El operativo, a cargo del Cuerpo de Infantería de la Unidad Regional 8, se desarrolló alrededor de las 00:33 en las calles Yavi y Huacalera. \n\nLos agentes observaron al individuo deambulando y, al ser interrogado, mostró nerviosismo sin poder justificar su presencia. \n\nTras trasladarlo a la dependencia policial, se consultó el Sistema Federal de Comunicaciones Policiales y se confirmó la existencia de dos requerimientos judiciales: robo en poblado y en banda, y lesiones agravadas por violencia de género. \n\nEl fiscal de turno ordenó su permanencia en la comisaría local, quedando a disposición de la justicia.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía detuvo a un hombre de 30 años en el barrio San José tras verificar dos pedidos judiciales pendientes. Se trata de casos de robo en banda y lesiones agravadas por violencia de género. 🚓👮",
+    "copy_instagram": "👮‍♂️ Detención nocturna en Palpalá\nHombre de 30 años con dos comparendos\nRobo en banda y lesiones por violencia de género\nA la espera de la Justicia",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-cayo-un-hombre-con-dos-pedidos-de-comparendo-judicial/"
+  },
+  "39e400fac0": {
+   "nota": {
+    "titulo": "Palpalá brinda tres espacios gratuitos para actos de fin de año",
+    "bajada": "La municipalidad pone a disposición del sistema educativo el Cine Teatro Altos Hornos Zapla, el cine del Centro Forestal y la Casa de la Cultura, sin costo y con apoyo logístico.",
+    "cuerpo": "La municipalidad de Palpalá anunció que tres espacios públicos estarán disponibles sin cargo para que las escuelas realicen sus actos de fin de año, como colaciones, muestras y ceremonias de cierre del ciclo lectivo.\n\nLos lugares habilitados son el Cine Teatro Altos Hornos Zapla, el cine del Centro Forestal y la Casa de la Cultura. Cada uno contará con infraestructura adecuada y la administración municipal ofrecerá acompañamiento logístico para la organización de los eventos.\n\nLa medida, impulsada por la gestión del intendente Rubén Eduardo Rivarola, busca evitar que las familias y los establecimientos tengan que asumir los costos de alquiler de salones privados, al tiempo que maximiza el uso de equipamientos municipales.\n\nCon esta alternativa, las instituciones educativas de la jurisdicción dispondrán de ámbitos amplios y equipados para despedir el ciclo lectivo, sin que el gasto sea un obstáculo para la comunidad educativa.",
+    "seccion": "sociedad",
+    "copy_facebook": "Palpalá pone a disposición tres espacios municipales gratis para los actos de fin de año de las escuelas. Cine Teatro Altos Hornos Zapla, el cine del Centro Forestal y la Casa de la Cultura estarán listos con apoyo logístico. 🎉📚",
+    "copy_instagram": "📍 Palpalá habilita tres espacios gratuitos para tus actos escolares.\n🎭 Cine Teatro Altos Hornos Zapla, cine del Centro Forestal y Casa de la Cultura.\n✅ Logística municipal incluida.\n¡Despedimos el ciclo lectivo sin costos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Escuelas",
+     "#FinDeAño",
+     "#EspaciosPúblicos"
+    ],
+    "verificar": [
+     "No se indica la fecha exacta de inicio de la convocatoria",
+     "No se especifica cuántas escuelas podrán reservar los espacios"
+    ]
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-habilita-gratis-tres-espacios-para-actos-de-fin-de-ano-201348207"
+  },
+  "1a497ee2aa": {
+   "nota": {
+    "titulo": "Palpalá y otras regiones: finales del Regional Amateur buscan ascensos al Federal A",
+    "bajada": "Este domingo 20 de diciembre se jugarán cuatro finales en estadios neutrales, donde ocho equipos, incluido Altos Hornos Zapla de Palpalá, disputarán el ascenso al Torneo Federal A 2027.",
+    "cuerpo": "El Torneo Regional Federal Amateur 2026 culmina este domingo 20 de diciembre con cuatro finales que decidirán los ascensos al Federal A 2027.\n\nLos cruces son: Huracán de Ingeniero White (Buenos Aires) vs. Alianza de Cutral Co (Neuquén) en el estadio Doctor Ramón Turnes (Santa Rosa); Villa Cubas (Catamarca) vs. Altos Hornos Zapla (Palpalá, Jujuy) en el Roberto Osvaldo Molinari (Santiago del Estero); Pacífico de General Alvear (Mendoza) vs. Academia Mascherano (Lincoln) en el 9 de Julio (Río Cuarto); y Municipal de San Francisco de Laishi (Formosa) vs. Juventud Unida de Gualeguaychú (Entre Ríos) en el Leoncio Benítez (Corrientes).\n\nLos partidos son a puerta única en estadios neutrales; si el marcador está igualado tras los 90 minutos, el ascenso se decidirá por penales, sin tiempo suplementario.\n\nLos ganadores obtendrán el boleto a la tercera categoría del fútbol argentino para 2027, mientras que los perdedores continuarán su trayectoria en el fútbol regional.",
+    "seccion": "deportes",
+    "copy_facebook": "Este domingo 20/12 se definirán los ascensos al Federal A 2027 en cuatro finales a puerta única. Participan ocho equipos de todo el país, entre ellos Altos Hornos Zapla de Palpalá. ⚽️📅",
+    "copy_instagram": "🏆 4 finales del Regional Amateur este domingo\n📍 Estadios neutrales en distintas provincias\n🔜 Altos Hornos Zapla de Palpalá busca el ascenso\n⚽️ ¡No te lo pierdas!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#FútbolArgentino",
+     "#FederalA",
+     "#RegionalAmateur",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar los horarios exactos de cada partido"
+    ]
+   },
+   "fuente": "https://www.vermouth-deportivo.com.ar/regional-amateur-las-cuatro-finales-en-busca-de-los-ascensos-al-federal-a/"
+  },
+  "f2b4c8d2fa": {
+   "nota": {
+    "titulo": "Palpalá: la final de Zapla por el ascenso se verá solo por LPF Play",
+    "bajada": "La AFA limitará la transmisión de la fase final del ascenso al Torneo Federal A a la plataforma LPF Play, excluyendo radios y canales locales.",
+    "cuerpo": "Altos Hornos Zapla está a un partido de ascender al Torneo Federal A 2027, pero la AFA anunció que las cuatro finales del Regional Federal Amateur 2026 solo se transmitirán por LPF Play.\n\nLa medida impide que radios y transmisiones independientes del interior, que siguieron el torneo desde sus inicios, emitan los partidos decisivos, generando polémica entre el periodismo del interior que denuncian una centralización de la televisación.\n\nLa final se jugará el domingo 20 de diciembre, a partido único en cancha neutral; si hay empate, se decidirá por penales. El ganador asciende, el perdedor pasa al nuevo Torneo Argentino del Interior 2027.\n\nZapla espera al ganador del cruce entre General Paz Juniors (Córdoba) y Sportivo Villa Cubas (Catamarca), cuyo partido está suspendido y a la espera de una resolución del Tribunal de Disciplina del Consejo Federal.\n\nLas demás finales se disputarán en distintas sedes: Juventud Unida vs. Municipal de San Francisco de Laishí, Sport Club Pacífico vs. Academia Javier Mascherano, y Huracán de Ingeniero White vs. Alianza de Cutral Có.",
+    "seccion": "deportes",
+    "copy_facebook": "Los hinchas de Zapla no podrán seguir la final por sus radios locales; la AFA la reserva a LPF Play. 📺⚽",
+    "copy_instagram": "⚽️ La final de ascenso de Zapla solo por LPF Play.\nRadios del interior quedan fuera.\n¿Querés seguir la acción? Chequeá la plataforma.\n#Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#LPFPlay",
+     "#Deportes",
+     "#TorneoFederalA"
+    ],
+    "verificar": [
+     "Definir el rival de Zapla en la final (ganador entre General Paz Juniors y Sportivo Villa Cubas)"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play/"
   }
  },
  "offset": 914302254,
@@ -15729,11 +15836,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "cayo darle diario gusta nuevo peor pesadilla plata prometieron videos",
-  "autopsia estaran hallado ordenaron perico policia resultados semana vida",
-  "admitio censura impericia jujuy nego politica secretario tribuno",
-  "elementos jujuy municipales reclaman ropa seguridad tribuno",
-  "abuelo detenido dinero jujuy mato quedo robarle tribuno",
   "blanca buenos candidatos celeste ganara jujuy lista tribuno",
   "apunalar dos imputados joven jujuy tribuno",
   "anegadas calles canales dejo desbordados escuela intenso jujuy temporal",
@@ -16128,7 +16230,12 @@
   "comerciantes jujuy productores realizaron tribuno verdurazo",
   "anos cinco condenaron jujuy peligroso prision sujeto tribuno",
   "caso definen herrera jujuy luz maria pruebas tribuno ultimas",
-  "adolescente donde entrego jujuy murio ramiro sosa tiroteo tribuno"
+  "adolescente donde entrego jujuy murio ramiro sosa tiroteo tribuno",
+  "ante ascenso confirmado cubas final jugara pasa salta sportivo villa zapla",
+  "cayo comparendo dos hombre horas judicial jujuy palpala pedidos",
+  "actos ano espacios fin gratis habilita noticias palpala tres",
+  "amateur ascensos busca cuatro federal finales regional",
+  "ascenso chiqui final lpf pasarla play quieren raro zapla"
  ],
  "cola_redes": [],
  "manuales": {
