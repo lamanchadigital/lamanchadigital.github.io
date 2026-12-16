@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:3467844346368304740",
-  "tag:google.com,2013:googlealerts/feed:1823745554216977449",
-  "tag:google.com,2013:googlealerts/feed:914448654168746277",
-  "tag:google.com,2013:googlealerts/feed:13464968807917245833",
-  "tag:google.com,2013:googlealerts/feed:15669658227366390955",
-  "tag:google.com,2013:googlealerts/feed:2686808129656197983",
-  "tag:google.com,2013:googlealerts/feed:13953515650989019545",
-  "tag:google.com,2013:googlealerts/feed:6291810718123204987",
-  "tag:google.com,2013:googlealerts/feed:15329280654509577773",
-  "tag:google.com,2013:googlealerts/feed:5175975004802851976",
-  "tag:google.com,2013:googlealerts/feed:9142515914132894110",
-  "tag:google.com,2013:googlealerts/feed:5448569538314043363",
   "tag:google.com,2013:googlealerts/feed:12422681872706922688",
   "tag:google.com,2013:googlealerts/feed:1606723866865604630",
   "tag:google.com,2013:googlealerts/feed:1575346957633766595",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:12794580630630456891",
   "url:eltribunodejujuy.com/policiales/2026-12-15-10-33-0-presunto-abuso-sexual-detienen-a-tres-adolescentes",
   "tag:google.com,2013:googlealerts/feed:3758359752364710619",
-  "url:quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso"
+  "url:quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso",
+  "tag:google.com,2013:googlealerts/feed:5917789202737537294",
+  "url:jujuyalmomento.com/palpala/palpala-otorgaron-una-prorroga-antes-avanzar-la-interpelacion-cannava-n211232",
+  "tag:google.com,2013:googlealerts/feed:7645730729318977915",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-16-0-35-0-en-materia-turistica-jujuy-no-tiene-techo",
+  "tag:google.com,2013:googlealerts/feed:8848206854630533144",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-16-0-27-0-productores-y-comerciantes-realizaron-un-verdurazo",
+  "tag:google.com,2013:googlealerts/feed:14080198651820859843",
+  "url:eltribunodejujuy.com/policiales/2026-12-16-0-14-0-condenaron-a-cinco-anos-de-prision-a-un-peligroso-sujeto",
+  "tag:google.com,2013:googlealerts/feed:8889982371320219229",
+  "url:eltribunodejujuy.com/policiales/2026-12-16-0-17-0-caso-maria-luz-herrera-definen-las-ultimas-pruebas",
+  "tag:google.com,2013:googlealerts/feed:1527272258908271303",
+  "url:eltribunodejujuy.com/nacionales/2026-12-15-19-39-0-se-entrego-un-adolescente-por-el-tiroteo-donde-murio-ramiro-sosa"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15616,6 +15616,138 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/policiales/jujeno-llego-borracho-a-su-casa-y-empeso/"
+  },
+  "1eb24408ea": {
+   "nota": {
+    "titulo": "Palpalá: prórroga para interpelar al nuevo procurador antes de fin de año",
+    "bajada": "El Concejo Deliberante concedió una semana extra al nuevo procurador para reunir la documentación de la interpelación pendiente, pese a que los plazos originales vencieron.",
+    "cuerpo": "El fallecimiento del anterior procurador municipal impulsó a los distintos bloques del Concejo de Palpalá a acordar una prórroga prudencial para que la nueva autoridad pueda revisar y reunir la documentación de tres pedidos de informe que estaban pendientes.\n\nAun cuando los plazos originalmente fijados ya estaban vencidos, el proyecto de interpelación sigue vigente y podría definirse antes de que termine el año si el Ejecutivo local no brinda las respuestas solicitadas, según lo informó el edil.\n\nEl edil también recordó que cuentan con los votos necesarios para avanzar en caso de que el nuevo procurador no entregue los informes en la semana adicional concedida.\n\nEn otro frente, el concejal Reynaga criticó al ex gobernador Gerardo Morales por presentar, en la Legislatura, propuestas de subsidio de energía y aumento salarial para docentes, señalando que la planta solar Cauchari ya funciona y que el gobierno provincial mantiene la continuidad y el endeudamiento asumido para el proyecto.\n\nLa información proviene de La Mancha Digital, según la cobertura del sitio web de Jujuy al Momento.",
+    "seccion": "politica",
+    "copy_facebook": "El Concejo de Palpalá dio una semana extra al nuevo procurador para preparar la interpelación pendiente. La medida llega tras el fallecimiento del anterior procurador y se mantiene la presión para obtener respuestas antes de fin de año. 🔍🗓️",
+    "copy_instagram": "🗂️ El Concejo de Palpalá otorga 1 semana extra al nuevo procurador.\n⚖️ La interpelación sigue vigente y podría resolverse antes de fin de año.\n💬 Reynaga critica a Gerardo Morales por sus promesas sobre energía y salarios.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Política",
+     "#Interpelación",
+     "#ConcejoDeliberante"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-otorgaron-una-prorroga-antes-avanzar-la-interpelacion-cannava-n211232"
+  },
+  "e1be3820ca": {
+   "nota": {
+    "titulo": "Jujuy sin techo: turismo con oportunidades y retos laborales",
+    "bajada": "El sector turístico de la provincia muestra actividad cercana al 70 % pese a alta informalidad y desafíos en la regulación de alojamientos online.",
+    "cuerpo": "En la provincia de Jujuy, el sector hotelero y gastronómico mantiene alrededor del 70 % de su actividad, según un análisis reciente realizado en Buenos Aires, y sigue atrayendo visitantes pese a un contexto económico complejo.\n\nEl secretario general de Uthgra Seccional Jujuy, Juan Carlos Martínez, señaló que la informalidad laboral supera el 55 % y denunció la práctica de contratos a media jornada que, según él, ocultan jornadas completas y afectan los derechos previsionales y sociales de los trabajadores.\n\nMartínez también pidió regular los alojamientos ofertados por internet y destacó iniciativas del sindicato como cursos gratuitos de panes navideños y la entrega de bolsones navideños en varios puntos de la provincia, con la intención de fortalecer la capacitación y el apoyo social.",
+    "seccion": "economia",
+    "copy_facebook": "El sector turismo de Jujuy mantiene 70 % de actividad, pero enfrenta alta informalidad laboral y competencia desleal de alojamientos online. El sindicato Uthgra propone regulación y capacitación para mejorar las condiciones. 🤝🏨",
+    "copy_instagram": "🗺️ Turismo en Jujuy: 70 % de actividad\n⚖️ Informalidad laboral >55 %\n👨‍🏫 Uthgra brinda cursos y ayudas sociales\n🤝 Se busca regulación y mejoramiento del sector",
+    "hashtags": [
+     "#Jujuy",
+     "#Turismo",
+     "#Uthgra",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la fuente y metodología del análisis que indica 70 % de actividad en el sector turístico",
+     "Verificar la cifra exacta de informalidad laboral superior al 55 % citada por Uthgra"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-16-0-35-0-en-materia-turistica-jujuy-no-tiene-techo"
+  },
+  "cbe435113f": {
+   "nota": {
+    "titulo": "Productores y comerciantes hacen un “verdurazo” en Perico, Jujuy",
+    "bajada": "Productores y comerciantes de la cooperativa de feriantes frutihortícolas de Perico regalaron frutas y verduras en la plaza Belgrano para presionar contra una orden de desalojo y reclamar al municipio.",
+    "cuerpo": "Productores y comerciantes de la Cooperativa de Feriantes Frutihortícolas Mayoristas del Norte, radicada en Perico, Jujuy, llevaron a cabo ayer un llamado \"verdurazo\" en la plaza Belgrano. Distribuyeron frutas y verduras entre la comunidad para visibilizar su conflicto con la municipalidad, que ha emitido una orden de desalojo del predio donde opera el mercado mayorista.\n\nSegún el presidente de la cooperativa, Carlos Mamaní, la municipalidad exige el pago de una deuda de $680 millones por concepto de alquiler desde 2017, una suma que la entidad asegura nunca formó parte del régimen de funcionamiento del mercado. La cooperativa habría ofrecido $180 millones al contado para regularizar los dos últimos años, pero aún no recibió respuesta. La falta de habilitación municipal impide que el SENASA emita el Documento de Tránsito Vegetal, dificultando el movimiento de mercadería entre provincias y generando multas y controles viales que, según la cooperativa, se usan como presión.\n\nMamaní reiteró que la protesta continuará hasta lograr una audiencia con el gobernador provincial, con el objetivo de encontrar una solución dialogada que garantice la continuidad de un centro que genera empleo para más de 500 puestos en la región.",
+    "seccion": "economia",
+    "copy_facebook": "Productores y comerciantes de Perico realizaron un “verdurazo” en la plaza Belgrano, distribuyendo frutas y verduras para denunciar una orden de desalojo del mercado mayorista. Reclaman al municipio el pago de una deuda de $680 millones y exigen intervención provincial. 🍎🚜",
+    "copy_instagram": "🍎 Productores y comerciantes de Perico entregaron frutas y verduras en la plaza Belgrano.\n🚜 Protestan contra una orden de desalojo que amenaza el mercado mayorista.\nExigen diálogo con el gobierno provincial y municipal.\n#Perico #Jujuy",
+    "hashtags": [
+     "#Perico",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#economía",
+     "#MercadoMayorista",
+     "#FrutasVerduras"
+    ],
+    "verificar": [
+     "verificar monto exacto de la deuda reclamada por la municipalidad ($680 millones)",
+     "verificar oferta de pago de $180 millones al contado",
+     "verificar número de puestos afectados (más de 500)"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-16-0-27-0-productores-y-comerciantes-realizaron-un-verdurazo"
+  },
+  "d7b120fe82": {
+   "nota": {
+    "titulo": "Condenan a 5 años de prisión a un hombre por robos y amenazas en LGSM y Calilegua",
+    "bajada": "Un hombre fue sentenciado a cinco años de prisión efectiva por una serie de delitos cometidos en 2025 y 2026 en Libertador General San Martín y Calilegua, según El Tribuno de Jujuy.",
+    "cuerpo": "En el Centro Judicial de San Pedro de Jujuy se dictó una sentencia que condena a cumplimiento efectivo a cinco años de prisión a un hombre por robo con arma, hurto, amenazas agravadas con armas, robo por efracción, encubrimiento por receptación dolosa y desobediencia judicial, cometidos en Libertador General San Martín y Calilegua entre 2025 y 2026.\n\nEl juez penal Marcelo Juárez Almaraz homologó el acuerdo de juicio abreviado alcanzado entre el Ministerio Público y la defensa, y ordenó la remisión inmediata al Juzgado de Ejecución de Sentencias.\n\nSe dispuso que el condenado permanezca en el Servicio Penitenciario provincial y reciba la atención médica y psicológica que requiera.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre recibió 5 años de prisión por robos y amenazas en Libertador General San Martín y Calilegua. La condena incluye cumplimiento efectivo y tratamiento médico. ⚖️",
+    "copy_instagram": "🧑‍⚖️ Sentencia de 5 años en San Pedro de Jujuy\nDelitos cometidos en LGSM y Calilegua (2025‑2026)\nCumplimiento efectivo y atención médica\n#Jujuy #justicia",
+    "hashtags": [
+     "#Jujuy",
+     "#LibertadorGeneralSanMartín",
+     "#Calilegua",
+     "#LaManchaDigital",
+     "#policiales"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-16-0-14-0-condenaron-a-cinco-anos-de-prision-a-un-peligroso-sujeto"
+  },
+  "0b0a460c26": {
+   "nota": {
+    "titulo": "Presidencia Roque Sáenz Peña: avanzan en la admisión de pruebas del caso Herrera",
+    "bajada": "El juez técnico admitió la mayor parte del material probatorio y la audiencia de última revisión se realizará el próximo lunes, con miras a evitar demoras en el futuro juicio por jurado.",
+    "cuerpo": "En el barrio Los Perales, de la ciudad de Jujuy, la familia de María Luz Herrera Leaño sigue de cerca el proceso judicial que se desarrolla en la ciudad chaqueña de Presidencia Roque Sáenz Peña, donde se investiga su desaparición y presunto femicidio.\n\nSegún informó el abogado Pablo Madzarevich, representante de los imputados, el juez técnico Nelson Pelliza admitió prácticamente la totalidad de las pruebas presentadas por el Ministerio Público Fiscal y la defensa. Quedan pendientes resolver algunas objeciones técnicas; ambas partes presentaron recursos de revisión que serán analizados en una audiencia programada para el próximo lunes, cuando el tribunal completo emitirá una decisión definitiva.\n\nLa defensa sostiene que los elementos recabados no prueban la materialidad de un femicidio ni la autoría de sus defendidos, Darío Ezequiel Godoy Florentín y su padre Darío Ismael Godoy Ojeda, quienes, según la Constitución, permanecen bajo el principio de inocencia. La estrategia apunta a que ambos comparezcan ante el jurado popular, cuyo debate oral podría iniciarse a finales de febrero, siempre que se superen las últimas instancias procesales. (Fuente: El Tribuno de Jujuy)",
+    "seccion": "policiales",
+    "copy_facebook": "El juez técnico aceptó casi todas las pruebas del caso Herrera y la última audiencia se realizará el lunes. La defensa insiste en la inocencia de los imputados y busca que el juicio por jurado inicie a fines de febrero. ⚖️🕵️‍♀️",
+    "gancho": "¡Últimas pruebas admitidas en el caso Herrera en Sáenz Peña!",
+    "copy_instagram": "🗂️ El juez técnico admite la mayor parte de la evidencia.\n👩‍⚖️ Audiencia de última revisión el lunes.\n⏳ Defensa mantiene la inocencia y apunta a juicio en febrero.",
+    "hashtags": [
+     "#Jujuy",
+     "#Chaco",
+     "#PresidenciaRoqueSáenzPeña",
+     "#LaManchaDigital",
+     "#policiales"
+    ],
+    "verificar": [
+     "fecha exacta de la audiencia de último planteo",
+     "confirmar vigencia de la feria judicial más allá de los primeros días de enero"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-16-0-17-0-caso-maria-luz-herrera-definen-las-ultimas-pruebas"
+  },
+  "09bfb6b9d7": {
+   "nota": {
+    "titulo": "Entregan a un adolescente vinculado al tiroteo que dejó muerto a Ramiro Sosa en San Fernando",
+    "bajada": "Un joven de 16 años se presentó en la fiscalía como presunto autor del tiroteo que provocó la muerte del niño Ramiro Sosa.",
+    "cuerpo": "El hecho ocurrió en San Fernando, al norte del conurbano bonaerense, cuando el niño de diez años, Ramiro Sosa, jugaba a la pelota en una plaza del barrio San Jorge y recibió el disparo que le causó la muerte. Según el El Tribuno de Jujuy, la investigación identifica a tres adolescentes como participantes: Jerónimo B, de 16 años, quien se entregó a la fiscalía acompañ ado de su abogado; Facundo, menor de 16 años, y Joaquín Chávez, de 18 años, que siguen prófugos.\n\nAdemás, en las últimas horas fue detenido un adulto acusado de encubrimiento agravado. La familia de Ramiro se despidió del niño en un velorio realizado el miércoles en la Casa Torres de Virreyes, y la causa está a cargo de un equipo fiscal integrado por Martín Otero, Rosa Alejandra Gómez Zambade y Federico González.\n\nLos primeros indicios indican que los disparos estaban dirigidos a un motociclista de 27 años que circulaba cerca de la intersección de Bella Vista y Alcorta, pero el menor fue alcanzado. La investigación continúa para esclarecer los hechos y localizar a los prófugos.",
+    "seccion": "policiales",
+    "copy_facebook": "Un adolescente de 16 años se entregó a la fiscalía como presunto partícipe del tiroteo que dejó sin vida a Ramiro Sosa. Los otros dos jóvenes siguen prófugos y la causa sigue en curso. ⚖️🚔",
+    "copy_instagram": "🕵️‍♂️ Adolescente de 16 años se presenta en la fiscalía.\n🚨 Otros dos menores siguen prófugos.\n🕊️ Familia de Ramiro se despide en Virreyes.\n#Justicia",
+    "hashtags": [
+     "#SanFernando",
+     "#BuenosAires",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#RamiroSosa"
+    ],
+    "verificar": [
+     "Confirmar nombres completos y edades de los prófugos Facundo y Joaquín Chávez",
+     "Verificar si la familia confirmó la hora exacta del velorio",
+     "Corroborar la existencia del individuo detenido por encubrimiento agravado"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-15-19-39-0-se-entrego-un-adolescente-por-el-tiroteo-donde-murio-ramiro-sosa"
   }
  },
  "offset": 914302236,
@@ -15732,12 +15864,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "corredor estrategico exportacion foro jujuy nodo posiciona sadir viii",
-  "afectada escuela infobae jujuy temporal",
-  "calles canales desbordados escuela fuerte golpeo inundadas jujuy temporal",
-  "actualizan colegiacion jujuy sociales trabajadores tribuno",
-  "afectadas balance barrios fueron lluvia localidades realizado trabajo",
-  "aires amputacion ayuda buenos evitar joven jujena lucha pide traslado",
   "cayo darle diario gusta nuevo peor pesadilla plata prometieron videos",
   "autopsia estaran hallado ordenaron perico policia resultados semana vida",
   "admitio censura impericia jujuy nego politica secretario tribuno",
@@ -16131,7 +16257,13 @@
   "contra dejan detenidos jujuy narcomenudeo operativos",
   "celebrar deporte grandes instagram jujeno jujuy tribuno vuelve",
   "abuso adolescentes detienen jujuy presunto sexual tres tribuno",
-  "anos borracho casa empezo jujeno llego papa pegarle piedad"
+  "anos borracho casa empezo jujeno llego papa pegarle piedad",
+  "antes avanzar cannava interpelacion otorgaron palpala prorroga",
+  "jujuy materia techo tiene turistica",
+  "comerciantes jujuy productores realizaron tribuno verdurazo",
+  "anos cinco condenaron jujuy peligroso prision sujeto tribuno",
+  "caso definen herrera jujuy luz maria pruebas tribuno ultimas",
+  "adolescente donde entrego jujuy murio ramiro sosa tiroteo tribuno"
  ],
  "cola_redes": [],
  "manuales": {
