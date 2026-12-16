@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17631199945465189039",
-  "tag:google.com,2013:googlealerts/feed:6085727414882195678",
-  "tag:google.com,2013:googlealerts/feed:6619705469599249585",
-  "tag:google.com,2013:googlealerts/feed:15496638268783460009",
-  "tag:google.com,2013:googlealerts/feed:3443427499156311519",
-  "tag:google.com,2013:googlealerts/feed:7886087423899435949",
-  "tag:google.com,2013:googlealerts/feed:2285019799343072965",
-  "tag:google.com,2013:googlealerts/feed:16458061718715546608",
-  "tag:google.com,2013:googlealerts/feed:11818879432428488301",
-  "tag:google.com,2013:googlealerts/feed:12720268602120932234",
   "tag:google.com,2013:googlealerts/feed:5976267753850959052",
   "tag:google.com,2013:googlealerts/feed:15070542167076724786",
   "tag:google.com,2013:googlealerts/feed:12054862799316771256",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:17307685793962208936",
   "url:vermouth-deportivo.com.ar/regional-amateur-las-cuatro-finales-en-busca-de-los-ascensos-al-federal-a",
   "tag:google.com,2013:googlealerts/feed:1028687382096426083",
-  "url:quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play"
+  "url:quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play",
+  "tag:google.com,2013:googlealerts/feed:7992554067900489239",
+  "url:jujuyalmomento.com/palpala/palpala-la-policia-lanzo-el-operativo-seguridad-las-fiestas-n211289",
+  "tag:google.com,2013:googlealerts/feed:12081090374676067897",
+  "url:jujuyalmomento.com/palpala/parroquia-espiritu-santo-palpala-cronograma-navideno-y-encuentro-pesebres-n211286",
+  "tag:google.com,2013:googlealerts/feed:11638212437054140842",
+  "url:elexpresodejujuy.com.ar/contenido/22542/municipio-de-palpala-debera-pagar-213-millones-por-la-muerte-de-una-empleada-con",
+  "tag:google.com,2013:googlealerts/feed:12462133585712666003",
+  "url:pregon.com.ar/nota/31459/2026/12/zapla-ya-tiene-rival-sera-villa-cubas-en-la-final-por-el-ascenso-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:14466210311594610607",
+  "url:las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15681,6 +15681,125 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/que-raro-el-chiqui-la-final-de-zapla-por-el-ascenso-quieren-pasarla-por-lpf-play/"
+  },
+  "b60c3b80c1": {
+   "nota": {
+    "titulo": "Palpalá: Policía lanza operativo de seguridad para las fiestas",
+    "bajada": "Según Jujuy al Momento, la fuerza policial despliega patrullas, controles y puestos informativos en la ciudad hasta después de la festividad de Reyes.",
+    "cuerpo": "El comisario inspector Marcos Coronel y el comisario Dino Narváez anunciaron que el operativo reúne a todas las unidades regionales de la provincia y a direcciones especializadas como Seguridad Vial, Narcotráfico y la Brigada de Investigaciones.\n\nSe reforzarán los patrullajes en zonas comerciales, bancos y barrios, con el objetivo de prevenir arrebatos y sustracciones ante la mayor afluencia de vecinos durante las fiestas.\n\nEl plan también incluye la fiscalización de la venta ilegal de pirotecnia, bebidas alcohólicas y eventos clandestinos, y se articulará mediante patrullas a pie, en móviles, motos y bicicletas, vinculadas al 911 y al centro de monitoreo municipal.\n\nSe instalarán carpas informativas en barrios periféricos y puestos de orientación para evitar estafas virtuales y telefónicas dirigidas a adultos mayores, delito que suele crecer con los pagos de fin de año.\n\nEl dispositivo permanecerá activo hasta después de la festividad de Reyes, con la participación de áreas de enlaces comunitarios, Seguridad Vial y el Centro de Violencia de Género.",
+    "seccion": "policiales",
+    "copy_facebook": "La Policía de Palpalá inició un operativo de seguridad para las fiestas, con patrullas en bancos, comercios y barrios. También instalaron puestos para prevenir estafas a adultos mayores. 🚓👵",
+    "copy_instagram": "👮‍♂️ La Policía lanza operativo de seguridad en Palpalá para las fiestas\n🚨 Patrullas en comercios, bancos y barrios, y carpas contra estafas a mayores",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#seguridad",
+     "#operativo",
+     "#fiestas",
+     "#adultosMayores"
+    ],
+    "verificar": [
+     "Confirmar los horarios específicos considerados \"clave\" para los controles",
+     "Precisar la fecha exacta en que finaliza el operativo tras la festividad de Reyes"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-la-policia-lanzo-el-operativo-seguridad-las-fiestas-n211289"
+  },
+  "294b54bf06": {
+   "nota": {
+    "titulo": "Parroquia Espíritu Santo de Palpalá anuncia calendario navideño y encuentro de pesebres",
+    "bajada": "El párroco Juan Carlos Cerín reveló misas, novena y la colecta solidaria para la Navidad 2026.",
+    "cuerpo": "El párroco de la Parroquia Espíritu Santo, Juan Carlos Cerín, presentó el programa de actividades religiosas y comunitarias que se llevará a cabo durante la Navidad 2026.\n\nSe realizarán misas en todas las 11 capillas de la jurisdicción; en la sede central, la misa de Nochebuena será a las 20:30 del 24 y, el 25 de diciembre, habrá celebraciones a las 7:30, 10:30 y 20:00. El pesebre viviente misionero seguirá su recorrido por plazas y barrios, incluyendo Santa Bárbara y Paso de Jama.\n\nEl sábado 26 de diciembre se convoca al encuentro de pesebres, con inscripción a través de un formulario digital en la página de Facebook de la parroquia y también presencialmente en la secretaría.\n\nDesde el 8 de diciembre la campaña solidaria junto a Cáritas invita a donar alimentos no perecederos y ropa en buen estado, con canastas disponibles durante todas las misas para apoyar merenderos y comedores comunitarios de barrios como 18 de Noviembre, Antártida y Las Tipas.",
+    "seccion": "sociedad",
+    "copy_facebook": "La Parroquia Espíritu Santo de Palpalá publicó su programa navideño: misas, novena y encuentro de pesebres el 26 de diciembre 🎄. También continúa la colecta de alimentos y ropa para los comedores comunitarios.",
+    "copy_instagram": "Calendario navideño listo en la Parroquia Espíritu Santo 🎉\nMisas en todas las capillas y pesebre viviente en el barrio.\nSábado 26: encuentro de pesebres, inscribite en Facebook.\nSumá tu donación de alimentos y ropa. 🙏",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Navidad2026",
+     "#ParroquiaEspírituSanto",
+     "#Cáritas",
+     "#EncuentroDePesebres"
+    ],
+    "verificar": [
+     "Confirmar la ortografía correcta del nombre del párroco (Cerín o Serín)",
+     "Verificar la fecha exacta del encuentro de pesebres (sábado 26 de diciembre)"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/parroquia-espiritu-santo-palpala-cronograma-navideno-y-encuentro-pesebres-n211286"
+  },
+  "d4a700153b": {
+   "nota": {
+    "titulo": "Palpalá: municipio deberá pagar 213 millones por muerte de empleada con COVID",
+    "bajada": "Un juzgado de la provincia condenó a la Municipalidad de Palpalá a indemnizar con aproximadamente 213 millones de pesos a la familia de una trabajadora que falleció tras contraer COVID‑19 en el ejercicio de sus funciones, según informó elexpresodejujuy.com.ar.",
+    "cuerpo": "Un juzgado de la provincia de Jujuy dictó una sentencia de primera instancia que obliga a la Municipalidad de Palpalá a indemnizar con aproximadamente 213 millones de pesos a la familia de una trabajadora municipal que falleció tras contraer COVID‑19 en el desempeño de sus tareas, según informó elexpresodejujuy.com.ar.\n\nLa empleada pertenecía a un grupo de riesgo por su condición de obesidad y, pese al decreto nacional de 2020 que reconocía al coronavirus como enfermedad profesional, la autoridad municipal la obligó a presentarse de forma presencial. La pericia oficial y los historiales clínicos presentados por la familia confirmaron que la médica de tribunales recomendó que no asistiera al trabajo.\n\nEl fallo, que aún no es firme, permite al municipio apelar la decisión. Mientras tanto, el monto establecido será actualizado conforme a las tablas de salarios y precios vigentes hasta que se haga efectivo el pago.\n\nEl esposo de la fallecida, que necesita un trasplante de riñón, ha solicitado que la causa reciba prioridad en instancias superiores, presentando la documentación médica que acredite la gravedad de su situación.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un juzgado provincial obligó al municipio de Palpalá a pagar alrededor de 213 millones de pesos por la muerte de una empleada que contrajo COVID‑19 en el trabajo. La familia espera la indemnización mientras se plantea una posible apelación. ⚖️",
+    "copy_instagram": "📢 El municipio de Palpalá deberá abonar 213 millones de pesos por la muerte de una empleada con COVID‑19.\nLa sentencia aún puede ser apelada y la familia aguarda el pago mientras enfrenta un trasplante de riñón.\n#Palpalá #Jujuy #LaManchaDigital #Justicia #Indemnización",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Justicia",
+     "#Indemnización",
+     "#COVID19"
+    ],
+    "verificar": [
+     "la sentencia aún no es firme y puede ser apelada",
+     "el monto será actualizado según las tablas vigentes hasta el cobro",
+     "se desconoce si la defensa obtendrá prioridad en instancias superiores"
+    ]
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22542/municipio-de-palpala-debera-pagar-213-millones-por-la-muerte-de-una-empleada-con"
+  },
+  "3da069bff6": {
+   "nota": {
+    "titulo": "Palpalá: Altos Hornos Zapla jugará la final contra Villa Cubas por el ascenso",
+    "bajada": "Zapla se medirá a Villa Cubas de Catamarca el 20 de diciembre en Santiago del Estero por subir al Torneo Federal A 2027.",
+    "cuerpo": "Altos Hornos Zapla ya conoce a su rival para la final por el ascenso al Torneo Federal A 2027. Según el Tribunal de Disciplina del Consejo Federal, Sportivo Villa Cubas de Catamarca quedó clasificado tras declarar perdido el partido y la serie a General Paz Juniors de Córdoba por incidentes ocurridos el 13 de diciembre.\n\nEl encuentro se disputará el domingo 20 de diciembre a las 20 hs en el estadio Roberto Osvaldo Molinari de Unión Santiago, en la ciudad de Santiago del Estero. En caso de empate, el ascenso se decidirá por tiros penales.\n\nZapla llegó a la final luego de ganar la Región Norte del Torneo Regional Federal Amateur y eliminar a Concepción FC de Tucumán en penales. El plantel entrenó en Palpalá tras tres días de descanso para la última preparación.\n\nLas entradas están a la venta de forma online a $25 000 y los hinchas organizan el viaje a Santiago del Estero; los pasajes en colectivo desde Jujuy parten desde $44 000 por tramo. (Fuente: Diario Pregon)",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla ya tiene rival: Villa Cubas de Catamarca en la final del ascenso al Federal A. El partido será este domingo 20/12 a las 20 hs en Santiago del Estero. 🎟️⚽",
+    "copy_instagram": "⚽️ Zapla vs Villa Cubas en la final del ascenso\n🗓️ Domingo 20/12, 20 hs, Santiago del Estero\n🎫 Entradas $25 000, compra online\n🚍 Viaje desde Jujuy $44 000 por tramo",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#VillaCubas",
+     "#FederalA",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar precio exacto de las entradas",
+     "Confirmar costo de pasajes en colectivo"
+    ]
+   },
+   "fuente": "https://www.pregon.com.ar/nota/31459/2026/12/zapla-ya-tiene-rival-sera-villa-cubas-en-la-final-por-el-ascenso-al-federal-a"
+  },
+  "8cd2c25c42": {
+   "nota": {
+    "titulo": "Condenan a dos personas a 6 años de prisión por narcomenudeo en Palpalá",
+    "bajada": "La jueza María del Rosario Hinojo condenó a Pablo Ezequiel Vélez y Guadalupe Anahí Avilés a seis años de prisión por tenencia y comercialización de cocaína en las inmediaciones del polideportivo Belgrano, según la Justicia provincial.",
+    "cuerpo": "La jueza penal Dra. María del Rosario Hinojo, con la prosecretaria Dra. Luciana Mallagray, homologó el acuerdo entre el Ministerio Público y los acusados, imponiendo una pena de seis años de prisión de ejecución efectiva para Pablo Ezequiel Vélez y Guadalupe Anahí Avilés.\n\nEl delito se habría cometido el 16 de abril de 2026, cuando la Brigada de Narcotráfico de Palpalá detuvo a los imputados mientras se dirigían desde una vivienda del barrio Carolina al polideportivo del barrio Belgrano, observando actividades compatibles con la venta de estupefacientes.\n\nEn la requisa se incautaron siete envoltorios con cocaína o pasta base, dos celulares y $42.500 en efectivo; el allanamiento posterior a la orden del juez Pablo Martín Pullen Llermanos aportó 12,3 g de cocaína, una balanza de precisión, más efectivo y una motocicleta.\n\nLa magistrada ordenó el decomiso y destrucción de la droga y los equipos de fraccionamiento, y estableció el pago de una suma de dinero como recupero de los costos de la investigación.",
+    "seccion": "policiales",
+    "copy_facebook": "La justicia de Jujuy condenó a dos acusados a seis años de prisión por narcomenudeo cerca del polideportivo Belgrano en Palpalá. Se decomisaron cocaína, una balanza y efectivo. ⚖️🚓",
+    "copy_instagram": "🔹 Condena a 6 años por venta de cocaína en Palpalá.\n🔹 Decomiso de droga, balanza y $46.000.\n🔹 Caso cerrado según la jueza Hinojo.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#policiales",
+     "#Narcomenudeo",
+     "#Justicia",
+     "#PolicíaProvincial"
+    ],
+    "verificar": [
+     "Confirmar el monto exacto que deben pagar los condenados por recupero de costos",
+     "Verificar si la pena incluye modalidad de cumplimiento (trabajo comunitario, etc.)"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala/"
   }
  },
  "offset": 914302260,
@@ -15797,11 +15916,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "blanca buenos candidatos celeste ganara jujuy lista tribuno",
-  "apunalar dos imputados joven jujuy tribuno",
-  "anegadas calles canales dejo desbordados escuela intenso jujuy temporal",
-  "agua anuncian baja fresco jujuy miercoles pasado temperatura",
-  "jujuy llega museos noche podra viernes visitar",
   "alto cayeron chaparron comedero intervencion piden postes urgente varios",
   "desnudo falta jujuy momento municipio obras palpala temporal",
   "capital cayeron fuerte horas jujuy milimetros palpala perico pocas somos temporal",
@@ -16196,7 +16310,12 @@
   "cayo comparendo dos hombre horas judicial jujuy palpala pedidos",
   "actos ano espacios fin gratis habilita noticias palpala tres",
   "amateur ascensos busca cuatro federal finales regional",
-  "ascenso chiqui final lpf pasarla play quieren raro zapla"
+  "ascenso chiqui final lpf pasarla play quieren raro zapla",
+  "fiestas jujuy lanzo momento operativo palpala policia seguridad",
+  "cronograma encuentro espiritu navideno palpala parroquia pesebres santo",
+  "213 debera millones muerte municipio pagar palpala",
+  "ascenso cubas diario federal final pregon rival tiene villa zapla",
+  "anos condenaron dos inmediaciones narcomenudeo personas prision seis"
  ],
  "cola_redes": [],
  "manuales": {
