@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:5976267753850959052",
-  "tag:google.com,2013:googlealerts/feed:15070542167076724786",
-  "tag:google.com,2013:googlealerts/feed:12054862799316771256",
-  "tag:google.com,2013:googlealerts/feed:15388918696809478900",
-  "tag:google.com,2013:googlealerts/feed:6135654296883598034",
-  "tag:google.com,2013:googlealerts/feed:16429052521921389892",
   "tag:google.com,2013:googlealerts/feed:13770587193491479594",
   "tag:google.com,2013:googlealerts/feed:12342181775980634038",
   "tag:google.com,2013:googlealerts/feed:3624251527246173004",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:12462133585712666003",
   "url:pregon.com.ar/nota/31459/2026/12/zapla-ya-tiene-rival-sera-villa-cubas-en-la-final-por-el-ascenso-al-federal-a",
   "tag:google.com,2013:googlealerts/feed:14466210311594610607",
-  "url:las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala"
+  "url:las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala",
+  "tag:google.com,2013:googlealerts/feed:12755709212094741714",
+  "url:quepasajujuy.com.ar/jujuy/donde-queda-la-casa-mas-navidena-de-jujuy-que-todos-los-chicos-quieren-ver",
+  "tag:google.com,2013:googlealerts/feed:14911159624911341228",
+  "url:somosjujuy.com.ar/deportes/zapla-vive-semana-mas-importante-ano-trabajo-puertas-cerradas-rival-veremos-sueno-ascenso-federal-a-n128731",
+  "tag:google.com,2013:googlealerts/feed:8778105473583844177",
+  "url:elexpresodejujuy.com.ar/contenido/22543/gremios-y-organizaciones-exigen-paritarias-reales-y-cruzan-a-morales-por-su-regr"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15752,6 +15752,72 @@
     ]
    },
    "fuente": "https://las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala/"
+  },
+  "01aa9f4bb0": {
+   "nota": {
+    "titulo": "Palpalá: la casa más navideña de Jujuy abre sus luces este viernes",
+    "bajada": "El vecino Willy Burgos invita a la comunidad a ver su casa iluminada y participar de sorteos este 18 de diciembre a las 19:30 en la calle Mina Río Turbio 785.",
+    "cuerpo": "El vecino Willy Burgos, de Palpalá, cada año llena su vivienda de luces y adornos en homenaje a su padre y a su familia, convirtiendo la decoración en una tradición que ya forman parte la comunidad del barrio Santa Bárbara B.\n\nEl encendido será este viernes 18 de diciembre a las 19:30, en Mina Río Turbio 785. Además, entre los asistentes se sortearán un celular y pollos, según la organización del evento.\n\nUna buena ocasión para salir en familia, disfrutar del espíritu navideño y, si lo deseas, compartir fotos de tu propia casa iluminada enviándolas por WhatsApp al 3885745630.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 18 de diciembre a las 19:30, la casa de Willy Burgos en Palpalá se iluminará con luces navideñas. Además, habrá sorteos de un celular y pollos para quienes asistan. 🎄📱",
+    "copy_instagram": "¡Luces y sorpresas en Palpalá! ✨\nEste 18/12, 19:30, en Mina Río Turbio 785.\nParticipá y podés ganar un celular o pollos.\n¡Te esperamos! 🎉",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Navidad",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#LucesNavideñas",
+     "#Sorteos"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/donde-queda-la-casa-mas-navidena-de-jujuy-que-todos-los-chicos-quieren-ver/"
+  },
+  "c563c2b5c5": {
+   "nota": {
+    "titulo": "Zapla de Palpalá se prepara para la final de ascenso en Santiago del Estero",
+    "bajada": "El club se enfrenta a Sportivo Villa Cubas el 20 de diciembre en busca del ascenso al Torneo Federal A.",
+    "cuerpo": "Zapla de Palpalá ya conoce a su rival, Sportivo Villa Cubas de Catamarca, para la final del ascenso al Torneo Federal A.\n\nLa clasificación se confirmó luego de que el Tribunal de Disciplina del Consejo Federal declarara perdido el partido y la serie a General Paz Juniors, por los incidentes ocurridos el 13 de diciembre, y asignara la clasificación a Villa Cubas, imponiendo también una multa equivalente a 100 entradas generales y la clausura de su estadio por tres partidos.\n\nEl encuentro será el domingo 20 de diciembre a las 20 hs, en el estadio Roberto Osvaldo Molinari, de Unión Santiago, en Santiago del Estero; si el marcador queda igual tras los 90 minutos, el ascenso se decidirá mediante penales.\n\nZapla, campeón de la Región Norte del Torneo Regional Federal Amateur, entrenó en Palpalá durante los últimos tres días. Los hinchas organizan el viaje: los pasajes en colectivo desde Jujuy parten desde $44 000 por tramo y la entrada a la final cuesta $25 000 (según Somos Jujuy).",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla de Palpalá ya sabe a quién enfrentará en la final por el ascenso al Federal A. El duelo será el domingo 20 de diciembre en Santiago del Estero. 🚍⚽",
+    "copy_instagram": "⚽ Zapla de Palpalá tiene rival: Villa Cubas (Catamarca)\n🗓️ Domingo 20/12, 20 hs, en Santiago del Estero\n🚌 Pasajes desde $44 000 y entradas $25 000\n¡Vamos por el ascenso!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#Deporte",
+     "#TorneoFederalA",
+     "#SantiagoDelEstero"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-vive-semana-mas-importante-ano-trabajo-puertas-cerradas-rival-veremos-sueno-ascenso-federal-a-n128731"
+  },
+  "bb246f71d3": {
+   "nota": {
+    "titulo": "Jujuy: gremios y organizaciones exigen paritarias reales en Plaza Belgrano",
+    "bajada": "Este miércoles, gremios estatales y organizaciones sociales se concentraron en la Plaza Belgrano de San Salvador de Jujuy para reclamar la reapertura inmediata de las negociaciones salariales y la restitución de la asistencia alimentaria, según la cobertura de El Expreso de Jujuy.",
+    "cuerpo": "Los sindicatos estatales y distintas organizaciones sociales iniciaron una jornada de protesta a las 10 hs en la Plaza Belgrano de San Salvador de Jujuy, exigiendo la reapertura de las negociaciones paritarias, el rechazo al bono de fin de año anunciado por el Ejecutivo y la restitución de la ayuda alimentaria para los sectores más vulnerables. (Según El Expreso de Jujuy)\n\nLa medida de fuerza, convocada desde el viernes, se prolongará hasta las 20:30 y se prevé que continúe el jueves 17 de diciembre. En el espacio público se alternarán disertaciones de economistas, presentaciones musicales y una feria de emprendedores, mayormente docentes que buscan ingresos extra ante el aumento del costo de vida.\n\nRepresentantes como Graciela Sosa (docente) y Lorena Alfaro (organizaciones sociales) denunciaron que los trabajadores cierran el año sin aumento salarial y que el bono anunciado apenas cubre una cena, mientras la asistencia alimentaria se encuentra paralizada, dejando a miles de familias sin recursos para la Navidad.\n\nLos manifestantes también criticaron la gestión del gobernador Carlos Sadir y las recientes declaraciones del exgobernador Gerardo Morales, recordando represiones pasadas y pidiendo que el gobierno provincial destine los recursos disponibles a salarios y tarifas más justas. Mantendrán la movilización durante la semana y extenderán la presión hasta enero y febrero hasta lograr respuestas concretas.",
+    "seccion": "sociedad",
+    "copy_facebook": "Gremios y organizaciones sociales ocuparon la Plaza Belgrano de San Salvador de Jujuy exigiendo paritarias reales y la restitución de la ayuda alimentaria. Denuncian que el bono de fin de año es insuficiente frente a la inflación. 📢✊",
+    "copy_instagram": "🗣️ Gremios en la Plaza Belgrano piden paritarias reales.\n🚨 Reclaman que vuelva la asistencia alimentaria.\n💬 Critican el bono de fin de año como insuficiente.\n",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Palpalá",
+     "#LaManchaDigital",
+     "#Paritarias",
+     "#Trabajo"
+    ],
+    "verificar": [
+     "Monto exacto del bono anunciado por el Ejecutivo",
+     "Cifras de recursos económicos que la provincia tendría disponibles según el gobierno",
+     "Número de participantes en la manifestación",
+     "Fechas exactas de continuidad de la medida de fuerza más allá del jueves 17 de diciembre"
+    ]
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22543/gremios-y-organizaciones-exigen-paritarias-reales-y-cruzan-a-morales-por-su-regr"
   }
  },
  "offset": 914302269,
@@ -15868,9 +15934,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "alto cayeron chaparron comedero intervencion piden postes urgente varios",
-  "desnudo falta jujuy momento municipio obras palpala temporal",
-  "capital cayeron fuerte horas jujuy milimetros palpala perico pocas somos temporal",
   "aumentar boleto bolsillo capital colectivos golpe jujuy momento vuelve",
   "accidente diario dificil eduardo juan palpala panorama recuperacion villarroel",
   "detenido esposa estrangular intento jujuy tribuno",
@@ -16267,7 +16330,10 @@
   "cronograma encuentro espiritu navideno palpala parroquia pesebres santo",
   "213 debera millones muerte municipio pagar palpala",
   "ascenso cubas diario federal final pregon rival tiene villa zapla",
-  "anos condenaron dos inmediaciones narcomenudeo personas prision seis"
+  "anos condenaron dos inmediaciones narcomenudeo personas prision seis",
+  "casa chicos donde jujuy navidena queda quieren todos ver",
+  "ano cerradas importante jujuy puertas rival semana somos trabajo vive zapla",
+  "cruzan exigen gremios morales organizaciones paritarias reales"
  ],
  "cola_redes": [],
  "manuales": {
