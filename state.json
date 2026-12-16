@@ -15753,27 +15753,6 @@
    },
    "fuente": "https://las24horasdejujuy.com.ar/condenaron-a-dos-personas-a-seis-anos-de-prision-por-narcomenudeo-en-inmediaciones-de-un-polideportivo-de-palpala/"
   },
-  "01aa9f4bb0": {
-   "nota": {
-    "titulo": "Palpalá: la casa más navideña de Jujuy abre sus luces este viernes",
-    "bajada": "El vecino Willy Burgos invita a la comunidad a ver su casa iluminada y participar de sorteos este 18 de diciembre a las 19:30 en la calle Mina Río Turbio 785.",
-    "cuerpo": "El vecino Willy Burgos, de Palpalá, cada año llena su vivienda de luces y adornos en homenaje a su padre y a su familia, convirtiendo la decoración en una tradición que ya forman parte la comunidad del barrio Santa Bárbara B.\n\nEl encendido será este viernes 18 de diciembre a las 19:30, en Mina Río Turbio 785. Además, entre los asistentes se sortearán un celular y pollos, según la organización del evento.\n\nUna buena ocasión para salir en familia, disfrutar del espíritu navideño y, si lo deseas, compartir fotos de tu propia casa iluminada enviándolas por WhatsApp al 3885745630.",
-    "seccion": "sociedad",
-    "copy_facebook": "Este viernes 18 de diciembre a las 19:30, la casa de Willy Burgos en Palpalá se iluminará con luces navideñas. Además, habrá sorteos de un celular y pollos para quienes asistan. 🎄📱",
-    "copy_instagram": "¡Luces y sorpresas en Palpalá! ✨\nEste 18/12, 19:30, en Mina Río Turbio 785.\nParticipá y podés ganar un celular o pollos.\n¡Te esperamos! 🎉",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Navidad",
-     "#LaManchaDigital",
-     "#Sociedad",
-     "#LucesNavideñas",
-     "#Sorteos"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.quepasajujuy.com.ar/jujuy/donde-queda-la-casa-mas-navidena-de-jujuy-que-todos-los-chicos-quieren-ver/"
-  },
   "c563c2b5c5": {
    "nota": {
     "titulo": "Zapla de Palpalá se prepara para la final de ascenso en Santiago del Estero",
@@ -15793,34 +15772,9 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-vive-semana-mas-importante-ano-trabajo-puertas-cerradas-rival-veremos-sueno-ascenso-federal-a-n128731"
-  },
-  "bb246f71d3": {
-   "nota": {
-    "titulo": "Jujuy: gremios y organizaciones exigen paritarias reales en Plaza Belgrano",
-    "bajada": "Este miércoles, gremios estatales y organizaciones sociales se concentraron en la Plaza Belgrano de San Salvador de Jujuy para reclamar la reapertura inmediata de las negociaciones salariales y la restitución de la asistencia alimentaria, según la cobertura de El Expreso de Jujuy.",
-    "cuerpo": "Los sindicatos estatales y distintas organizaciones sociales iniciaron una jornada de protesta a las 10 hs en la Plaza Belgrano de San Salvador de Jujuy, exigiendo la reapertura de las negociaciones paritarias, el rechazo al bono de fin de año anunciado por el Ejecutivo y la restitución de la ayuda alimentaria para los sectores más vulnerables. (Según El Expreso de Jujuy)\n\nLa medida de fuerza, convocada desde el viernes, se prolongará hasta las 20:30 y se prevé que continúe el jueves 17 de diciembre. En el espacio público se alternarán disertaciones de economistas, presentaciones musicales y una feria de emprendedores, mayormente docentes que buscan ingresos extra ante el aumento del costo de vida.\n\nRepresentantes como Graciela Sosa (docente) y Lorena Alfaro (organizaciones sociales) denunciaron que los trabajadores cierran el año sin aumento salarial y que el bono anunciado apenas cubre una cena, mientras la asistencia alimentaria se encuentra paralizada, dejando a miles de familias sin recursos para la Navidad.\n\nLos manifestantes también criticaron la gestión del gobernador Carlos Sadir y las recientes declaraciones del exgobernador Gerardo Morales, recordando represiones pasadas y pidiendo que el gobierno provincial destine los recursos disponibles a salarios y tarifas más justas. Mantendrán la movilización durante la semana y extenderán la presión hasta enero y febrero hasta lograr respuestas concretas.",
-    "seccion": "sociedad",
-    "copy_facebook": "Gremios y organizaciones sociales ocuparon la Plaza Belgrano de San Salvador de Jujuy exigiendo paritarias reales y la restitución de la ayuda alimentaria. Denuncian que el bono de fin de año es insuficiente frente a la inflación. 📢✊",
-    "copy_instagram": "🗣️ Gremios en la Plaza Belgrano piden paritarias reales.\n🚨 Reclaman que vuelva la asistencia alimentaria.\n💬 Critican el bono de fin de año como insuficiente.\n",
-    "hashtags": [
-     "#Jujuy",
-     "#SanSalvadorDeJujuy",
-     "#Palpalá",
-     "#LaManchaDigital",
-     "#Paritarias",
-     "#Trabajo"
-    ],
-    "verificar": [
-     "Monto exacto del bono anunciado por el Ejecutivo",
-     "Cifras de recursos económicos que la provincia tendría disponibles según el gobierno",
-     "Número de participantes en la manifestación",
-     "Fechas exactas de continuidad de la medida de fuerza más allá del jueves 17 de diciembre"
-    ]
-   },
-   "fuente": "https://elexpresodejujuy.com.ar/contenido/22543/gremios-y-organizaciones-exigen-paritarias-reales-y-cruzan-a-morales-por-su-regr"
   }
  },
- "offset": 914302269,
+ "offset": 914302271,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 8,
@@ -15912,13 +15866,13 @@
   "assets/fondos/deportes/images (3).jpg": 5,
   "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 6,
-  "assets/fondos/sociedad/images (3).jpg": 8,
+  "assets/fondos/sociedad/images (3).jpg": 9,
   "assets/fondos/sociedad/images (2).jpg": 8,
   "assets/fondos/sociedad/images (4).jpg": 8,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 9,
   "assets/fondos/resumen/1764872970097.webp": 21,
-  "assets/fondos/sociedad/images (1).jpg": 8,
+  "assets/fondos/sociedad/images (1).jpg": 9,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 9,
   "assets/fondos/policiales/images (1).jpg": 9,
@@ -16335,7 +16289,43 @@
   "ano cerradas importante jujuy puertas rival semana somos trabajo vive zapla",
   "cruzan exigen gremios morales organizaciones paritarias reales"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: la casa más navideña de Jujuy abre sus luces este viernes",
+   "url": "https://lamanchadigital.github.io/2026/12/16/palpala-la-casa-mas-navidena-de-jujuy-abre-sus-luces-este-vi-d3c8.html",
+   "imagen": "/assets/placas/2026-12-16-palpala-la-casa-mas-navidena-de-jujuy-abre-sus-luces-este-vi-d3c8.jpg",
+   "copy_facebook": "Este viernes 18 de diciembre a las 19:30, la casa de Willy Burgos en Palpalá se iluminará con luces navideñas. Además, habrá sorteos de un celular y pollos para quienes asistan. 🎄📱",
+   "copy_instagram": "¡Luces y sorpresas en Palpalá! ✨\nEste 18/12, 19:30, en Mina Río Turbio 785.\nParticipá y podés ganar un celular o pollos.\n¡Te esperamos! 🎉",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Navidad",
+    "#LaManchaDigital",
+    "#Sociedad",
+    "#LucesNavideñas",
+    "#Sorteos"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Jujuy: gremios y organizaciones exigen paritarias reales en Plaza Belgrano",
+   "url": "https://lamanchadigital.github.io/2026/12/16/jujuy-gremios-y-organizaciones-exigen-paritarias-reales-en-p-6352.html",
+   "imagen": "/assets/placas/2026-12-16-jujuy-gremios-y-organizaciones-exigen-paritarias-reales-en-p-6352.jpg",
+   "copy_facebook": "Gremios y organizaciones sociales ocuparon la Plaza Belgrano de San Salvador de Jujuy exigiendo paritarias reales y la restitución de la ayuda alimentaria. Denuncian que el bono de fin de año es insuficiente frente a la inflación. 📢✊",
+   "copy_instagram": "🗣️ Gremios en la Plaza Belgrano piden paritarias reales.\n🚨 Reclaman que vuelva la asistencia alimentaria.\n💬 Critican el bono de fin de año como insuficiente.\n",
+   "hashtags": [
+    "#Jujuy",
+    "#SanSalvadorDeJujuy",
+    "#Palpalá",
+    "#LaManchaDigital",
+    "#Paritarias",
+    "#Trabajo"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
