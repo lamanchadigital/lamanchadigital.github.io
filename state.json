@@ -16345,23 +16345,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261201": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (martes 1 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/01/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-01-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: martes 1 de diciembre\n\n• Celebración patronal de Santa Bárbara reúne a El Fuerte\n• Conductor de Ford EcoSport pierde control y cae a un canal en la Ruta 66\n• Intensifican controles en Palpalá contra jóvenes que hacen piruetas en moto\n• Jujuy impulsa la detección gratuita de VIH y sífilis en Palpalá y Perico\n• Jujuy registra fin de semana sin víctimas mortales en las rutas\n• LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: martes 1 de diciembre\n\n• Celebración patronal de Santa Bárbara reúne a El Fuerte\n• Conductor de Ford EcoSport pierde control y cae a un canal en la Ruta 66\n• Intensifican controles en Palpalá contra jóvenes que hacen piruetas en moto\n• Jujuy impulsa la detección gratuita de VIH y sífilis en Palpalá y Perico\n• Jujuy registra fin de semana sin víctimas mortales en las rutas\n• LA UZUNETA Y ATENAS SE JUEGAN EL PASE A SEMIFINALES EN UN TERCER PARTIDO DEFINITORIO\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261202": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 2 de diciembre)",
    "tipo": "foto",
@@ -16680,6 +16663,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261217": {
+   "titulo": "El tiempo en Palpalá: jueves 17 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-17-clima.jpg",
+   "copy_facebook": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%",
+   "copy_instagram": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
