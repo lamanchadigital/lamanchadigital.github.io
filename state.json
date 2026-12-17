@@ -1,19 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:5943076027981969886",
-  "tag:google.com,2013:googlealerts/feed:3498339851417291345",
-  "tag:google.com,2013:googlealerts/feed:4693294277682736138",
-  "tag:google.com,2013:googlealerts/feed:6718410901410918978",
-  "tag:google.com,2013:googlealerts/feed:6649794065803902670",
-  "tag:google.com,2013:googlealerts/feed:12118937554551867146",
-  "tag:google.com,2013:googlealerts/feed:16709163091783912293",
-  "tag:google.com,2013:googlealerts/feed:7601583212312711078",
-  "tag:google.com,2013:googlealerts/feed:18181419854290813817",
-  "tag:google.com,2013:googlealerts/feed:11915255792880063803",
-  "tag:google.com,2013:googlealerts/feed:16909182381136240469",
-  "tag:google.com,2013:googlealerts/feed:3336033577582748784",
-  "tag:google.com,2013:googlealerts/feed:8474910783192282666",
-  "tag:google.com,2013:googlealerts/feed:2715209540759643099",
   "tag:google.com,2013:googlealerts/feed:2102349732449262222",
   "tag:google.com,2013:googlealerts/feed:15569299190873969936",
   "tag:google.com,2013:googlealerts/feed:12116378588546881246",
@@ -1999,7 +1985,21 @@
   "tag:google.com,2013:googlealerts/feed:5270270879536003026",
   "url:argentina.gob.ar/noticias/jujuy-charla-informativa-para-la-prevencion-de-la-influenza-aviar-ante-alumnos-agrotecnicos",
   "tag:google.com,2013:googlealerts/feed:3328692460688709972",
-  "url:diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
+  "url:diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima",
+  "tag:google.com,2013:googlealerts/feed:16682794105615514096",
+  "url:jujuyalmomento.com/ascenso/con-rival-confirmado-zapla-lanzo-la-venta-entradas-el-ascenso-n211292",
+  "tag:google.com,2013:googlealerts/feed:4542494889450034016",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-16-15-32-0-palpala-170-estudiantes-finalizaron-su-formacion-profesional",
+  "tag:google.com,2013:googlealerts/feed:7233445652087384852",
+  "url:examedia.com.ar/portada/post/88442028",
+  "tag:google.com,2013:googlealerts/feed:12852454279880782247",
+  "url:eltribunodejujuy.com/policiales/2026-12-16-23-43-0-pareja-jujena-condenada-por-comerciar-drogas-sinteticas",
+  "tag:google.com,2013:googlealerts/feed:4450052241060028826",
+  "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-liberan-a-los-adolescentes-acusados-de-abuso-sexual",
+  "tag:google.com,2013:googlealerts/feed:2596313535099592593",
+  "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-vecinos-redujeron-a-una-mujer-que-intento-robar",
+  "tag:google.com,2013:googlealerts/feed:5231811643140500618",
+  "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-esperaba-el-colectivo-y-fue-asaltada-por-motochorros"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15817,6 +15817,156 @@
     ]
    },
    "fuente": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
+  },
+  "c3610ac855": {
+   "nota": {
+    "titulo": "Palpalá: Zapla vende entradas para la final de ascenso",
+    "bajada": "Altos Hornos Zapla anunció la venta online de boletos para el partido contra Villa Cubas de Catamarca el domingo 20 de diciembre.",
+    "cuerpo": "Altos Hornos Zapla confirmó que su rival en la gran final por el ascenso al Federal A es Sportivo Villa Cubas de Catamarca, según informó Jujuy Al Momento.\n\nLas localidades ya están a la venta en la página oficial del club. Tras la compra, los hinchas deberán retirar el ticket físico en la Secretaría del club presentando el código QR, en los horarios de 9 a 12 y de 16 a 20.\n\nLos socios y adherentes pueden obtener la entrada directamente en el carnet del portal, sin QR adicional. Quienes viajen a Santiago del Estero podrán recoger el boleto en el punto de encuentro del hotel de la delegación.\n\nEl encuentro se jugará en el estadio Roberto “Tito” Molinari, del Club Unión Santiago, y la cuenta regresiva ya está en marcha para que la afición de Palpalá acompañe al equipo en esta definición histórica.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla lanzó la venta de entradas para la final de ascenso contra Villa Cubas. Podés comprar online y retirar tu ticket en la Secretaría del club. ⚽️🎟️",
+    "copy_instagram": "Zapla ya vendió sus boletos para la final de ascenso.\nCompra online y retirá tu entrada en la Secretaría.\n¡Vamos Palpalá! ⚽️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#VillaCubas",
+     "#Ascenso",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Hay discrepancia en el horario del partido: en una parte del texto indica 18 hs y en otra 20 hs."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/ascenso/con-rival-confirmado-zapla-lanzo-la-venta-entradas-el-ascenso-n211292"
+  },
+  "6f6cb13ae2": {
+   "nota": {
+    "titulo": "Palpalá: 170 estudiantes se gradúan del CFPM, según El Tribuno",
+    "bajada": "El 16 de diciembre, 170 jóvenes y adultos recibieron su diploma en el Casino General San Martín tras completar la formación del ciclo lectivo 2026.",
+    "cuerpo": "El intendente Rubén Eduardo Rivarola encabezó la ceremonia de egreso del Centro de Formación Profesional Municipal de Palpalá, que se llevó a cabo en el Casino General San Martín.\n\nDurante el ciclo lectivo 2026, los 170 egresados, entre jóvenes y adultos, cursaron capacitaciones en diversos oficios, combinando clases teóricas con prácticas profesionalizantes.\n\nEl programa también incluyó acciones solidarias orientadas a la inserción laboral y al desarrollo de emprendimientos, con la participación activa de docentes y familias.\n\nAl concluir el acto, el intendente destacó el cierre exitoso del año formativo y afirmó que el municipio seguirá impulsando instancias de capacitación gratuita para la comunidad.",
+    "seccion": "sociedad",
+    "copy_facebook": "170 estudiantes del CFPM de Palpalá recibieron su diploma en una emotiva ceremonia en el Casino General San Martín. El intendente Rubén Eduardo Rivarola anunció que la capacitación gratuita continuará en la ciudad. 🎓👍",
+    "copy_instagram": "📚 170 egresados del CFPM de Palpalá\n🎉 Ceremonia en el Casino General San Martín\nIntendente Rivarola prometió seguir formando\n¡Seguimos aprendiendo juntos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FormaciónProfesional",
+     "#Egresados",
+     "#Municipio"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-16-15-32-0-palpala-170-estudiantes-finalizaron-su-formacion-profesional"
+  },
+  "a3284faaa0": {
+   "nota": {
+    "titulo": "Detienen a hombre con orden de captura por violencia de género en Palpalá",
+    "bajada": "Policía detuvo a un hombre de 30 años en Palpalá tras constatar una orden de captura por lesiones agravadas y robo.",
+    "cuerpo": "La intervención se produjo en la ciudad de Palpalá, en el barrio San José, donde la policía de la Unidad Regional 8 realizaba patrullajes preventivos durante la madrugada. \n\nLos efectivos avistaron a un hombre de 30 años que deambulaba por la zona; al ser interrogado no pudo justificar su presencia y, según los registros del Sistema Federal de Comunicaciones Policiales, tenía un pedido de captura activo por \"lesiones agravadas por violencia de género\" y otra causa por \"robo en poblado y en banda\". \n\nTras la verificación, el sospechoso fue trasladado a la Seccional 47 para su identificación y quedó a disposición de la justicia provincial, conforme indicó el ayudante fiscal del Ministerio Público de la Acusación.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá detuvo a un hombre de 30 años con orden de captura por violencia de género y robo. La detención se efectuó durante controles preventivos en la madrugada. 🚔👮‍♂️",
+    "copy_instagram": "📍Palpalá, barrio San José\n👮‍♀️ Policía detuvo a un hombre de 30 años con orden de captura\n⚖️ Por violencia de género y robo\n🔎 El detenido quedó a disposición de la justicia",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#ViolenciaDeGénero",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88442028"
+  },
+  "ba7f961128": {
+   "nota": {
+    "titulo": "Jujuy: pareja condenada a 4 años por tráfico de drogas sintéticas",
+    "bajada": "El Tribunal Oral Federal de Jujuy condenó a cuatro años de prisión a Fernanda Ticona Severich y Gastón González Morales por el comercio y transporte de estupefacientes sintéticos.",
+    "cuerpo": "El Tribunal Oral en lo Criminal Federal de Jujuy confirmó una condena de cuatro años de prisión para Fernanda del Rosario Ticona Severich (30) y Gastón Bernabé González Morales (32) por delitos de comercio y transporte de estupefacientes sintéticos.\n\nSegún la fiscalía, la pareja formaba parte de una red que enviaba drogas desde Córdoba a distintas provincias mediante encomiendas, incluido un envío a San Miguel de Tucumán en septiembre de 2025. La investigación, iniciada en febrero de 2025, se basó en allanamientos, interceptaciones telefónicas y rastreo de transferencias bancarias.\n\nEl tribunal consideró probados los mensajes entre los acusados, la captura del paquete en la terminal de Tucumán y la evidencia de sustancias halladas en la vivienda de Ticona Severich, descartando la defensa que alegaba consumo personal.",
+    "seccion": "policiales",
+    "copy_facebook": "El Tribunal Oral Federal de Jujuy sentenció a cuatro años de cárcel a Fernanda Ticona Severich y Gastón González Morales por tráfico de drogas sintéticas. La investigación reveló envíos de encomiendas desde Córdoba a Tucumán y la captura de sustancias como MDMA. 🕵️‍♂️⚖️",
+    "copy_instagram": "📰 Jujuy condena a pareja por tráfico de drogas sintéticas.\n⚖️ Fernanda Ticona Severich y Gastón González Morales reciben 4 años.\n🚚 La operación involucró envíos desde Córdoba a Tucumán.",
+    "hashtags": [
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Drogas",
+     "#Justicia",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-16-23-43-0-pareja-jujena-condenada-por-comerciar-drogas-sinteticas"
+  },
+  "b600c79518": {
+   "nota": {
+    "titulo": "Liberan a tres adolescentes acusados de abuso sexual en La Quiaca",
+    "bajada": "Tres adolescentes de La Quiaca fueron puestos en libertad bajo medidas restrictivas mientras continúa la investigación.",
+    "cuerpo": "Tres adolescentes de 14 y 15 años, originarios de La Quiaca, fueron liberados después de una audiencia en la que el fiscal regional Alberto Mendivil aclaró los avances de la causa. \n\nLos jóvenes continúan bajo investigación y deberán cumplir medidas restrictivas, entre ellas no acercarse a la víctima, no salir del país, abstenerse de consumir alcohol y presentarse cada 15 días en la fiscalía para firmar el libro de cauciones. \n\nEl representante fiscal señaló que aún faltan varios elementos probatorios necesarios para avanzar en la investigación.",
+    "seccion": "policiales",
+    "copy_facebook": "Tres adolescentes de La Quiaca fueron liberados, pero siguen bajo investigación y medidas restrictivas. El fiscal Alberto Mendivil informó que faltan pruebas para avanzar. 👥⚖️",
+    "copy_instagram": "🔎 Tres adolescentes de La Quiaca liberados.\n🔒 Permanecen bajo restricciones: no acercarse a la víctima, no salir del país y presentarse cada 15 días.\n📅 La investigación sigue en curso.",
+    "hashtags": [
+     "#LaQuiaca",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#AbusoSexual",
+     "#Fiscalía"
+    ],
+    "verificar": [
+     "fecha exacta de la audiencia",
+     "detalle de los elementos probatorios que faltan"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-17-0-0-0-liberan-a-los-adolescentes-acusados-de-abuso-sexual"
+  },
+  "43a980dbc0": {
+   "nota": {
+    "titulo": "Alto Comedero: vecinos retuvieron a mujer que intentó robar una moto",
+    "bajada": "Vecinos del barrio capitalino de Alto Comedero retuvieron a una mujer que, junto a un cómplice, intentó asaltar y robar una motocicleta en la madrugada, entregándola a la policía.",
+    "cuerpo": "En el sector B5 del barrio capitalino de Alto Comedero, durante la madrugada de hace varios días, vecinos llamaron al 911 tras observar a un hombre y una mujer sobre una motocicleta que agredían a una persona que estaba sobre la vereda en la esquina de la avenida Carahuasi y la calle Las Pampitas, con intención de asalto.\n\nLos agentes del Centro de Gestión para la Seguridad Ciudadana de la Unidad Regional 7 llegaron minutos después; el hombre escapó, mientras los vecinos mantuvieron retenida a la mujer hasta la llegada de los uniformados. La motocicleta fue incautada y la sospechosa trasladada a la Seccional 56° junto al vehículo.",
+    "seccion": "policiales",
+    "copy_facebook": "En Alto Comedero, vecinos detuvieron a una mujer que intentó robar una moto mientras su cómplice huía. La policía la recibió y se llevó tanto a la sospechosa como al vehículo. 🚔👥",
+    "copy_instagram": "Alto Comedero, madrugada 🚨\nVecinos alertan al 911 por un asalto en Av. Carahuasi.\nRetienen a la mujer y la entregan a la policía.\nSe incauta la moto.",
+    "hashtags": [
+     "#AltoComedero",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#SeguridadCiudadana"
+    ],
+    "verificar": [
+     "Fecha exacta del hecho (día y hora)",
+     "Identidad y edad de la mujer detenida",
+     "Identidad del hombre que huyó",
+     "Si hubo lesiones en la víctima",
+     "Número de la motocicleta incautada"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-17-0-0-0-vecinos-redujeron-a-una-mujer-que-intento-robar"
+  },
+  "5c58ef4d65": {
+   "nota": {
+    "titulo": "Alto Comedero: presunto asalto a joven en parada de colectivo",
+    "bajada": "Según la denuncia, una joven fue asaltada por presuntos motochorros mientras esperaba el colectivo en la esquina de Valle Grande y La Almona, en Alto Comedero.",
+    "cuerpo": "Alto Comedero, barrio de la capital jujeña, fue el escenario de un presunto asalto mientras una mujer aguardaba el colectivo en la parada de la esquina de la avenida Valle Grande y la calle La Almona.\n\nSegún la denuncia, alrededor de las 8 de la mañana una motocicleta de 110 cc se acercó y dos hombres arrebataron el teléfono y la mochila de la víctima, empujándola al suelo antes de huir en la moto.\n\nMinutos después la afectada se presentó en la Seccional 56° para formalizar la denuncia, aportando la descripción de los presuntos asaltantes y los objetos sustraídos. (Fuente: El Tribuno de Jujuy)",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer fue asaltada por presuntos motochorros en una parada de colectivo de Alto Comedero. Los agresores le arrebataron el móvil y la mochila antes de huir en moto. 🚨👀",
+    "copy_instagram": "🚨 Asalto en Alto Comedero\n👤 Joven atacada en parada de colectivo\n📱 Le robaron el celular y la mochila\n🛵 Los sospechosos huyeron en moto",
+    "hashtags": [
+     "#AltoComedero",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Seguridad",
+     "#Colectivo"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-17-0-0-0-esperaba-el-colectivo-y-fue-asaltada-por-motochorros"
   }
  },
  "offset": 914302279,
@@ -15933,13 +16083,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "anos celebracion examedia jujuy musicas red seis",
-  "examedia foco hoy jujuy ongs sede",
-  "alomias examedia jazz lizarraga lujo niebla velada",
-  "100 afortunado examedia gano millones quini santafesino",
-  "adviento corona examedia",
-  "algo creacion examedia intimo jujuy une",
-  "acuerdos apura presupuesto rosada tribuno",
   "conmemoracion judicial jujeno jujuy poder tribuno",
   "25n eliminacion exigiendo jujuy marcharon tribuno violencia",
   "colectivos jujuy nuevas tarifas tribuno",
@@ -16332,7 +16475,14 @@
   "cruzan exigen gremios morales organizaciones paritarias reales",
   "ascenso asi cambiaron cubas define final horario pase villa zapla",
   "agrotecnicos alumnos ante aviar charla influenza informativa jujuy prevencion",
-  "aproxima argentino diario expectativa interior jornada nuevo torneo"
+  "aproxima argentino diario expectativa interior jornada nuevo torneo",
+  "ascenso confirmado entradas jujuy lanzo momento rival venta zapla",
+  "170 estudiantes finalizaron formacion jujuy palpala profesional tribuno",
+  "captura ejercer examedia genero pedido tenia violencia",
+  "comerciar condenada drogas jujena pareja sinteticas",
+  "abuso acusados adolescentes jujuy liberan sexual tribuno",
+  "intento mujer redujeron robar vecinos",
+  "asaltada colectivo esperaba jujuy motochorros tribuno"
  ],
  "cola_redes": [],
  "manuales": {
