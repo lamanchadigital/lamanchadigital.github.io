@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12116378588546881246",
-  "tag:google.com,2013:googlealerts/feed:14483067159063774451",
-  "tag:google.com,2013:googlealerts/feed:11283228888065253977",
-  "tag:google.com,2013:googlealerts/feed:15956889538991731717",
-  "tag:google.com,2013:googlealerts/feed:2362563151966381974",
-  "tag:google.com,2013:googlealerts/feed:9682448982951035828",
-  "tag:google.com,2013:googlealerts/feed:12152041021871822964",
-  "tag:google.com,2013:googlealerts/feed:2392703982705597950",
   "tag:google.com,2013:googlealerts/feed:10896342532631076888",
   "tag:google.com,2013:googlealerts/feed:4158230562051163193",
   "tag:google.com,2013:googlealerts/feed:12440298745104288202",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:5231811643140500618",
   "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-esperaba-el-colectivo-y-fue-asaltada-por-motochorros",
   "tag:google.com,2013:googlealerts/feed:15586646997133067149",
-  "url:noticiasd.com/argentina/jujuy/palpala/170-palpalenos-egresaron-del-centro-profesional-n-1-y-recibieron-sus-certificados-201348882"
+  "url:noticiasd.com/argentina/jujuy/palpala/170-palpalenos-egresaron-del-centro-profesional-n-1-y-recibieron-sus-certificados-201348882",
+  "tag:google.com,2013:googlealerts/feed:6366075391251245255",
+  "url:quepasajujuy.com.ar/jujuy/se-viene-uno-de-los-cortes-mas-grandes-de-ejesa-10-zonas-afectadas",
+  "tag:google.com,2013:googlealerts/feed:4550255579747580736",
+  "url:quepasajujuy.com.ar/jujuy/a-comprar-velas-viernes-18-de-diciembre-nuevo-corte-de-ejesa",
+  "tag:google.com,2013:googlealerts/feed:4655557468880062716",
+  "url:jujuyaldia.com.ar/2026/12/16/jujuy-conductor-con-206-de-alcohol-en-sangre-choco-contra-un-colectivo-en-alto-comedero",
+  "tag:google.com,2013:googlealerts/feed:1085414625540782575",
+  "url:lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15859,6 +15859,94 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-16-15-32-0-palpala-170-estudiantes-finalizaron-su-formacion-profesional"
+  },
+  "f1b9ac9feb": {
+   "nota": {
+    "titulo": "Corte de energía de EJESA en Palpalá y San Salvador de Jujuy este viernes 18",
+    "bajada": "EJESA realizará trabajos de mantenimiento que dejarán sin suministro eléctrico a varios barrios y localidades el viernes 18 de diciembre.",
+    "cuerpo": "Según informó la empresa EJESA, el viernes 18 de diciembre se efectuarán trabajos de mantenimiento, renovación de instalaciones y mejoras en las líneas de media tensión en San Salvador de Jujuy, Palpalá y diversas localidades de la Puna.\n\nEn San Salvador de Jujuy el barrio Alto Gorriti y calles como Humahuaca, Aguilar y Pueyrredón estarán sin luz de 07:00 a 13:00; en Palpalá el Parque Industrial Snopek y el sector de Antena Radiovisión sufrirán el corte de 06:30 a 11:30; y en la Puna, localidades como Pozo Colorado, Quera y Santa Ana de la Puna enfrentarán la interrupción de 10:00 a 15:00.\n\nEJESA recomienda cargar con anticipación celulares y baterías, desenchufar los artefactos que no sean esenciales y evitar abrir frecuentemente heladeras y freezers para conservar la cadena de frío.\n\nEl suministro se restablecerá de forma automática una vez concluidos los trabajos en cada zona.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 18 de dic., EJESA cortará la energía en más de 10 zonas de Jujuy, entre Palpalá y la Puna. Prepará tu celular y los electrodomésticos para evitar inconvenientes. ⚡🔋",
+    "copy_instagram": "⚡️ Corte de luz programado este viernes 18\nÁreas afectadas: Palpalá (Parque Industrial Snopek), Alto Gorriti y la Puna\nCargá tus dispositivos y desconectá equipos no esenciales.\nEl servicio volverá en cuanto terminen los trabajos.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EJESA",
+     "#CorteDeLuz",
+     "#LaManchaDigital",
+     "#QuePasaJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/se-viene-uno-de-los-cortes-mas-grandes-de-ejesa-10-zonas-afectadas/"
+  },
+  "c41c3c61dd": {
+   "nota": {
+    "titulo": "Corte de luz de EJESA este viernes 18 en Palpalá y más de 10 zonas",
+    "bajada": "EJESA realizará trabajos de mantenimiento que provocarán cortes de energía en Palpalá, San Salvador y varias localidades de la Puna el viernes 18 de diciembre.",
+    "cuerpo": "Este viernes 18 de diciembre la empresa EJESA realizará trabajos de mantenimiento, renovación de instalaciones y mejoras en las líneas de media tensión, lo que obligará a interrumpir temporalmente el suministro eléctrico en varias zonas de la provincia.\n\nEn Palpalá el corte afectará al Parque Industrial Snopek, la zona de Antena Radiovisión y sectores cercanos, con horario estimado de 06:30 a 11:30.\n\nSan Salvador de Jujuy y localidades de la Puna también estarán sin energía; en la capital el barrio Alto Gorriti y calles como Humahuaca y Pueyrredón verán el apagón de 07:00 a 13:00, mientras que en la Puna (Quera, Pozo Colorado, El Moreno, entre otras) el corte será de 10:00 a 15:00.\n\nEJESA recomienda desenchufar los artefactos que no sean esenciales y asegura que el suministro se restablecerá automáticamente al concluir los trabajos.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 18 de diciembre EJESA cortará la energía en Palpalá y más de 10 zonas de Jujuy por trabajos de mantenimiento. Apagón entre 06:30 y 13:00 según la zona. ⚡️🕒",
+    "copy_instagram": "⚡️ Este viernes 18, habrá cortes de luz en Palpalá y otras zonas de Jujuy.\n⏰ Horario en Palpalá: 06:30‑11:30 en el Parque Industrial Snopek.\n🔌 Desenchufá los aparatos no esenciales y esperá la reconexión automática.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EJESA",
+     "#CorteDeLuz",
+     "#LaManchaDigital",
+     "#ServicioPublico",
+     "#Puna"
+    ],
+    "verificar": [
+     "Confirmar si los horarios anunciados sufren cambios de última hora antes del corte"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/a-comprar-velas-viernes-18-de-diciembre-nuevo-corte-de-ejesa/"
+  },
+  "a94a300758": {
+   "nota": {
+    "titulo": "Alto Comedero, Jujuy: conductor ebrio chocó contra colectivo interurbano",
+    "bajada": "Un conductor con 2,06 g/l de alcohol en sangre perdió el control y colisionó contra un colectivo Jujuy‑Palpalá en la RN‑66, sin que se registren heridos.",
+    "cuerpo": "El domingo alrededor de las 23:20, el 911 recibió una llamada por un choque entre un Ford Fiesta Kinetic y un colectivo Mercedes Benz del servicio interurbano Jujuy‑Palpalá, en la colectora norte‑sur de la Ruta Nacional 66, en el barrio Alto Comedero.\n\nSegún el conductor del colectivo, el automovilista se quedó dormido, perdió el control y cruzó de carril, provocando el impacto. Ambos vehículos presentaron daños materiales, pero no se registraron personas heridas.\n\nLos efectivos de Seguridad Vial realizaron pruebas de alcoholemia; el conductor del Ford Fiesta mostró 2,06 g/l de alcohol en sangre, mientras que el del colectivo dio negativo.\n\nSe constató que el automovilista circulaba sin licencia y sin la patente visible, por lo que se le realizaron actas contravencionales y fue trasladado a la Seccional 33° hasta recuperarse.\n\nEl personal del SAME asistió en el lugar y confirmó que ninguno de los conductores presentaba lesiones.",
+    "seccion": "policiales",
+    "copy_facebook": "Un Ford Fiesta sin licencia y con 2,06 g/l de alcohol en sangre chocó contra un colectivo interurbano en la RN‑66, Alto Comedero. Afortunadamente no hubo heridos. 🚔👮‍♂️",
+    "copy_instagram": "🚗💨 Conductor ebrio perdió el control en Alto Comedero\nImpactó contra un colectivo Jujuy‑Palpalá sin heridos\nFue detenido y llevado a la Seccional 33°\nRecordá no manejar bajo los efectos del alcohol",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltoComedero",
+     "#LaManchaDigital",
+     "#SeguridadVial",
+     "#Tránsito"
+    ],
+    "verificar": [
+     "Falta confirmar la edad del conductor del Ford Fiesta",
+     "No se indica si se aplicó sanción administrativa adicional por la alcoholemia"
+    ]
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/16/jujuy-conductor-con-206-de-alcohol-en-sangre-choco-contra-un-colectivo-en-alto-comedero/"
+  },
+  "8891841d1c": {
+   "nota": {
+    "titulo": "Cutral Co, Neuquén: Alianza enfrenta 650 km de viaje en la final del Regional Amateur",
+    "bajada": "Alianza de Cutral Co deberá recorrer unos 650 km para jugar la final, una de las mayores desventajas logísticas del torneo.",
+    "cuerpo": "Alianza de Cutral Co llega a la última instancia del Regional Amateur y se medirá contra Huracán de Ingeniero White en una final que se jugará el próximo domingo en cancha neutral, según informó LM Neuquén.\n\nEl equipo de Cutral Co tendrá que desplazarse aproximadamente 650 km hasta Santa Rosa, mientras que su rival recorrerá solo 328 km, lo que implica una diferencia de 322 km en la logística de ambos clubes.\n\nEn los otros tres cruces del ascenso, las distancias también varían: Altos Hornos Zapla viajará 452 km desde Palpalá a Santiago del Estero, y Villa Cubas 233 km; el duelo entre Pacífico de Alvear y Academia Mascherano tiene la brecha más reducida, de 74 km.\n\nAdemás, las finales contarían con una única transmisión oficial a cargo de LPF Play, lo que permitirá que los aficionados vean los partidos de forma gratuita, pero excluye a las productoras regionales que acompañaron la competencia durante la temporada.\n\nEsta situación plantea dos desafíos para los equipos del interior: la carga de organizar viajes extensos y la pérdida de cobertura mediática local en el momento de mayor exposición del torneo.",
+    "seccion": "deportes",
+    "copy_facebook": "Alianza de Cutral Co tendrá que viajar 650 km hasta Santa Rosa para disputar la final del Regional Amateur, una de las mayores brechas de distancia del certamen. La transmisión será exclusiva de LPF Play y será gratuita para el público, pero dejará fuera a los medios locales. ⚽🚍",
+    "copy_instagram": "Alianza de Cutral Co → final en Santa Rosa (650 km) 🛣️\nViaje mucho más largo que el de Huracán de Ingeniero White (328 km).\nTransmisión gratis en LPF Play, pero sin medios regionales. 📺",
+    "hashtags": [
+     "#CutralCo",
+     "#Neuquén",
+     "#RegionalAmateur",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#Palpalá"
+    ],
+    "verificar": [
+     "Verificar si la transmisión será realmente gratuita para el público según la AFA"
+    ]
+   },
+   "fuente": "https://www.lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340"
   }
  },
  "offset": 914302289,
@@ -15975,10 +16063,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "25n eliminacion exigiendo jujuy marcharon tribuno violencia",
-  "colectivos jujuy nuevas tarifas tribuno",
-  "alcoholemia alto choque comedero confirman expediente fatal negativa",
-  "acto ate frente jujuy lanzamiento participo provincia sindicatos unidos",
   "convirtio diablo ella estrangular jujeno nego pareja pidio plata quiso",
   "buscada demoraron dia durante jujuy justicia mujer operativo palpala",
   "maquetas museos noche palpala suma testimonios veteranos",
@@ -16374,7 +16458,11 @@
   "abuso acusados adolescentes jujuy liberan sexual tribuno",
   "intento mujer redujeron robar vecinos",
   "asaltada colectivo esperaba jujuy motochorros tribuno",
-  "170 centro certificados egresaron palpalenos profesional recibieron"
+  "170 centro certificados egresaron palpalenos profesional recibieron",
+  "afectadas cortes ejesa grandes jujuy manana pasa uno viene zonas",
+  "afecta comprar corte diciembre ejesa nuevo velas viernes zonas",
+  "alcohol alto choco colectivo comedero conductor contra jujuy sangre",
+  "alianza cutral distancias finales neuquen perjudicados"
  ],
  "cola_redes": [],
  "manuales": {
