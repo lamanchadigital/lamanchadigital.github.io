@@ -16334,25 +16334,7 @@
   "agrotecnicos alumnos ante aviar charla influenza informativa jujuy prevencion",
   "aproxima argentino diario expectativa interior jornada nuevo torneo"
  ],
- "cola_redes": [
-  {
-   "titulo": "El tiempo en Palpalá: jueves 17 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-17-clima.jpg",
-   "copy_facebook": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%",
-   "copy_instagram": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16689,7 +16671,7 @@
  },
  "resumen_redes": "2026-12-16",
  "ig_dia": {
-  "fecha": "2026-12-16",
-  "n": 6
+  "fecha": "2026-12-17",
+  "n": 1
  }
 }
