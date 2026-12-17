@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:2102349732449262222",
-  "tag:google.com,2013:googlealerts/feed:15569299190873969936",
   "tag:google.com,2013:googlealerts/feed:12116378588546881246",
   "tag:google.com,2013:googlealerts/feed:14483067159063774451",
   "tag:google.com,2013:googlealerts/feed:11283228888065253977",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:2596313535099592593",
   "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-vecinos-redujeron-a-una-mujer-que-intento-robar",
   "tag:google.com,2013:googlealerts/feed:5231811643140500618",
-  "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-esperaba-el-colectivo-y-fue-asaltada-por-motochorros"
+  "url:eltribunodejujuy.com/policiales/2026-12-17-0-0-0-esperaba-el-colectivo-y-fue-asaltada-por-motochorros",
+  "tag:google.com,2013:googlealerts/feed:15586646997133067149",
+  "url:noticiasd.com/argentina/jujuy/palpala/170-palpalenos-egresaron-del-centro-profesional-n-1-y-recibieron-sus-certificados-201348882"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15859,6 +15859,29 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-16-15-32-0-palpala-170-estudiantes-finalizaron-su-formacion-profesional"
+  },
+  "92ca55b506": {
+   "nota": {
+    "titulo": "170 egresados del Centro Profesional N° 1 se graduaron en Palpalá",
+    "bajada": "El Centro de Formación Profesional Municipal entregó certificados a 170 residentes de Palpalá y anunció un Ecocanje navideño para mañana.",
+    "cuerpo": "El pasado viernes 17 de diciembre se celebró en el casino “General San Martín” la entrega de certificados a 170 personas que concluyeron el ciclo lectivo del Centro de Formación Profesional Municipal, con la presencia del intendente Rubén Eduardo Rivarola.\n\nDurante el año jóvenes y adultos de la ciudad participaron en cursos de oficios variados, combinando clases teóricas con prácticas profesionalizantes y actividades solidarias, con el objetivo de fortalecer saberes y facilitar la inserción laboral.\n\nAl finalizar el acto, el intendente felicitó a los egresados, al cuerpo docente y a las familias, y reiteró el compromiso municipal de mantener una capacitación gratuita y de calidad para los vecinos.\n\nEl balance del año, según la organización, confirma que la política de formación laboral tiene un impacto positivo en el desarrollo de Palpalá, al impulsar la generación de empleo y el emprendimiento.\n\nEn paralelo, el Área de Medio Ambiente anunció que mañana, 18 de diciembre, de 9 a 12, se realizará en las galerías del Centro Cívico una jornada de Ecocanje navideño, donde los vecinos podrán entregar botellas y latas para la confección de adornos.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 17 de diciembre, 170 palpaleños recibieron su certificado del Centro Profesional N° 1 en el casino General San Martín. El intendente Rubén Eduardo Rivarola renovó el compromiso de ofrecer capacitación gratuita y de calidad. Mañana se realizará un Ecocanje navideño en el Centro Cívico. 🎄♻️",
+    "copy_instagram": "🎓 170 vecinos se graduaron del Centro Profesional N° 1.\n🤝 El intendente Rivarola confirmó la formación gratuita.\n♻️ Mañana, Ecocanje navideño en el Centro Cívico.\n¡Participá!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FormaciónProfesional",
+     "#Ecocanje",
+     "#CapacitaciónGratuita"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta y horario del Ecocanje anunciado (mañana según el artículo).",
+     "Verificar el número de docentes y familias mencionados en el acto."
+    ]
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/170-palpalenos-egresaron-del-centro-profesional-n-1-y-recibieron-sus-certificados-201348882"
   }
  },
  "offset": 914302286,
@@ -15975,7 +15998,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "conmemoracion judicial jujeno jujuy poder tribuno",
   "25n eliminacion exigiendo jujuy marcharon tribuno violencia",
   "colectivos jujuy nuevas tarifas tribuno",
   "alcoholemia alto choque comedero confirman expediente fatal negativa",
@@ -16374,7 +16396,8 @@
   "comerciar condenada drogas jujena pareja sinteticas",
   "abuso acusados adolescentes jujuy liberan sexual tribuno",
   "intento mujer redujeron robar vecinos",
-  "asaltada colectivo esperaba jujuy motochorros tribuno"
+  "asaltada colectivo esperaba jujuy motochorros tribuno",
+  "170 centro certificados egresaron palpalenos profesional recibieron"
  ],
  "cola_redes": [],
  "manuales": {
