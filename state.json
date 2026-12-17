@@ -15819,7 +15819,7 @@
    "fuente": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
   }
  },
- "offset": 914302278,
+ "offset": 914302279,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 8,
@@ -16334,7 +16334,25 @@
   "agrotecnicos alumnos ante aviar charla influenza informativa jujuy prevencion",
   "aproxima argentino diario expectativa interior jornada nuevo torneo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: jueves 17 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-17-clima.jpg",
+   "copy_facebook": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%",
+   "copy_instagram": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16663,23 +16681,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261217": {
-   "titulo": "El tiempo en Palpalá: jueves 17 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-17-clima.jpg",
-   "copy_facebook": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%",
-   "copy_instagram": "☁️ Buenos días, Palpalá. Así viene el tiempo hoy, jueves 17 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo nublado\n☔ Probabilidad de lluvia: 45%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
