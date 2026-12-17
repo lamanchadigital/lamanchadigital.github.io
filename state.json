@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13770587193491479594",
-  "tag:google.com,2013:googlealerts/feed:12342181775980634038",
-  "tag:google.com,2013:googlealerts/feed:3624251527246173004",
-  "tag:google.com,2013:googlealerts/feed:14860902979127502859",
-  "tag:google.com,2013:googlealerts/feed:9160581685336244416",
-  "tag:google.com,2013:googlealerts/feed:10425049180183185973",
   "tag:google.com,2013:googlealerts/feed:5943076027981969886",
   "tag:google.com,2013:googlealerts/feed:3498339851417291345",
   "tag:google.com,2013:googlealerts/feed:4693294277682736138",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:14911159624911341228",
   "url:somosjujuy.com.ar/deportes/zapla-vive-semana-mas-importante-ano-trabajo-puertas-cerradas-rival-veremos-sueno-ascenso-federal-a-n128731",
   "tag:google.com,2013:googlealerts/feed:8778105473583844177",
-  "url:elexpresodejujuy.com.ar/contenido/22543/gremios-y-organizaciones-exigen-paritarias-reales-y-cruzan-a-morales-por-su-regr"
+  "url:elexpresodejujuy.com.ar/contenido/22543/gremios-y-organizaciones-exigen-paritarias-reales-y-cruzan-a-morales-por-su-regr",
+  "tag:google.com,2013:googlealerts/feed:14531264947128690279",
+  "url:quepasasalta.com.ar/tiro-libre/final-por-el-ascenso-cambiaron-el-horario-de-zapla-vs-villa-cubas-y-asi-se-define-el-pase",
+  "tag:google.com,2013:googlealerts/feed:5270270879536003026",
+  "url:argentina.gob.ar/noticias/jujuy-charla-informativa-para-la-prevencion-de-la-influenza-aviar-ante-alumnos-agrotecnicos",
+  "tag:google.com,2013:googlealerts/feed:3328692460688709972",
+  "url:diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15772,6 +15772,71 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-vive-semana-mas-importante-ano-trabajo-puertas-cerradas-rival-veremos-sueno-ascenso-federal-a-n128731"
+  },
+  "2bbbcf72a3": {
+   "nota": {
+    "titulo": "Palpalá: Zapla define su pase al Federal A en Santiago del Estero",
+    "bajada": "El partido único entre Altos Hornos Zapla y Sportivo Villa Cubas se jugará este domingo 20 de diciembre a las 18 hs, con posible definición por penales.",
+    "cuerpo": "La final por el ascenso al Torneo Federal A 2027 entre Altos Hornos Zapla, de Palpalá, y Sportivo Villa Cubas de Catamarca, se jugará en la cancha de Unión de Santiago del Estero.\n\nLa hora del encuentro fue modificada por la policía santiagueña, pasando de las 20:00 a las 18:00, y se mantendrá como partido único.\n\nSi el marcador está igualado al término del tiempo reglamentario, el ascenso se decidirá en una tanda de penales; el ganador sube al Federal A 2027 y el perdedor irá al nuevo Torneo Argentino del Interior 2027.\n\nEl cruce se confirmó tras la sanción del Tribunal de Disciplina del Consejo Federal a General Paz Juniors, que perdió su partido contra Villa Cubas y fue multado y tuvo su estadio clausurado.\n\nLos boletos se pueden comprar en la web oficial del club y retirar con código QR en la Secretaría de Zapla o en el hotel de la delegación en Santiago; la transmisión será exclusiva por LPF Play.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla y Villa Cubas definirán el ascenso al Federal A 2027 este domingo en Santiago del Estero. El horario se adelantó a las 18:00 por disposición policial y, de empatar, se decidirá por penales. 🎟️📺",
+    "copy_instagram": "⚽️ Altos Hornos Zapla vs Villa Cubas, domingo 20/12 a las 18:00.\n🕕 Partido único en Santiago del Estero, posible tanda de penales.\nEntradas en la web del club y transmisión por LPF Play.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#FederalA",
+     "#Zapla",
+     "#VillaCubas",
+     "#SantiagoDelEstero",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/final-por-el-ascenso-cambiaron-el-horario-de-zapla-vs-villa-cubas-y-asi-se-define-el-pase/"
+  },
+  "c5835532b7": {
+   "nota": {
+    "titulo": "Charla de prevención de influenza aviar en Palpalá, Jujuy",
+    "bajada": "El SENASA llevó a la Escuela Provincial Agrotécnica N.º 1 de El Brete una charla sobre la influenza aviar para alumnos y docentes.",
+    "cuerpo": "Agentes del SENASA visitaron la Escuela Provincial Agrotécnica N.º 1 de El Brete, en el departamento Palpalá, para brindar información sobre la influenza aviar, enfermedad que afecta aves domésticas y silvestres.\n\nEn la charla se mostró una infografía con características del virus, vías de transmisión, síntomas y medidas de manejo, higiene y bioseguridad para evitar su introducción en granjas y traspatios.\n\nSe enfatizó la necesidad de avisar al SENASA de forma inmediata ante sospechas de aves enfermas, indicando los canales de notificación: oficinas, teléfono (11) 5700‑5704, WhatsApp, email y formulario web.\n\nTambién se explicaron los requisitos para inscribirse en el Registro Nacional Sanitario del Productor Agropecuario (RENSPA), que agrupa a todos los productores del sector agropecuario.\n\nLos estudiantes de 2°, 4° y 6° año y sus docentes participaron activamente con preguntas, conscientes de que muchas familias de la zona crían aves y que la información sanitaria es clave para la comunidad.",
+    "seccion": "sociedad",
+    "copy_facebook": "Alumnos y docentes de la Escuela Agrotécnica N.º 1 de El Brete recibieron una charla del SENASA sobre la prevención de la influenza aviar. Se entregaron pautas de bioseguridad y se recordó cómo notificar casos sospechosos. 🐔📞",
+    "copy_instagram": "📚 Charla del SENASA en la escuela Agrotécnica N.º 1 de El Brete (Palpalá).\n🔍 Se explicaron riesgos y medidas contra la influenza aviar.\n👩‍🌾👨‍🌾 Alumnos y docentes aprendieron a notificar y a inscribirse en el RENSPA.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SENASA",
+     "#InfluenzaAviar",
+     "#Agropecuaria"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.argentina.gob.ar/noticias/jujuy-charla-informativa-para-la-prevencion-de-la-influenza-aviar-ante-alumnos-agrotecnicos"
+  },
+  "d01886a918": {
+   "nota": {
+    "titulo": "Palpalá se suma al nuevo Torneo Argentino del Interior 2027",
+    "bajada": "El Torneo Argentino del Interior, la nueva cuarta categoría de la AFA, arrancará en 2027 con 64 equipos, entre ellos Altos Hornos Zapla de Palpalá.",
+    "cuerpo": "El 2027 llega con una novedad importante para el fútbol del interior: la puesta en marcha del Torneo Argentino del Interior, que será la cuarta categoría de la Asociación del Fútbol Argentino (AFA) para los clubes indirectamente afiliados.\n\nHasta el momento se confirmaron ocho equipos: cuatro descendidos del Torneo Federal A (Santamarina de Tandil, Sarmiento de Resistencia, Sol de Mayo de Viedma y Tucumán Central de San Miguel de Tucumán) y dos provenientes del Torneo Regional Federal Amateur, entre los que destaca Altos Hornos Zapla de Palpalá.\n\nLa competencia se organizará en ocho regiones de ocho clubes cada una, agrupadas en cuatro zonas de 16 equipos. Se disputará un sistema de todos contra todos dentro de cada zona y, posteriormente, se jugarán los playoffs. El torneo tendrá una duración de abril a noviembre, con seis ascensos al Federal A 2028 y dieciséis descensos al Regional Federal Amateur 2028.\n\nEl certamen será semiprofesional y se estudia la obligatoriedad de al menos cuatro contratos profesionales registrados en la AFA para cada club.\n\nPara los equipos del interior, y en particular para Palpalá, el nuevo torneo representa una oportunidad de crecimiento y visibilidad a nivel nacional.",
+    "seccion": "deportes",
+    "copy_facebook": "El Torneo Argentino del Interior arranca en 2027 y será la nueva cuarta categoría de la AFA. Altos Hornos Zapla de Palpalá ya asegura su lugar entre los 64 equipos. ⚽️📅",
+    "copy_instagram": "🟢 Nuevo torneo para el interior llega en 2027\n📍 Altos Hornos Zapla representará a Palpalá\n64 equipos competirán de abril a noviembre\n¡Vamos a por el ascenso!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#TorneoArgentinoDelInterior",
+     "#AFA",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta confirmar la fecha exacta de inicio del torneo dentro de abril",
+     "No se ha definido el número mínimo de contratos profesionales obligatorios para los clubes"
+    ]
+   },
+   "fuente": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
   }
  },
  "offset": 914302271,
@@ -15888,9 +15953,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "aumentar boleto bolsillo capital colectivos golpe jujuy momento vuelve",
-  "accidente diario dificil eduardo juan palpala panorama recuperacion villarroel",
-  "detenido esposa estrangular intento jujuy tribuno",
   "anos celebracion examedia jujuy musicas red seis",
   "examedia foco hoy jujuy ongs sede",
   "alomias examedia jazz lizarraga lujo niebla velada",
@@ -16287,7 +16349,10 @@
   "anos condenaron dos inmediaciones narcomenudeo personas prision seis",
   "casa chicos donde jujuy navidena queda quieren todos ver",
   "ano cerradas importante jujuy puertas rival semana somos trabajo vive zapla",
-  "cruzan exigen gremios morales organizaciones paritarias reales"
+  "cruzan exigen gremios morales organizaciones paritarias reales",
+  "ascenso asi cambiaron cubas define final horario pase villa zapla",
+  "agrotecnicos alumnos ante aviar charla influenza informativa jujuy prevencion",
+  "aproxima argentino diario expectativa interior jornada nuevo torneo"
  ],
  "cola_redes": [],
  "manuales": {
