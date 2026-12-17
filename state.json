@@ -15795,26 +15795,6 @@
    },
    "fuente": "https://www.quepasasalta.com.ar/tiro-libre/final-por-el-ascenso-cambiaron-el-horario-de-zapla-vs-villa-cubas-y-asi-se-define-el-pase/"
   },
-  "c5835532b7": {
-   "nota": {
-    "titulo": "Charla de prevención de influenza aviar en Palpalá, Jujuy",
-    "bajada": "El SENASA llevó a la Escuela Provincial Agrotécnica N.º 1 de El Brete una charla sobre la influenza aviar para alumnos y docentes.",
-    "cuerpo": "Agentes del SENASA visitaron la Escuela Provincial Agrotécnica N.º 1 de El Brete, en el departamento Palpalá, para brindar información sobre la influenza aviar, enfermedad que afecta aves domésticas y silvestres.\n\nEn la charla se mostró una infografía con características del virus, vías de transmisión, síntomas y medidas de manejo, higiene y bioseguridad para evitar su introducción en granjas y traspatios.\n\nSe enfatizó la necesidad de avisar al SENASA de forma inmediata ante sospechas de aves enfermas, indicando los canales de notificación: oficinas, teléfono (11) 5700‑5704, WhatsApp, email y formulario web.\n\nTambién se explicaron los requisitos para inscribirse en el Registro Nacional Sanitario del Productor Agropecuario (RENSPA), que agrupa a todos los productores del sector agropecuario.\n\nLos estudiantes de 2°, 4° y 6° año y sus docentes participaron activamente con preguntas, conscientes de que muchas familias de la zona crían aves y que la información sanitaria es clave para la comunidad.",
-    "seccion": "sociedad",
-    "copy_facebook": "Alumnos y docentes de la Escuela Agrotécnica N.º 1 de El Brete recibieron una charla del SENASA sobre la prevención de la influenza aviar. Se entregaron pautas de bioseguridad y se recordó cómo notificar casos sospechosos. 🐔📞",
-    "copy_instagram": "📚 Charla del SENASA en la escuela Agrotécnica N.º 1 de El Brete (Palpalá).\n🔍 Se explicaron riesgos y medidas contra la influenza aviar.\n👩‍🌾👨‍🌾 Alumnos y docentes aprendieron a notificar y a inscribirse en el RENSPA.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#SENASA",
-     "#InfluenzaAviar",
-     "#Agropecuaria"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.argentina.gob.ar/noticias/jujuy-charla-informativa-para-la-prevencion-de-la-influenza-aviar-ante-alumnos-agrotecnicos"
-  },
   "d01886a918": {
    "nota": {
     "titulo": "Palpalá se suma al nuevo Torneo Argentino del Interior 2027",
@@ -15839,7 +15819,7 @@
    "fuente": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
   }
  },
- "offset": 914302271,
+ "offset": 914302274,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 8,
@@ -15924,7 +15904,7 @@
   "assets/fondos/policiales/images (3).jpg": 8,
   "assets/fondos/policiales/images.jpg": 8,
   "assets/fondos/policiales/images (5).jpg": 8,
-  "assets/fondos/sociedad/images (6).jpg": 8,
+  "assets/fondos/sociedad/images (6).jpg": 9,
   "assets/fondos/policiales/images (4).jpg": 8,
   "assets/fondos/deportes/images (6).jpg": 5,
   "assets/fondos/resumen/images (1).jpg": 21,
@@ -16354,7 +16334,25 @@
   "agrotecnicos alumnos ante aviar charla influenza informativa jujuy prevencion",
   "aproxima argentino diario expectativa interior jornada nuevo torneo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Charla de prevención de influenza aviar en Palpalá, Jujuy",
+   "url": "https://lamanchadigital.github.io/2026/12/16/charla-de-prevencion-de-influenza-aviar-en-palpala-jujuy-bd8d.html",
+   "imagen": "/assets/placas/2026-12-16-charla-de-prevencion-de-influenza-aviar-en-palpala-jujuy-bd8d.jpg",
+   "copy_facebook": "Alumnos y docentes de la Escuela Agrotécnica N.º 1 de El Brete recibieron una charla del SENASA sobre la prevención de la influenza aviar. Se entregaron pautas de bioseguridad y se recordó cómo notificar casos sospechosos. 🐔📞",
+   "copy_instagram": "📚 Charla del SENASA en la escuela Agrotécnica N.º 1 de El Brete (Palpalá).\n🔍 Se explicaron riesgos y medidas contra la influenza aviar.\n👩‍🌾👨‍🌾 Alumnos y docentes aprendieron a notificar y a inscribirse en el RENSPA.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#SENASA",
+    "#InfluenzaAviar",
+    "#Agropecuaria"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
