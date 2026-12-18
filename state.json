@@ -16015,57 +16015,9 @@
     ]
    },
    "fuente": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-la-falla-en-un-solo-punto-dejo-sin-luz-a-cinco-provincias"
-  },
-  "dd7a0fa0fc": {
-   "nota": {
-    "titulo": "La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína",
-    "bajada": "Según El Tribuno, la defensa alega que la cocaína se cargó en Buenos Aires y no fue detectada en los controles de la aduana de La Quiaca.",
-    "cuerpo": "En La Quiaca, Jujuy, la causa que investiga el envío de medio milón de kilos de cocaína ocultos en un torno mecánico sigue generando controversia. El abogado Sergio Alejandro Heredia, que representa al despachante Carlos Giacoppo y al importador Ulises Matías Cura, sostiene que la aduana de La Quiaca ocultó información clave y que la droga fue introducida en el torno una vez que llegó a Buenos Aires.\n\nHeredia asegura que la máquina permaneció dos días bajo control en la aduana de La Quiaca, con inspecciones exhaustivas que no detectaron rastros de droga, y que esos resultados no fueron comunicados a la justicia porteña. Además, denuncia que un funcionario aduanero habría pedido US$20.000 para aportar pruebas que favorecieran a sus defendidos.\n\nEl caso, que ya provocó allanamientos en Jujuy, sigue bajo investigación y la defensa ha impulsado una pesquisa paralela en Perú para esclarecer el origen del torno. (Según El Tribuno)",
-    "seccion": "policiales",
-    "copy_facebook": "La defensa del despachante y del importador asegura que la cocaína se cargó en Buenos Aires, no en La Quiaca. El caso del torno con 500 kg de droga sigue en disputa. 🚨🔍",
-    "copy_instagram": "🔎 Polémica en La Quiaca: torno con 500 kg de cocaína\n⚖️ Defensa dice que la droga se introdujo en Buenos Aires\n🛃 Aduana de Jujuy habría descartado droga en inspecciones",
-    "hashtags": [
-     "#LaQuiaca",
-     "#Jujuy",
-     "#Policiales",
-     "#Cocaína",
-     "#LaManchaDigital",
-     "#Argentina"
-    ],
-    "verificar": [
-     "Confirmar si la aduana de La Quiaca emitió un informe oficial sin detección de droga",
-     "Verificar la supuesta petición de US$20.000 al funcionario aduanero",
-     "Corroborar la diferencia de base del torno entre las fotos de La Quiaca y España"
-    ]
-   },
-   "fuente": "https://www.eltribuno.com/policiales/2026-12-18-0-0-0-probable-giro-en-la-causa-del-torno-cargado-con-500-kilos-de-cocaina"
-  },
-  "bafcc7926d": {
-   "nota": {
-    "titulo": "San Salvador de Jujuy: imputan a un joven de 18 años por presunto abuso sexual",
-    "bajada": "Según la Fiscalía Especializada en Niños, el joven de 18 años fue imputado por presunto abuso sexual y otros delitos contra una adolescente de 15‑16 años en la capital provincial.",
-    "cuerpo": "El Ministerio Público de la Acusación investiga hechos de vulneración de la integridad física y sexual de una adolescente ocurridos en San Salvador de Jujuy, cuando ambos eran menores.\n\nEl joven, de 18 años, fue imputado por abuso sexual con acceso carnal reiterado, amenazas coactivas, privación ilegítima de la libertad agravada en contexto de violencia de género y producción de representaciones sexuales explícitas de una menor, todo en concurso real. La jueza de Menores, María Hinojo, ordenó prisión preventiva por 30 días mientras se completan los análisis técnicos de teléfonos y una computadora.\n\nLa Fiscalía continúa con la investigación y el análisis de pruebas pendientes para avanzar en el esclarecimiento de los hechos.",
-    "seccion": "policiales",
-    "copy_facebook": "Un joven de 18 años fue imputado en San Salvador de Jujuy por presunto abuso sexual a una adolescente. La jueza decretó prisión preventiva por 30 días mientras se siguen analizando pruebas. ⚖️🔎",
-    "copy_instagram": "Joven de 18 años imputado por presunto abuso sexual en la capital.\nSe ordenó prisión preventiva de 30 días.\nLa investigación sigue en curso.\n⚖️ #Jujuy",
-    "hashtags": [
-     "#SanSalvadorDeJujuy",
-     "#Jujuy",
-     "#Policiales",
-     "#LaManchaDigital",
-     "#AbusoSexual",
-     "#Niñez",
-     "#Justicia"
-    ],
-    "verificar": [
-     "Confirmar si la prisión preventiva será renovada después de los 30 días",
-     "Verificar resultados del análisis forense de los dispositivos electrónicos"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-18-0-0-0-imputaron-a-un-joven-por-abuso-y-agresiones"
   }
  },
- "offset": 914302298,
+ "offset": 914302302,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 9,
@@ -16128,7 +16080,7 @@
   "assets/fondos/cultura/cultura1.jpg": 3,
   "assets/fondos/sociedad/montaña2.jpg": 1,
   "assets/fondos/sociedad/escuela3.jpg": 2,
-  "assets/fondos/policiales/policía7.jpg": 8,
+  "assets/fondos/policiales/policía7.jpg": 9,
   "assets/fondos/cultura/cultura4.jpg": 3,
   "assets/fondos/policiales/policía.jpg": 3,
   "assets/fondos/politica/politica1.jpg": 5,
@@ -16151,7 +16103,7 @@
   "assets/fondos/policiales/images.jpg": 8,
   "assets/fondos/policiales/images (5).jpg": 9,
   "assets/fondos/sociedad/images (6).jpg": 9,
-  "assets/fondos/policiales/images (4).jpg": 8,
+  "assets/fondos/policiales/images (4).jpg": 9,
   "assets/fondos/deportes/images (6).jpg": 5,
   "assets/fondos/resumen/images (1).jpg": 22,
   "assets/fondos/deportes/images (3).jpg": 6,
@@ -16580,7 +16532,43 @@
   "500 cargado causa cocaina giro kilos probable torno tribuno",
   "abuso agresiones imputaron joven jujuy tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "San Salvador de Jujuy: imputan a un joven de 18 años por presunto abuso sexual",
+   "url": "https://lamanchadigital.github.io/2026/12/18/san-salvador-de-jujuy-imputan-a-un-joven-de-18-anos-por-pres-e0c8.html",
+   "imagen": "/assets/placas/2026-12-18-san-salvador-de-jujuy-imputan-a-un-joven-de-18-anos-por-pres-e0c8.jpg",
+   "copy_facebook": "Un joven de 18 años fue imputado en San Salvador de Jujuy por presunto abuso sexual a una adolescente. La jueza decretó prisión preventiva por 30 días mientras se siguen analizando pruebas. ⚖️🔎",
+   "copy_instagram": "Joven de 18 años imputado por presunto abuso sexual en la capital.\nSe ordenó prisión preventiva de 30 días.\nLa investigación sigue en curso.\n⚖️ #Jujuy",
+   "hashtags": [
+    "#SanSalvadorDeJujuy",
+    "#Jujuy",
+    "#Policiales",
+    "#LaManchaDigital",
+    "#AbusoSexual",
+    "#Niñez",
+    "#Justicia"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína",
+   "url": "https://lamanchadigital.github.io/2026/12/18/la-quiaca-jujuy-posible-giro-en-la-causa-del-torno-con-500-k-94c8.html",
+   "imagen": "/assets/placas/2026-12-18-la-quiaca-jujuy-posible-giro-en-la-causa-del-torno-con-500-k-94c8.jpg",
+   "copy_facebook": "La defensa del despachante y del importador asegura que la cocaína se cargó en Buenos Aires, no en La Quiaca. El caso del torno con 500 kg de droga sigue en disputa. 🚨🔍",
+   "copy_instagram": "🔎 Polémica en La Quiaca: torno con 500 kg de cocaína\n⚖️ Defensa dice que la droga se introdujo en Buenos Aires\n🛃 Aduana de Jujuy habría descartado droga en inspecciones",
+   "hashtags": [
+    "#LaQuiaca",
+    "#Jujuy",
+    "#Policiales",
+    "#Cocaína",
+    "#LaManchaDigital",
+    "#Argentina"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
