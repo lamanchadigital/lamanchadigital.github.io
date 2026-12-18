@@ -16532,43 +16532,7 @@
   "500 cargado causa cocaina giro kilos probable torno tribuno",
   "abuso agresiones imputaron joven jujuy tribuno"
  ],
- "cola_redes": [
-  {
-   "titulo": "San Salvador de Jujuy: imputan a un joven de 18 años por presunto abuso sexual",
-   "url": "https://lamanchadigital.github.io/2026/12/18/san-salvador-de-jujuy-imputan-a-un-joven-de-18-anos-por-pres-e0c8.html",
-   "imagen": "/assets/placas/2026-12-18-san-salvador-de-jujuy-imputan-a-un-joven-de-18-anos-por-pres-e0c8.jpg",
-   "copy_facebook": "Un joven de 18 años fue imputado en San Salvador de Jujuy por presunto abuso sexual a una adolescente. La jueza decretó prisión preventiva por 30 días mientras se siguen analizando pruebas. ⚖️🔎",
-   "copy_instagram": "Joven de 18 años imputado por presunto abuso sexual en la capital.\nSe ordenó prisión preventiva de 30 días.\nLa investigación sigue en curso.\n⚖️ #Jujuy",
-   "hashtags": [
-    "#SanSalvadorDeJujuy",
-    "#Jujuy",
-    "#Policiales",
-    "#LaManchaDigital",
-    "#AbusoSexual",
-    "#Niñez",
-    "#Justicia"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína",
-   "url": "https://lamanchadigital.github.io/2026/12/18/la-quiaca-jujuy-posible-giro-en-la-causa-del-torno-con-500-k-94c8.html",
-   "imagen": "/assets/placas/2026-12-18-la-quiaca-jujuy-posible-giro-en-la-causa-del-torno-con-500-k-94c8.jpg",
-   "copy_facebook": "La defensa del despachante y del importador asegura que la cocaína se cargó en Buenos Aires, no en La Quiaca. El caso del torno con 500 kg de droga sigue en disputa. 🚨🔍",
-   "copy_instagram": "🔎 Polémica en La Quiaca: torno con 500 kg de cocaína\n⚖️ Defensa dice que la droga se introdujo en Buenos Aires\n🛃 Aduana de Jujuy habría descartado droga en inspecciones",
-   "hashtags": [
-    "#LaQuiaca",
-    "#Jujuy",
-    "#Policiales",
-    "#Cocaína",
-    "#LaManchaDigital",
-    "#Argentina"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16906,6 +16870,6 @@
  "resumen_redes": "2026-12-17",
  "ig_dia": {
   "fecha": "2026-12-18",
-  "n": 4
+  "n": 6
  }
 }
