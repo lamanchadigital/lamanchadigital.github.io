@@ -15947,26 +15947,6 @@
    },
    "fuente": "https://las24horasdejujuy.com.ar/agenda-cultural-siete-localidades-jujenas-ofreceran-actividades-del-18-al-21-de-diciembre/"
   },
-  "b4b9c0f5dd": {
-   "nota": {
-    "titulo": "Palpalá y zonas de Jujuy: cortes de luz programados este viernes",
-    "bajada": "Este viernes 18 de diciembre EJESA realizará cortes programados en Palpalá, San Salvador y la Puna para tareas de mantenimiento y mejoras en la red eléctrica.",
-    "cuerpo": "EJESA anunció que este viernes 18 de diciembre se efectuarán cortes programados en el suministro eléctrico de varias zonas de la provincia como parte de trabajos de mantenimiento y mejoras en la red de distribución.\n\nEn Palpalá los cortes afectarán al Parque Industrial Snopek, Antena Radiovisión y áreas cercanas, con un horario estimado entre 6:30 y 11:30.\n\nEn San Salvador de Jujuy se interrumpirá la energía en el barrio Alto Gorriti y calles como Humahuaca, Aguilar, Yavi, entre otras, entre 7:00 y 13:00.\n\nEn la zona de la Puna, específicamente en Pozo Colorado y alrededores, el corte será de 10:00 a 15:00.\n\nEJESA indicó que el servicio se restablecerá automáticamente al finalizar los trabajos y aconsejó desenchufar los aparatos que no sean esenciales para evitar sobrecargas.",
-    "seccion": "sociedad",
-    "copy_facebook": "Este viernes 18/12 habrá cortes de luz en Palpalá, San Salvador y la Puna por obras de mejora. Los horarios varían según la zona; se recomienda desconectar electrodomésticos no esenciales. ⚡️🔧",
-    "copy_instagram": "⚡️ Este viernes habrá cortes de luz en Palpalá y otras zonas.\n⏰ Horarios: 6:30‑11:30 en Parque Industrial Snopek; 7:00‑13:00 en San Salvador; 10:00‑15:00 en la Puna.\nDesenchufa lo no indispensable.\n#LaManchaDigital",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#EJESA",
-     "#cortesdeluz",
-     "#servicioeléctrico"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.somosjujuy.com.ar/jujuy/este-viernes-habra-tareas-mejoras-servicio-luz-palpala-san-salvador-puna-n128815"
-  },
   "043696c96b": {
    "nota": {
     "titulo": "Gran Jujuy se prepara para el verano 2027 en Palpalá y alrededores",
@@ -15991,7 +15971,7 @@
    "fuente": "https://www.instagram.com/p/DhEYlt1Hw6W/"
   }
  },
- "offset": 914302295,
+ "offset": 914302296,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 9,
@@ -16085,7 +16065,7 @@
   "assets/fondos/deportes/images (4).jpg": 6,
   "assets/fondos/sociedad/images (3).jpg": 9,
   "assets/fondos/sociedad/images (2).jpg": 8,
-  "assets/fondos/sociedad/images (4).jpg": 8,
+  "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 9,
   "assets/fondos/resumen/1764872970097.webp": 21,
@@ -16506,7 +16486,25 @@
   "habra luz mejoras palpala puna salvador san servicio tareas viernes",
   "2027 antonio gran jujuy palpala prepara salvador san verano"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá y zonas de Jujuy: cortes de luz programados este viernes",
+   "url": "https://lamanchadigital.github.io/2026/12/18/palpala-y-zonas-de-jujuy-cortes-de-luz-programados-este-vier-e76d.html",
+   "imagen": "/assets/placas/2026-12-18-palpala-y-zonas-de-jujuy-cortes-de-luz-programados-este-vier-e76d.jpg",
+   "copy_facebook": "Este viernes 18/12 habrá cortes de luz en Palpalá, San Salvador y la Puna por obras de mejora. Los horarios varían según la zona; se recomienda desconectar electrodomésticos no esenciales. ⚡️🔧",
+   "copy_instagram": "⚡️ Este viernes habrá cortes de luz en Palpalá y otras zonas.\n⏰ Horarios: 6:30‑11:30 en Parque Industrial Snopek; 7:00‑13:00 en San Salvador; 10:00‑15:00 en la Puna.\nDesenchufa lo no indispensable.\n#LaManchaDigital",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#EJESA",
+    "#cortesdeluz",
+    "#servicioeléctrico"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
