@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:5268651302548015589",
-  "tag:google.com,2013:googlealerts/feed:15591264255588858303",
-  "tag:google.com,2013:googlealerts/feed:3411789274102574825",
-  "tag:google.com,2013:googlealerts/feed:9640737715850028076",
-  "tag:google.com,2013:googlealerts/feed:8782217956265039847",
-  "tag:google.com,2013:googlealerts/feed:14056676568078270994",
-  "tag:google.com,2013:googlealerts/feed:13543410251715881446",
-  "tag:google.com,2013:googlealerts/feed:15868537515125113594",
-  "tag:google.com,2013:googlealerts/feed:4772631643556197760",
-  "tag:google.com,2013:googlealerts/feed:2380058536407341069",
-  "tag:google.com,2013:googlealerts/feed:5472176153060046237",
-  "tag:google.com,2013:googlealerts/feed:13373213916911949049",
   "tag:google.com,2013:googlealerts/feed:2823356125755154881",
   "tag:google.com,2013:googlealerts/feed:10048365388918402492",
   "tag:google.com,2013:googlealerts/feed:9440536888908686675",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:10872385641457601408",
   "url:somosjujuy.com.ar/jujuy/este-viernes-habra-tareas-mejoras-servicio-luz-palpala-san-salvador-puna-n128815",
   "tag:google.com,2013:googlealerts/feed:12996373630320511334",
-  "url:instagram.com/p/DhEYlt1Hw6W"
+  "url:instagram.com/p/DhEYlt1Hw6W",
+  "tag:google.com,2013:googlealerts/feed:11358363586724767847",
+  "url:jujuyaldia.com.ar/2026/12/17/jujuy-detienen-a-un-hombre-que-era-buscado-por-violencia-de-genero",
+  "tag:google.com,2013:googlealerts/feed:14972975363189470399",
+  "url:unjudiario.unju.edu.ar/agenda-publica/la-legislatura-autorizo-el-financiamiento-de-la-travesia-urbana-y-sanciono-nuevas-leyes",
+  "tag:google.com,2013:googlealerts/feed:4713711815825667258",
+  "url:iprofesional.com/economia/472579-el-bcra-suspendio-al-banco-masventas-por-30-dias-y-galicia-absorbera-sus-depositos",
+  "tag:google.com,2013:googlealerts/feed:12335423749786248864",
+  "url:eltribuno.com/salta/2026-12-18-0-0-0-la-falla-en-un-solo-punto-dejo-sin-luz-a-cinco-provincias",
+  "tag:google.com,2013:googlealerts/feed:15936369526183867802",
+  "url:eltribuno.com/policiales/2026-12-18-0-0-0-probable-giro-en-la-causa-del-torno-cargado-con-500-kilos-de-cocaina",
+  "tag:google.com,2013:googlealerts/feed:13831422558685852680",
+  "url:eltribunodejujuy.com/policiales/2026-12-18-0-0-0-imputaron-a-un-joven-por-abuso-y-agresiones"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15969,6 +15969,139 @@
     ]
    },
    "fuente": "https://www.instagram.com/p/DhEYlt1Hw6W/"
+  },
+  "10bd8dbdac": {
+   "nota": {
+    "titulo": "Detienen a hombre buscado por violencia de género en Palpalá, Jujuy",
+    "bajada": "Según la policía, un hombre de 30 años fue detenido en San José de Palpalá tras un control que reveló dos requerimientos judiciales, uno por violencia de género.",
+    "cuerpo": "Un hombre de 30 años fue detenido alrededor de las 00:33 en el barrio San José de Palpalá, en la zona de las calles Yavi y Huacalera, cuando efectivos del Cuerpo de Infantería de la UR8 realizaban recorridos preventivos y lo observaron deambulando por el sector.\n\nAl mostrarse nervioso y no poder justificar su presencia, los policías lo trasladaron a una dependencia para verificar su identidad. En el Sistema Federal de Comunicaciones Policiales (SIFCOP) aparecían dos requerimientos judiciales pendientes: uno por robo en poblado y en banda y otro por lesiones agravadas por violencia de género.\n\nPor disposición del fiscal de turno, el detenido quedó alojado en la comisaría a disposición de la justicia. (Fuente: Jujuy al día)",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre de 30 años fue detenido en Palpalá tras un control policial que detectó dos procesos judiciales, incluido uno por violencia de género. La detención se realizó alrededor de la 00:33 en la zona de Yavi y Huacalera. 🚓",
+    "copy_instagram": "🕒 A la 00:33, la policía de UR8 detuvo a un hombre de 30 años en San José de Palpalá.\n📍 Tenía dos requerimientos judiciales, uno por violencia de género.\nFue puesto a disposición de la justicia.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#ViolenciaDeGenero",
+     "#Policía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/17/jujuy-detienen-a-un-hombre-que-era-buscado-por-violencia-de-genero/"
+  },
+  "9d1ea0ccdc": {
+   "nota": {
+    "titulo": "Legislatura de Jujuy aprueba financiamiento de Travesía Urbana y nuevas leyes",
+    "bajada": "La Legislatura de Jujuy aprobó el financiamiento de la obra Travesía Urbana en la RN‑9 y sancionó tres leyes sobre procedimiento administrativo, cobre y psicología prehospitalaria.",
+    "cuerpo": "En la capital provincial, San Salvador de Jujuy, la Legislatura celebró su 13.ª Sesión Ordinaria con la presencia de 47 diputados.\n\nDurante la sesión se aprobó el proyecto del Poder Ejecutivo que financia la obra Travesía Urbana de la Ruta Nacional 9, entre El Carmen y San Salvador de Jujuy, convirtiéndose en la Ley N.º 6534. Asimismo, se sancionaron la Ley N.º 6535 de Procedimiento Administrativo, la Ley N.º 6536 de Desarrollo Estratégico del Cobre y la Ley N.º 6537 que declara el 16 de julio como Día Provincial del Psicólogo Prehospitalario.\n\nLa jornada también incluyó la presentación de iniciativas sobre acceso a la información, endometriosis, garantía salarial, subsidios energéticos y vivienda, y se extendió el período de sesiones ordinarias hasta el 31 de enero.",
+    "seccion": "politica",
+    "copy_facebook": "La Legislatura de Jujuy aprobó el financiamiento de la Travesía Urbana en la RN‑9 y sancionó tres nuevas leyes que buscan simplificar trámites, impulsar el cobre y reconocer a los psicólogos prehospitalarios. 📢🛣️",
+    "copy_instagram": "📍 Jujuy: la Legislatura aprueba la Travesía Urbana y nuevas normas.\n🛤️ Financiamiento garantizado para la RN‑9 entre El Carmen y San Salvador.\n🗂️ También se aprobaron leyes de procedimiento, cobre y psicología prehospitalaria.",
+    "hashtags": [
+     "#Jujuy",
+     "#Legislatura",
+     "#TravesíaUrbana",
+     "#LaManchaDigital",
+     "#Política",
+     "#Cobre"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://unjudiario.unju.edu.ar/agenda-publica/la-legislatura-autorizo-el-financiamiento-de-la-travesia-urbana-y-sanciono-nuevas-leyes"
+  },
+  "17298c6677": {
+   "nota": {
+    "titulo": "Jujuy y Salta: BCRA suspende Banco Masventas 30 días y Galicia asume depósitos",
+    "bajada": "El Banco Central suspendió al Banco Masventas por 30 días y transfirió sus depósitos al Banco Galicia para proteger a los ahorristas de Jujuy y Salta.",
+    "cuerpo": "En la provincia de Jujuy, el Banco Central de la República Argentina (BCRA) ordenó la suspensión por 30 días corridos del Banco Masventas, una entidad financiera con presencia también en Salta.\n\nLa medida, adoptada por la Superintendencia de Entidades Financieras y Cambiarias (SEFyC) bajo el artículo 49 de la Carta Orgánica del BCRA, busca resguardar los intereses de los depositantes y avanzar en una reestructuración que contempla que el Banco Galicia asuma la totalidad de los depósitos de la institución.\n\nSegún el BCRA, la operación no afecta la disponibilidad de salarios ni la cobranza de préstamos ya otorgados, y el Seguro de Depósitos S.A. (SEDESA) participará con un aporte para garantizar los fondos de los ahorristas.",
+    "seccion": "economia",
+    "copy_facebook": "El BCRA detuvo temporalmente al Banco Masventas en Jujuy y Salta por 30 días. Sus depósitos pasarán al Banco Galicia para que los ahorristas sigan accediendo a sus fondos. 🏦🔒",
+    "copy_instagram": "🔔 BCRA suspende Banco Masventas por 30 días en Jujuy.\n📌 Galicia absorberá todos los depósitos.\n💳 Clientes mantendrán acceso a sus cuentas y préstamos.\n🛡️ Se busca proteger el ahorro.",
+    "hashtags": [
+     "#Jujuy",
+     "#Salta",
+     "#Economía",
+     "#BancoCentral",
+     "#BancoMasventas",
+     "#BancoGalicia"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.iprofesional.com/economia/472579-el-bcra-suspendio-al-banco-masventas-por-30-dias-y-galicia-absorbera-sus-depositos"
+  },
+  "56d5cfcad4": {
+   "nota": {
+    "titulo": "Apagón afecta a Jujuy y cuatro provincias del norte argentino",
+    "bajada": "Un corte de energía originado en la estación El Bracho dejó sin luz a más de un millón de usuarios en cinco provincias.",
+    "cuerpo": "El jueves a las 14:47 se registró una caída de suministro eléctrico que impactó a Jujuy, Salta, Tucumán, Catamarca y Santiago del Estero, según informó El Tribuno.\n\nLa interrupción se originó tras la desconexión de la Estación Transformadora El Bracho, ubicada en Tucumán, y de otras instalaciones de transporte de alta tensión operadas por Transener. Transnoa descartó responsabilidad y atribuyó el hecho a equipos de Transener, aunque hasta el momento no se ha publicado un informe técnico que aclare la causa ni los posibles daños.\n\nEn Salta, la empresa EDESA informó que la energía se está restableciendo gradualmente, sujeto a autorizaciones de CAMMESA y a la estabilidad del sistema.",
+    "seccion": "sociedad",
+    "copy_facebook": "Un apagón regional dejó sin energía a Jujuy y otras cuatro provincias del norte. La falla se originó en la estación El Bracho, pero aún no hay informe técnico que explique el motivo. ⚡️🛑",
+    "copy_instagram": "⚡️ Apagón regional sin luz en Jujuy y 4 provincias\n🔧 La causa aún no está clara, falta informe técnico\n🚧 Energía se restablece poco a poco según EDESA",
+    "hashtags": [
+     "#Jujuy",
+     "#Salta",
+     "#Tucumán",
+     "#Catamarca",
+     "#SantiagoDelEstero",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Apagón"
+    ],
+    "verificar": [
+     "No se dispone de informe técnico que detalle el origen de la falla",
+     "No se confirmó si hubo daños en la estación El Bracho",
+     "Falta precisión sobre la duración exacta del corte"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-18-0-0-0-la-falla-en-un-solo-punto-dejo-sin-luz-a-cinco-provincias"
+  },
+  "dd7a0fa0fc": {
+   "nota": {
+    "titulo": "La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína",
+    "bajada": "Según El Tribuno, la defensa alega que la cocaína se cargó en Buenos Aires y no fue detectada en los controles de la aduana de La Quiaca.",
+    "cuerpo": "En La Quiaca, Jujuy, la causa que investiga el envío de medio milón de kilos de cocaína ocultos en un torno mecánico sigue generando controversia. El abogado Sergio Alejandro Heredia, que representa al despachante Carlos Giacoppo y al importador Ulises Matías Cura, sostiene que la aduana de La Quiaca ocultó información clave y que la droga fue introducida en el torno una vez que llegó a Buenos Aires.\n\nHeredia asegura que la máquina permaneció dos días bajo control en la aduana de La Quiaca, con inspecciones exhaustivas que no detectaron rastros de droga, y que esos resultados no fueron comunicados a la justicia porteña. Además, denuncia que un funcionario aduanero habría pedido US$20.000 para aportar pruebas que favorecieran a sus defendidos.\n\nEl caso, que ya provocó allanamientos en Jujuy, sigue bajo investigación y la defensa ha impulsado una pesquisa paralela en Perú para esclarecer el origen del torno. (Según El Tribuno)",
+    "seccion": "policiales",
+    "copy_facebook": "La defensa del despachante y del importador asegura que la cocaína se cargó en Buenos Aires, no en La Quiaca. El caso del torno con 500 kg de droga sigue en disputa. 🚨🔍",
+    "copy_instagram": "🔎 Polémica en La Quiaca: torno con 500 kg de cocaína\n⚖️ Defensa dice que la droga se introdujo en Buenos Aires\n🛃 Aduana de Jujuy habría descartado droga en inspecciones",
+    "hashtags": [
+     "#LaQuiaca",
+     "#Jujuy",
+     "#Policiales",
+     "#Cocaína",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar si la aduana de La Quiaca emitió un informe oficial sin detección de droga",
+     "Verificar la supuesta petición de US$20.000 al funcionario aduanero",
+     "Corroborar la diferencia de base del torno entre las fotos de La Quiaca y España"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/policiales/2026-12-18-0-0-0-probable-giro-en-la-causa-del-torno-cargado-con-500-kilos-de-cocaina"
+  },
+  "bafcc7926d": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: imputan a un joven de 18 años por presunto abuso sexual",
+    "bajada": "Según la Fiscalía Especializada en Niños, el joven de 18 años fue imputado por presunto abuso sexual y otros delitos contra una adolescente de 15‑16 años en la capital provincial.",
+    "cuerpo": "El Ministerio Público de la Acusación investiga hechos de vulneración de la integridad física y sexual de una adolescente ocurridos en San Salvador de Jujuy, cuando ambos eran menores.\n\nEl joven, de 18 años, fue imputado por abuso sexual con acceso carnal reiterado, amenazas coactivas, privación ilegítima de la libertad agravada en contexto de violencia de género y producción de representaciones sexuales explícitas de una menor, todo en concurso real. La jueza de Menores, María Hinojo, ordenó prisión preventiva por 30 días mientras se completan los análisis técnicos de teléfonos y una computadora.\n\nLa Fiscalía continúa con la investigación y el análisis de pruebas pendientes para avanzar en el esclarecimiento de los hechos.",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven de 18 años fue imputado en San Salvador de Jujuy por presunto abuso sexual a una adolescente. La jueza decretó prisión preventiva por 30 días mientras se siguen analizando pruebas. ⚖️🔎",
+    "copy_instagram": "Joven de 18 años imputado por presunto abuso sexual en la capital.\nSe ordenó prisión preventiva de 30 días.\nLa investigación sigue en curso.\n⚖️ #Jujuy",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#AbusoSexual",
+     "#Niñez",
+     "#Justicia"
+    ],
+    "verificar": [
+     "Confirmar si la prisión preventiva será renovada después de los 30 días",
+     "Verificar resultados del análisis forense de los dispositivos electrónicos"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-18-0-0-0-imputaron-a-un-joven-por-abuso-y-agresiones"
   }
  },
  "offset": 914302296,
@@ -16085,12 +16218,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "audiencia exige intendente palpala pases planta recategorizaciones seom",
-  "anos jujuy molestos momento oficiales palpala quejan respuestas ruidos vecinos",
-  "comenzo estafa jujuy millones mujer perdio tiktok traves",
-  "demoraron hurto mujer palpala paradero pedido vinculada",
-  "alemania energetica jujuy minero posiciona potencial",
-  "000 aportes millones nacional recibio salta tesoro tribuno",
   "comunitaria jujuy participacion tribuno",
   "extraordinarias habra jujuy sesiones tribuno",
   "estatales jujuy pago sueldos tribuno",
@@ -16484,7 +16611,13 @@
   "alianza cutral distancias finales neuquen perjudicados",
   "actividades agenda cultural diciembre jujenas localidades ofreceran siete",
   "habra luz mejoras palpala puna salvador san servicio tareas viernes",
-  "2027 antonio gran jujuy palpala prepara salvador san verano"
+  "2027 antonio gran jujuy palpala prepara salvador san verano",
+  "buscado detienen era genero hombre jujuy violencia",
+  "autorizo financiamiento legislatura leyes nuevas sanciono travesia urbana",
+  "absorbera banco bcra depositos dias galicia masventas suspendio",
+  "apagon cinco dejo falla luz provincias punto salta solo tribuno",
+  "500 cargado causa cocaina giro kilos probable torno tribuno",
+  "abuso agresiones imputaron joven jujuy tribuno"
  ],
  "cola_redes": [],
  "manuales": {
