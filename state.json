@@ -16486,25 +16486,7 @@
   "habra luz mejoras palpala puna salvador san servicio tareas viernes",
   "2027 antonio gran jujuy palpala prepara salvador san verano"
  ],
- "cola_redes": [
-  {
-   "titulo": "Palpalá y zonas de Jujuy: cortes de luz programados este viernes",
-   "url": "https://lamanchadigital.github.io/2026/12/18/palpala-y-zonas-de-jujuy-cortes-de-luz-programados-este-vier-e76d.html",
-   "imagen": "/assets/placas/2026-12-18-palpala-y-zonas-de-jujuy-cortes-de-luz-programados-este-vier-e76d.jpg",
-   "copy_facebook": "Este viernes 18/12 habrá cortes de luz en Palpalá, San Salvador y la Puna por obras de mejora. Los horarios varían según la zona; se recomienda desconectar electrodomésticos no esenciales. ⚡️🔧",
-   "copy_instagram": "⚡️ Este viernes habrá cortes de luz en Palpalá y otras zonas.\n⏰ Horarios: 6:30‑11:30 en Parque Industrial Snopek; 7:00‑13:00 en San Salvador; 10:00‑15:00 en la Puna.\nDesenchufa lo no indispensable.\n#LaManchaDigital",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#EJESA",
-    "#cortesdeluz",
-    "#servicioeléctrico"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16842,6 +16824,6 @@
  "resumen_redes": "2026-12-17",
  "ig_dia": {
   "fecha": "2026-12-18",
-  "n": 1
+  "n": 2
  }
 }
