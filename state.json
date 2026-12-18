@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10896342532631076888",
-  "tag:google.com,2013:googlealerts/feed:4158230562051163193",
-  "tag:google.com,2013:googlealerts/feed:12440298745104288202",
-  "tag:google.com,2013:googlealerts/feed:17310432192375178789",
-  "tag:google.com,2013:googlealerts/feed:4707825558903507465",
-  "tag:google.com,2013:googlealerts/feed:17104544198692422982",
   "tag:google.com,2013:googlealerts/feed:5268651302548015589",
   "tag:google.com,2013:googlealerts/feed:15591264255588858303",
   "tag:google.com,2013:googlealerts/feed:3411789274102574825",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:4655557468880062716",
   "url:jujuyaldia.com.ar/2026/12/16/jujuy-conductor-con-206-de-alcohol-en-sangre-choco-contra-un-colectivo-en-alto-comedero",
   "tag:google.com,2013:googlealerts/feed:1085414625540782575",
-  "url:lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340"
+  "url:lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340",
+  "tag:google.com,2013:googlealerts/feed:451358100189305989",
+  "url:las24horasdejujuy.com.ar/agenda-cultural-siete-localidades-jujenas-ofreceran-actividades-del-18-al-21-de-diciembre",
+  "tag:google.com,2013:googlealerts/feed:10872385641457601408",
+  "url:somosjujuy.com.ar/jujuy/este-viernes-habra-tareas-mejoras-servicio-luz-palpala-san-salvador-puna-n128815",
+  "tag:google.com,2013:googlealerts/feed:12996373630320511334",
+  "url:instagram.com/p/DhEYlt1Hw6W"
  ],
  "pendientes": {
   "a89a382273": {
@@ -15925,6 +15925,70 @@
     ]
    },
    "fuente": "https://www.lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340"
+  },
+  "7416b9e1c9": {
+   "nota": {
+    "titulo": "Palpalá y otras localidades jujeñas: agenda cultural del 18 al 21 de diciembre",
+    "bajada": "Siete pueblos de Jujuy organizarán ferias, conciertos y actividades gastronómicas entre el 18 y el 21 de diciembre, según la agenda cultural publicada.",
+    "cuerpo": "Del viernes 18 al lunes 21 de diciembre, siete localidades de la provincia se llenarán de ferias, música, teatro y sabores al aire libre, en una agenda que busca acercar la cultura a las plazas antes de la Navidad.\n\nEn Palpalá se celebra el Concurso del Tamal 2026 con degustación, venta y espectáculos en la calle África, barrio 9 de Julio, de 17 a 22 horas, y por la noche el estadio Coronel Emilio Fabrizzi acoge peñas con artistas como Cele Vera y Los Pampas.\n\nMonterrico brinda su vendimia en la Bodega El Molle con vinos, gastronomía y shows en vivo desde las 18 hs; Los Paños repite su encuentro gastronómico Sabores y Tradiciones; San Pedro de Jujuy lleva la cocina a la calle con la chef Cristina Paredes; y El Carmen abre su Feria Navideña con artesanos locales.\n\nEn la capital, la Feria Campesina Pucará y el ciclo musical del Cabildo ofrecen actividades desde la mañana hasta la noche, incluyendo la presentación del libro \"Iconografías migrantes\" y la Orquesta Sinfónica de Instrumentos Andinos. Otras localidades como San Antonio, Perico, San Pedro y San Salvador de Jujuy suman ferias, peñas y shows de jazz y rock.\n\nLa semana culmina el lunes 21 en la Plaza de las Batallas, donde la Banda Militar Éxodo Jujeño y la Banda de Música de la Policía provincial tocarán dentro del ciclo musical de la VII Feria del Mercado Artesanal, cerrando la agenda con música en vivo.",
+    "seccion": "cultura",
+    "copy_facebook": "Del 18 al 21 de diciembre, siete localidades de Jujuy llenarán sus plazas con ferias, conciertos y gastronomía. Palpalá medirá sus tamales y la vendimia de Monterrico celebrará la cosecha. 🎉🍷",
+    "copy_instagram": "📅 18‑21 dic: agenda cultural en Jujuy\n🧉 Ferias, música y sabores en Palpalá, Monterrico y más\n🎭 Teatro, peñas y concursos en plazas abiertas",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Cultura",
+     "#AgendaCultural",
+     "#LaManchaDigital",
+     "#Festividades",
+     "#Eventos"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/agenda-cultural-siete-localidades-jujenas-ofreceran-actividades-del-18-al-21-de-diciembre/"
+  },
+  "b4b9c0f5dd": {
+   "nota": {
+    "titulo": "Palpalá y zonas de Jujuy: cortes de luz programados este viernes",
+    "bajada": "Este viernes 18 de diciembre EJESA realizará cortes programados en Palpalá, San Salvador y la Puna para tareas de mantenimiento y mejoras en la red eléctrica.",
+    "cuerpo": "EJESA anunció que este viernes 18 de diciembre se efectuarán cortes programados en el suministro eléctrico de varias zonas de la provincia como parte de trabajos de mantenimiento y mejoras en la red de distribución.\n\nEn Palpalá los cortes afectarán al Parque Industrial Snopek, Antena Radiovisión y áreas cercanas, con un horario estimado entre 6:30 y 11:30.\n\nEn San Salvador de Jujuy se interrumpirá la energía en el barrio Alto Gorriti y calles como Humahuaca, Aguilar, Yavi, entre otras, entre 7:00 y 13:00.\n\nEn la zona de la Puna, específicamente en Pozo Colorado y alrededores, el corte será de 10:00 a 15:00.\n\nEJESA indicó que el servicio se restablecerá automáticamente al finalizar los trabajos y aconsejó desenchufar los aparatos que no sean esenciales para evitar sobrecargas.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 18/12 habrá cortes de luz en Palpalá, San Salvador y la Puna por obras de mejora. Los horarios varían según la zona; se recomienda desconectar electrodomésticos no esenciales. ⚡️🔧",
+    "copy_instagram": "⚡️ Este viernes habrá cortes de luz en Palpalá y otras zonas.\n⏰ Horarios: 6:30‑11:30 en Parque Industrial Snopek; 7:00‑13:00 en San Salvador; 10:00‑15:00 en la Puna.\nDesenchufa lo no indispensable.\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#EJESA",
+     "#cortesdeluz",
+     "#servicioeléctrico"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/este-viernes-habra-tareas-mejoras-servicio-luz-palpala-san-salvador-puna-n128815"
+  },
+  "043696c96b": {
+   "nota": {
+    "titulo": "Gran Jujuy se prepara para el verano 2027 en Palpalá y alrededores",
+    "bajada": "Según una publicación en Instagram, la región de Gran Jujuy ya está organizando acciones para el verano de 2027.",
+    "cuerpo": "La cuenta oficial de Gran Jujuy publicó en Instagram una imagen anunciando la preparación para el verano 2027.\n\nEl mensaje menciona a San Salvador de Jujuy, Palpalá y San Antonio como puntos de referencia de la iniciativa.\n\nHasta el momento no se detallan las medidas específicas ni los calendarios, por lo que se espera información adicional.\n",
+    "seccion": "sociedad",
+    "copy_facebook": "Gran Jujuy se prepara para el verano 2027. La publicación de Instagram muestra la intención de la región de organizar actividades en San Salvador de Jujuy, Palpalá y San Antonio. 🌞📅",
+    "copy_instagram": "🌞 Gran Jujuy se alista para el verano 2027\nEn Palpalá y alrededores se planifican acciones\nSeguí la cuenta para más info 📍",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#GranJujuy",
+     "#Verano2027",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Faltan datos sobre qué acciones concretas se están planificando para el verano 2027.",
+     "No se indica la fecha exacta de la publicación ni el contenido completo del post."
+    ]
+   },
+   "fuente": "https://www.instagram.com/p/DhEYlt1Hw6W/"
   }
  },
  "offset": 914302291,
@@ -16041,9 +16105,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "convirtio diablo ella estrangular jujeno nego pareja pidio plata quiso",
-  "buscada demoraron dia durante jujuy justicia mujer operativo palpala",
-  "maquetas museos noche palpala suma testimonios veteranos",
   "audiencia exige intendente palpala pases planta recategorizaciones seom",
   "anos jujuy molestos momento oficiales palpala quejan respuestas ruidos vecinos",
   "comenzo estafa jujuy millones mujer perdio tiktok traves",
@@ -16440,7 +16501,10 @@
   "afectadas cortes ejesa grandes jujuy manana pasa uno viene zonas",
   "afecta comprar corte diciembre ejesa nuevo velas viernes zonas",
   "alcohol alto choco colectivo comedero conductor contra jujuy sangre",
-  "alianza cutral distancias finales neuquen perjudicados"
+  "alianza cutral distancias finales neuquen perjudicados",
+  "actividades agenda cultural diciembre jujenas localidades ofreceran siete",
+  "habra luz mejoras palpala puna salvador san servicio tareas viernes",
+  "2027 antonio gran jujuy palpala prepara salvador san verano"
  ],
  "cola_redes": [],
  "manuales": {
