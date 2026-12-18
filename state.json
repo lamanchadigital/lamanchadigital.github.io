@@ -15991,7 +15991,7 @@
    "fuente": "https://www.instagram.com/p/DhEYlt1Hw6W/"
   }
  },
- "offset": 914302291,
+ "offset": 914302295,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 9,
@@ -16506,7 +16506,25 @@
   "habra luz mejoras palpala puna salvador san servicio tareas viernes",
   "2027 antonio gran jujuy palpala prepara salvador san verano"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: viernes 18 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-18-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16835,23 +16853,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261218": {
-   "titulo": "El tiempo en Palpalá: viernes 18 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-18-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
