@@ -16506,25 +16506,7 @@
   "habra luz mejoras palpala puna salvador san servicio tareas viernes",
   "2027 antonio gran jujuy palpala prepara salvador san verano"
  ],
- "cola_redes": [
-  {
-   "titulo": "El tiempo en Palpalá: viernes 18 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-18-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -16861,7 +16843,7 @@
  },
  "resumen_redes": "2026-12-17",
  "ig_dia": {
-  "fecha": "2026-12-17",
-  "n": 6
+  "fecha": "2026-12-18",
+  "n": 1
  }
 }
