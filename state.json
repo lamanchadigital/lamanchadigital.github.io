@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:6591241907345760368",
-  "tag:google.com,2013:googlealerts/feed:13901885372763583472",
   "tag:google.com,2013:googlealerts/feed:5810722408720540120",
   "tag:google.com,2013:googlealerts/feed:11958513978881441851",
   "tag:google.com,2013:googlealerts/feed:6009667442494497544",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:10000129254384306218",
   "url:ellibertario.com/2026/12/18/desarrollo-acreditaron-los-fondos-del-programa-comer-en-casa-para-titulares-de-tres-localidades",
   "tag:google.com,2013:googlealerts/feed:7894272358354038925",
-  "url:prensa.jujuy.gob.ar/agenda/agenda-eventos-culturales-del-18-al-21-diciembre-n126372"
+  "url:prensa.jujuy.gob.ar/agenda/agenda-eventos-culturales-del-18-al-21-diciembre-n126372",
+  "tag:google.com,2013:googlealerts/feed:2419271661125755489",
+  "url:lavozdejujuy.com/grilla-1/cortes-de-luz-en-jujuy-conoce-las-zonas-afectadas-para-el-viernes-18-de-diciembre"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16103,6 +16103,27 @@
     "verificar": []
    },
    "fuente": "https://prensa.jujuy.gob.ar/agenda/agenda-eventos-culturales-del-18-al-21-diciembre-n126372"
+  },
+  "7f34fdfb70": {
+   "nota": {
+    "titulo": "Cortes de luz en Palpalá y Jujuy: zonas y horarios para el viernes 18",
+    "bajada": "EJESA realizará cortes programados este viernes en Palpalá, San Salvador de Jujuy y localidades del interior, con duración estimada de 5 a 6 horas.",
+    "cuerpo": "Según el cronograma difundido por EJESA, los cortes forman parte de un plan de inversión y mantenimiento para optimizar la calidad del servicio eléctrico.\n\nEn Palpalá el corte está previsto de 6:30 a 11:30 y afectará al Parque Industrial Snopek, al sector de Antena Radiovisión y áreas cercanas. En San Salvador de Jujuy la interrupción será de 7 a 13 y abarcará partes del barrio Alto Gorriti y zonas delimitadas por diversas calles. En Pozo Colorado y localidades cercanas el corte será de 10 a 15, impactando a Quera, El Moreno, Cochagaste y otras áreas.\n\nEJESA indica que el suministro se restablecerá automáticamente al terminar los trabajos, por lo que no será necesario solicitar el servicio. Recomiendan desconectar electrodomésticos y dispositivos no imprescindibles durante la interrupción para evitar inconvenientes al volver la energía.\n\nLos horarios son aproximados y podrían variar según el desarrollo de las tareas, por lo que se sugiere estar atento a posibles actualizaciones.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este viernes 18 de diciembre EJESA interrumpirá la energía en Palpalá y otras zonas de Jujuy. Los cortes durarán entre 5 y 6 horas; desconectá tus electrodomésticos para evitar problemas. ⚡️📌",
+    "copy_instagram": "Cortes de luz este viernes 18️⃣\nPalpalá: 6:30‑11:30, San Salvador: 7‑13, interior 10‑15\nDesconectá aparatos no esenciales ⚡️\nEl servicio se restablecerá automáticamente",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EJESA",
+     "#CortesDeLuz",
+     "#LaManchaDigital",
+     "#Servicios",
+     "#Electricidad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-1/cortes-de-luz-en-jujuy-conoce-las-zonas-afectadas-para-el-viernes-18-de-diciembre"
   }
  },
  "offset": 914302302,
@@ -16219,7 +16240,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "acuerdo avanza espera esquiva jujuy karina libertad milei pero senales",
   "darle dinero estrangular golpeo intento jujuy nego pareja porque",
   "acreditacion bancaria casa comer efectiva hizo jujuy programa somos",
   "adelante cookies emprendedora enormes jujena producto relleno salio",
@@ -16618,7 +16638,8 @@
   "ano cierre controles jornada jujuy momento palpala rapidos salud test",
   "900 jujuy mes movil prestaciones sanitario supero",
   "acreditaron casa comer desarrollo fondos localidades programa titulares tres",
-  "agenda culturales diciembre eventos jujuy prensa"
+  "agenda culturales diciembre eventos jujuy prensa",
+  "afectadas conoce cortes diciembre jujuy luz viernes zonas"
  ],
  "cola_redes": [],
  "manuales": {
