@@ -15818,28 +15818,6 @@
    },
    "fuente": "https://www.diariojornada.com.ar/428927/deportes/expectativa_por_el_nuevo_torneo_argentino_del_interior_que_se_aproxima"
   },
-  "c3610ac855": {
-   "nota": {
-    "titulo": "Palpalá: Zapla vende entradas para la final de ascenso",
-    "bajada": "Altos Hornos Zapla anunció la venta online de boletos para el partido contra Villa Cubas de Catamarca el domingo 20 de diciembre.",
-    "cuerpo": "Altos Hornos Zapla confirmó que su rival en la gran final por el ascenso al Federal A es Sportivo Villa Cubas de Catamarca, según informó Jujuy Al Momento.\n\nLas localidades ya están a la venta en la página oficial del club. Tras la compra, los hinchas deberán retirar el ticket físico en la Secretaría del club presentando el código QR, en los horarios de 9 a 12 y de 16 a 20.\n\nLos socios y adherentes pueden obtener la entrada directamente en el carnet del portal, sin QR adicional. Quienes viajen a Santiago del Estero podrán recoger el boleto en el punto de encuentro del hotel de la delegación.\n\nEl encuentro se jugará en el estadio Roberto “Tito” Molinari, del Club Unión Santiago, y la cuenta regresiva ya está en marcha para que la afición de Palpalá acompañe al equipo en esta definición histórica.",
-    "seccion": "deportes",
-    "copy_facebook": "Zapla lanzó la venta de entradas para la final de ascenso contra Villa Cubas. Podés comprar online y retirar tu ticket en la Secretaría del club. ⚽️🎟️",
-    "copy_instagram": "Zapla ya vendió sus boletos para la final de ascenso.\nCompra online y retirá tu entrada en la Secretaría.\n¡Vamos Palpalá! ⚽️",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Zapla",
-     "#VillaCubas",
-     "#Ascenso",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Hay discrepancia en el horario del partido: en una parte del texto indica 18 hs y en otra 20 hs."
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/ascenso/con-rival-confirmado-zapla-lanzo-la-venta-entradas-el-ascenso-n211292"
-  },
   "6f6cb13ae2": {
    "nota": {
     "titulo": "Palpalá: 170 estudiantes se gradúan del CFPM, según El Tribuno",
@@ -15949,7 +15927,7 @@
    "fuente": "https://www.lmneuquen.com/deportes/alianza-cutral-co-los-mas-perjudicados-las-distancias-las-finales-del-regional-amateur-n1265340"
   }
  },
- "offset": 914302289,
+ "offset": 914302291,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 9,
@@ -16038,7 +16016,7 @@
   "assets/fondos/policiales/images (4).jpg": 8,
   "assets/fondos/deportes/images (6).jpg": 5,
   "assets/fondos/resumen/images (1).jpg": 22,
-  "assets/fondos/deportes/images (3).jpg": 5,
+  "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 5,
   "assets/fondos/deportes/images (4).jpg": 6,
   "assets/fondos/sociedad/images (3).jpg": 9,
@@ -16464,7 +16442,25 @@
   "alcohol alto choco colectivo comedero conductor contra jujuy sangre",
   "alianza cutral distancias finales neuquen perjudicados"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: Zapla vende entradas para la final de ascenso",
+   "url": "https://lamanchadigital.github.io/2026/12/17/palpala-zapla-vende-entradas-para-la-final-de-ascenso-10d7.html",
+   "imagen": "/assets/placas/2026-12-17-palpala-zapla-vende-entradas-para-la-final-de-ascenso-10d7.jpg",
+   "copy_facebook": "Zapla lanzó la venta de entradas para la final de ascenso contra Villa Cubas. Podés comprar online y retirar tu ticket en la Secretaría del club. ⚽️🎟️",
+   "copy_instagram": "Zapla ya vendió sus boletos para la final de ascenso.\nCompra online y retirá tu entrada en la Secretaría.\n¡Vamos Palpalá! ⚽️",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Zapla",
+    "#VillaCubas",
+    "#Ascenso",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
