@@ -16095,7 +16095,7 @@
   "assets/fondos/policiales/images (1).jpg": 9,
   "assets/fondos/resumen/images.jpg": 21,
   "assets/fondos/policiales/images (2).jpg": 8,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 23,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 24,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 9,
   "assets/fondos/policiales/images (6).jpg": 9,
@@ -16517,23 +16517,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261202": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 2 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/02/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-02-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: miércoles 2 de diciembre\n\n• Accidente en la ruta 56 deja al conductor ileso y genera reclamos de vecinos\n• Amplio respaldo peronista a la Lista N° 2 “Celeste y Blanca” en las Yungas\n• Comisario de la Policía de Salta resultó herido con arma blanca en Cerrillos\n• Comparsas de la Quebrada de Humahuaca reclaman reducción de costos provinciales\n• El DT Hernán Pellerano no seguirá al frente de Gimnasia de Jujuy\n• El Móvil Sanitario supera 300 atenciones en Perico y Alto Comedero y anuncia agenda de diciembre\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: miércoles 2 de diciembre\n\n• Accidente en la ruta 56 deja al conductor ileso y genera reclamos de vecinos\n• Amplio respaldo peronista a la Lista N° 2 “Celeste y Blanca” en las Yungas\n• Comisario de la Policía de Salta resultó herido con arma blanca en Cerrillos\n• Comparsas de la Quebrada de Humahuaca reclaman reducción de costos provinciales\n• El DT Hernán Pellerano no seguirá al frente de Gimnasia de Jujuy\n• El Móvil Sanitario supera 300 atenciones en Perico y Alto Comedero y anuncia agenda de diciembre\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261203": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (jueves 3 de diciembre)",
    "tipo": "foto",
@@ -16852,6 +16835,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261218": {
+   "titulo": "El tiempo en Palpalá: viernes 18 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-18-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 18 de diciembre:\n\n🌡️ Mínima 18° · Máxima 32°\nCielo con tormentas\n☔ Probabilidad de lluvia: 55%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
