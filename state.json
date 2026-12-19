@@ -16617,58 +16617,7 @@
   "detenidos escapar jujuy protagonizar siniestro tribuno vial",
   "ano fatales hubo jujuy siniestros tribuno viales victimas"
  ],
- "cola_redes": [
-  {
-   "titulo": "San Salvador de Jujuy: imputan a Carlos Leites por presuntas estafas y dictan preventiva",
-   "url": "https://lamanchadigital.github.io/2026/12/19/san-salvador-de-jujuy-imputan-a-carlos-leites-por-presuntas-1a8d.html",
-   "imagen": "/assets/placas/2026-12-19-san-salvador-de-jujuy-imputan-a-carlos-leites-por-presuntas-1a8d.jpg",
-   "copy_facebook": "Carlos Leites fue imputado por presuntas estafas y ahora cumple 40 días de preventiva. La investigación sigue con allanamientos y análisis de comunicaciones. 📄🔍",
-   "copy_instagram": "🕵️‍♂️ Imputan a Leites por supuestas estafas.\n40 días de prisión preventiva.\nSe continúan investigando fondos y posibles cómplices.\n#Jujuy #Policiales",
-   "hashtags": [
-    "#SanSalvadorDeJujuy",
-    "#Jujuy",
-    "#Policiales",
-    "#LaManchaDigital",
-    "#Estafas"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: la nueva mesa ejecutiva del PJ impulsa su plan provincial",
-   "url": "https://lamanchadigital.github.io/2026/12/19/palpala-la-nueva-mesa-ejecutiva-del-pj-impulsa-su-plan-provi-501c.html",
-   "imagen": "/assets/placas/2026-12-19-palpala-la-nueva-mesa-ejecutiva-del-pj-impulsa-su-plan-provi-501c.jpg",
-   "copy_facebook": "Rubén Eduardo Rivarola celebró la creación de la nueva mesa ejecutiva del PJ en Palpalá y anunció su plan para las próximas elecciones provinciales. Prometió trabajar por la unidad y la justicia social. 🎉🤝",
-   "copy_instagram": "🔹 En Palpalá se constituye la mesa ejecutiva del PJ.\n🔹 Rivarola plantea unidad y proyecto provincial para 2027.\n🔹 ¡Vamos por la justicia social! 🎈",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#PJ",
-    "#Política",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Agenda cultural en Jujuy del 18 al 21 de diciembre: ferias, peñas y espectáculos",
-   "url": "https://lamanchadigital.github.io/2026/12/19/agenda-cultural-en-jujuy-del-18-al-21-de-diciembre-ferias-pe-1ab7.html",
-   "imagen": "/assets/placas/2026-12-19-agenda-cultural-en-jujuy-del-18-al-21-de-diciembre-ferias-pe-1ab7.jpg",
-   "copy_facebook": "Del 18 al 21 de diciembre Jujuy se llena de ferias navideñas, concursos gastronómicos y conciertos en varios barrios. No te pierdas el Concurso del Tamal en Palpalá y la vendimia de Monterrico. 🎉🎶",
-   "copy_instagram": "🎄 Ferias y peñas por Jujuy del 18 al 21/12\n🍷 Vendimia en Monterrico y concurso del tamal en Palpalá\n🎭 Teatro, jazz y rock en San Salvador, ¡todo para cerrar el año!",
-   "hashtags": [
-    "#Jujuy",
-    "#Palpalá",
-    "#Cultura",
-    "#AgendaCultural",
-    "#FeriasNavideñas",
-    "#Eventos",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -17023,6 +16972,6 @@
  "resumen_redes": "2026-12-18",
  "ig_dia": {
   "fecha": "2026-12-19",
-  "n": 3
+  "n": 6
  }
 }
