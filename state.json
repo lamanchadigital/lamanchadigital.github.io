@@ -1,23 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:3047163958134828580",
-  "tag:google.com,2013:googlealerts/feed:6087536155945665133",
-  "tag:google.com,2013:googlealerts/feed:10784505083497625616",
-  "tag:google.com,2013:googlealerts/feed:10272838126177483898",
-  "tag:google.com,2013:googlealerts/feed:5235015887260995379",
-  "tag:google.com,2013:googlealerts/feed:12229931088611176334",
-  "tag:google.com,2013:googlealerts/feed:6239114673819567525",
-  "tag:google.com,2013:googlealerts/feed:6625185887182253754",
-  "tag:google.com,2013:googlealerts/feed:8736408579660488761",
-  "tag:google.com,2013:googlealerts/feed:4524109030385764577",
-  "tag:google.com,2013:googlealerts/feed:8788699198881628",
-  "tag:google.com,2013:googlealerts/feed:4083099595816524033",
-  "tag:google.com,2013:googlealerts/feed:17888924077138502394",
-  "tag:google.com,2013:googlealerts/feed:8703107300171457315",
-  "tag:google.com,2013:googlealerts/feed:11422649770623328730",
-  "tag:google.com,2013:googlealerts/feed:11673656709920299010",
-  "tag:google.com,2013:googlealerts/feed:12869820284597541268",
-  "tag:google.com,2013:googlealerts/feed:13641156833487963164",
   "tag:google.com,2013:googlealerts/feed:17235754561519290500",
   "tag:google.com,2013:googlealerts/feed:97203241950463761",
   "tag:google.com,2013:googlealerts/feed:8836382499851578351",
@@ -1999,7 +1981,25 @@
   "tag:google.com,2013:googlealerts/feed:8175103950559630421",
   "url:jujuyalmomento.com/elecciones/elecciones-el-seom-palpala-buscan-renovacion-la-capacitacion-y-la-defensa-salarial-n211403",
   "tag:google.com,2013:googlealerts/feed:7659243734769704695",
-  "url:examedia.com.ar/portada/post/88449703"
+  "url:examedia.com.ar/portada/post/88449703",
+  "tag:google.com,2013:googlealerts/feed:14294023589453353669",
+  "url:jujuyalmomento.com/jujuy/en-jujuy-hay-36000-personas-trabajo-que-buscan-otro-empleo-n211420",
+  "tag:google.com,2013:googlealerts/feed:11062104267497888508",
+  "url:somosjujuy.com.ar/cultura/ferias-navidenas-penas-espectaculos-agenda-cultural-jujuy-18-21-diciembre-n128856",
+  "tag:google.com,2013:googlealerts/feed:16153119757592079535",
+  "url:eltribunodejujuy.com/nota/2026-12-18-19-55-0-en-palpala-se-hizo-un-trabajo-grande-para-seguir-estando-con-todos-los-companeros",
+  "tag:google.com,2013:googlealerts/feed:14159408310096011038",
+  "url:lavozdejujuy.com/grilla-1/la-desocupacion-trepo-al-8-3-en-argentina-y-jujuy-se-ubico-entre-los-ditritos-con-menor-desempleo",
+  "tag:google.com,2013:googlealerts/feed:8618306024507069079",
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-51-0-imputan-y-dictan-preventiva-al-acusado-de-varias-estafas",
+  "tag:google.com,2013:googlealerts/feed:302567992822824892",
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-51-0-ingreso-a-su-escuela-realizo-disparos-y-se-quito-la-vida",
+  "tag:google.com,2013:googlealerts/feed:7505005275746384541",
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-56-0-asaltaron-a-una-pareja-con-un-arma-blanca-y-una-botella",
+  "tag:google.com,2013:googlealerts/feed:7809688910630719058",
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-53-0-detenidos-tras-protagonizar-un-siniestro-vial-y-escapar",
+  "tag:google.com,2013:googlealerts/feed:15681792049538894507",
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-54-0-este-ano-hubo-91-victimas-fatales-en-siniestros-viales"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16036,6 +16036,201 @@
     "verificar": []
    },
    "fuente": "https://www.lavozdejujuy.com/grilla-1/cortes-de-luz-en-jujuy-conoce-las-zonas-afectadas-para-el-viernes-18-de-diciembre"
+  },
+  "a472ac5d3a": {
+   "nota": {
+    "titulo": "Palpalá (Jujuy): 36.000 trabajadores buscan otro empleo",
+    "bajada": "Según Jujuy al Momento, en el aglomerado Jujuy‑Palpalá 36.000 ocupados quieren cambiar de puesto, la cifra más alta desde 2020.",
+    "cuerpo": "El organismo nacional de estadísticas informó que, dentro del aglomerado Jujuy‑Palpalá, 36.000 personas que están empleadas buscan otro empleo, el número más alto registrado desde la pandemia de COVID‑19 en 2020.\n\nEn esa zona la población económicamente activa es de 175.000, de las cuales 171.000 están ocupadas y 4.000 desempleadas, lo que corresponde a una tasa de desempleo del 2,3 %.\n\nAdemás, 14.000 trabajadores se encuentran subocupados, es decir, laboran menos de 35 horas semanales por causas involuntarias y desean trabajar más tiempo.\n\nEn la región del NOA la tasa de desempleo es del 4,5 %, situada por debajo del promedio nacional, y el incremento de 1,7 puntos porcentuales en un año es el más pronunciado de la gestión actual.",
+    "seccion": "economia",
+    "copy_facebook": "En el aglomerado Jujuy‑Palpalá, 36.000 personas que ya tienen empleo buscan otro puesto, la cifra más alta desde la pandemia. El desempleo regional se mantiene bajo, con 4,5 % en la zona NOA, por debajo de la media nacional. 📊👷",
+    "copy_instagram": "📈 36.000 trabajadores de Jujuy‑Palpalá quieren cambiar de empleo.\n🔧 14.000 están subocupados y buscan más horas.\n📊 El desempleo en el NOA es del 4,5 %, bajo la media nacional.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Empleo",
+     "#Economía",
+     "#NOA"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/jujuy/en-jujuy-hay-36000-personas-trabajo-que-buscan-otro-empleo-n211420"
+  },
+  "bd3070840c": {
+   "nota": {
+    "titulo": "Agenda cultural en Jujuy del 18 al 21 de diciembre: ferias, peñas y espectáculos",
+    "bajada": "Del 18 al 21 de diciembre se desarrollan ferias navideñas, concursos gastronómicos y numerosos espectáculos en distintas localidades de la provincia.",
+    "cuerpo": "Jujuy abre la previa de las fiestas de fin de año con una agenda que combina ferias, gastronomía, teatro y música en varios puntos de la provincia. Según Somos Jujuy, las actividades se extienden del viernes 18 al lunes 21 de diciembre.\n\nEl viernes destaca la Feria Campesina Pucará en el Multiespacio General Arias, el Encuentro Gastronómico en Los Paños y la presentación del libro \"Iconografías migrantes\" en El Cabildo. Por la noche la Orquesta Sinfónica de Instrumentos Andinos ofrece \"La Navidad suena andina\" y el Centro Cultural Héctor Tizón cierra con \"Doble vida. Soda Stereo Unplugged\". Más tarde, la Peña El Encuentro acoge una gran peña con Los Copleros y otros artistas.\n\nEl sábado la agenda incluye el Concurso del Tamal 2026 en Palpalá, la Vendimia de Bodega El Molle en Monterrico y el Topamiento de Peñas en el estadio de Altos Hornos Zapla, con artistas como Cele Vera y Los Pampas. Además, se realizan ferias en El Carmen y San Pedro de Jujuy, y la noche se llena de rock en Paraíso Club.\n\nDomingo se concentran ferias navideñas en San Antonio y Perico, mientras que El Cabildo propone un espectáculo de jazz y el Teatro La Mar presenta la obra \"De incertidumbres y atajos\". Finalmente, el lunes la Banda Militar Éxodo Jujeño y la Banda de Música de la Policía se presentan en la Plaza de las Batallas, en el marco del ciclo musical de la VII Feria del Mercado Artesanal.",
+    "seccion": "cultura",
+    "copy_facebook": "Del 18 al 21 de diciembre Jujuy se llena de ferias navideñas, concursos gastronómicos y conciertos en varios barrios. No te pierdas el Concurso del Tamal en Palpalá y la vendimia de Monterrico. 🎉🎶",
+    "copy_instagram": "🎄 Ferias y peñas por Jujuy del 18 al 21/12\n🍷 Vendimia en Monterrico y concurso del tamal en Palpalá\n🎭 Teatro, jazz y rock en San Salvador, ¡todo para cerrar el año!",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Cultura",
+     "#AgendaCultural",
+     "#FeriasNavideñas",
+     "#Eventos",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/cultura/ferias-navidenas-penas-espectaculos-agenda-cultural-jujuy-18-21-diciembre-n128856"
+  },
+  "1b3f4b25c5": {
+   "nota": {
+    "titulo": "Palpalá: la nueva mesa ejecutiva del PJ impulsa su plan provincial",
+    "bajada": "Según El Tribuno de Jujuy, Rubén Eduardo Rivarola celebró la conformación de la mesa ejecutiva del Partido Justicialista en Palpalá y trazó una hoja de ruta hacia las elecciones provinciales de 2027.",
+    "cuerpo": "En una reunión del congreso partidario en Palpalá, la militancia peronista llenó el recinto y Rubén Eduardo Rivarola tomó la palabra para dar inicio a la nueva mesa ejecutiva del Partido Justicialista de Jujuy. \n\nEl dirigente destacó que se realizó un “gran trabajo” en Palpalá para mantener a todos los compañeros y compañeras dentro del espacio político, subrayando la importancia del esfuerzo colectivo. \n\nRivarola señaló que el próximo desafío es la provincia: pretende que, de aquí a las elecciones de 2027, el peronismo ocupe nuevamente el gobierno provincial, impulsando la justicia social y la participación de los militantes. \n\nEn su discurso hizo hincapié en la necesidad de reconectar con la base electoral, volver a atraer a los compañeros descontentos y fortalecer la cohesión interna para enfrentar los comicios. \n\nCerró el acto con un saludo de fin de año, deseando felices fiestas y reiterando su convicción de que la provincia seguirá siendo peronista.",
+    "seccion": "politica",
+    "copy_facebook": "Rubén Eduardo Rivarola celebró la creación de la nueva mesa ejecutiva del PJ en Palpalá y anunció su plan para las próximas elecciones provinciales. Prometió trabajar por la unidad y la justicia social. 🎉🤝",
+    "copy_instagram": "🔹 En Palpalá se constituye la mesa ejecutiva del PJ.\n🔹 Rivarola plantea unidad y proyecto provincial para 2027.\n🔹 ¡Vamos por la justicia social! 🎈",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#PJ",
+     "#Política",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/nota/2026-12-18-19-55-0-en-palpala-se-hizo-un-trabajo-grande-para-seguir-estando-con-todos-los-companeros"
+  },
+  "22e5a06f54": {
+   "nota": {
+    "titulo": "Palpalá: la tasa de desempleo en Jujuy se mantiene entre las más bajas del país",
+    "bajada": "Según el INDEC, la desocupación nacional subió al 8,3 % en el tercer trimestre de 2026, mientras que Jujuy registró solo un 2,3 %, una de las tasas más bajas del país.",
+    "cuerpo": "El Instituto Nacional de Estadística y Censos (Indec) informó que la tasa de desocupación en Argentina alcanzó el 8,3 % en el tercer trimestre de 2026, el nivel más alto desde el segundo trimestre de 2021, lo que equivale a unos 1,84 millones de personas sin empleo.\n\nEn el mapa de los 31 aglomerados urbanos analizados, Jujuy mostró una tasa de 2,3 %, ubicándose entre los cuatro distritos con menor desempleo del país y por debajo del promedio nacional.\n\nEl informe señaló un deterioro en el mercado laboral juvenil: la desocupación de las mujeres de 14 a 29 años subió de 12,7 % a 17,5 %, y la de los varones pasó de 11,7 % a 15,4 %.\n\nLa informalidad laboral aumentó a 44,1 % en el mismo trimestre; la subocupación se situó en 12,2 % y la ocupación demandante en 17,6 %, reflejando dificultades para conseguir empleos estables y con más horas.\n\nEn conjunto, los datos indican un crecimiento del desempleo y la informalidad a nivel nacional, con diferencias notables entre regiones, mientras Jujuy mantiene una posición relativamente favorable.",
+    "seccion": "economia",
+    "copy_facebook": "El INDEC informó que el desempleo nacional llegó al 8,3 % en el tercer trimestre de 2026. En contraste, Jujuy quedó con 2,3 %, una de las tasas más bajas del país. 📊👀",
+    "copy_instagram": "📈 Desempleo nacional sube al 8,3 %.\n🔹 Jujuy mantiene 2,3 %.\n#LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Desempleo",
+     "#Economía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-1/la-desocupacion-trepo-al-8-3-en-argentina-y-jujuy-se-ubico-entre-los-ditritos-con-menor-desempleo"
+  },
+  "f78035c81e": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: imputan a Carlos Leites por presuntas estafas y dictan preventiva",
+    "bajada": "El juez ordenó prisión preventiva mientras el Ministerio Público continúa investigando los supuestos fraudes.",
+    "cuerpo": "San Salvador de Jujuy – El fiscal Emilio Alejandro Gurrieri solicitó la imputación de Carlos Leites (39) por varias presuntas estafas, y el juez de Control concedió una medida de prisión preventiva de cuarenta días.\n\nSegún la investigación, personas entregaron dinero bajo la promesa de obtener ganancias en plazos determinados, pero el imputado no habría cumplido los pagos y habría abandonado la provincia, dejando su domicilio y su lugar de trabajo.\n\nSe realizaron allanamientos en varios domicilios, incautándose dispositivos electrónicos y documentos; ahora se analizan los teléfonos y los movimientos financieros para determinar el destino de los fondos y posibles cómplices.",
+    "seccion": "policiales",
+    "copy_facebook": "Carlos Leites fue imputado por presuntas estafas y ahora cumple 40 días de preventiva. La investigación sigue con allanamientos y análisis de comunicaciones. 📄🔍",
+    "copy_instagram": "🕵️‍♂️ Imputan a Leites por supuestas estafas.\n40 días de prisión preventiva.\nSe continúan investigando fondos y posibles cómplices.\n#Jujuy #Policiales",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Estafas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-51-0-imputan-y-dictan-preventiva-al-acusado-de-varias-estafas"
+  },
+  "eff27593d6": {
+   "nota": {
+    "titulo": "Hecho en la escuela Proa de Cruz del Eje: alumno de 17 años se dispara y se quita la vida",
+    "bajada": "Un estudiante de 17 años ingresó armado a la Escuela Proa, efectuó varios disparos y se suicidó, sin que se registraran heridos.",
+    "cuerpo": "Cruz del Eje, Córdoba – Un alumno de 17 años ingresó a la Escuela Proa con un pasamontañas y arma de fuego, realizó al menos cuatro disparos dentro del plantel y luego se quitó la vida. No había estudiantes presentes; solo docentes, personal de limpieza y trabajadores de un taller.\n\nEl operativo policial llegó tras el aviso al 911 alrededor de las 10:30 y constató el fallecimiento del joven. La fiscal Sabrina Ardiles abrió la causa y la investigación corre bajo la Justicia cordobesa, con secreto de sumario.\n\nEl Ministerio de Educación de Córdoba envió un equipo de especialistas en convivencia escolar para brindar apoyo psicológico a la comunidad educativa. Se informó que la madre del joven pertenece a la Policía y que recibía acompañamiento psiquiátrico privado, aunque no se ha establecido vínculo directo con el hecho.",
+    "seccion": "policiales",
+    "copy_facebook": "Un alumno de 17 años entró armado a la Escuela Proa de Cruz del Eje y se quitó la vida tras varios disparos. No se reportaron heridos entre docentes y personal de limpieza. 🚨",
+    "copy_instagram": "💔 Alumno de 17 años ingresó armado a la Escuela Proa.\nDisparó dentro del plantel y se suicidó.\nSolo había docentes y personal de limpieza presentes.\n#CruzDelEje",
+    "hashtags": [
+     "#CruzDelEje",
+     "#Córdoba",
+     "#LaManchaDigital",
+     "#EscuelaProa",
+     "#Policiales",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se detalla cómo obtuvo el arma el adolescente",
+     "No se confirma relación entre los problemas de salud del joven y el hecho",
+     "Se menciona que la madre es integrante de la Policía, pero no se verifica",
+     "Se desconoce si hubo antecedentes policiales o judiciales previos del alumno"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-51-0-ingreso-a-su-escuela-realizo-disparos-y-se-quito-la-vida"
+  },
+  "5d850dddb0": {
+   "nota": {
+    "titulo": "Asalto con arma blanca y botella en el barrio Malvinas, San Salvador de Jujuy",
+    "bajada": "Una pareja resultó herida tras ser atacada por tres individuos en la intersección de 10 de Junio y Miguel Cané, según la policía.",
+    "cuerpo": "En el barrio Malvinas, de la ciudad de San Salvador de Jujuy, una alerta al 911 informó de un presunto hecho de violencia de género en progreso.\n\nSegún la denuncia, tres sujetos intervinieron mientras la pareja discutía, golpeando a la joven de 19 años con una botella de vidrio y apuñalando a su novio de 25 años en la pierna izquierda. Ambos quedaron con heridas y se refugiaron en un domicilio cercano.\n\nLos efectivos del SAME trasladaron a los heridos al Hospital Pablo Soria para observación y la denuncia fue formalizada en la Seccional 32°. La investigación continúa bajo la competencia policial.",
+    "seccion": "policiales",
+    "copy_facebook": "Una joven de 19 años y su novio fueron agredidos con una botella y un cuchillo en el barrio Malvinas. La policía respondió a la alerta del 911 y los trasladó al hospital. 🚨👮‍♂️",
+    "copy_instagram": "⚠️ Ataque en Malvinas, Jujuy\nJoven de 19 años recibió una herida en la ceja y su novio una puñalada en la pierna.\nPolicía los auxilió y los llevó al Hospital Pablo Soria.\nSeguiremos informando.",
+    "hashtags": [
+     "#Jujuy",
+     "#Malvinas",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#ViolenciaDeGenero"
+    ],
+    "verificar": [
+     "Confirmar fecha exacta del hecho",
+     "Verificar número exacto de agresores",
+     "Confirmar si la denuncia se registró como violencia de género"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-56-0-asaltaron-a-una-pareja-con-un-arma-blanca-y-una-botella"
+  },
+  "46b3293c16": {
+   "nota": {
+    "titulo": "Detienen a tres jóvenes tras accidente vial en Jujuy, avenida General Savio",
+    "bajada": "Tres jóvenes fueron detenidos después de protagonizar un choque en la avenida General Savio y huir, siendo capturados tras un operativo conjunto de la policía y la VANT.",
+    "cuerpo": "El suceso tuvo lugar en la avenida General Savio, en sentido norte‑sur, a la altura de un conocido supermercado del centro de la ciudad de San Salvador de Jujuy. Según el diario El Tribuno de Jujuy, un automóvil chocó contra el divisorio y los tres ocupantes abandonaron el vehículo para intentar escapar hacia el barrio Coronel Arias.\n\nLas autoridades activaron unidades del Centro de Gestión para la Seguridad Ciudadana y una VANT, que siguieron a los fugitivos por tierra y aire. Fueron interceptados cuando abordaron un taxi cerca de una estación de servicio y, tras ser sometidos a pruebas de alcoholemia, resultaron positivos y fueron trasladados a la Seccional 31°. El automóvil siniestrado quedó bajo secuestro preventivo.",
+    "seccion": "policiales",
+    "copy_facebook": "Tres jóvenes fueron detenidos tras protagonizar un choque en la avenida General Savio y intentar huir. La policía los siguió con drones y los interceptó cuando abordaron un taxi. 🚔👮‍♂️",
+    "copy_instagram": "🔎 Choque en Av. General Savio, Jujuy\n🚓 Tres jóvenes huyeron, fueron capturados\n🛣️ Test de alcoholemia positivo\n📍 Operativo policial exitoso",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#SeguridadVial",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se indica la edad exacta de los jóvenes",
+     "No se menciona si hubo lesionados",
+     "Falta confirmar la hora exacta del accidente"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-53-0-detenidos-tras-protagonizar-un-siniestro-vial-y-escapar"
+  },
+  "5b4ab84c78": {
+   "nota": {
+    "titulo": "Jujuy registra 91 muertos en siniestros viales en 2026 y lanza operativo de fin de año",
+    "bajada": "El secretario de Seguridad Vial informó 91 fallecidos este año y anunció un operativo interprovincial para la temporada de fiestas y carnaval.",
+    "cuerpo": "En la provincia de Jujuy se contabilizaron 91 víctimas fatales en siniestros viales durante 2026, según informó Ariel Leandro Silva, secretario de Seguridad Vial del Ministerio de Seguridad provincial. El número representa una baja del 11 % respecto a 2025 y continúa la tendencia descendente de los últimos meses.\n\nPara la temporada de fin de año y el carnaval, el gobierno provincial, junto a la Policía de Salta, pondrá en marcha el operativo interprovincial “Carnaval Seguro y Verano Seguro”, que se iniciará el martes en Pampa Blanca. El plan movilizará a los 18 destacamentos de Seguridad Vial repartidos por la provincia y cubrirá eventos como la Chaya de Mojones, la alta actividad turística y minera.\n\nEn 2026, la falta de Revisión Técnica Obligatoria fue la infracción más frecuente, con 16 403 denuncias, seguida por la ausencia de seguro obligatorio y licencias no acordes al vehículo. Se registraron 5 241 infracciones por conducir bajo los efectos del alcohol. Además, las fuerzas de seguridad incautaron ocho automóviles, 12 motocicletas, dos camiones y cuatro camionetas en operativos contra el contrabando en zonas limítrofes.",
+    "seccion": "policiales",
+    "copy_facebook": "Jujuy tuvo 91 víctimas fatales en siniestros viales en 2026 🚦. Se anunció un operativo interprovincial para la temporada de fiestas y carnaval, con 18 destacamentos en acción.",
+    "copy_instagram": "🔴 91 fallecidos en rutas jujuyenses en 2026\n🚨 Operativo “Carnaval Seguro y Verano Seguro” arranca en Pampa Blanca\n👮‍♂️ 18 destacamentos vigilan la temporada de fiestas",
+    "hashtags": [
+     "#Jujuy",
+     "#SeguridadVial",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#CarnavalSeguro",
+     "#Tránsito"
+    ],
+    "verificar": [
+     "Confirmar el año exacto al que corresponde el dato de 91 víctimas (2026 según la fecha del artículo)",
+     "Verificar la fecha exacta del lanzamiento del operativo en Pampa Blanca (martes, pero día del mes)",
+     "Corroborar si la reducción del 11 % respecto a 2025 está referida a fallecidos o a siniestros totales"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-54-0-este-ano-hubo-91-victimas-fatales-en-siniestros-viales"
   }
  },
  "offset": 914302315,
@@ -16152,15 +16347,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "dinero estrangularla exigio golpeo intento jujuy momento palpala vivienda",
-  "actividades caminata dia gallardo gratis hospital respuesta testeos vih",
-  "altos ante asi concepcion decisivo duelo gaceta hornos prepara zapla",
-  "buscan familia hallada hectareas jujuy momento perra",
-  "jujuy momento ofrecen palpala perdida recompensa sigue tini",
-  "abordaje abre cerca consultorio hospital infantil materno",
-  "3x3 basquet club expreso gorriti jujuy llega",
-  "estudiantes mesas rechazan suspension tension unju",
-  "coca gendarmeria hojas jujuy kilos micro secuestro tribuno",
   "hinchas jujuy mala neutrales noticia pasa prohibieron tucuman visitantes zapla",
   "congreso entidades jujuy provincial tribuno vecinales vecinalistas",
   "detencion diario estafas exgerente jujuy panorama santander solicitan",
@@ -16551,7 +16737,16 @@
   "afectadas conoce cortes diciembre jujuy luz viernes zonas",
   "centro cuerpo hallaron hombre jujuy libertador momento pleno",
   "buscan capacitacion defensa elecciones palpala renovacion salarial seom",
-  "examedia invita navideno palpala paseo peatonal"
+  "examedia invita navideno palpala paseo peatonal",
+  "000 buscan empleo jujuy otro personas trabajo",
+  "agenda cultural diciembre espectaculos ferias jujuy navidenas penas",
+  "companeros estando grande hizo palpala seguir todos trabajo",
+  "argentina desempleo desocupacion ditritos jujuy menor trepo ubico",
+  "acusado dictan estafas imputan jujuy preventiva tribuno varias",
+  "disparos escuela ingreso jujuy quito realizo tribuno vida",
+  "arma asaltaron blanca botella jujuy pareja tribuno",
+  "detenidos escapar jujuy protagonizar siniestro tribuno vial",
+  "ano fatales hubo jujuy siniestros tribuno viales victimas"
  ],
  "cola_redes": [],
  "manuales": {
