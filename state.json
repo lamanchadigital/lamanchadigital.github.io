@@ -16135,12 +16135,12 @@
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 5,
   "assets/fondos/sociedad/images.jpg": 9,
-  "assets/fondos/resumen/1764872970097.webp": 21,
+  "assets/fondos/resumen/1764872970097.webp": 22,
   "assets/fondos/sociedad/images (1).jpg": 9,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 9,
   "assets/fondos/policiales/images (1).jpg": 9,
-  "assets/fondos/resumen/images.jpg": 21,
+  "assets/fondos/resumen/images.jpg": 22,
   "assets/fondos/policiales/images (2).jpg": 9,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 24,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -16886,9 +16886,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261218": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 18 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/18/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-18-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: viernes 18 de diciembre\n\n• Detienen a hombre buscado por violencia de género en Palpalá, Jujuy\n• Elecciones del SEOM Palpalá: renovación y defensa salarial\n• Hallan cuerpo de hombre de 75 años en el centro de Libertador, Jujuy\n• La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína\n• Legislatura de Jujuy aprueba financiamiento de Travesía Urbana y nuevas leyes\n• Palpalá invita al Paseo Peatonal Navideño este viernes\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: viernes 18 de diciembre\n\n• Detienen a hombre buscado por violencia de género en Palpalá, Jujuy\n• Elecciones del SEOM Palpalá: renovación y defensa salarial\n• Hallan cuerpo de hombre de 75 años en el centro de Libertador, Jujuy\n• La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína\n• Legislatura de Jujuy aprueba financiamiento de Travesía Urbana y nuevas leyes\n• Palpalá invita al Paseo Peatonal Navideño este viernes\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-17",
+ "resumen_redes": "2026-12-18",
  "ig_dia": {
   "fecha": "2026-12-18",
   "n": 6
