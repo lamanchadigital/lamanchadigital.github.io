@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17235754561519290500",
-  "tag:google.com,2013:googlealerts/feed:97203241950463761",
-  "tag:google.com,2013:googlealerts/feed:8836382499851578351",
-  "tag:google.com,2013:googlealerts/feed:15891485800987080045",
-  "tag:google.com,2013:googlealerts/feed:9177540595978448934",
-  "tag:google.com,2013:googlealerts/feed:3434681291339940596",
-  "tag:google.com,2013:googlealerts/feed:4291531130745108280",
-  "tag:google.com,2013:googlealerts/feed:5170487003067955829",
-  "tag:google.com,2013:googlealerts/feed:13123028544293526019",
-  "tag:google.com,2013:googlealerts/feed:5786370597368085061",
   "tag:google.com,2013:googlealerts/feed:9985677665820027178",
   "tag:google.com,2013:googlealerts/feed:7064872013824447479",
   "tag:google.com,2013:googlealerts/feed:1371782435312086446",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:7809688910630719058",
   "url:eltribunodejujuy.com/policiales/2026-12-19-0-53-0-detenidos-tras-protagonizar-un-siniestro-vial-y-escapar",
   "tag:google.com,2013:googlealerts/feed:15681792049538894507",
-  "url:eltribunodejujuy.com/policiales/2026-12-19-0-54-0-este-ano-hubo-91-victimas-fatales-en-siniestros-viales"
+  "url:eltribunodejujuy.com/policiales/2026-12-19-0-54-0-este-ano-hubo-91-victimas-fatales-en-siniestros-viales",
+  "tag:google.com,2013:googlealerts/feed:14048320425953773964",
+  "url:minutouno.com/economia/el-mapa-la-desocupacion-argentina-que-ciudades-tuvieron-mas-y-menos-personas-empleo-n6357642",
+  "tag:google.com,2013:googlealerts/feed:16469198759531945938",
+  "url:elexpresodejujuy.com.ar/contenido/22577/jujuy-a-contramano-del-pais-cerro-con-apenas-23-de-desempleo-mientras-el-promedi",
+  "tag:google.com,2013:googlealerts/feed:4258097773069096640",
+  "url:paginacentral.com.ar/deportes/zapla-volvio-a-festejar-en-el-futbol-jujeno-se-consagro-campeon-del-torneo-metropolitano",
+  "tag:google.com,2013:googlealerts/feed:8808302320440571485",
+  "url:jujuyalmomento.com/comerciantes/comerciantes-jujenos-continuan-altas-expectativas-las-ventas-navidenas-n211354",
+  "tag:google.com,2013:googlealerts/feed:5674068448243311339",
+  "url:jujuyaldia.com.ar/2026/12/19/anuncian-cortes-de-energia-por-tareas-de-mantenimiento-palpala-la-esperanza"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16100,6 +16100,109 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-19-0-51-0-ingreso-a-su-escuela-realizo-disparos-y-se-quito-la-vida"
+  },
+  "ab57e0793b": {
+   "nota": {
+    "titulo": "Desempleo en Palpalá: 2,3% en el tercer trimestre, según INDEC",
+    "bajada": "El último informe del INDEC muestra que la tasa de desocupación en Palpalá se ubicó en 2,3%, muy por debajo del promedio nacional del 8,3%.",
+    "cuerpo": "La tasa de desempleo a nivel nacional alcanzó el 8,3% en el tercer trimestre de 2026, el nivel más alto desde mediados de 2021, según el INDEC.\n\nEn el ranking de los 31 aglomerados urbanos, la ciudad de Santa Rosa y Toay encabezaron con 13,1% de desocupación, mientras que Palpalá registró apenas 2,3%, situándose entre los lugares con menor tasa de empleo.\n\nJujuy y Palpalá aparecen en la parte baja del mapa, junto a Santiago del Estero y La Banda, que registraron 0,8%.\n\nEl informe también indica que los centros urbanos con más de 500.000 habitantes promedian 8,8% de desempleo, casi tres puntos por encima de los municipios más pequeños.\n\nLos jóvenes entre 14 y 29 años continúan la peor situación, con tasas de 17,5% en mujeres y 15,4% en varones, según la Encuesta Permanente de Hogares.",
+    "seccion": "economia",
+    "copy_facebook": "Según el INDEC, la tasa de desempleo en Palpalá fue de 2,3% en el tercer trimestre de 2026, muy por debajo del 8,3% nacional. La ciudad se sitúa entre los lugares con menor desocupación del país. 📊👍",
+    "copy_instagram": "📉 Palpalá: 2,3% de desempleo en el último trimestre.\n🟢 Muy bajo comparado con la media nacional del 8,3%.\n🔎 Datos del INDEC (MinutoUno).",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Desempleo",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.minutouno.com/economia/el-mapa-la-desocupacion-argentina-que-ciudades-tuvieron-mas-y-menos-personas-empleo-n6357642"
+  },
+  "384e835d5b": {
+   "nota": {
+    "titulo": "Jujuy y Palpalá cierran el trimestre con 2,3% de desempleo, muy bajo vs 8,3% nacional",
+    "bajada": "Según la Encuesta Permanente de Hogares del INDEC, Jujuy, con Palpalá incluida, registró 2,3% de desempleo, muy por debajo del 8,3% promedio nacional.",
+    "cuerpo": "La Encuesta Permanente de Hogares (EPH) del INDEC mostró que la tasa de desempleo en Jujuy se mantuvo en 2,3% al cierre del trimestre, seis puntos porcentuales bajo la media nacional del 8,3%.\n\nEl conjunto de la capital provincial y Palpalá quedó sólo por encima de Santiago del Estero‑La Banda (0,8%) y Viedma‑Carmen de Patagones (1,5%), mientras que el Gran San Luis registró 2,8%.\n\nEsta situación también benefició al NOA, que terminó con una tasa promedio del 4,5%, la más baja del país; en contraste, la región Pampeana alcanzó 9,2% y la Ciudad de Buenos Aires 5,1%.\n\nEl informe indica que los grandes aglomerados urbanos de más de 500.000 habitantes presentaron una desocupación del 8,8%, frente al 6% de las ciudades menores, lo que explica por qué el índice nacional subió al nivel más alto en cinco años.",
+    "seccion": "economia",
+    "copy_facebook": "Jujuy, con Palpalá, cerró el trimestre con solo 2,3% de desempleo, muy por debajo del 8,3% a nivel nacional. El NOA lidera la región con la tasa más baja del país. 📊🔎",
+    "copy_instagram": "📉 Jujuy y Palpalá: 2,3% de desempleo\n🔝 Muy bajo frente al 8,3% nacional\n✅ El NOA lidera con 4,5% en la región",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Desempleo",
+     "#Economía",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Verificar que el dato de 2,3% corresponde al trimestre completo y que incluye a Palpalá en el conglomerado provincial."
+    ]
+   },
+   "fuente": "https://elexpresodejujuy.com.ar/contenido/22577/jujuy-a-contramano-del-pais-cerro-con-apenas-23-de-desempleo-mientras-el-promedi"
+  },
+  "3c52ec08aa": {
+   "nota": {
+    "titulo": "Zapla se consagró campeón del Torneo Metropolitano en Palpalá",
+    "bajada": "Altos Hornos Zapla ganó la final del Torneo Metropolitano tras imponerse en la definición por penales contra Atlético Cuyaya.",
+    "cuerpo": "Altos Hornos Zapla se consagró campeón del Torneo Metropolitano de la Liga Jujeña de Fútbol al superar a Atlético Cuyaya en la definición desde los doce pasos.\n\nEl encuentro, disputado el viernes 18 de diciembre en el estadio La Tablada, quedó 0 a 0 en los 90 minutos y se decidió en la tanda de penales, donde el Merengue salió victorioso.\n\nCon este triunfo, el conjunto de Palpalá vuelve a ocupar el primer lugar del fútbol doméstico y suma otro trofeo a su historia reciente.\n\nPara Cuyaya, la llegada a la instancia final fue un reconocimiento, aunque no pudo coronar su campaña con el título.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla se consagró campeón del Torneo Metropolitano tras vencer a Atlético Cuyaya en penales. La final, sin goles, se jugó en La Tablada y desató la fiesta entre los hinchas del Merengue. 🎉⚽",
+    "copy_instagram": "Zapla campeón del Metropolitano 🏆\nPenales decisivos contra Cuyaya\nCelebración en La Tablada\n¡Seguimos soñando! ⚽",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Deportes",
+     "#Zapla",
+     "#LigaJujeña",
+     "#Fútbol",
+     "#Campeón"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.paginacentral.com.ar/deportes/zapla-volvio-a-festejar-en-el-futbol-jujeno-se-consagro-campeon-del-torneo-metropolitano/"
+  },
+  "74c1f8eec4": {
+   "nota": {
+    "titulo": "Comerciantes de Palpalá apuestan a buenas ventas navideñas",
+    "bajada": "Miriam, vendedora de Avenida Libertad, mantiene expectativas optimistas y pide al municipio regular la presencia de vendedores ambulantes en las veredas.",
+    "cuerpo": "Según Jujuy Al Momento, Miriam, quien vende en un local de Avenida Libertad en Palpalá, describe que el movimiento comercial ha sido flojo, pero confía en que la Navidad y los Reyes impulsarán las ventas gracias a la clientela habitual, la política de precios y las facilidades de financiación.\n\nLa mayoría de los clientes paga con transferencias bancarias o tarjetas, sin recargos, y también utilizan planes de pago ante la escasez de efectivo.\n\nCasi la mitad del espacio está dedicado a juguetes, con productos virales como squishies, peluches interactivos, juegos de mesa, autos y helicópteros a control remoto, y bloques tipo Lego; también ofrece árboles de Navidad de 50 cm a 2,40 m (de $5.000 a $130.000) y luces decorativas entre $5.000 y $8.000.\n\nAdemás, la comerciante renovó su reclamo a la municipalidad para que regule la actividad de los vendedores ambulantes y evite su instalación frente a los comercios establecidos, pidiendo que respeten a quienes pagan impuestos.",
+    "seccion": "economia",
+    "copy_facebook": "En Palpalá, la vendedora Miriam sigue optimista para la temporada navideña, gracias a precios atractivos y facilidades de pago. También pide al municipio que regule a los vendedores ambulantes en las veredas. 🎄🛍️",
+    "copy_instagram": "✏️ Miriam, del local en Av. Libertad, confía en que la Navidad impulse sus ventas.\n🧸 Juguetes, árboles y luces con precios accesibles y pagos sin recargo.\n🚧 Reclama al municipio ordenar a los vendedores ambulantes en las veredas.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Comercio",
+     "#Navidad",
+     "#Ventas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/comerciantes/comerciantes-jujenos-continuan-altas-expectativas-las-ventas-navidenas-n211354"
+  },
+  "9d2523caf3": {
+   "nota": {
+    "titulo": "Cortes de energía programados en Palpalá y La Esperanza este domingo",
+    "bajada": "Este domingo 20/12/2026 habrá interrupciones del suministro eléctrico en Palpalá y La Esperanza por tareas de mantenimiento.",
+    "cuerpo": "Según informó Jujuy al día, la distribuidora realizará trabajos de mantenimiento y mejora en el sistema eléctrico, lo que obliga a cortar el suministro de manera programada.\n\nEn Palpalá, el corte afectará al Parque Industrial Snopek, la Antena Radiovisión y áreas cercanas entre 06:30 y 11:30 hs. En La Esperanza, la interrupción se dará en el sector entre R. Leach, Parapeti y Tarco, el barrio Villa Crespo, los lotes Miraflores, San Antonio, El Puesto, Ing. La Esperanza y zonas aledañas, en un horario estimado de 08:00 a 14:00 hs.\n\nSe pide a los usuarios tomar las precauciones necesarias y difundir la información. Ante dudas, la comunidad puede contactar los canales oficiales de atención 24 hs.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este domingo habrá cortes de energía en Palpalá y La Esperanza. Tomá las precauciones necesarias. ⚡️",
+    "copy_instagram": "⚡️ CORTES PROGRAMADOS ⚡️\nDomingo 20/12, Palpalá: 06:30‑11:30\nLa Esperanza: 08:00‑14:00\nRevisá los avisos y organizá tu día.",
+    "hashtags": [
+     "#Palpalá",
+     "#LaEsperanza",
+     "#Jujuy",
+     "#CortesDeEnergía",
+     "#LaManchaDigital",
+     "#ServicioPúblico"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/19/anuncian-cortes-de-energia-por-tareas-de-mantenimiento-palpala-la-esperanza/"
   }
  },
  "offset": 914302325,
@@ -16216,11 +16319,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "hinchas jujuy mala neutrales noticia pasa prohibieron tucuman visitantes zapla",
-  "congreso entidades jujuy provincial tribuno vecinales vecinalistas",
-  "detencion diario estafas exgerente jujuy panorama santander solicitan",
-  "fresu jujuy llamo lucha paso profundizar",
-  "convenio firman fortalecer jujuy produccion rural tribuno",
   "agenda centro jujuy juventudes poner tribuno",
   "alerta amarilla jujuy ledesma palpala pasa pedro puna san todo viene",
   "calles completamente destruidas jujuy momento obras palpala",
@@ -16615,7 +16713,12 @@
   "disparos escuela ingreso jujuy quito realizo tribuno vida",
   "arma asaltaron blanca botella jujuy pareja tribuno",
   "detenidos escapar jujuy protagonizar siniestro tribuno vial",
-  "ano fatales hubo jujuy siniestros tribuno viales victimas"
+  "ano fatales hubo jujuy siniestros tribuno viales victimas",
+  "argentina ciudades desocupacion empleo mapa menos personas tuvieron",
+  "apenas cerro contramano desempleo jujuy mientras pais",
+  "campeon consagro festejar futbol jujeno metropolitano torneo volvio zapla",
+  "altas comerciantes continuan expectativas jujenos jujuy momento navidenas ventas",
+  "anuncian cortes dia energia esperanza jujuy mantenimiento palpala tareas"
  ],
  "cola_redes": [],
  "manuales": {
