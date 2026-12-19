@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:9985677665820027178",
-  "tag:google.com,2013:googlealerts/feed:7064872013824447479",
-  "tag:google.com,2013:googlealerts/feed:1371782435312086446",
-  "tag:google.com,2013:googlealerts/feed:6591089923740928590",
   "tag:google.com,2013:googlealerts/feed:12071688734068070838",
   "tag:google.com,2013:googlealerts/feed:10862559259055031141",
   "tag:google.com,2013:googlealerts/feed:1807831428795040674",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:8808302320440571485",
   "url:jujuyalmomento.com/comerciantes/comerciantes-jujenos-continuan-altas-expectativas-las-ventas-navidenas-n211354",
   "tag:google.com,2013:googlealerts/feed:5674068448243311339",
-  "url:jujuyaldia.com.ar/2026/12/19/anuncian-cortes-de-energia-por-tareas-de-mantenimiento-palpala-la-esperanza"
+  "url:jujuyaldia.com.ar/2026/12/19/anuncian-cortes-de-energia-por-tareas-de-mantenimiento-palpala-la-esperanza",
+  "tag:google.com,2013:googlealerts/feed:14067049710742422766",
+  "url:lmneuquen.com/deportes/alianza-90-minutos-del-sueno-hora-arbitro-y-todo-lo-que-hay-que-saber-la-final-el-ascenso-n1265610",
+  "tag:google.com,2013:googlealerts/feed:7433212488204604208",
+  "url:lavozdejujuy.com/grilla-2/zapla-va-por-la-gloria-en-santiago-del-estero-y-suena-con-volver-al-federal-a"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16203,6 +16203,49 @@
     "verificar": []
    },
    "fuente": "https://www.jujuyaldia.com.ar/2026/12/19/anuncian-cortes-de-energia-por-tareas-de-mantenimiento-palpala-la-esperanza/"
+  },
+  "ad8351f32c": {
+   "nota": {
+    "titulo": "Palpalá sigue el sueño: Alianza de Cutral Co jugará la final del ascenso en Santa Rosa",
+    "bajada": "Este domingo Alianza de Cutral Co enfrenta a Huracán de Ingeniero White en Santa Rosa, con la posibilidad de subir al Torneo Federal A 2027.",
+    "cuerpo": "Alianza de Cutral Co y Huracán de Ingeniero White se medirán en una única final el domingo en el estadio Doctor Ramón Turnes, de All Boys, en Santa Rosa, La Pampa. El partido comenzará a las 17:00 y será dirigido por José Manuel Díaz, asistido por Oscar Ariel Bono y Leonel Matías Suárez, con Federico Hernán Ojeda como cuarto árbitro.\n\nEl conjunto neuquino llegó a la instancia decisiva tras proclamarse campeón de la Región Patagónica y registrar una goleada de 7 a 0 contra Escorpión FC en el global de la última ronda. El técnico Jorge Lencina resaltó el buen funcionamiento del equipo y la gran producción ofensiva durante el certamen.\n\nPor su parte, Huracán de Ingeniero White, campeón de la Región Bonaerense Pampeana Sur, obtuvo su boleto a la final al superar a Racing de Olavarría con un global de 3 a 2, tras ganar 3 a 1 como local y perder por la mínima como visitante.\n\nEl Consejo Federal habilitó mil entradas populares para cada club, reconociendo el esfuerzo de los aficionados que recorrerán cerca de 700 kilómetros desde Cutral Co. La comunidad de Santa Rosa ha recibido al plantel en las instalaciones de Atlético Santa Rosa y ofreció su apoyo, mientras el cuerpo técnico agradece el respaldo y la esperanza de volver al Federal A.",
+    "seccion": "deportes",
+    "copy_facebook": "Alianza de Cutral Co tendrá su última oportunidad de ascender al Federal A este domingo en Santa Rosa. El duelo contra Huracán de Ingeniero White será a un solo partido, con penales si empatan. ⚽️🙌",
+    "copy_instagram": "Alianza vs Huracán en Santa Rosa 🏟️\nHora: 17:00\nUn solo partido, penales de desempate\n¡Vamos Gallo!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#AlianzaCutralCo",
+     "#HuracánIngenieroWhite",
+     "#FederalA",
+     "#SantaRosa"
+    ],
+    "verificar": [
+     "fecha exacta del domingo del partido"
+    ]
+   },
+   "fuente": "https://www.lmneuquen.com/deportes/alianza-90-minutos-del-sueno-hora-arbitro-y-todo-lo-que-hay-que-saber-la-final-el-ascenso-n1265610"
+  },
+  "94671efba4": {
+   "nota": {
+    "titulo": "Palpalá vibra: Zapla busca ascenso en Santiago del Estero",
+    "bajada": "El plantel de Altos Hornos Zapla, con 19 jugadores, se prepara para la final del Torneo Regional Norte en Santiago del Estero, con la esperanza de volver al Federal A, según La Voz de Jujuy.",
+    "cuerpo": "La delegación del \"Merengue\", integrada por 19 futbolistas, llegó a Santiago del Estero con la ilusión intacta; los hinchas de Palpalá lo despidieron en la zona de estacionamiento del club y la ciudad espera celebrar un posible ascenso histórico.\n\nEl técnico Martín Martos convocó a los 19 jugadores para la práctica del sábado a las 17 hs en la cancha de Sarmiento de La Banda, a puertas cerradas. Entre los convocados está Carlos Churquina, que podría reincorporarse al mediocampo tras superar una molestia muscular y cumplir la suspensión por tarjetas amarillas.\n\nLa lista incluye a Luis Rodríguez, Octavio Vallejos, Agustín Herrera, Jorge Velazco, Marcos Coria, Dardo Torres, Lautaro Cardozo, Williams Allende, Daniel Lucero, Maximiliano Vargas, Ricardo Gómez, Carlos Churquina, Germán Romay, Mariano Costilla, Enzo Serrano, Raúl Zelaya, Julio Cáceres, Manuel Severich y Gonzalo Puntano, y el cuerpo técnico ha trabajado en la recuperación física y en un amistoso contra Central Norte de Salta.\n\nZapla persigue regresar al Federal A, categoría donde compitió hasta 2019, tras haber perdido dos finales a inicios de 2024 contra Sarmiento de La Banda y Camioneros.\n\nEl club recibió 1 100 entradas y entregará las últimas localidades el sábado de 8 a 14 a través del sitio oficial. El partido decisivo será el domingo a las 18, y en caso de empate se definirá por penales.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla se prepara para la final en Santiago del Estero. Con 19 futbolistas y la posible vuelta de Carlos Churquina, el club busca volver al Federal A. 🙌⚽",
+    "copy_instagram": "⚽️ Zapla en la final del Torneo Regional Norte.\n19 jugadores listos para el desafío.\n¡Vamos Palpalá, a por el Federal A! 🚀",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#Deporte",
+     "#Fútbol",
+     "#FederalA"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.lavozdejujuy.com/grilla-2/zapla-va-por-la-gloria-en-santiago-del-estero-y-suena-con-volver-al-federal-a"
   }
  },
  "offset": 914302326,
@@ -16319,8 +16362,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "agenda centro jujuy juventudes poner tribuno",
-  "alerta amarilla jujuy ledesma palpala pasa pedro puna san todo viene",
   "calles completamente destruidas jujuy momento obras palpala",
   "alerta amarilla emitieron fuertes gran jujuy parte provincia somos tormentas",
   "adolescente busqueda desesperada desparecio escuela jujena jujuy pasa",
@@ -16718,7 +16759,9 @@
   "apenas cerro contramano desempleo jujuy mientras pais",
   "campeon consagro festejar futbol jujeno metropolitano torneo volvio zapla",
   "altas comerciantes continuan expectativas jujenos jujuy momento navidenas ventas",
-  "anuncian cortes dia energia esperanza jujuy mantenimiento palpala tareas"
+  "anuncian cortes dia energia esperanza jujuy mantenimiento palpala tareas",
+  "alianza arbitro ascenso final hora minutos saber sueno todo",
+  "estero federal gloria santiago suena volver zapla"
  ],
  "cola_redes": [],
  "manuales": {
