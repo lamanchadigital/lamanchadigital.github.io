@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12071688734068070838",
-  "tag:google.com,2013:googlealerts/feed:10862559259055031141",
-  "tag:google.com,2013:googlealerts/feed:1807831428795040674",
-  "tag:google.com,2013:googlealerts/feed:9905846236792066836",
-  "tag:google.com,2013:googlealerts/feed:1350267137328776555",
-  "tag:google.com,2013:googlealerts/feed:10593868923900262423",
   "tag:google.com,2013:googlealerts/feed:10859878604114060051",
   "tag:google.com,2013:googlealerts/feed:3637114303787900943",
   "tag:google.com,2013:googlealerts/feed:11993787569543977724",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:14067049710742422766",
   "url:lmneuquen.com/deportes/alianza-90-minutos-del-sueno-hora-arbitro-y-todo-lo-que-hay-que-saber-la-final-el-ascenso-n1265610",
   "tag:google.com,2013:googlealerts/feed:7433212488204604208",
-  "url:lavozdejujuy.com/grilla-2/zapla-va-por-la-gloria-en-santiago-del-estero-y-suena-con-volver-al-federal-a"
+  "url:lavozdejujuy.com/grilla-2/zapla-va-por-la-gloria-en-santiago-del-estero-y-suena-con-volver-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:14772653539051041718",
+  "url:quepasajujuy.com.ar/deportes/zapla-entradas-final-torneo-regional-amateur-santiago-del-estero",
+  "tag:google.com,2013:googlealerts/feed:12171479414704807646",
+  "url:somosjujuy.com.ar/jujuy/ejesa-anuncio-tareas-mantenimiento-electrico-palpala-esperanza-n128923",
+  "tag:google.com,2013:googlealerts/feed:11282740717599782804",
+  "url:quepasajujuy.com.ar/jujuy/jujuy-registro-una-de-las-tasas-de-desocupacion-mas-bajas-del-pais-segun-el-indec"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16164,6 +16164,70 @@
     ]
    },
    "fuente": "https://www.lmneuquen.com/deportes/alianza-90-minutos-del-sueno-hora-arbitro-y-todo-lo-que-hay-que-saber-la-final-el-ascenso-n1265610"
+  },
+  "fc82c7adb7": {
+   "nota": {
+    "titulo": "Última oportunidad para comprar entradas de Zapla en Palpalá",
+    "bajada": "Altos Hornos Zapla venderá las últimas 300 localidades el sábado hasta las 20 hs en Palpalá y tendrá un remanente disponible en Santiago del Estero para la final contra Villa Cubas.",
+    "cuerpo": "Los hinchas de Altos Hornos Zapla que aún no lograron su entrada para la definición del Regional Amateur cuentan con una última oportunidad en Palpalá. El club mantendrá la venta de las 300 localidades restantes el sábado, con cierre a las 20 hs, para el encuentro decisivo contra Villa Cubas.\n\nQuienes no puedan adquirirlas en Jujuy tendrán otra opción: el club confirmó que pondrá a disposición un remanente de entradas en Santiago del Estero el día del partido. Por el momento no se especificaron el lugar ni el horario exacto de esa venta.\n\nSe recomienda a los aficionados estar atentos a los próximos comunicados del club para conocer los detalles de la venta en Santiago y organizar su traslado.\n\nMuchos seguidores ya iniciaron su viaje hacia Santiago del Estero, esperando acompañar al equipo en la búsqueda del ascenso al Federal A.",
+    "seccion": "deportes",
+    "copy_facebook": "Los hinchas de Zapla tienen hasta las 20 hs de este sábado para comprar las últimas 300 entradas en Palpalá. Si no lo logran, podrán intentar en Santiago del Estero el día del partido. 🎟️⚽",
+    "copy_instagram": "⚽ Últimas 300 entradas en Palpalá\n🕗 Venta hasta 20 hs del sábado\n📍 También habrá stock en Santiago del Estero el día del juego\n¡No te quedes afuera!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#SantiagoDelEstero"
+    ],
+    "verificar": [
+     "No se indicó el lugar exacto donde se venderán las entradas en Santiago del Estero",
+     "No se especificó el horario de la venta en Santiago del Estero"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/zapla-entradas-final-torneo-regional-amateur-santiago-del-estero/"
+  },
+  "5582214063": {
+   "nota": {
+    "titulo": "EJESA programó cortes de luz en Palpalá y La Esperanza este domingo",
+    "bajada": "EJESA realizará trabajos de mantenimiento eléctrico el domingo 20 de diciembre, con cortes programados en Palpalá y La Esperanza.",
+    "cuerpo": "La empresa EJESA informó que el domingo 20 de diciembre llevará a cabo mejoras programadas del servicio de energía eléctrica en Palpalá y La Esperanza, como parte de tareas de mantenimiento y de optimización del sistema de distribución (según Somos Jujuy).\n\nEn Palpalá el corte está previsto entre las 6:30 y las 11:30 y afectará al Parque Industrial Snopek, la Antena Radiovisión y las zonas aledañas.\n\nEn La Esperanza el suministro se interrumpirá aproximadamente de 8:00 a 14:00, abarcando el barrio La Esperanza (entre las calles R. Leach, Parapetí y Tarco), Villa Crespo, los lotes Miraflores, San Antonio y El Puesto, así como el Ingenio La Esperanza y áreas cercanas.\n\nEJESA indicó que la energía se restablecerá de forma automática al concluir los trabajos y recomienda a los usuarios desconectar los aparatos no esenciales durante la interrupción para evitar inconvenientes al volver el suministro.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este domingo 20/12 EJESA cortará la luz en Palpalá y La Esperanza por mantenimientos programados. El corte en Palpalá será de 6:30 a 11:30 y en La Esperanza de 8 a 14. 🔌⚡",
+    "copy_instagram": "EJESA corta la luz este domingo en Palpalá y La Esperanza.\n⏰ Palpalá: 6:30‑11:30 | La Esperanza: 8‑14\nDesconectá los aparatos no esenciales.\n⚡️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EJESA",
+     "#LaEsperanza",
+     "#CorteDeLuz",
+     "#ServicioEléctrico",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/ejesa-anuncio-tareas-mantenimiento-electrico-palpala-esperanza-n128923"
+  },
+  "af38dc700e": {
+   "nota": {
+    "titulo": "Jujuy-Palpalá registra una de las tasas de desocupación más bajas, según INDEC",
+    "bajada": "El INDEC informó que la tasa de desocupación del aglomerado Jujuy‑Palpalá fue del 2,3 % en el tercer trimestre de 2026, una de las más bajas del país, aunque advierte baja precisión del dato.",
+    "cuerpo": "El último informe del INDEC muestra que en el tercer trimestre de 2026 el aglomerado Jujuy‑Palpalá tuvo una tasa de desocupación del 2,3 %, situándose entre los valores más bajos de los 31 centros urbanos encuestados, mientras que a nivel nacional el desempleo alcanzó el 8,3 %.\n\nSin embargo, el organismo advirtió que la estimación tiene una baja precisión estadística, con un coeficiente de variación del 28,5 %, por encima del umbral del 25 % que el INDEC considera como límite de confiabilidad.\n\nSegún la encuesta, de una población económicamente activa de aproximadamente 175 000 personas, alrededor de 171 000 estaban ocupadas y 4 000 desempleadas; además, 36 000 trabajadores buscaban otro empleo y 14 000 estaban subocupados, trabajando menos de 35 horas semanales.\n\nEn el contexto regional, el NOA registró una desocupación del 4,5 %, también por debajo del promedio nacional, y el indicador nacional subió 1,7 puntos respecto al mismo trimestre de 2025.",
+    "seccion": "economia",
+    "copy_facebook": "El INDEC informó que la tasa de desocupación en Jujuy‑Palpalá bajó al 2,3 % en el tercer trimestre de 2026, una de las más bajas del país. El dato viene con una advertencia de baja precisión estadística. 📊🔍",
+    "copy_instagram": "📉 Jujuy‑Palpalá: 2,3 % de desocupación en el 3T 2026.\n🔎 Dato con baja precisión según el INDEC.\n💼 171 000 ocupados, 4 000 desempleados.\n#Trabajo #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Empleo",
+     "#INDEC",
+     "#Desempleo"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/jujuy-registro-una-de-las-tasas-de-desocupacion-mas-bajas-del-pais-segun-el-indec/"
   }
  },
  "offset": 914302330,
@@ -16280,9 +16344,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "calles completamente destruidas jujuy momento obras palpala",
-  "alerta amarilla emitieron fuertes gran jujuy parte provincia somos tormentas",
-  "adolescente busqueda desesperada desparecio escuela jujena jujuy pasa",
   "aventaja cinco encuentra jujuy kicillof milei peronismo puntos todavia",
   "celebrar diversidad jujuy orgullo vistio",
   "barrio jujuy rentas tribuno",
@@ -16679,7 +16740,10 @@
   "altas comerciantes continuan expectativas jujenos jujuy momento navidenas ventas",
   "anuncian cortes dia energia esperanza jujuy mantenimiento palpala tareas",
   "alianza arbitro ascenso final hora minutos saber sueno todo",
-  "estero federal gloria santiago suena volver zapla"
+  "estero federal gloria santiago suena volver zapla",
+  "cuando entradas hinchas oportunidad palpala ultima venden zapla",
+  "anuncio ejesa electrico esperanza jujuy mantenimiento palpala somos tareas",
+  "bajas desocupacion indec jujuy pais registro segun tasas"
  ],
  "cola_redes": [],
  "manuales": {
