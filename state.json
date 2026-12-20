@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17428803829018485645",
-  "tag:google.com,2013:googlealerts/feed:4027288752018287792",
-  "tag:google.com,2013:googlealerts/feed:11559724695071838125",
-  "tag:google.com,2013:googlealerts/feed:1090650931548538826",
-  "tag:google.com,2013:googlealerts/feed:7429665584674601557",
-  "tag:google.com,2013:googlealerts/feed:123646845637936796",
-  "tag:google.com,2013:googlealerts/feed:6788867584979180996",
-  "tag:google.com,2013:googlealerts/feed:11405692685240492790",
   "tag:google.com,2013:googlealerts/feed:833063677610026132",
   "tag:google.com,2013:googlealerts/feed:9962639485721627519",
   "tag:google.com,2013:googlealerts/feed:15999190338997370608",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:7504688894376785605",
   "url:eltribunodejujuy.com/policiales/2026-12-20-0-0-0-en-febrero-iniciara-el-juicio-por-el-femicidio-de-maria-luz-herrera",
   "tag:google.com,2013:googlealerts/feed:9905218533978523307",
-  "url:eltribunodejujuy.com/policiales/2026-12-20-0-0-0-detuvieron-a-tres-personas-con-pedidos-de-captura"
+  "url:eltribunodejujuy.com/policiales/2026-12-20-0-0-0-detuvieron-a-tres-personas-con-pedidos-de-captura",
+  "tag:google.com,2013:googlealerts/feed:9011493373673411191",
+  "url:todojujuy.com/altos-hornos-zapla-juega-hoy-el-ascenso-al-federal-a-horario-rival-y-donde-verlo-vivo-n300393",
+  "tag:google.com,2013:googlealerts/feed:11082472753669430024",
+  "url:las24horasdejujuy.com.ar/zapla-juega-hoy-por-el-ascenso-al-federal-a-palpala-suena-con-volver-a-la-gloria",
+  "tag:google.com,2013:googlealerts/feed:10523792859637681974",
+  "url:ascensodelinterior.com.ar/noticias/37124/torneo-regional:-hoy-se-definen-los-4-ascensos-al-federal-a,-horarios,-formaciones-y-toda-la-previa",
+  "tag:google.com,2013:googlealerts/feed:3040065438938469773",
+  "url:laverdadonline.com/academia-mascherano-a-un-paso-del-federal-a-enfrentara-a-pacifico-de-general-alvear-en-rio-cuarto"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16346,6 +16346,93 @@
     ]
    },
    "fuente": "https://www.instagram.com/p/DhKo3LMAS7F/"
+  },
+  "4ed6faba96": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla de Palpalá disputa final por ascenso al Federal A",
+    "bajada": "El Merengue jugará el domingo a las 18 hs en Santiago del Estero contra Sportivo Villa Cubas, con transmisión gratuita por LPF Play.",
+    "cuerpo": "Altos Hornos Zapla de Palpalá enfrentará este domingo 20 de diciembre a Sportivo Villa Cubas de Catamarca en la final del Torneo Regional Federal Amateur, que definirá el ascenso al Federal A 2027.\n\nEl encuentro se jugará a las 18 hs en el estadio Roberto Osvaldo “Tito” Molinari, en Santiago del Estero, tras ser adelantado dos horas por la Policía local. La transmisión será a través de LPF Play, con acceso gratuito previa inscripción.\n\nSerá un partido único en cancha neutral; si termina en empate, el ascenso se decidirá en una tanda de penales. El ganador obtendrá un cupo directo en la tercera categoría del fútbol argentino.\n\nZapla llegó a la final tras una campaña destacada con solo una derrota, liderando su grupo con 14 puntos y superando a clásicos como Talleres de Perico en penales.\n\nUn triunfo devolvería a Jujuy un representante en el Federal A, reforzando la presencia del fútbol jujeño en el interior del país.",
+    "seccion": "deportes",
+    "copy_facebook": "Este domingo Altos Hornos Zapla de Palpalá busca el ascenso al Federal A en la final contra Sportivo Villa Cubas. El partido será a las 18 hs en Santiago del Estero y se podrá ver gratis en LPF Play. ⚽️📺",
+    "copy_instagram": "⚽️ Altos Hornos Zapla de Palpalá en la final por el Federal A\nDomingo 20/12, 18 hs, Santiago del Estero\nContra Sportivo Villa Cubas\nSeguí la transmisión gratuita en LPF Play 📱",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#DeporteLocal",
+     "#TodoJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/altos-hornos-zapla-juega-hoy-el-ascenso-al-federal-a-horario-rival-y-donde-verlo-vivo-n300393"
+  },
+  "eb927253b4": {
+   "nota": {
+    "titulo": "Palpalá: Zapla busca el ascenso al Federal A este domingo",
+    "bajada": "El Merengue de Palpalá jugará a las 18 en Santiago del Estero la final del Torneo Regional Federal Amateur por un ascenso al Federal A 2027.",
+    "cuerpo": "El equipo de Altos Hornos Zapla se enfrentará este domingo a Sportivo Villa Cubas de Catamarca a las 18 hs en el estadio Roberto \"Tito\" Molinari, sede del Club Unión Santiago, en la capital santiagueña. El horario, inicialmente previsto para las 20, fue adelantado a pedido de las autoridades policiales.\n\nZapla llegó a la final tras coronarse campeón de la Región Norte, superando en penales a Concepción FC de Tucumán (5‑4) luego de empatar 2‑2 en el global. Villa Cubas, por su parte, se clasificó como representante de la Región Centro tras la decisión del Tribunal de Disciplina que favoreció su pase frente a General Paz Juniors.\n\nEl Merengue busca regresar a la tercera categoría del fútbol argentino, donde jugó seis temporadas antes de descender en 2019. La hinchada palpaleña ya está en tierra santiagueña, con 13 colectivos que trasladan a los seguidores para alentar al plantel en la tribuna.\n\nEl entrenador Martín Martos entrenó a puerta cerrada en los últimos días y mantiene en reserva la alineación titular. Entre las novedades está la posible vuelta de Carlos Churquina, recuperado de una molestia muscular y de la suspensión por tarjetas amarillas. El árbitro principal será Gustavo Federico Benites, asistido por Luciano Agustín Díaz y José Daniel Ponce, y las puertas del estadio abrirán a las 16 hs. Según Las 24 Horas de Jujuy, todo Palpalá seguirá el partido con la esperanza de escribir una nueva página en la historia del club.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla de Palpalá jugará la final del Regional Federal Amateur contra Villa Cubas a las 18 hs en Santiago del Estero. La hinchada viaja en 13 colectivos para alentar al equipo. ⚽🚍",
+    "copy_instagram": "⚽️ Zapla vs Villa Cubas, domingo 18 hs.\n🏟️ Estadio Tito Molinari, Santiago del Estero.\n🔥 La hinchada de Palpalá llega en 13 colectivos.\n¡A buscar el ascenso!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#FederalA",
+     "#DeporteLocal",
+     "#SantiagoDelEstero"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/zapla-juega-hoy-por-el-ascenso-al-federal-a-palpala-suena-con-volver-a-la-gloria/"
+  },
+  "b923f1af40": {
+   "nota": {
+    "titulo": "Santa Rosa (La Pampa): se definen los 4 ascensos al Federal A 2027",
+    "bajada": "Este domingo se jugarán las cuatro finales del Torneo Regional Federal Amateur 2026, que decidirán los ascensos al Federal A 2027 en distintas sedes del país.",
+    "cuerpo": "Este domingo 17 hs se disputarán las finales del Torneo Regional Federal Amateur 2026, que entregarán los cuatro cupos al Torneo Federal A 2027.\n\nEn el estadio “Dr. Ramón Turnes” de All Boys, Santa Rosa, La Pampa, Alianza de Cutral Co se enfrentará a Huracán de Ingeniero White (Liga del Sur) bajo la arbitración de José Manuel Díaz, asistido por Oscar Ariel Bono y Leonel Matías Suárez, con Federico Hernán Ojeda de cuarto árbitro.\n\nEl ganador se clasificará directamente al Federal A 2027; en caso de empate tras los 90 minutos, la definición pasará a la tanda de penales. Alianza llega como campeón de la Región Patagónica y busca reincorporarse a la tercera categoría junto a Deportivo Rincón.\n\nLas otras tres finales, también programadas para la tarde, se jugarán en distintas sedes del país; los horarios y árbitros de esos partidos aún no están confirmados por la fuente.",
+    "seccion": "deportes",
+    "copy_facebook": "Este domingo se definen los cuatro ascensos al Federal A 2027 en las finales del Torneo Regional. Alianza de Cutral Co y Huracán de Ingeniero White se medirán en Santa Rosa a las 17 hs. ⚽️🏟️",
+    "copy_instagram": "⚽️ Domingo de finales en Santa Rosa\nAlianza vs Huracán a las 17 hs\n4 ascensos al Federal A 2027 en juego\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#FederalA",
+     "#TorneoRegional"
+    ],
+    "verificar": [
+     "Confirmar horarios y árbitros de las otras tres finales del Torneo Regional",
+     "Confirmar si la sede del partido Alianza‑Huracán será efectivamente el estadio Dr. Ramón Turnes"
+    ]
+   },
+   "fuente": "https://ascensodelinterior.com.ar/noticias/37124/torneo-regional:-hoy-se-definen-los-4-ascensos-al-federal-a,-horarios,-formaciones-y-toda-la-previa"
+  },
+  "48607615b8": {
+   "nota": {
+    "titulo": "Palpalá: Academia Mascherano, a un paso del Federal A, enfrenta a Pacífico de General Alvear",
+    "bajada": "La Academia Mascherano, cerca de ascender al Federal A, jugará contra Pacífico de General Alvear en Río Cuarto, mientras Altos Hornos Zapla de Palpalá aguarda su turno en el estadio Roberto Osvaldo Molinari.",
+    "cuerpo": "Según LaVerdadOnline, la Academia Mascherano está a un paso de llegar al Federal A y su próximo desafío será contra el Pacífico de General Alvear, encuentro que se disputará en Río Cuarto.\\n\\nEl partido representa una oportunidad clave para que el equipo de Palpalá se acerque a la categoría superior y seguir consolidándose en el fútbol regional.\\n\\nPor su parte, Altos Hornos Zapla de Palpalá (Jujuy) se encontrará a la espera en el estadio Roberto Osvaldo Molinari, de Unión Santiago, del equipo que resulte vencedor entre General y su rival, para definir su próximo adversario.\\n\\nLos hinchas de ambas formaciones seguirán de cerca la evolución del torneo, que mantiene viva la pasión futbolera en la zona.",
+    "seccion": "deportes",
+    "copy_facebook": "La Academia Mascherano se medirá con Pacífico de General Alvear en Río Cuarto ⚽. Mientras tanto, Altos Hornos Zapla de Palpalá espera el ganador para definir su próximo rival. #FútbolLocal",
+    "copy_instagram": "🏟️ Academia Mascherano vs Pacífico de General Alvear\\n📍 Río Cuarto\\n🔜 Altos Hornos Zapla vigila su próximo rival\\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#AcademiaMascherano",
+     "#FederalA"
+    ],
+    "verificar": [
+     "Falta la fecha exacta del partido",
+     "No se indica el estadio donde se jugará el encuentro entre Academia Mascherano y Pacífico",
+     "El texto menciona “General …” sin completar, se necesita confirmar el rival completo"
+    ]
+   },
+   "fuente": "https://laverdadonline.com/academia-mascherano-a-un-paso-del-federal-a-enfrentara-a-pacifico-de-general-alvear-en-rio-cuarto/"
   }
  },
  "offset": 914302342,
@@ -16462,10 +16549,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "ascenso interior mira partidos regional torneo vivo",
-  "boxeo gran guerreros jujuy participaron primer pugilistas torneo",
-  "ascenso concepcion federal final jugara penales vencio zapla",
-  "campeon consagro jugara llamas norte palpala region zapla",
   "ascenso federal final gano jugara jujuy norte region somos zapla",
   "concepcion enfrenta final jujuy norte region somos tucuman vuelta zapla",
   "ejecutaron jujuy limpieza operativo palpala tribuno",
@@ -16861,7 +16944,11 @@
   "buenos dia dias diciembre encontra instagram presentamos tapa toda",
   "concejales estudiantiles ingresaron jujuy proyectos tribuno",
   "febrero femicidio herrera iniciara juicio jujuy luz maria tribuno",
-  "captura detuvieron jujuy pedidos personas tres tribuno"
+  "captura detuvieron jujuy pedidos personas tres tribuno",
+  "altos ascenso donde federal horario hornos hoy juega rival verlo vivo zapla",
+  "ascenso federal gloria hoy juega palpala suena volver zapla",
+  "ascensos definen federal formaciones horarios hoy regional torneo",
+  "academia alvear enfrentara federal general mascherano pacifico paso"
  ],
  "cola_redes": [],
  "manuales": {
