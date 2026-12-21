@@ -16593,12 +16593,12 @@
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 6,
   "assets/fondos/sociedad/images.jpg": 9,
-  "assets/fondos/resumen/1764872970097.webp": 23,
+  "assets/fondos/resumen/1764872970097.webp": 24,
   "assets/fondos/sociedad/images (1).jpg": 9,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 10,
-  "assets/fondos/resumen/images.jpg": 22,
+  "assets/fondos/resumen/images.jpg": 23,
   "assets/fondos/policiales/images (2).jpg": 9,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 26,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -17022,23 +17022,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261205": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 5 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/05/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-05-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: sábado 5 de diciembre\n\n• Detienen a una jujeña con ocho kilos de cocaína en control de la RN9 en Tucumán\n• Legislatura de Jujuy declara Interés Legislativo al programa ‘Creo en Mí’\n• Lula advierte a Milei sobre acuerdos unilaterales del Mercosur\n• Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre\n• Se lanza la primera Copa Tade 3x3 en el Club Atlético Gorriti\n• Talleres habilitados para la Revisión Técnica Vehicular en Jujuy: dónde ir, requisitos y precios\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: sábado 5 de diciembre\n\n• Detienen a una jujeña con ocho kilos de cocaína en control de la RN9 en Tucumán\n• Legislatura de Jujuy declara Interés Legislativo al programa ‘Creo en Mí’\n• Lula advierte a Milei sobre acuerdos unilaterales del Mercosur\n• Pasarela de la Cena Blanca en Monterrico se pospone al 6 de diciembre\n• Se lanza la primera Copa Tade 3x3 en el Club Atlético Gorriti\n• Talleres habilitados para la Revisión Técnica Vehicular en Jujuy: dónde ir, requisitos y precios\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261206": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 6 de diciembre)",
    "tipo": "foto",
@@ -17361,9 +17344,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261220": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 20 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/20/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-20-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: domingo 20 de diciembre\n\n• Detuvieron a tres hombres en Perico, Jujuy, en operativo por amenazas y abuso sexual\n• Jujuy: juicio por femicidio de María Luz Herrera se realizará en Sáenz Peña\n• Palpalá y provincia: Maratón Participativa reunió a 140 personas\n• San Salvador de Jujuy: estudiantes presentan ocho proyectos al parlamento\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: domingo 20 de diciembre\n\n• Detuvieron a tres hombres en Perico, Jujuy, en operativo por amenazas y abuso sexual\n• Jujuy: juicio por femicidio de María Luz Herrera se realizará en Sáenz Peña\n• Palpalá y provincia: Maratón Participativa reunió a 140 personas\n• San Salvador de Jujuy: estudiantes presentan ocho proyectos al parlamento\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-19",
+ "resumen_redes": "2026-12-20",
  "ig_dia": {
   "fecha": "2026-12-20",
   "n": 4
