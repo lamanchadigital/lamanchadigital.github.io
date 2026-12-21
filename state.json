@@ -16864,30 +16864,6 @@
    },
    "fuente": "https://ascensodelinterior.com.ar/noticias/37134/los-4-campeones-del-torneo-regional-2027"
   },
-  "91f50a2d0e": {
-   "nota": {
-    "titulo": "Palpalá celebra el ascenso de Altos Hornos Zapla al Federal A",
-    "bajada": "Este lunes 21 de diciembre el club festeja en el estadio Emilio Fabrizzi la llegada del plantel tras el ascenso al Torneo Federal A, con música en vivo y transmisión por internet.",
-    "cuerpo": "La comunidad de Palpalá se reúne a partir de las 16 hs en el estadio Emilio Fabrizzi para dar la bienvenida al plantel de Altos Hornos Zapla, que vuelve tras lograr el ascenso al Torneo Federal A.\n\nEl programa incluye música en vivo, grupos artísticos y venta de bebidas; además, el club anunció un bono de contribución de $3.000 destinado a cubrir el sonido y los números musicales. La delegación está prevista que llegue alrededor de las 17:30, aunque el horario depende del desarrollo del viaje desde Santiago del Estero.\n\nEl evento será retransmitido en vivo por el stream de Tiro Libre en la pantalla de Que Pasa Salta, con la cobertura del periodista local Silvio Guanuco. La transmisión inicia a las 18 y se extiende hasta las 19, conducida por los periodistas Josi Giménez, Astor Berdeja y Enzo Aguirrebengoa.\n\nEl ascenso se consagró el domingo 20 de diciembre con una victoria 2‑0 sobre Sportivo Villa Cubas en la final del Regional Amateur, devolviendo a Zapla a la tercera categoría del fútbol argentino después de ocho años. Ahora el club se prepara para competir en el Federal A en 2027.",
-    "seccion": "deportes",
-    "copy_facebook": "Los hinchas de Zapla podrán celebrar el ascenso al Federal A este lunes en el Fabrizzi de Palpalá. La fiesta arranca a las 16 hs y el encuentro se transmitirá en vivo por Que Pasa Salta. 🎉⚽",
-    "copy_instagram": "🎉 Fiesta en el Emilio Fabrizzi para celebrar el ascenso de Zapla.\nMúsica en vivo, venta de bebidas y bono de $3.000 para el sonido.\nEl plantel llega cerca de las 17:30 y la transmisión está en Que Pasa Salta.\n¡Te esperamos!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#Zapla",
-     "#FederalA",
-     "#LaManchaDigital",
-     "#Deportes",
-     "#AltosHornosZapla"
-    ],
-    "verificar": [
-     "Confirmar si el bono de $3.000 será efectivamente entregado al sonido y números musicales",
-     "Verificar si la transmisión en vivo comienza exactamente a las 18 hs o si hay cambios de horario"
-    ]
-   },
-   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/2026/12/21/festejos-de-zapla-campeon-horario-bono-y-transmision-en-vivo-396912.html"
-  },
   "7268af5d0a": {
    "nota": {
     "titulo": "Palpalá: Zapla lidera la final y persigue el ascenso al Federal A",
@@ -16911,7 +16887,7 @@
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html"
   }
  },
- "offset": 914302359,
+ "offset": 914302361,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -16991,7 +16967,7 @@
   "assets/fondos/deportes/images (5).jpg": 6,
   "assets/fondos/cultura/1794528060383.jpg": 3,
   "assets/fondos/cultura/images (1).jpg": 4,
-  "assets/fondos/deportes/images (2).jpg": 5,
+  "assets/fondos/deportes/images (2).jpg": 6,
   "assets/fondos/cultura/images (7).jpg": 3,
   "assets/fondos/policiales/images (3).jpg": 9,
   "assets/fondos/policiales/images.jpg": 10,
@@ -17426,7 +17402,26 @@
   "bono campeon festejos horario pasa salta transmision vivo zapla",
   "ascender equipo expulsion favor gol jujeno primer suena tiempo zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá celebra el ascenso de Altos Hornos Zapla al Federal A",
+   "url": "https://lamanchadigital.github.io/2026/12/21/palpala-celebra-el-ascenso-de-altos-hornos-zapla-al-federal-52e9.html",
+   "imagen": "/assets/placas/2026-12-21-palpala-celebra-el-ascenso-de-altos-hornos-zapla-al-federal-52e9.jpg",
+   "copy_facebook": "Los hinchas de Zapla podrán celebrar el ascenso al Federal A este lunes en el Fabrizzi de Palpalá. La fiesta arranca a las 16 hs y el encuentro se transmitirá en vivo por Que Pasa Salta. 🎉⚽",
+   "copy_instagram": "🎉 Fiesta en el Emilio Fabrizzi para celebrar el ascenso de Zapla.\nMúsica en vivo, venta de bebidas y bono de $3.000 para el sonido.\nEl plantel llega cerca de las 17:30 y la transmisión está en Que Pasa Salta.\n¡Te esperamos!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Zapla",
+    "#FederalA",
+    "#LaManchaDigital",
+    "#Deportes",
+    "#AltosHornosZapla"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
