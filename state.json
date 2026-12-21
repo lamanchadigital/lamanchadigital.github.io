@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15892921429697369669",
-  "tag:google.com,2013:googlealerts/feed:1616818203314182529",
-  "tag:google.com,2013:googlealerts/feed:5946554532824185453",
-  "tag:google.com,2013:googlealerts/feed:5020916360885384234",
-  "tag:google.com,2013:googlealerts/feed:14929675406832080597",
-  "tag:google.com,2013:googlealerts/feed:3251142518048771052",
-  "tag:google.com,2013:googlealerts/feed:10227020069859502338",
-  "tag:google.com,2013:googlealerts/feed:1921830583638780335",
-  "tag:google.com,2013:googlealerts/feed:15055168670067672865",
-  "tag:google.com,2013:googlealerts/feed:8564366115677894418",
   "tag:google.com,2013:googlealerts/feed:11787787906192742775",
   "tag:google.com,2013:googlealerts/feed:1951592405766195777",
   "tag:google.com,2013:googlealerts/feed:14173877078953649731",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:10372809280304244537",
   "url:eltribunodejujuy.com/deportes/2026-12-20-19-2-0-zapla-campeon-y-al-federal-a",
   "tag:google.com,2013:googlealerts/feed:4305654807915059196",
-  "url:quepasajujuy.com.ar/policiales/2026/12/20/senalan-a-un-peaton-como-el-responsable-de-la-tragedia-en-yala-211490.html"
+  "url:quepasajujuy.com.ar/policiales/2026/12/20/senalan-a-un-peaton-como-el-responsable-de-la-tragedia-en-yala-211490.html",
+  "tag:google.com,2013:googlealerts/feed:16633210011982079979",
+  "url:las24horasdejujuy.com.ar/ezequiel-atauche-nuestro-triunfo-va-a-ser-haber-creado-un-movimiento-duradero-que-lleve-a-jujuy-a-un-lugar-mejor",
+  "tag:google.com,2013:googlealerts/feed:10499828883032950736",
+  "url:somosjujuy.com.ar/deportes/la-final-zapla-ascenso-federal-podra-ver-gratis-lpf-play-n128944",
+  "tag:google.com,2013:googlealerts/feed:15153124115912283672",
+  "url:quepasajujuy.com.ar/deportes/2026/12/20/a-minutos-de-la-final-te-mostramos-la-previa-del-partido-de-altos-hornos-zapla-211473.html",
+  "tag:google.com,2013:googlealerts/feed:4406226301921364257",
+  "url:dobleamarilla.com.ar/ascenso-e-interior/altos-hornos-zapla--huracan-de-ingeniero-white--juventud-unida-y-pacifico-de-general-alvear-ascendieron-al-federal-a_a6b28fc2cc4319f3264ccaa2c",
+  "tag:google.com,2013:googlealerts/feed:3720394768283058771",
+  "url:todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16670,6 +16670,108 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/20/senalan-a-un-peaton-como-el-responsable-de-la-tragedia-en-yala-211490.html"
+  },
+  "ab111702b0": {
+   "nota": {
+    "titulo": "Encuentro de cierre de La Libertad Avanza en Palpalá reúne a dirigentes de Jujuy",
+    "bajada": "El senador nacional Ezequiel Atauche cerró el año con un balance y planteó los retos de La Libertad Avanza para 2027.",
+    "cuerpo": "El senador nacional Ezequiel Atauche encabezó el encuentro de cierre de año de La Libertad Avanza, celebrado en Palpalá y que contó con la participación de referentes y militantes de toda la provincia. Según La24Horas de Jujuy, el evento sirvió para hacer un balance de la labor del espacio político durante 2026.\n\nAtauche destacó el crecimiento del espacio en Jujuy, el trabajo de diputados provinciales y concejales en su primer año y expresó orgullo por la fuerza creada. También reiteró que La Libertad Avanza buscará la reelección del presidente Javier Milei y continuará las reformas impulsadas por el gobierno nacional.\n\nEn su discurso subrayó la importancia de consolidar un movimiento que trascienda cargos y resultados electorales, con el objetivo de generar un cambio profundo y formar líderes para la provincia. Señaló que la unidad será un eje central de trabajo para el próximo año.\n\nFinalmente, el senador remató que el verdadero triunfo será haber creado un movimiento duradero que contribuya a “un lugar mejor para Jujuy, para nuestros hijos y para nuestros nietos”.",
+    "seccion": "politica",
+    "copy_facebook": "Ezequiel Atauche cerró el año de La Libertad Avanza en Palpalá, resaltando los logros de 2026 y los retos para 2027. El senador reiteró su apoyo a la reelección de Javier Milei y la continuidad de reformas. 🌟💬",
+    "copy_instagram": "🗣️ Ezequiel Atauche cerró el encuentro de La Libertad Avanza en Palpalá.\nDestacó el crecimiento del espacio en Jujuy y la búsqueda de un movimiento duradero.\nApoyó la reelección de Javier Milei y la unidad para 2027.\n#Jujuy #Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaLibertadAvanza",
+     "#Política",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se indica la cantidad exacta de asistentes al evento",
+     "Falta confirmar si hubo presencia de autoridades locales"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/ezequiel-atauche-nuestro-triunfo-va-a-ser-haber-creado-un-movimiento-duradero-que-lleve-a-jujuy-a-un-lugar-mejor/"
+  },
+  "35f888d08b": {
+   "nota": {
+    "titulo": "Palpalá: la final de Zapla por el ascenso al Federal A será gratis en LPF Play",
+    "bajada": "Los hinchas de Altos Hornos Zapla podrán ver la definición del ascenso al Federal A el 20 de diciembre, a las 18, de forma gratuita a través del Plan Base de LPF Play.",
+    "cuerpo": "Altos Hornos Zapla y Sportivo Villa Cubas se enfrentarán este domingo 20 de diciembre a las 18 hs en el estadio Roberto “Tito” Molinari, de Unión Santiago, en Santiago del Estero, en un partido único que decidirá uno de los ascensos al Torneo Federal A 2027. Según Somos Jujuy, si el encuentro termina igual tras los 90 minutos, se definirá por penales.\n\nLa AFA anunció que la transmisión será en vivo y sin costo por la plataforma LPF Play, mediante su Plan Base gratuito. Para acceder, los usuarios deben ingresar al sitio oficial, crear y validar una cuenta y seleccionar el plan sin cargo; la señal está disponible en computadoras, celulares, tablets y dispositivos compatibles.\n\nLos seguidores de Zapla en Palpalá y el resto de Jujuy podrán acompañar al Merengue a distancia, siguiendo los pasos indicados y alentando al equipo en su objetivo de regresar a la tercera categoría del fútbol argentino.\n\nZapla llegó a la final tras consagrarse campeón de la Región Norte del Torneo Regional Federal Amateur, mientras que Villa Cubas clasificó representando a la Región Centro, lo que eleva la expectativa entre los hinchas jujeños.",
+    "seccion": "deportes",
+    "copy_facebook": "Los fanáticos de Altos Hornos Zapla podrán seguir la final del ascenso al Federal A el domingo 20/12 a las 18 hs, gratis por LPF Play. Solo tenés que crear una cuenta sin costo. 📺⚽",
+    "copy_instagram": "⚽️ Final de Zapla por el ascenso al Federal A\n🗓️ Domingo 20/12, 18 hs\n📡 Verla gratis en LPF Play (Plan Base)\n🖥️ Desde tu móvil o PC",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#LPFPlay",
+     "#Deportes"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/la-final-zapla-ascenso-federal-podra-ver-gratis-lpf-play-n128944"
+  },
+  "73c07a1596": {
+   "nota": {
+    "titulo": "Palpalá espera: Altos Hornos Zapla vs Villa Cubas, final por ascenso al Federal A",
+    "bajada": "El Merengue de Altos Hornos Zapla se medirá este domingo en Santiago del Estero contra Sportivo Villa Cubas por un puesto en el Torneo Federal A 2027.",
+    "cuerpo": "Este domingo 20 de diciembre Altos Hornos Zapla enfrenta a Sportivo Villa Cubas, de Catamarca, en una final de partido único que definirá el ascenso al Torneo Federal A 2027. El ganador sube, el perdedor se queda con la frustración.\n\nEl horario se modificó por petición de la Policía de Santiago del Estero: el encuentro se jugará a las 18:00 y no a las 20:00 como se había anunciado. Las puertas del estadio Roberto \"Tito\" Molinari se abrirán a las 16:00 y el recinto sirve como cancha neutral para los ganadores de la Región Norte y Centro.\n\nEl plantel, dirigido por Martos, realizó su último entrenamiento y entró con ansiedad, ilusión y confianza. Gonzalo Puntano y el capitán Enzo Serrano comentaron que el equipo asume la responsabilidad del momento y que los hinchas de Palpalá, que viajan en gran número, son clave para acompañar al Merengue.\n\nLos jugadores invitan a los seguidores a cuidar el trayecto y a animar desde las tribunas. El partido podrá seguirse en vivo por la web, redes y el canal de YouTube de Qué Pasa Jujuy.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla jugará la final contra Villa Cubas en Santiago del Estero. El partido se adelantó a las 18:00 y la ciudad de Palpalá está lista para alentar. ⚽️🚍",
+    "copy_instagram": "🔴⚪️ Altos Hornos Zapla vs Villa Cubas\n🕕 Partido a las 18:00 en Santiago del Estero\n¡Vamos Palpalá, a alentar con fuerza!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#VillaCubas",
+     "#FederalA",
+     "#Deportes"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/a-minutos-de-la-final-te-mostramos-la-previa-del-partido-de-altos-hornos-zapla-211473.html"
+  },
+  "e1c8819157": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla de Palpalá asciende al Federal A 2027",
+    "bajada": "El equipo de Palpalá volvió a la tercera categoría del fútbol argentino tras vencer 2-0 a Sportivo Villa Cubas, según informó Doble Amarilla.",
+    "cuerpo": "En la jornada de finales del Torneo Regional Federal Amateur 2026, cuatro equipos aseguraron su pase al Torneo Federal A 2027. Los encuentros se jugaron en canchas neutrales bajo la dirección del Consejo Federal.\n\nAltos Hornos Zapla, representante de Palpalá, ganó 2-0 a Sportivo Villa Cubas de Catamarca con goles de Lautaro Cardozo y Gonzalo Puntano, consolidando su regreso a la tercera categoría.\n\nEn los demás partidos, Huracán de Ingeniero White superó 2-1 a Alianza de Cutral Co., Juventud Unida de Gualeguaychú se impuso 4-3 en penales tras 1-1 contra Municipal de San Francisco, y Pacífico de General Alvear goleó 3-0 a Academia Mascherano.\n\nLos cuatro finalistas que perdieron quedan destinados al Torneo Argentino del Interior 2027, mientras que la edición 2026 marca el cierre del Regional Amateur como cuarta categoría del fútbol interno, según Doble Amarilla.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla volvió a la Federal A luego de ganar 2‑0 a Villa Cubas. La alegría se sintió en Palpalá y en todo el norte argentino. 🎉⚽",
+    "copy_instagram": "🔴 Altos Hornos Zapla ascendió al Federal A 2027\n2‑0 vs Villa Cubas, goles de Cardozo y Puntano\nCelebración en Palpalá 🎉",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#LaManchaDigital",
+     "#Deportes",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.dobleamarilla.com.ar/ascenso-e-interior/altos-hornos-zapla--huracan-de-ingeniero-white--juventud-unida-y-pacifico-de-general-alvear-ascendieron-al-federal-a_a6b28fc2cc4319f3264ccaa2c"
+  },
+  "cf82c7ec24": {
+   "nota": {
+    "titulo": "Palpalá celebra el ascenso de Zapla: la emoción de una familia",
+    "bajada": "Roberto y Marcela, una pareja de Palpalá, relataron su viaje y la alegría tras la consagración de Zapla al Torneo Federal A.",
+    "cuerpo": "El ascenso de Altos Hornos Zapla al Torneo Federal A movilizó a varios hinchas, entre ellos Roberto y su esposa Marcela, que viajaron desde Palpalá para acompañar al equipo. \n\nLa pareja pasó la noche en Termas y, al día siguiente, se dirigió al estadio pese al calor intenso que describió como \"hermoso, mucha gente, el calor ni te cuento\". Roberto comentó que la emoción valió el esfuerzo y que sus hijos también los esperaban en Santiago. \n\nDespués de la consagración, Roberto expresó su deseo de que más palpalinos se sumen como socios para seguir impulsando al Merengue y alcanzar la categoría B, e incluso soñar con volver a la Primera División. \n\nEl hincha también recordó la posibilidad de reencontrarse con Gimnasia de Jujuy en futuros partidos de ida y vuelta, señalando que sería \"lo mejor\" para el fútbol de la región.",
+    "seccion": "deportes",
+    "copy_facebook": "Roberto y Marcela vivieron el ascenso de Altos Hornos Zapla y compartieron la alegría de la consagración. El hincha espera que más palpalinos se sumen al club y sueña con volver a la Primera División. ⚽️🎉",
+    "copy_instagram": "🚩 Altos Hornos Zapla ascendió a Federal A.\nRoberto y Marcela disfrutaron el viaje y el calor del estadio.\nEl hincha pide más socios y sueña con la B y la Primera.\n¡Vamos Zapla!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#Deporte",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423"
   }
  },
  "offset": 914302356,
@@ -16786,11 +16888,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "estudiantes jornada jujuy momento palpala prevencion secundarios vih",
-  "alerta amarilla dia horarios jujuy miercoles tormentas zonas",
-  "ascenso federal final jujuy momento zapla",
-  "alerta amarilla extendieron fuertes jujuy miercoles tormentas",
-  "cronograma diciembre fechas horarios jujuy lugares movil sanitario",
   "ascenso dio federal golpe jujuy partido quedo tucuman voz zapla",
   "anegamientos ejecuto granizo limpieza operativo palpala temporal",
   "jujuy moto palpala pedido recuperan secuestro tribuno",
@@ -17185,7 +17282,12 @@
   "choque dos jujuy motociclistas murieron tribuno yala",
   "finalisima jujuy presente regional tribuno",
   "campeon federal zapla",
-  "jujuy pasa peaton responsable senalan tragedia yala"
+  "jujuy pasa peaton responsable senalan tragedia yala",
+  "atauche creado duradero ezequiel haber lleve movimiento nuestro triunfo",
+  "ascenso federal final gratis jujuy lpf play podra somos ver zapla",
+  "altos final hornos jujuy minutos mostramos partido pasa previa zapla",
+  "altos amarilla doble hornos huracan ingeniero juventud pacifico unida white zapla",
+  "anhela ascenso emocion hincha jujuy mejor palpala todo uno zapla"
  ],
  "cola_redes": [],
  "manuales": {
