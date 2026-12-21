@@ -16733,27 +16733,6 @@
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/a-minutos-de-la-final-te-mostramos-la-previa-del-partido-de-altos-hornos-zapla-211473.html"
   },
-  "e1c8819157": {
-   "nota": {
-    "titulo": "Altos Hornos Zapla de Palpalá asciende al Federal A 2027",
-    "bajada": "El equipo de Palpalá volvió a la tercera categoría del fútbol argentino tras vencer 2-0 a Sportivo Villa Cubas, según informó Doble Amarilla.",
-    "cuerpo": "En la jornada de finales del Torneo Regional Federal Amateur 2026, cuatro equipos aseguraron su pase al Torneo Federal A 2027. Los encuentros se jugaron en canchas neutrales bajo la dirección del Consejo Federal.\n\nAltos Hornos Zapla, representante de Palpalá, ganó 2-0 a Sportivo Villa Cubas de Catamarca con goles de Lautaro Cardozo y Gonzalo Puntano, consolidando su regreso a la tercera categoría.\n\nEn los demás partidos, Huracán de Ingeniero White superó 2-1 a Alianza de Cutral Co., Juventud Unida de Gualeguaychú se impuso 4-3 en penales tras 1-1 contra Municipal de San Francisco, y Pacífico de General Alvear goleó 3-0 a Academia Mascherano.\n\nLos cuatro finalistas que perdieron quedan destinados al Torneo Argentino del Interior 2027, mientras que la edición 2026 marca el cierre del Regional Amateur como cuarta categoría del fútbol interno, según Doble Amarilla.",
-    "seccion": "deportes",
-    "copy_facebook": "Altos Hornos Zapla volvió a la Federal A luego de ganar 2‑0 a Villa Cubas. La alegría se sintió en Palpalá y en todo el norte argentino. 🎉⚽",
-    "copy_instagram": "🔴 Altos Hornos Zapla ascendió al Federal A 2027\n2‑0 vs Villa Cubas, goles de Cardozo y Puntano\nCelebración en Palpalá 🎉",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#AltosHornosZapla",
-     "#FederalA",
-     "#LaManchaDigital",
-     "#Deportes",
-     "#Argentina"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.dobleamarilla.com.ar/ascenso-e-interior/altos-hornos-zapla--huracan-de-ingeniero-white--juventud-unida-y-pacifico-de-general-alvear-ascendieron-al-federal-a_a6b28fc2cc4319f3264ccaa2c"
-  },
   "cf82c7ec24": {
    "nota": {
     "titulo": "Palpalá celebra el ascenso de Zapla: la emoción de una familia",
@@ -16774,7 +16753,7 @@
    "fuente": "https://www.todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423"
   }
  },
- "offset": 914302356,
+ "offset": 914302359,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -16864,7 +16843,7 @@
   "assets/fondos/deportes/images (6).jpg": 6,
   "assets/fondos/resumen/images (1).jpg": 23,
   "assets/fondos/deportes/images (3).jpg": 6,
-  "assets/fondos/deportes/images.jpg": 5,
+  "assets/fondos/deportes/images.jpg": 6,
   "assets/fondos/deportes/images (4).jpg": 6,
   "assets/fondos/sociedad/images (3).jpg": 9,
   "assets/fondos/sociedad/images (2).jpg": 9,
@@ -17289,7 +17268,26 @@
   "altos amarilla doble hornos huracan ingeniero juventud pacifico unida white zapla",
   "anhela ascenso emocion hincha jujuy mejor palpala todo uno zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Altos Hornos Zapla de Palpalá asciende al Federal A 2027",
+   "url": "https://lamanchadigital.github.io/2026/12/21/altos-hornos-zapla-de-palpala-asciende-al-federal-a-2027-67e1.html",
+   "imagen": "/assets/placas/2026-12-21-altos-hornos-zapla-de-palpala-asciende-al-federal-a-2027-67e1.jpg",
+   "copy_facebook": "Altos Hornos Zapla volvió a la Federal A luego de ganar 2‑0 a Villa Cubas. La alegría se sintió en Palpalá y en todo el norte argentino. 🎉⚽",
+   "copy_instagram": "🔴 Altos Hornos Zapla ascendió al Federal A 2027\n2‑0 vs Villa Cubas, goles de Cardozo y Puntano\nCelebración en Palpalá 🎉",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#AltosHornosZapla",
+    "#FederalA",
+    "#LaManchaDigital",
+    "#Deportes",
+    "#Argentina"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
