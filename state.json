@@ -17187,28 +17187,7 @@
   "campeon federal zapla",
   "jujuy pasa peaton responsable senalan tragedia yala"
  ],
- "cola_redes": [
-  {
-   "titulo": "El tiempo en Palpalá: lunes 21 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-21-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 21 de diciembre:\n\n🌡️ Mínima 20° · Máxima 32°\nCielo con llovizna\n☔ Probabilidad de lluvia: 54%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 21 de diciembre:\n\n🌡️ Mínima 20° · Máxima 32°\nCielo con llovizna\n☔ Probabilidad de lluvia: 54%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {
-    "fb": true
-   },
-   "intentos": 1,
-   "fb_post": "1407320265800613_122120675301541200"
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -17546,6 +17525,6 @@
  "resumen_redes": "2026-12-20",
  "ig_dia": {
   "fecha": "2026-12-21",
-  "n": 3
+  "n": 4
  }
 }
