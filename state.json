@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:1300787809135804737",
-  "tag:google.com,2013:googlealerts/feed:3410552069920306641",
-  "tag:google.com,2013:googlealerts/feed:2964444669445122157",
-  "tag:google.com,2013:googlealerts/feed:1292471638652746910",
   "tag:google.com,2013:googlealerts/feed:7424491653854697639",
   "tag:google.com,2013:googlealerts/feed:7991275481814586274",
   "tag:google.com,2013:googlealerts/feed:3564105952240587989",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:16127429952349202871",
   "url:somosjujuy.com.ar/deportes/hoy-gran-final-zapla-enfrenta-villa-cubas-ascenso-federal-a-n128935",
   "tag:google.com,2013:googlealerts/feed:10459031907447263290",
-  "url:elsubmarinojujuy.com.ar/es-ahora-zapla-a-un-paso-de-la-gloria"
+  "url:elsubmarinojujuy.com.ar/es-ahora-zapla-a-un-paso-de-la-gloria",
+  "tag:google.com,2013:googlealerts/feed:14532008495757074453",
+  "url:quepasajujuy.com.ar/deportes/2026/12/20/zapla-gana-2-a-0-comodo-ante-villa-cubas-de-catamarca-por-el-ascenso-211482.html",
+  "tag:google.com,2013:googlealerts/feed:14060073284543829317",
+  "url:ascensodelinterior.com.ar/noticias/37126/torneo-federal-a:-los-36-participantes-de-la-edicin-2027"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16494,6 +16494,48 @@
     "verificar": []
    },
    "fuente": "https://elsubmarinojujuy.com.ar/es-ahora-zapla-a-un-paso-de-la-gloria/"
+  },
+  "acc7a747bd": {
+   "nota": {
+    "titulo": "Zapla de Palpalá avanza 2-0 ante Villa Cubas y se acerca al ascenso",
+    "bajada": "Zapla de Palpalá venció 2-0 a Villa Cubas de Catamarca y amplió su ventaja en la final por el ascenso al Federal A.",
+    "cuerpo": "El Merengue de Palpalá venció 2-0 a Villa Cubas de Catamarca en la final del ascenso, consolidando su ventaja en la serie.\n\nEl primer gol llegó tras una gran jugada de Enzo Serrano, quien puso el pase a Gonzalo Puntano para definir.\n\nEn la segunda mitad, el equipo visitante quedó con diez jugadores tras la expulsión de Brian Sarmiento, lo que dio a Zapla una superioridad numérica que aprovechó para anotar el segundo tanto, nuevamente obra de Puntano.\n\nCon este resultado, Altos Hornos Zapla se acerca al objetivo de volver al Federal A, categoría que abandonó en 2019; todavía falta un partido, pero la ilusión del pueblo está más viva que nunca.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla de Palpalá se impuso 2-0 ante Villa Cubas y sigue cerca del ascenso al Federal A. El equipo jugó con diez hombres y sumó un segundo gol gracias a Enzo Serrano y Gonzalo Puntano. ⚽️🙌",
+    "copy_instagram": "⚽️ Zapla de Palpalá ganó 2-0 a Villa Cubas.\n🏆 El Merengue se acerca al ascenso al Federal A.\n¡Seguimos soñando, Palpalá!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#VillaCubas",
+     "#FederalA",
+     "#Deportes"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/zapla-gana-2-a-0-comodo-ante-villa-cubas-de-catamarca-por-el-ascenso-211482.html"
+  },
+  "fa6bd3de1b": {
+   "nota": {
+    "titulo": "Palpalá: Altos Hornos Zapla entre los 36 clubes del Federal A 2027",
+    "bajada": "Se publicaron los 36 equipos que competirán en la edición 2027 del Torneo Federal A, incluido el Altos Hornos Zapla de Palpalá.",
+    "cuerpo": "Se dio a conocer la lista definitiva de los 36 clubes que disputarán el Torneo Federal A 2027, tras los últimos ascensos desde el Torneo Regional.\n\nEntre los participantes destaca Altos Hornos Zapla, que representará a Palpalá, Jujuy, en la competición nacional.\n\nLos equipos provienen de distintas provincias del país, como Santa Fe, Buenos Aires, Córdoba, Mendoza, Misiones, Chaco y muchas más, mostrando la diversidad del fútbol argentino.\n\nLa información proviene del sitio Ascenso del Interior, que publicó la lista completa el 20 de diciembre de 2026.",
+    "seccion": "deportes",
+    "copy_facebook": "El Torneo Federal A 2027 ya tiene definidas sus 36 escuadras, entre ellas Altos Hornos Zapla de Palpalá. 🚀⚽️ Conoce la lista completa y los clubes que disputarán la temporada.",
+    "copy_instagram": "🔹 Federal A 2027: 36 equipos confirmados\n🔹 Altos Hornos Zapla lleva a Palpalá al torneo\n⚽️ ¡A seguir la pasión del fútbol!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#FederalA2027",
+     "#AltosHornosZapla",
+     "#Deporte",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Verificar si la lista oficial incluye algún cambio posterior a la publicación del 20 de diciembre de 2026."
+    ]
+   },
+   "fuente": "https://ascensodelinterior.com.ar/noticias/37126/torneo-federal-a:-los-36-participantes-de-la-edicin-2027/"
   }
  },
  "offset": 914302342,
@@ -16610,8 +16652,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "amo bebe central conozco info jimenez jujuy revelo sexo sofia",
-  "altos ascenso federal finalista hornos jujuy paso quedo todo zapla",
   "altos ascenso concepcion interior jujuy tucuman zapla",
   "alcoholizados casa chocaron contra dos hombres jujuy tribuno",
   "dice expectativas fans furor nada nadie salta supero tribuno",
@@ -17009,7 +17049,9 @@
   "academia alvear enfrentara federal general mascherano pacifico paso",
   "200 bandejas comedor jujuy momento navidenas necesitados palpala prepara",
   "ascenso cubas enfrenta federal final gran hoy jujuy somos villa zapla",
-  "ahora gloria jujuy paso submarino zapla"
+  "ahora gloria jujuy paso submarino zapla",
+  "ante ascenso catamarca comodo cubas gana jujuy pasa villa zapla",
+  "2027 ascenso edicion federal interior participantes torneo"
  ],
  "cola_redes": [],
  "manuales": {
