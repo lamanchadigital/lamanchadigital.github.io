@@ -1,13 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:11787787906192742775",
-  "tag:google.com,2013:googlealerts/feed:1951592405766195777",
-  "tag:google.com,2013:googlealerts/feed:14173877078953649731",
-  "tag:google.com,2013:googlealerts/feed:17019808409725191030",
-  "tag:google.com,2013:googlealerts/feed:13988014560716394019",
-  "tag:google.com,2013:googlealerts/feed:1520197107604250847",
-  "tag:google.com,2013:googlealerts/feed:4448773928085216988",
-  "tag:google.com,2013:googlealerts/feed:15824194063466577625",
   "tag:google.com,2013:googlealerts/feed:18064510668294862621",
   "tag:google.com,2013:googlealerts/feed:12628741116206201417",
   "tag:google.com,2013:googlealerts/feed:17639571457072292458",
@@ -1999,7 +1991,15 @@
   "tag:google.com,2013:googlealerts/feed:4406226301921364257",
   "url:dobleamarilla.com.ar/ascenso-e-interior/altos-hornos-zapla--huracan-de-ingeniero-white--juventud-unida-y-pacifico-de-general-alvear-ascendieron-al-federal-a_a6b28fc2cc4319f3264ccaa2c",
   "tag:google.com,2013:googlealerts/feed:3720394768283058771",
-  "url:todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423"
+  "url:todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423",
+  "tag:google.com,2013:googlealerts/feed:17365585141704730385",
+  "url:jujuyalmomento.com/recomendaciones/recomendaciones-evitar-accidentes-las-fiestas-n211487",
+  "tag:google.com,2013:googlealerts/feed:8081803230504755667",
+  "url:somosjujuy.com.ar/deportes/como-disputa-torneo-federal-rivales-le-tocaran-zapla-2027-n128981",
+  "tag:google.com,2013:googlealerts/feed:2177092215063294104",
+  "url:todojujuy.com/jujuy/desocupacion-segun-datos-del-indec-el-aglomerado-jujuy-palpala-registro-una-tasa-desocupacion-del-23-n300430",
+  "tag:google.com,2013:googlealerts/feed:12732363626842564015",
+  "url:diariolaopinion.com.ar/deportes/gualeguaychu-general-alvear-palpala-e-ingeniero-white-las-nuevas-ciudades-con-equipos-en-el-federal-a.htm"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16751,6 +16751,97 @@
     "verificar": []
    },
    "fuente": "https://www.todojujuy.com/uno-anhela-lo-mejor-palpala-la-emocion-un-hincha-el-ascenso-zapla-n300423"
+  },
+  "2ebdeb6dec": {
+   "nota": {
+    "titulo": "Palpalá: recomendaciones para evitar accidentes en las fiestas",
+    "bajada": "El oficial Pablo Díaz aconsejó a los vecinos planificar compras, desplazamientos y el uso responsable de pirotecnia y alcohol para pasar una celebración segura.",
+    "cuerpo": "El oficial Pablo Díaz señaló que programar con antelación las compras y los desplazamientos ayuda a evitar prisas y excesos de velocidad en las horas previas a la medianoche (según Jujuy Al Momento).\n\nAdvirtió que los siniestros viales vinculados al consumo de alcohol se repiten tanto la noche del 24 como la mañana del 25, cuando muchas familias se dirigen a zonas rurales o ríos; por eso insta a no conducir bajo los efectos del alcohol.\n\nRespecto a la pirotecnia, recordó que la ciudad prohíbe la pirotecnia sonora y pidió usar solo la lumínica en descampados, nunca apuntándola a viviendas, pues en la última celebración se registraron incendios por su uso inadecuado.\n\nRecomendó también controlar a los menores y evitar prácticas de “llama libre” como virulana encendida o globos con velas, y aconsejó sostener siempre el corcho al descorchar sidras para prevenir lesiones.\n\nLa Policía confirmó que las guardias estarán plenamente garantizadas con personal designado para la noche del 24 y la madrugada del 25, así como para el 31 de diciembre y el 1 de enero, para responder a cualquier emergencia en la ciudad.",
+    "seccion": "sociedad",
+    "copy_facebook": "El oficial Pablo Díaz recordó la importancia de programar compras y desplazamientos antes de la medianoche para evitar prisas y velocidad. También advirtió sobre los riesgos del alcohol al volante y el uso responsable de la pirotecnia en casa. 🚗🔥",
+    "copy_instagram": "🗓️ Planeá tus compras y viajes antes de la medianoche.\n🚫 Evitá el alcohol al volante y usá pirotecnia solo en descampados.\n⚠️ Mantén a los chicos bajo control y tené cuidado al descorchar sidras.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FiestasSeguras",
+     "#Prevención",
+     "#SeguridadVial",
+     "#PirotecniaSegura"
+    ],
+    "verificar": [
+     "No se indican cifras exactas de siniestros viales ni de incendios registrados.",
+     "No se especifica cuántas guardias estarán desplegadas en cada turno.",
+     "Falta información sobre la normativa exacta de la ordenanza que prohíbe la pirotecnia sonora."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/recomendaciones/recomendaciones-evitar-accidentes-las-fiestas-n211487"
+  },
+  "0c5aa49b44": {
+   "nota": {
+    "titulo": "Palpalá: Altos Hornos Zapla vuelve al Federal A y conoce sus rivales 2027",
+    "bajada": "Tras siete años, Altos Hornos Zapla de Palpalá regresa al Torneo Federal A 2027 y se prepara para enfrentar a ocho clubes del Noroeste y Norte del país.",
+    "cuerpo": "Después de más de siete años fuera, Altos Hornos Zapla de Palpalá volvió a la tercera categoría del fútbol argentino al confirmar su participación en el Torneo Federal A 2027. El club había descendido al Torneo Regional Federal Amateur el 17 de marzo de 2019 y ahora retoma la competición nacional.\n\nEl certamen reunirá a 36 equipos de 16 provincias y se jugará en dos fases principales. En la primera, los 36 se dividen en cuatro zonas de nueve equipos y juegan ida y vuelta (18 fechas). Los cuatro mejores y el mejor quinto de cada zona pasarán a la Zona Campeonato, mientras que el resto disputará la Reválida, que decidirá los descensos y una segunda vía de ascenso.\n\nSegún el criterio de proximidad geográfica, a Zapla le tocarían en la fase inicial los siguientes equipos: Juventud Antoniana (Salta), Bartolomé Mitre (Misiones), Boca Unidos (Corrientes), Defensores de Puerto Vilelas (Chaco), Sarmiento (La Banda, Santiago del Estero), Sol de América (Formosa), Güemes (Santiago del Estero) y 9 de Julio de Rafaela, que reemplazaría a Juventud Unida de Gualeguaychú por razones de cercanía.\n\nEl objetivo del “Merengue” será consolidar su regreso, buscar los puestos de ascenso a la Primera Nacional y mantener un proyecto sostenible a lo largo de la temporada, en un torneo que combina regularidad y eliminación directa.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla vuelve a la tercera categoría del fútbol argentino después de siete años. El club se prepara para la fase inicial del Federal A 2027, donde se medirá contra equipos como Juventud Antoniana y Boca Unidos. ⚽️🏟️",
+    "copy_instagram": "🔴⚪️ Altos Hornos Zapla regresa al Federal A 2027\nSe enfrentará a ocho rivales del Noroeste y Norte\nObjetivo: volver a la Primera Nacional\n#VamosZapla",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#FederalA",
+     "#Fútbol",
+     "#AltosHornosZapla"
+    ],
+    "verificar": [
+     "Falta la confirmación oficial de la composición de zonas y del fixture del Torneo Federal A 2027"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/como-disputa-torneo-federal-rivales-le-tocaran-zapla-2027-n128981"
+  },
+  "374be19d91": {
+   "nota": {
+    "titulo": "Desempleo bajo en el aglomerado Jujuy‑Palpalá: 2,3% en el 3.º trimestre",
+    "bajada": "El INDEC informó que la tasa de desocupación del aglomerado Jujuy‑Palpalá se situó en 2,3% en el tercer trimestre de 2026, una de las más bajas del país.",
+    "cuerpo": "Según el último informe del Instituto Nacional de Estadística y Censos (INDEC) correspondiente al tercer trimestre de 2026, el aglomerado Jujuy‑Palpalá registró una tasa de desocupación del 2,3%, colocándose en el tercer lugar del ranking nacional, después de Santiago del Estero‑La Banda (0,8%) y Viedma‑Carmen de Patagones (1,5%).\n\nEn un contexto donde la desocupación a nivel nacional alcanzó el 8,3%, el dato destaca la efectividad de las políticas locales orientadas a la formación y vinculación laboral, entre ellas la Academia de Oficios y la Red Provincial de Oficinas de Empleo, que buscan alinear la oferta de trabajadores con las demandas del mercado.\n\nEl gobierno provincial también enfatiza la articulación permanente con el sector privado para identificar perfiles requeridos, facilitar la incorporación de mano de obra local y apoyar a sectores estratégicos como el tabacalero.\n\nAdemás, la continuidad de la obra pública, la realización de eventos de alcance nacional e internacional y el crecimiento de la minería contribuyen a dinamizar la economía regional y a generar empleo directo e indirecto.\n\nTodo esto, según TodoJujuy.com, muestra cómo la combinación de capacitación, coordinación institucional y actividad económica diversificada mantiene baja la tasa de desocupación en Jujuy‑Palpalá.",
+    "seccion": "economia",
+    "copy_facebook": "El INDEC reveló que la tasa de desocupación en Jujuy‑Palpalá bajó a 2,3% en el 3.º trimestre de 2026, una de las más bajas del país. La provincia ocupa el tercer puesto del ranking nacional, detrás de Santiago del Estero‑La Banda y Viedma‑Carmen de Patagones. 👏📊",
+    "copy_instagram": "🔎 Tasa de desocupación en Jujuy‑Palpalá: 2,3% (3.º trimestre 2026)\n📈 Uno de los valores más bajos del país\n👥 Gobierno impulsa capacitación y empleo local",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#economía",
+     "#empleo",
+     "#INDEC",
+     "#TodoJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/jujuy/desocupacion-segun-datos-del-indec-el-aglomerado-jujuy-palpala-registro-una-tasa-desocupacion-del-23-n300430"
+  },
+  "f502e92955": {
+   "nota": {
+    "titulo": "Palpalá y tres ciudades más se suman al Federal A 2027",
+    "bajada": "Según La Opinión, cuatro equipos, entre ellos el de Palpalá, ascendieron al Regional Amateur y competirán en el torneo Federal A que se jugará en 9 de Julio en 2027.",
+    "cuerpo": "El organismo del fútbol definió los ascensos del Regional Amateur, añadiendo cuatro equipos al cuadro que disputará el Federal A en 2027.\n\nLas ciudades que ahora contarán con representantes en esa competencia son Gualeguaychú, General Alvear, Palpalá e Ingeniero White.\n\nEl torneo está previsto para la localidad de 9 de Julio, aunque la fecha exacta del inicio aún no se ha confirmado.\n\nEsta incorporación amplía la presencia del fútbol de alto nivel en la región, ofreciendo mayor visibilidad a los clubes locales.",
+    "seccion": "deportes",
+    "copy_facebook": "Cuatro equipos ascienden al Regional Amateur y ya tienen plaza en el Federal A 2027, incluido Palpalá. El torneo se jugará en 9 de Julio. ⚽️📍",
+    "copy_instagram": "🚀 Palpalá ahora tiene equipo en el Federal A 2027\nGualeguaychú, General Alvear e Ingeniero White también suman\nEl torneo se realizará en 9 de Julio\n#Deportes",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#FederalA",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta de inicio del torneo en 9 de Julio",
+     "Verificar si el nombre oficial del torneo es Federal A"
+    ]
+   },
+   "fuente": "https://diariolaopinion.com.ar/deportes/gualeguaychu-general-alvear-palpala-e-ingeniero-white-las-nuevas-ciudades-con-equipos-en-el-federal-a.htm"
   }
  },
  "offset": 914302359,
@@ -16867,10 +16958,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "ascenso dio federal golpe jujuy partido quedo tucuman voz zapla",
-  "anegamientos ejecuto granizo limpieza operativo palpala temporal",
-  "jujuy moto palpala pedido recuperan secuestro tribuno",
-  "diario gualeguaychu juventud nuevo paso rival salta unida zapla",
   "alerta amarilla camino consecutivos dias durante jujuy mantienen tormentas tres",
   "300 atenciones brindo movil provincia sanitario toda",
   "controles hacen intensifican jovenes molestos moto palpala piruetas ruidos",
@@ -17266,7 +17353,11 @@
   "ascenso federal final gratis jujuy lpf play podra somos ver zapla",
   "altos final hornos jujuy minutos mostramos partido pasa previa zapla",
   "altos amarilla doble hornos huracan ingeniero juventud pacifico unida white zapla",
-  "anhela ascenso emocion hincha jujuy mejor palpala todo uno zapla"
+  "anhela ascenso emocion hincha jujuy mejor palpala todo uno zapla",
+  "accidentes durante evitar fiestas jujuy momento recomendaciones",
+  "2027 disputa federal jujuy rivales somos tocaran torneo zapla",
+  "aglomerado datos desocupacion indec jujuy palpala registro segun tasa",
+  "alvear ciudades general gualeguaychu ingeniero nuevas palpala white"
  ],
  "cola_redes": [],
  "manuales": {
