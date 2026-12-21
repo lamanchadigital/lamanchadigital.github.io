@@ -1,25 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:7424491653854697639",
-  "tag:google.com,2013:googlealerts/feed:7991275481814586274",
-  "tag:google.com,2013:googlealerts/feed:3564105952240587989",
-  "tag:google.com,2013:googlealerts/feed:11536399216336272753",
-  "tag:google.com,2013:googlealerts/feed:14791078747178443718",
-  "tag:google.com,2013:googlealerts/feed:4625829664284428292",
-  "tag:google.com,2013:googlealerts/feed:10317566697831099200",
-  "tag:google.com,2013:googlealerts/feed:15725595740487096058",
-  "tag:google.com,2013:googlealerts/feed:1176701166878482540",
-  "tag:google.com,2013:googlealerts/feed:15176925786321842261",
-  "tag:google.com,2013:googlealerts/feed:17780118465923002611",
-  "tag:google.com,2013:googlealerts/feed:16300533646746133799",
-  "tag:google.com,2013:googlealerts/feed:3266094271429848667",
-  "tag:google.com,2013:googlealerts/feed:18280052508587455585",
-  "tag:google.com,2013:googlealerts/feed:16115151897816405218",
-  "tag:google.com,2013:googlealerts/feed:9571371444518279953",
-  "tag:google.com,2013:googlealerts/feed:17543337013725984937",
-  "tag:google.com,2013:googlealerts/feed:17753765740488646351",
-  "tag:google.com,2013:googlealerts/feed:32034260487484112",
-  "tag:google.com,2013:googlealerts/feed:9838121972820779216",
   "tag:google.com,2013:googlealerts/feed:15892921429697369669",
   "tag:google.com,2013:googlealerts/feed:1616818203314182529",
   "tag:google.com,2013:googlealerts/feed:5946554532824185453",
@@ -1999,7 +1979,27 @@
   "tag:google.com,2013:googlealerts/feed:14532008495757074453",
   "url:quepasajujuy.com.ar/deportes/2026/12/20/zapla-gana-2-a-0-comodo-ante-villa-cubas-de-catamarca-por-el-ascenso-211482.html",
   "tag:google.com,2013:googlealerts/feed:14060073284543829317",
-  "url:ascensodelinterior.com.ar/noticias/37126/torneo-federal-a:-los-36-participantes-de-la-edicin-2027"
+  "url:ascensodelinterior.com.ar/noticias/37126/torneo-federal-a:-los-36-participantes-de-la-edicin-2027",
+  "tag:google.com,2013:googlealerts/feed:15579187311123956939",
+  "url:deportv.gob.ar/futbol/zapla-regional-amateur-ascenso-federal--nid:19920",
+  "tag:google.com,2013:googlealerts/feed:9221058286875878032",
+  "url:las24horasdejujuy.com.ar/zapla-es-del-federal-a-el-merengue-volvio-a-la-tercera-categoria-del-futbol-argentino",
+  "tag:google.com,2013:googlealerts/feed:1088920033652478884",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/20/zapla-es-campeon-y-vuelve-al-federal-a-las-lagrimas-son-de-emocion-211487.html",
+  "tag:google.com,2013:googlealerts/feed:331471950157858326",
+  "url:jujuyalmomento.com/calles/calles-destruidas-palpala-vecinos-piden-arreglos-urgentes-antes-las-lluvias-n211343",
+  "tag:google.com,2013:googlealerts/feed:18306319854109524505",
+  "url:jujuyaldia.com.ar/2026/12/20/jujuy-pasajeros-golpearon-a-un-taxista-y-le-robaron-70-mil-durante-un-viaje",
+  "tag:google.com,2013:googlealerts/feed:13428750051661722289",
+  "url:somosjujuy.com.ar/deportes/zapla-ascendio-federal-tras-vencer-villa-cubas-santiago-estero-n128958",
+  "tag:google.com,2013:googlealerts/feed:14295949033717853879",
+  "url:eltribunodejujuy.com/policiales/2026-12-20-17-29-0-dos-motociclistas-murieron-tras-un-choque-en-yala",
+  "tag:google.com,2013:googlealerts/feed:10649402046444367624",
+  "url:eltribunodejujuy.com/deportes/2026-12-20-13-16-0-el-tribuno-de-jujuy-presente-en-la-finalisima-del-regional",
+  "tag:google.com,2013:googlealerts/feed:10372809280304244537",
+  "url:eltribunodejujuy.com/deportes/2026-12-20-19-2-0-zapla-campeon-y-al-federal-a",
+  "tag:google.com,2013:googlealerts/feed:4305654807915059196",
+  "url:quepasajujuy.com.ar/policiales/2026/12/20/senalan-a-un-peaton-como-el-responsable-de-la-tragedia-en-yala-211490.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16514,6 +16514,231 @@
     "verificar": []
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/zapla-gana-2-a-0-comodo-ante-villa-cubas-de-catamarca-por-el-ascenso-211482.html"
+  },
+  "072236b55f": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla de Palpalá asciende al Federal A tras vencer a Villa Cubas",
+    "bajada": "El equipo jujeño se impuso 2-0 a Sportivo Villa Cubas y consiguió uno de los cuatro ascensos del Regional Amateur.",
+    "cuerpo": "Altos Hornos Zapla, tradicional club de Palpalá (Jujuy), ganó 2‑0 a Sportivo Villa Cubas de Catamarca en el estadio Roberto Osvaldo Molinari de Unión de Santiago del Estero, logrando el ascenso al Torneo Federal A.\n\nLos goles fueron anotados por Lautaro Cardozo a los 43 minutos y Gonzalo Puntano en el tiempo complementario; Villa Cubas terminó con diez jugadores tras la expulsión de Braian Sarmiento.\n\nCon este triunfo, Zapla se sumó a otros tres clubes que también ascendieron: Juventud Unida de Gualeguaychú (Entre Ríos), Huracán de Ingeniero White (Buenos Aires) y Pacífico de General Alvear (Mendoza), según informó DeporTV.\n\nLos ascensos se decidieron en diferentes sedes del país, consolidando la promoción de cuatro equipos al Federal A desde el Regional Amateur.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla de Palpalá ganó 2‑0 a Villa Cubas y subió al Federal A. Con la victoria, el club se une a otros tres ascensos del Regional Amateur. ⚽️🚀",
+    "copy_instagram": "⚽️ Altos Hornos Zapla (Palpalá) ascendió al Federal A.\n2‑0 a Villa Cubas y dos goles decisivos.\n¡Vamos Zapla!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://deportv.gob.ar/futbol/zapla-regional-amateur-ascenso-federal--nid:19920"
+  },
+  "ab20c8cd59": {
+   "nota": {
+    "titulo": "Palpalá: Altos Hornos Zapla asciende al Federal A y vuelve a la 3ª categoría",
+    "bajada": "Altos Hornos Zapla venció 2‑0 a Villa Cubas y volvió a la tercera categoría del fútbol argentino, aunque surgieron denuncias de maltrato policial a sus hinchas en Santiago del Estero.",
+    "cuerpo": "Altos Hornos Zapla, el conjunto de Palpalá, consiguió el ascenso al Torneo Federal A 2027 al derrotar 2 a 0 a Sportivo Villa Cubas de Catamarca en el estadio Roberto Osvaldo Molinari de Unión Santiago.\n\nLos goles fueron anotados por Lautaro Cardozo y Gonzalo Puntano, sellando una noche histórica para los palpaleños que celebraron el regreso a la tercera categoría después de su descenso en marzo de 2019.\n\nCon este triunfo el Merengue vuelve a compartir categoría con equipos como Sarmiento de La Banda y Güemes de Santiago del Estero, reforzando la presencia de Jujuy en el Federal A.\n\nEn la misma jornada, también ascendieron Huracán de Ingeniero White, Pacífico de General Alvear y Juventud Unida de Gualeguaychú, completando los cuatro nuevos integrantes del torneo.\n\nSin embargo, la alegría se vio empañada por denuncias de maltrato policial contra los más de 1.100 hinchas que acompañaron al equipo; las autoridades de Santiago del Estero aún no dieron versión oficial sobre los hechos.",
+    "seccion": "deportes",
+    "copy_facebook": "El Merengue de Palpalá volvió a la tercera categoría tras ganar 2‑0 a Villa Cubas en Santiago del Estero. Lautaro Cardozo y Gonzalo Puntano fueron los goleadores. 🚨⚽",
+    "copy_instagram": "🔵⚪️ Altos Hornos Zapla ascendió al Federal A.\n2‑0 contra Villa Cubas y goles de Cardozo y Puntano.\nLos palpaleños celebran, pero denuncian maltrato policial.\n#Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#FederalA",
+     "#FútbolArgentino",
+     "#AltosHornosZapla",
+     "#Deporte",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la versión de la Policía de Santiago del Estero sobre las denuncias de maltrato a hinchas",
+     "Verificar si hubo alguna medida oficial o investigación tras los hechos denunciados"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/zapla-es-del-federal-a-el-merengue-volvio-a-la-tercera-categoria-del-futbol-argentino/"
+  },
+  "af9fee1f52": {
+   "nota": {
+    "titulo": "Zapla vuelve al Federal A y alegra a Palpalá tras 7 años",
+    "bajada": "Altos Hornos Zapla conquistó el ascenso al Federal A al vencer 2 a 0 a Villa Cubas, devolviendo la alegría a la comunidad de Palpalá.",
+    "cuerpo": "Altos Hornos Zapla logró el ascenso al Federal A al derrotar 2 a 0 a Villa Cubas de Catamarca en la final jugada en Santiago del Estero, según informó Que Pasa Jujuy. El triunfo puso fin a siete años de espera para que el Merengue regresara a la tercera categoría del fútbol argentino.\n\nLos goles fueron anotados por Lautaro Cardozo en la primera mitad y, pocos minutos después del descanso, Gonzalo Puntano completó la ventaja tras una gran jugada iniciada por Enzo Serrano. Villa Cubas jugó con diez hombres tras la expulsión de Brian Sarmiento.\n\nLa victoria desató la euforia en Palpalá: los hinchas cantaron «Vamos a volver» y las tribunas se llenaron de lágrimas y abrazos. El periodista Cristian Aisama resumió el sentir del pueblo con la frase «Se comió mierda, a Zapla le metieron la mano en el bolsillo», reflejando el alivio tras años de dificultades.\n\nEl equipo regresará a Jujuy al día siguiente, donde la ciudad espera recibirlo con una bienvenida que celebra el logro alcanzado justo antes de la Navidad. La comunidad agradece la cobertura de los medios locales que acercaron la historia a todos los vecinos.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla ascendió al Federal A tras vencer 2‑0 a Villa Cubas. La ciudad de Palpalá celebra su regreso a la tercera categoría 🎉⚽",
+    "copy_instagram": "⚽ Zapla vuelve al Federal A\n2‑0 contra Villa Cubas\nPalpalá festeja su sueño\n¡Vamos de nuevo!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#FederalA",
+     "#DeporteLocal",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta la fecha exacta del partido"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/20/zapla-es-campeon-y-vuelve-al-federal-a-las-lagrimas-son-de-emocion-211487.html"
+  },
+  "b717c11b10": {
+   "nota": {
+    "titulo": "Calles destruidas en Palpalá: vecinos exigen arreglos antes de las lluvias",
+    "bajada": "Los residentes denuncian calles intransitables y falta de servicios, y piden a la municipalidad soluciones urgentes antes del inicio de la temporada de lluvias.",
+    "cuerpo": "Los vecinos de Palpalá llevan más de dos años señalando el deterioro de la vía pública sin que la municipalidad ofrezca respuestas, según informó Jujuy al Momento.\n\nCon la llegada de la temporada alta de lluvias, la pendiente de la calle se transforma en un cauce que amenaza con inundar las viviendas colindantes, y los residentes describen que el agua se convierte en un río que impide la circulación a pie y en auto.\n\nAnte la ausencia de trabajos oficiales, los propios frentistas rellenan los huecos con piedras y escombros, mientras que la falta de planificación se evidencia al pasar una máquina de mantenimiento solo por sectores en mejor estado, dejando sin atender el tramo de Estrecho San Carlos.\n\nAdemás, la comunidad reclama postes caídos, alumbrado público encendido las 24 horas y la desaparición del centro vecinal; al intentar reclamar ante EJESA le remitieron la responsabilidad a la municipalidad, que según los vecinos no ha respondido.\n\nLos vecinos piden a las autoridades municipales que recorran el sector y ofrezcan una solución concreta antes de que intensifiquen las lluvias, argumentando que cumplen con sus impuestos pero no reciben la atención prometida.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los vecinos de Palpalá advierten que la calle se ha convertido en un río durante la lluvia 🌧️. Exigen a la municipalidad arreglos urgentes antes de la temporada de lluvias 🚧.",
+    "copy_instagram": "Lluvias vienen y la calle de Palpalá ya es un cauce 🌧️\nVecinos piden obras urgentes\nAlumbrado 24 h y postes caídos sin solución\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#CalleDestruida",
+     "#Lluvias",
+     "#Vecinos"
+    ],
+    "verificar": [
+     "No se ha obtenido respuesta oficial de la municipalidad sobre los trabajos solicitados",
+     "Falta confirmar quién es responsable del alumbrado público encendido 24 horas"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/calles/calles-destruidas-palpala-vecinos-piden-arreglos-urgentes-antes-las-lluvias-n211343"
+  },
+  "636eec07da": {
+   "nota": {
+    "titulo": "Palpalá: taxista asaltado y le robaron 70 mil pesos en la ruta N° 21",
+    "bajada": "Dos hombres abordaron un taxi, lo golpearon y sustrajeron su billetera mientras lo llevaban a Carahunco, según informó Jujuy al día.",
+    "cuerpo": "Según el portal Jujuy al día, alrededor de las 4 de la madrugada dos pasajeros subieron a un taxi en Palpalá y solicitaron que los trasladara a Carahunco. \n\nMientras circulaban por la localidad de Forestal, cerca de la Escuela Provincial Agrotécnica N° 1, los hombres comenzaron a agredir físicamente al conductor. \n\nEn medio de la golpiza le arrebataron una billetera con 70 000 pesos y escaparon hacia un descampado. \n\nEl taxista denunció el hecho en la Brigada de Investigaciones de la Unidad Regional 8, aportando las características de los agresores para facilitar su identificación.",
+    "seccion": "policiales",
+    "copy_facebook": "Un taxista de Palpalá fue asaltado y le robaron 70 mil pesos mientras lo llevaban a Carahunco. 🚖 La policía investiga y busca a los responsables. #Palpalá #Jujuy",
+    "copy_instagram": "taxista asaltado en la ruta N° 21\n🚗💥 robo de 70 mil pesos\nautoridades investigan\nmantengámonos alerta",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#taxista",
+     "#seguridad"
+    ],
+    "verificar": [
+     "Hora exacta del hecho",
+     "Identidad de los agresores"
+    ]
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/20/jujuy-pasajeros-golpearon-a-un-taxista-y-le-robaron-70-mil-durante-un-viaje/"
+  },
+  "f9f026e338": {
+   "nota": {
+    "titulo": "Zapla asciende al Federal A tras vencer en Santiago del Estero",
+    "bajada": "Altos Hornos Zapla se consagró campeón del Torneo Regional Federal Amateur y volvió al Federal A tras ganar 2-0 a Villa Cubas en la final disputada en Santiago del Estero.",
+    "cuerpo": "El domingo, en la ciudad de Santiago del Estero, Altos Hornos Zapla, equipo de Palpalá, Jujuy, obtuvo el ascenso al Torneo Federal A al derrotar 2-0 a Villa Cubas de Catamarca en la final del Torneo Regional Federal Amateur.\n\nLautaro Cardozo abrió el marcador a los 42 minutos del primer tiempo y, cinco minutos después del intervalo, Gonzalo Puntano amplió la ventaja, sellando la victoria. El conjunto, dirigido por Martín Martos, llegó a la final tras conquistar la Región Norte, superando en penales a Concepción FC de Tucumán y eliminando a Talleres de Perico en rondas previas.\n\nZapla había descendido del Federal A en marzo de 2019; más de siete años después, el Merengue volverá a competir en esa categoría a partir de la temporada 2027.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla volvió al Federal A al vencer 2‑0 a Villa Cubas en la final del Regional Amateur en Santiago del Estero. Con goles de Lautaro Cardozo y Gonzalo Puntano, el Merengue aseguró su regreso después de siete años. 🏆⚽",
+    "copy_instagram": "Zapla volvió al Federal A 🎉\n2‑0 frente a Villa Cubas\nLautaro Cardozo y Gonzalo Puntano marcaron\n¡Vamos Merengue!",
+    "hashtags": [
+     "#Zapla",
+     "#Jujuy",
+     "#SantiagoDelEstero",
+     "#FederalA",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Fecha exacta del domingo del partido (día y mes) no especificada en la fuente",
+     "Confirmación oficial de la fecha de inicio de la participación de Zapla en la temporada 2027"
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/zapla-ascendio-federal-tras-vencer-villa-cubas-santiago-estero-n128958"
+  },
+  "710a7f8ef4": {
+   "nota": {
+    "titulo": "Dos motociclistas fallecen en choque vial en Yala, Jujuy",
+    "bajada": "Según El Tribuno de Jujuy, una pareja en motocicleta perdió el control y fue embestida por un automóvil en la intersección de la ruta N°9 y la ruta provincial N°4, falleciendo al instante.",
+    "cuerpo": "La tragedia ocurrió en la tarde del 20 de diciembre, alrededor de las 16:00, en la intersección de la ruta nacional N°9 y la ruta provincial N°4, en la localidad de Yala, Jujuy. Una pareja circulaba en una motocicleta Gilera Smash de 110 cc en sentido sur‑norte y, al intentar eludir a un peatón que cruzaba la ruta, perdió el control y derrapó.\n\nEn ese momento un automóvil Volkswagen Bora, que venía en sentido contrario, no pudo evitar la colisión y embistió a los motociclistas, produciéndose el fallecimiento casi inmediato de ambos. Testigos alertaron a las autoridades y una comisión de efectivos policiales y del SAME acudió al lugar; los paramédicos constataron la ausencia de signos vitales.\n\nEn el automóvil viajaban tres personas más. El conductor se sometió a un control de alcoholemia, cuyo resultado resultó negativo, según informó la fuente.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos motociclistas murieron tras perder el control y ser embistidos por un auto en Yala. 🚑 La colisión se dio en la intersección de la ruta N°9 con la N°4. Según El Tribuno, el conductor del auto dio negativo en alcoholemia.",
+    "copy_instagram": "🚦 Trágico choque en Yala\n👥 Pareja en moto pierde el control\n🚗 Auto la embiste y mueren al instante\n🛑 Conductor del auto sin alcohol según pruebas",
+    "hashtags": [
+     "#Yala",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Accidente",
+     "#Ruta9"
+    ],
+    "verificar": [
+     "Faltan datos sobre la edad y nombres de las víctimas",
+     "No se indica si hubo heridos entre los ocupantes del automóvil"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-20-17-29-0-dos-motociclistas-murieron-tras-un-choque-en-yala"
+  },
+  "c334d1b348": {
+   "nota": {
+    "titulo": "Jujuy: El Tribuno cubre la final del Regional en Santiago del Estero",
+    "bajada": "El diario de Jujuy está presente en la final entre Altos Hornos Zapla y Villa Cubas, que decidirá un ascenso al Federal A 2027.",
+    "cuerpo": "Altos Hornos Zapla, equipo representativo de la provincia de Jujuy, disputará la final del Torneo Regional 2026 contra Sportivo Villa Cubas de Catamarca. Según El Tribuno de Jujuy, la cobertura del diario se realizará desde el estadio Roberto \"Tito\" Molinari, en Santiago del Estero, donde el encuentro se jugará este domingo a las 18:00 (puertas a las 16:00).\n\nLa final, que define uno de los cuatro ascensos al Torneo Federal A 2027, será transmitida de forma exclusiva por la plataforma LPF Play, ya que la AFA retuvo los derechos audiovisuales del certamen. La presencia del medio jujeño garantiza información de primera mano para sus lectores, en un contexto en que otros medios locales no cuentan con acceso directo al partido.\n\nEl árbitro Gustavo Federico Benites (Salta) dirigirá el duelo, y en caso de empate se decidirá el ascenso mediante penales. El estadio tiene una capacidad de 2.200 espectadores, con 1.100 entradas por cada parcialidad.",
+    "seccion": "deportes",
+    "copy_facebook": "El Tribuno de Jujuy está en Santiago del Estero para cubrir la final del Regional 2026 entre Altos Hornos Zapla y Villa Cubas. El partido definirá un ascenso al Federal A 2027. ⚽️📺",
+    "copy_instagram": "⚽️ El Tribuno de Jujuy cubre la final del Regional 2026.\n🏟️ El duelo será en el estadio Tito Molinari, Santiago del Estero.\n🕕 Inicio a las 18:00, puertas a las 16:00.\n🔝 Un ascenso al Federal A 2027 en juego.",
+    "hashtags": [
+     "#Jujuy",
+     "#SantiagodelEstero",
+     "#Regional2026",
+     "#LaManchaDigital",
+     "#Deporte",
+     "#AltosHornosZapla",
+     "#VillaCubas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/deportes/2026-12-20-13-16-0-el-tribuno-de-jujuy-presente-en-la-finalisima-del-regional"
+  },
+  "3a18fac1ed": {
+   "nota": {
+    "titulo": "Zapla (Jujuy) campeón y vuelve al Federal A",
+    "bajada": "Altos Hornos Zapla se consagró campeón y ascendió al Torneo Federal A tras vencer 2‑0 a Sportivo Villa Cubas en la final.",
+    "cuerpo": "Desde Zapla, Jujuy, el club Altos Hornos Zapla selló su regreso al Torneo Federal A al vencer 2‑0 a Sportivo Villa Cubas en la final disputada en el estadio Roberto \"Tito\" Molinari, de Unión Santiago, en Santiago del Estero.\n\nEl primer gol llegó a los 41 minutos del primer tiempo, obra de Cardozo. Antes del descanso, Villa Cubas quedó con un jugador menos tras la expulsión de Sarmiento, lo que facilitó el dominio del equipo catamarqueño.\n\nEn el inicio del segundo tiempo, Gonzalo Puntano amplió la ventaja a 2‑0, marcador que se mantuvo hasta el pitazo final, garantizando el ascenso del Merengue.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla volvió al Federal A tras ganar 2‑0 a Villa Cubas en la final. Cardozo abrió el marcador y Puntano lo cerró. 👏⚽",
+    "copy_instagram": "Zapla es campeón y vuelve al Federal A 🏆\n2‑0 contra Villa Cubas en la final\nCardozo y Puntano anotaron los goles\n¡Vamos, Merengue! ⚽",
+    "hashtags": [
+     "#AltosHornosZapla",
+     "#Jujuy",
+     "#FederalA",
+     "#Deporte",
+     "#SantiagoDelEstero",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar que Altos Hornos Zapla está ubicado en Zapla, Jujuy",
+     "Verificar la fecha exacta del partido según la fuente"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/deportes/2026-12-20-19-2-0-zapla-campeon-y-al-federal-a"
+  },
+  "9aa283c202": {
+   "nota": {
+    "titulo": "Tragedia en Yala: choque mortal en cruce de rutas 9 y 4",
+    "bajada": "Dos motociclistas fallecieron tras colisionar con un auto después de que un peatón cruzara la ruta, según testigos.",
+    "cuerpo": "Yala, Jujuy – Un siniestro vial se registró el domingo alrededor de las 16:00 en la intersección de la ruta nacional 9 y la provincial 4, próximo a la rotonda de acceso a Los Nogales. Según versiones de testigos, una pareja circulaba en una moto de 110 cc de sur a norte cuando un peatón cruzó repentinamente la calzada, obligando al motociclista a realizar una maniobra brusca.\n\nEl choque contra un Volkswagen Bora provocó la muerte de los dos ocupantes de la motocicleta en el lugar. El peatón fue atendido por el SAME y trasladado al Hospital Pablo Soria. En el automóvil viajaban cuatro personas de Salta, sin lesiones, y el test de alcoholemia al conductor resultó negativo.\n\nActuaron efectivos de la Seccional 54, bomberos, SAME y peritos del Ministerio Público, quienes intervinieron para levantar pericias y restablecer el tránsito, que permaneció interrumpido en ambos carriles generando demoras. Las circunstancias del accidente deberán confirmarse mediante la investigación policial, que determinará la responsabilidad del peatón y del conductor.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos motociclistas perdieron la vida en un choque en Yala luego de que un peatón cruzara la ruta, según testigos. El automóvil salió ileso y el peatón fue trasladado al hospital. 🚑⚠️",
+    "copy_instagram": "🚨 tragedia en yala\n\ndos motociclistas fallecieron en choque vial\n\nun peatón cruzó la ruta y fue trasladado al hospital\n\nse investiga la causa del accidente",
+    "hashtags": [
+     "#Yala",
+     "#Jujuy",
+     "#Policiales",
+     "#Tránsito",
+     "#LaManchaDigital",
+     "#AccidenteVial"
+    ],
+    "verificar": [
+     "No se ha confirmado oficialmente la responsabilidad del peatón en el accidente",
+     "No se dispone de información sobre la edad o nombres de las víctimas",
+     "Falta detalle del estado de salud actual del peatón trasladado al hospital"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/20/senalan-a-un-peaton-como-el-responsable-de-la-tragedia-en-yala-211490.html"
   }
  },
  "offset": 914302352,
@@ -16630,16 +16855,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "altos ascenso concepcion interior jujuy tucuman zapla",
-  "alcoholizados casa chocaron contra dos hombres jujuy tribuno",
-  "dice expectativas fans furor nada nadie salta supero tribuno",
-  "altos ascenso gano hornos penales suena zapla",
-  "celebro elecciones espana gano javier jujuy libertad milei resultado somos",
-  "avanzo cuarta cuyaya elimino fase lavalle metropolitano penales torneo",
-  "entregaron escuela guemes jujuy retrato talar tribuno",
-  "besan donde enamoro jujuy mar sierras tribuno valencia",
-  "cargo comision enjuiciamiento jujuy jurado",
-  "300 anuncio atenciones brindo cronograma diciembre movil sanitario",
   "estudiantes jornada jujuy momento palpala prevencion secundarios vih",
   "alerta amarilla dia horarios jujuy miercoles tormentas zonas",
   "ascenso federal final jujuy momento zapla",
@@ -17029,7 +17244,17 @@
   "ascenso cubas enfrenta federal final gran hoy jujuy somos villa zapla",
   "ahora gloria jujuy paso submarino zapla",
   "ante ascenso catamarca comodo cubas gana jujuy pasa villa zapla",
-  "2027 ascenso edicion federal interior participantes torneo"
+  "2027 ascenso edicion federal interior participantes torneo",
+  "altos ascendio cubas deportv federal hornos vencio villa zapla",
+  "argentino categoria federal futbol merengue tercera volvio zapla",
+  "campeon emocion federal jujuy lagrimas pasa vuelve zapla",
+  "antes arreglos calles destruidas lluvias palpala piden urgentes vecinos",
+  "durante golpearon jujuy mil pasajeros robaron taxista viaje",
+  "ascendio cubas estero federal jujuy santiago somos vencer villa zapla",
+  "choque dos jujuy motociclistas murieron tribuno yala",
+  "finalisima jujuy presente regional tribuno",
+  "campeon federal zapla",
+  "jujuy pasa peaton responsable senalan tragedia yala"
  ],
  "cola_redes": [],
  "manuales": {
