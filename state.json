@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:18064510668294862621",
-  "tag:google.com,2013:googlealerts/feed:12628741116206201417",
-  "tag:google.com,2013:googlealerts/feed:17639571457072292458",
-  "tag:google.com,2013:googlealerts/feed:7491441374735017936",
-  "tag:google.com,2013:googlealerts/feed:869604469497036734",
-  "tag:google.com,2013:googlealerts/feed:12612987755499786587",
   "tag:google.com,2013:googlealerts/feed:9222925207753404072",
   "tag:google.com,2013:googlealerts/feed:10489195714523489592",
   "tag:google.com,2013:googlealerts/feed:9366989113252560012",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:2177092215063294104",
   "url:todojujuy.com/jujuy/desocupacion-segun-datos-del-indec-el-aglomerado-jujuy-palpala-registro-una-tasa-desocupacion-del-23-n300430",
   "tag:google.com,2013:googlealerts/feed:12732363626842564015",
-  "url:diariolaopinion.com.ar/deportes/gualeguaychu-general-alvear-palpala-e-ingeniero-white-las-nuevas-ciudades-con-equipos-en-el-federal-a.htm"
+  "url:diariolaopinion.com.ar/deportes/gualeguaychu-general-alvear-palpala-e-ingeniero-white-las-nuevas-ciudades-con-equipos-en-el-federal-a.htm",
+  "tag:google.com,2013:googlealerts/feed:11912282058493548656",
+  "url:ascensodelinterior.com.ar/noticias/37134/los-4-campeones-del-torneo-regional-2027",
+  "tag:google.com,2013:googlealerts/feed:10312141820297484532",
+  "url:quepasasalta.com.ar/tiro-libre/2026/12/21/festejos-de-zapla-campeon-horario-bono-y-transmision-en-vivo-396912.html",
+  "tag:google.com,2013:googlealerts/feed:5547466858009350782",
+  "url:quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16842,6 +16842,73 @@
     ]
    },
    "fuente": "https://diariolaopinion.com.ar/deportes/gualeguaychu-general-alvear-palpala-e-ingeniero-white-las-nuevas-ciudades-con-equipos-en-el-federal-a.htm"
+  },
+  "f90184ab66": {
+   "nota": {
+    "titulo": "Palpalá: Altos Hornos Zapla y otros tres equipos ascienden al Federal A 2027",
+    "bajada": "Según Ascenso del Interior, Altos Hornos Zapla de Palpalá y tres clubes más se coronaron campeones del Torneo Regional Federal Amateur 2026 y subirán al Federal A 2027.",
+    "cuerpo": "Altos Hornos Zapla, Huracán (IW), Juventud Unida (G) y Pacífico (GA) se consagraron campeones del Torneo Regional Federal Amateur 2026 y aseguraron su ascenso al Torneo Federal A 2027, según informó Ascenso del Interior.\n\nEl \"Merengue\" de Palpalá volvió a la categoría superior al derrotar 2-0 a Sportivo Villa Cubas de Catamarca en el estadio de Unión Santiago, con goles de Lautaro Cardozo y Gonzalo Puntano.\n\nHuracán, con victoria 2-1 sobre Alianza de Cutral Co en Santa Rosa, ascendió también; Facundo Aguirre abrió el marcador y Leonel Navarro amplió con penal, mientras Franco Lonardi no logró empatar.\n\nJuventud Unida empató 1-1 contra Municipal de Laishi y se impuso 4-3 en la tanda de penales, mientras Pacífico goleó 3-0 a la Academia Mascherano de Lincoln en Río Cuarto, con goles de Enzo Tejada, Ramiro Riarte y Martín Gómez.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla de Palpalá volvió a la categoría superior tras vencer 2-0 a Sportivo Villa Cubas. También Huracán, Juventud Unida y Pacífico se consagraron campeones y ascendieron al Federal A 2027. ⚽️🚀",
+    "copy_instagram": "🏆 Altos Hornos Zapla vuelve al Federal A 2027.\nHuracán, Juventud Unida y Pacífico también celebran su ascenso.\n¡Gran jornada para el fútbol regional! 🎉",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#TorneoRegional",
+     "#LaManchaDigital",
+     "#Fútbol",
+     "#FederalA"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://ascensodelinterior.com.ar/noticias/37134/los-4-campeones-del-torneo-regional-2027"
+  },
+  "91f50a2d0e": {
+   "nota": {
+    "titulo": "Palpalá celebra el ascenso de Altos Hornos Zapla al Federal A",
+    "bajada": "Este lunes 21 de diciembre el club festeja en el estadio Emilio Fabrizzi la llegada del plantel tras el ascenso al Torneo Federal A, con música en vivo y transmisión por internet.",
+    "cuerpo": "La comunidad de Palpalá se reúne a partir de las 16 hs en el estadio Emilio Fabrizzi para dar la bienvenida al plantel de Altos Hornos Zapla, que vuelve tras lograr el ascenso al Torneo Federal A.\n\nEl programa incluye música en vivo, grupos artísticos y venta de bebidas; además, el club anunció un bono de contribución de $3.000 destinado a cubrir el sonido y los números musicales. La delegación está prevista que llegue alrededor de las 17:30, aunque el horario depende del desarrollo del viaje desde Santiago del Estero.\n\nEl evento será retransmitido en vivo por el stream de Tiro Libre en la pantalla de Que Pasa Salta, con la cobertura del periodista local Silvio Guanuco. La transmisión inicia a las 18 y se extiende hasta las 19, conducida por los periodistas Josi Giménez, Astor Berdeja y Enzo Aguirrebengoa.\n\nEl ascenso se consagró el domingo 20 de diciembre con una victoria 2‑0 sobre Sportivo Villa Cubas en la final del Regional Amateur, devolviendo a Zapla a la tercera categoría del fútbol argentino después de ocho años. Ahora el club se prepara para competir en el Federal A en 2027.",
+    "seccion": "deportes",
+    "copy_facebook": "Los hinchas de Zapla podrán celebrar el ascenso al Federal A este lunes en el Fabrizzi de Palpalá. La fiesta arranca a las 16 hs y el encuentro se transmitirá en vivo por Que Pasa Salta. 🎉⚽",
+    "copy_instagram": "🎉 Fiesta en el Emilio Fabrizzi para celebrar el ascenso de Zapla.\nMúsica en vivo, venta de bebidas y bono de $3.000 para el sonido.\nEl plantel llega cerca de las 17:30 y la transmisión está en Que Pasa Salta.\n¡Te esperamos!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#FederalA",
+     "#LaManchaDigital",
+     "#Deportes",
+     "#AltosHornosZapla"
+    ],
+    "verificar": [
+     "Confirmar si el bono de $3.000 será efectivamente entregado al sonido y números musicales",
+     "Verificar si la transmisión en vivo comienza exactamente a las 18 hs o si hay cambios de horario"
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/2026/12/21/festejos-de-zapla-campeon-horario-bono-y-transmision-en-vivo-396912.html"
+  },
+  "7268af5d0a": {
+   "nota": {
+    "titulo": "Palpalá: Zapla lidera la final y persigue el ascenso al Federal A",
+    "bajada": "Zapla se fue al descanso 1‑0 contra Villa Cubas, con gol de Lautaro Cardozo y la expulsión del defensa rival, y mantiene viva la ilusión de volver al Federal A.",
+    "cuerpo": "Según Que Pasa Jujuy, Altos Hornos Zapla, equipo de Palpalá, ganó 1‑0 a Sportivo Villa Cubas de Catamarca en la final del Torneo Regional Amateur, disputada en el estadio Roberto “Tito” Molinari de Unión Santiago (Santiago del Estero).\n\nEl único tanto lo anotó Lautaro Cardozo, y Villa Cubas quedó con diez jugadores tras la expulsión del central Brian Sarmiento.\n\nEl partido se juega a único tiempo; de persistir el empate al término de los 90 minutos, se decidirá el ascenso mediante una tanda de penales, sin tiempo suplementario.\n\nCon la ventaja en el marcador, Zapla mantiene su objetivo de regresar a la tercera categoría del fútbol argentino, el Federal A, que abandonó en 2019 y que aspira a alcanzar en 2027.\n\nLa afición de Palpalá sigue el encuentro con esperanza, y el segundo tiempo será decisivo para consolidar el sueño del Merengue.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla abrió la final del Torneo Regional Amateur con gol de Lautaro Cardozo y se fue al descanso 1‑0. Villa Cubas juega con diez tras la expulsión de Brian Sarmiento. El Merengue busca regresar al Federal A en 2027. ⚽️",
+    "copy_instagram": "⚽️ Zapla lidera la final 1‑0 contra Villa Cubas\n🟥 Expulsado Brian Sarmiento deja al rival con diez\nEl sueño: volver al Federal A en 2027",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#VillaCubas",
+     "#FederalA",
+     "#Deportes"
+    ],
+    "verificar": [
+     "Falta confirmar la fecha exacta del encuentro."
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html"
   }
  },
  "offset": 914302359,
@@ -16958,9 +17025,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "alerta amarilla camino consecutivos dias durante jujuy mantienen tormentas tres",
-  "300 atenciones brindo movil provincia sanitario toda",
-  "controles hacen intensifican jovenes molestos moto palpala piruetas ruidos",
   "festejo fuerte jujuy patronal tribuno",
   "canal cayo conductor jujuy tribuno",
   "accidentes celebra diario fatales fin jujuy movil panorama rutas semana",
@@ -17357,7 +17421,10 @@
   "accidentes durante evitar fiestas jujuy momento recomendaciones",
   "2027 disputa federal jujuy rivales somos tocaran torneo zapla",
   "aglomerado datos desocupacion indec jujuy palpala registro segun tasa",
-  "alvear ciudades general gualeguaychu ingeniero nuevas palpala white"
+  "alvear ciudades general gualeguaychu ingeniero nuevas palpala white",
+  "2027 ascenso campeones interior regional torneo",
+  "bono campeon festejos horario pasa salta transmision vivo zapla",
+  "ascender equipo expulsion favor gol jujeno primer suena tiempo zapla"
  ],
  "cola_redes": [],
  "manuales": {
