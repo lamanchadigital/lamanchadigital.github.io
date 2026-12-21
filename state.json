@@ -16514,31 +16514,9 @@
     "verificar": []
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/zapla-gana-2-a-0-comodo-ante-villa-cubas-de-catamarca-por-el-ascenso-211482.html"
-  },
-  "fa6bd3de1b": {
-   "nota": {
-    "titulo": "Palpalá: Altos Hornos Zapla entre los 36 clubes del Federal A 2027",
-    "bajada": "Se publicaron los 36 equipos que competirán en la edición 2027 del Torneo Federal A, incluido el Altos Hornos Zapla de Palpalá.",
-    "cuerpo": "Se dio a conocer la lista definitiva de los 36 clubes que disputarán el Torneo Federal A 2027, tras los últimos ascensos desde el Torneo Regional.\n\nEntre los participantes destaca Altos Hornos Zapla, que representará a Palpalá, Jujuy, en la competición nacional.\n\nLos equipos provienen de distintas provincias del país, como Santa Fe, Buenos Aires, Córdoba, Mendoza, Misiones, Chaco y muchas más, mostrando la diversidad del fútbol argentino.\n\nLa información proviene del sitio Ascenso del Interior, que publicó la lista completa el 20 de diciembre de 2026.",
-    "seccion": "deportes",
-    "copy_facebook": "El Torneo Federal A 2027 ya tiene definidas sus 36 escuadras, entre ellas Altos Hornos Zapla de Palpalá. 🚀⚽️ Conoce la lista completa y los clubes que disputarán la temporada.",
-    "copy_instagram": "🔹 Federal A 2027: 36 equipos confirmados\n🔹 Altos Hornos Zapla lleva a Palpalá al torneo\n⚽️ ¡A seguir la pasión del fútbol!",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#FederalA2027",
-     "#AltosHornosZapla",
-     "#Deporte",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Verificar si la lista oficial incluye algún cambio posterior a la publicación del 20 de diciembre de 2026."
-    ]
-   },
-   "fuente": "https://ascensodelinterior.com.ar/noticias/37126/torneo-federal-a:-los-36-participantes-de-la-edicin-2027/"
   }
  },
- "offset": 914302342,
+ "offset": 914302352,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -16611,7 +16589,7 @@
   "assets/fondos/politica/politica9.jpg": 6,
   "assets/fondos/sociedad/calle.jpg": 9,
   "assets/fondos/deportes/deportes3.jpg": 3,
-  "assets/fondos/deportes/deportes5.jpg": 5,
+  "assets/fondos/deportes/deportes5.jpg": 6,
   "assets/fondos/deportes/deportes4.jpg": 6,
   "assets/fondos/politica/politica5.jpg": 5,
   "assets/fondos/politica/politica8.jpg": 6,
@@ -17053,7 +17031,25 @@
   "ante ascenso catamarca comodo cubas gana jujuy pasa villa zapla",
   "2027 ascenso edicion federal interior participantes torneo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: Altos Hornos Zapla entre los 36 clubes del Federal A 2027",
+   "url": "https://lamanchadigital.github.io/2026/12/20/palpala-altos-hornos-zapla-entre-los-36-clubes-del-federal-a-2127.html",
+   "imagen": "/assets/placas/2026-12-20-palpala-altos-hornos-zapla-entre-los-36-clubes-del-federal-a-2127.jpg",
+   "copy_facebook": "El Torneo Federal A 2027 ya tiene definidas sus 36 escuadras, entre ellas Altos Hornos Zapla de Palpalá. 🚀⚽️ Conoce la lista completa y los clubes que disputarán la temporada.",
+   "copy_instagram": "🔹 Federal A 2027: 36 equipos confirmados\n🔹 Altos Hornos Zapla lleva a Palpalá al torneo\n⚽️ ¡A seguir la pasión del fútbol!",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#FederalA2027",
+    "#AltosHornosZapla",
+    "#Deporte",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
