@@ -17202,59 +17202,11 @@
     "#Clima",
     "#LaManchaDigital"
    ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: Altos Hornos Zapla asciende al Federal A y vuelve a la 3ª categoría",
-   "url": "https://lamanchadigital.github.io/2026/12/21/palpala-altos-hornos-zapla-asciende-al-federal-a-y-vuelve-a-1a88.html",
-   "imagen": "/assets/placas/2026-12-21-palpala-altos-hornos-zapla-asciende-al-federal-a-y-vuelve-a-1a88.jpg",
-   "copy_facebook": "El Merengue de Palpalá volvió a la tercera categoría tras ganar 2‑0 a Villa Cubas en Santiago del Estero. Lautaro Cardozo y Gonzalo Puntano fueron los goleadores. 🚨⚽",
-   "copy_instagram": "🔵⚪️ Altos Hornos Zapla ascendió al Federal A.\n2‑0 contra Villa Cubas y goles de Cardozo y Puntano.\nLos palpaleños celebran, pero denuncian maltrato policial.\n#Palpalá",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#FederalA",
-    "#FútbolArgentino",
-    "#AltosHornosZapla",
-    "#Deporte",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Calles destruidas en Palpalá: vecinos exigen arreglos antes de las lluvias",
-   "url": "https://lamanchadigital.github.io/2026/12/21/calles-destruidas-en-palpala-vecinos-exigen-arreglos-antes-d-5d67.html",
-   "imagen": "/assets/placas/2026-12-21-calles-destruidas-en-palpala-vecinos-exigen-arreglos-antes-d-5d67.jpg",
-   "copy_facebook": "Los vecinos de Palpalá advierten que la calle se ha convertido en un río durante la lluvia 🌧️. Exigen a la municipalidad arreglos urgentes antes de la temporada de lluvias 🚧.",
-   "copy_instagram": "Lluvias vienen y la calle de Palpalá ya es un cauce 🌧️\nVecinos piden obras urgentes\nAlumbrado 24 h y postes caídos sin solución\n#Palpalá #Jujuy",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#CalleDestruida",
-    "#Lluvias",
-    "#Vecinos"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: taxista asaltado y le robaron 70 mil pesos en la ruta N° 21",
-   "url": "https://lamanchadigital.github.io/2026/12/21/palpala-taxista-asaltado-y-le-robaron-70-mil-pesos-en-la-rut-6cd4.html",
-   "imagen": "/assets/placas/2026-12-21-palpala-taxista-asaltado-y-le-robaron-70-mil-pesos-en-la-rut-6cd4.jpg",
-   "copy_facebook": "Un taxista de Palpalá fue asaltado y le robaron 70 mil pesos mientras lo llevaban a Carahunco. 🚖 La policía investiga y busca a los responsables. #Palpalá #Jujuy",
-   "copy_instagram": "taxista asaltado en la ruta N° 21\n🚗💥 robo de 70 mil pesos\nautoridades investigan\nmantengámonos alerta",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#taxista",
-    "#seguridad"
-   ],
-   "hecho": {},
-   "intentos": 0
+   "hecho": {
+    "fb": true
+   },
+   "intentos": 1,
+   "fb_post": "1407320265800613_122120675301541200"
   }
  ],
  "manuales": {
@@ -17593,7 +17545,7 @@
  },
  "resumen_redes": "2026-12-20",
  "ig_dia": {
-  "fecha": "2026-12-20",
-  "n": 5
+  "fecha": "2026-12-21",
+  "n": 3
  }
 }
