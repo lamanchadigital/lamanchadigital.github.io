@@ -17000,7 +17000,7 @@
    "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html"
   }
  },
- "offset": 914302361,
+ "offset": 914302365,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -17515,7 +17515,25 @@
   "altos campeon hornos jujuy llego multitud palpala pasa recibio zapla",
   "bajos cautela dato desempleos indec jujuy pais pide tiene uno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: martes 22 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-22-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 22 de diciembre:\n\n🌡️ Mínima 22° · Máxima 34°\nCielo con llovizna\n☔ Probabilidad de lluvia: 57%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 22 de diciembre:\n\n🌡️ Mínima 22° · Máxima 34°\nCielo con llovizna\n☔ Probabilidad de lluvia: 57%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -17844,23 +17862,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261222": {
-   "titulo": "El tiempo en Palpalá: martes 22 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-22-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 22 de diciembre:\n\n🌡️ Mínima 22° · Máxima 34°\nCielo con llovizna\n☔ Probabilidad de lluvia: 57%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 22 de diciembre:\n\n🌡️ Mínima 22° · Máxima 34°\nCielo con llovizna\n☔ Probabilidad de lluvia: 57%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
