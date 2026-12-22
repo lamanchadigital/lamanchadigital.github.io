@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:8005501157612664587",
-  "tag:google.com,2013:googlealerts/feed:10868647665190290655",
-  "tag:google.com,2013:googlealerts/feed:7648889895534729487",
-  "tag:google.com,2013:googlealerts/feed:8303946074157895162",
-  "tag:google.com,2013:googlealerts/feed:17613134287007101290",
-  "tag:google.com,2013:googlealerts/feed:1814108592485782205",
   "tag:google.com,2013:googlealerts/feed:15072286458846854496",
   "tag:google.com,2013:googlealerts/feed:8992530018920551153",
   "tag:google.com,2013:googlealerts/feed:15803080764588473682",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:13090119119243370054",
   "url:eltribunodejujuy.com/policiales/2026-12-22-0-0-0-perpetua-para-acusados-del-doble-crimen-de-pozo-cavado",
   "tag:google.com,2013:googlealerts/feed:10326545095339641158",
-  "url:eltribunodejujuy.com/policiales/2026-12-21-23-14-0-la-justicia-imputo-a-cuatro-personas-por-narcomenudeo"
+  "url:eltribunodejujuy.com/policiales/2026-12-21-23-14-0-la-justicia-imputo-a-cuatro-personas-por-narcomenudeo",
+  "tag:google.com,2013:googlealerts/feed:16041338312305824439",
+  "url:jujuyalmomento.com/palpala/palpala-le-puso-fecha-la-9-edicion-del-concurso-del-tamal-n211522",
+  "tag:google.com,2013:googlealerts/feed:9912212935229181909",
+  "url:somosjujuy.com.ar/tags/hinchada-zapla-t40023",
+  "tag:google.com,2013:googlealerts/feed:17148623194990828619",
+  "url:unjudiario.unju.edu.ar/tapa/legislatura-reconocieron-a-victoria-flexer-por-su-aporte-a-la-ciencia-y-al-desarrollo-del-litio-en-la-provincia"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17203,6 +17203,66 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-14-0-la-justicia-imputo-a-cuatro-personas-por-narcomenudeo"
+  },
+  "52223c6b88": {
+   "nota": {
+    "titulo": "Palpalá fija la fecha del 9° Concurso del Tamal – 8 de enero",
+    "bajada": "El 9° Concurso del Tamal se realizará el viernes 8 de enero en la Av. África, con inscripciones abiertas hasta el 30 de diciembre.",
+    "cuerpo": "La ciudad de Palpalá confirmó que el 9° Concurso del Tamal se llevará a cabo el viernes 8 de enero, de 17:00 a 22:00, sobre la Avenida África. Será una tarde‑noche dedicada a la gastronomía regional, donde vecinos y visitantes podrán degustar lo mejor de la cocina típica jujeña.\n\nLos interesados en participar tienen hasta el miércoles 30 de diciembre para inscribirse. Los trámites se realizan presencialmente en la sede de la Coordinación de Adultos Mayores, de lunes a viernes, entre las 7:00 y las 14:00 horas.\n\nPara formalizar la anotación es necesario presentar el carnet de manipulación de alimentos, el Documento Nacional de Identidad y un folio. La organización invita a la comunidad a acercarse y disfrutar del evento, que busca promover las tradiciones locales.",
+    "seccion": "cultura",
+    "copy_facebook": "¡No te pierdas el 9° Concurso del Tamal en Palpalá! 🍽️ Será el viernes 8 de enero en Av. África, y las inscripciones están abiertas hasta el 30/12. Ven a probar lo mejor de la gastronomía jujeña.",
+    "copy_instagram": "📅 8 de enero – 17:00 a 22:00\n📍 Av. África, Palpalá\n🏆 9° Concurso del Tamal\nInscribite hasta el 30/12 con DNI y carnet de manipulación.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#ConcursoDelTamal",
+     "#Gastronomía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-le-puso-fecha-la-9-edicion-del-concurso-del-tamal-n211522"
+  },
+  "26195a0bd0": {
+   "nota": {
+    "titulo": "Palpalá y Jujuy: se normaliza la luz, suspenden colación y Maxi López sorprende con estatua",
+    "bajada": "El servicio eléctrico avanza en su recuperación, la colación de la Escuela Normal se pospuso y Maxi López entregó una estatua a Wanda Nara, según Somos Jujuy.",
+    "cuerpo": "Según Somos Jujuy, la compañía eléctrica continúa normalizando el suministro tras el corte que dejó sin energía a cinco provincias, recuperando progresivamente la red en Jujuy.\n\nLa directora de la Escuela Normal explicó que el acto de colación se suspendió porque \"no estaban dadas las condiciones\" para llevarlo a cabo, según informó la misma fuente.\n\nEn otro ámbito, el futbolista Maxi López regaló una estatua a tamaño real a Wanda Nara con motivo de sus 40 años; la entrega sorprendió a los presentes, según el reporte.\n\nEstos hechos muestran distintas facetas de la vida en la provincia, desde la infraestructura hasta la cultura popular.",
+    "seccion": "sociedad",
+    "copy_facebook": "En Jujuy se restablece la energía eléctrica tras el corte que dejó sin luz a cinco provincias. La directora de la Escuela Normal suspendió la colación por condiciones inadecuadas. Además, Maxi López sorprendió a Wanda Nara con una estatua de tamaño real. ⚡️🎁",
+    "copy_instagram": "🔌 La luz vuelve a la provincia.\n📚 La colación de la Escuela Normal quedó pospuesta.\n🎉 Maxi López regaló una estatua a Wanda Nara.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#ServicioEléctrico",
+     "#EscuelaNormal",
+     "#MaxiLópez"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/tags/hinchada-zapla-t40023"
+  },
+  "9ff6afe0b7": {
+   "nota": {
+    "titulo": "Palpalá: la Legislatura reconoce a Victoria Flexer por su aporte al litio",
+    "bajada": "La diputada entregó una declaración de interés a la investigadora, premiada con el L’Oréal‑UNESCO 2026, por su trabajo en el CIDMEJu de Palpalá, según informó La Mancha Digital.",
+    "cuerpo": "En el Salón Marcos Paz de la Legislatura de Jujuy se realizó la entrega de una declaración de interés legislativo a la doctora en Ciencias Químicas Victoria Flexer, en reconocimiento a su trayectoria y a la investigación que lleva a cabo en la provincia.\n\nFlexer recibió el Premio Nacional L’Oréal‑UNESCO “Por las Mujeres en la Ciencia” 2026 y dirige el Centro de Investigaciones y Desarrollo en Materiales Avanzados y Almacenamiento de Energía de Jujuy (CIDMEJu), con sede en Palpalá, donde se estudian procesos para extraer litio, agua de baja salinidad y subproductos de valor a partir de salmueras.\n\nAl agradecer el reconocimiento, la investigadora destacó su decisión de radicarse en Jujuy hace once años y señaló que el desarrollo del litio debe combinar conocimiento científico, tecnológico y respeto ambiental, pidiendo un marco normativo que garantice una minería sustentable.\n\nEn el acto también participaron autoridades académicas y representantes de organismos científicos, entre ellos la codirectora del CONICET Salta‑Jujuy, el vicerrector de la UNJ, y varios diputados, subrayando la apuesta del Estado por la investigación y su aplicación en sectores como la acería, el cemento, la agricultura y la protección del patrimonio cultural.",
+    "seccion": "sociedad",
+    "copy_facebook": "La Legislatura de Jujuy entregó una declaración de interés a la doctora Victoria Flexer, premiada con el L’Oréal‑UNESCO 2026. Su trabajo en el CIDMEJu de Palpalá impulsa la extracción sustentable del litio y otras industrias locales. 🌱🔬",
+    "copy_instagram": "🔬 La Legislatura de Jujuy homenajeó a la investigadora Victoria Flexer.\n🏭 Su centro en Palpalá trabaja en litio, agua y energía sostenible.\n🤝 Un paso importante para la ciencia y la provincia.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Ciencia",
+     "#Litio",
+     "#Innovación"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://unjudiario.unju.edu.ar/tapa/legislatura-reconocieron-a-victoria-flexer-por-su-aporte-a-la-ciencia-y-al-desarrollo-del-litio-en-la-provincia"
   }
  },
  "offset": 914302365,
@@ -17319,9 +17379,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "detuvieron jujuy personas procedimientos realizaron semanas somos ultimas",
-  "300 atenciones confirmo diciembre movil nuevos operativos sanitario supero",
-  "control descubrieron escapar intento jujuy moto pedido secuestro tenia",
   "asegura jujuy medicacion personas publico salud sistema vih viven",
   "dejo gimnasia hernan jujuy pellerano tecnico",
   "accidente conductor deja diario ileso jujuy panorama provincial ruta",
@@ -17718,7 +17775,10 @@
   "central crimen detenidos hincha jujuy norte tres tribuno",
   "balacera hermano intentar jujuy murio socorrer tribuno",
   "acusados cavado crimen doble jujuy perpetua pozo tribuno",
-  "cuatro imputo jujuy justicia narcomenudeo personas tribuno"
+  "cuatro imputo jujuy justicia narcomenudeo personas tribuno",
+  "concurso edicion fecha jujuy momento palpala puso tamal",
+  "hinchada jujuy somos zapla",
+  "aporte ciencia desarrollo flexer legislatura litio reconocieron victoria"
  ],
  "cola_redes": [],
  "manuales": {
