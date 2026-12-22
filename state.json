@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:9222925207753404072",
-  "tag:google.com,2013:googlealerts/feed:10489195714523489592",
-  "tag:google.com,2013:googlealerts/feed:9366989113252560012",
-  "tag:google.com,2013:googlealerts/feed:15495632381672579939",
-  "tag:google.com,2013:googlealerts/feed:9415247688282000312",
-  "tag:google.com,2013:googlealerts/feed:11184711887962709938",
-  "tag:google.com,2013:googlealerts/feed:15555390614804530666",
-  "tag:google.com,2013:googlealerts/feed:14833969795932859983",
-  "tag:google.com,2013:googlealerts/feed:12622112538314812682",
-  "tag:google.com,2013:googlealerts/feed:10264626604162198924",
   "tag:google.com,2013:googlealerts/feed:684725283339801069",
   "tag:google.com,2013:googlealerts/feed:16452422523276511962",
   "tag:google.com,2013:googlealerts/feed:11189672944685993974",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:10312141820297484532",
   "url:quepasasalta.com.ar/tiro-libre/2026/12/21/festejos-de-zapla-campeon-horario-bono-y-transmision-en-vivo-396912.html",
   "tag:google.com,2013:googlealerts/feed:5547466858009350782",
-  "url:quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html"
+  "url:quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html",
+  "tag:google.com,2013:googlealerts/feed:15390204375490940931",
+  "url:todojujuy.com/deportes/palpala-fiesta-miles-hinchas-recibieron-zapla-el-historico-ascenso-al-federal-a-n300463",
+  "tag:google.com,2013:googlealerts/feed:5350045097613220538",
+  "url:quepasasalta.com.ar/policiales/2026/12/21/independiente-vencio-a-villa-soledad-y-la-final-termino-con-incidentes-396929.html",
+  "tag:google.com,2013:googlealerts/feed:15667154772190865137",
+  "url:quepasajujuy.com.ar/deportes/2026/12/21/zapla-volvio-al-federal-a-contra-que-equipos-jugaria-en-2027-211534.html",
+  "tag:google.com,2013:googlealerts/feed:12897558434457454343",
+  "url:quepasajujuy.com.ar/deportes/2026/12/21/llego-el-campeon-una-multitud-recibio-a-altos-hornos-zapla-en-palpala-211521.html",
+  "tag:google.com,2013:googlealerts/feed:10860508479741061991",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16885,6 +16885,119 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/20/gol-de-zapla-y-expulsion-primer-tiempo-a-favor-del-equipo-jujeno-que-suena-con-ascender-211481.html"
+  },
+  "c759404d53": {
+   "nota": {
+    "titulo": "Palpalá celebra el regreso de Zapla a Federal A tras histórico ascenso",
+    "bajada": "Miles de hinchas recibieron al equipo en la ciudad siderúrgica para festejar el ascenso al Torneo Federal A 2027.",
+    "cuerpo": "Altos Hornos Zapla volvió a Palpalá este lunes y la ciudad se vistió de fiesta; miles de aficionados salieron a las calles con banderas, bombos y cánticos para agradecer el histórico ascenso.\n\nEl Merengue aseguró su pase a la tercera categoría del fútbol argentino al vencer 2 a 0 a Sportivo Villa Cubas de Catamarca en la final del Torneo Regional Federal Amateur, con goles de Lautaro Cardozo y Gonzalo Puntano.\n\nDespués de siete años fuera del Federal A, el equipo se prepara para el inicio de la temporada, previsto a mediados de marzo (14 o 21 de ese mes, pendiente de confirmación oficial). La competencia reunirá a 36 equipos en cuatro zonas y ofrecerá dos ascensos directos y uno por promoción.\n\nEntre los posibles rivales que Zapla podría enfrentar están Juventud Antoniana, Güemes, Sarmiento de La Banda, Sol de América, Defensores de Puerto Vilelas, Boca Unidos y Mitre de Posadas. Además, el club buscará una de las diez plazas para la Copa Argentina 2028.",
+    "seccion": "deportes",
+    "copy_facebook": "El Merengue volvió a Palpalá y la ciudad se llenó de banderas y cánticos. Tras vencer 2-0 a Sportivo Villa Cubas, Zapla aseguró su regreso al Federal A 2027. 🎉⚽",
+    "copy_instagram": "🚩 Hinchas de Palpalá recibieron a Zapla en la calle.\n⚽ 2‑0 contra Sportivo Villa Cubas selló el ascenso.\n¡El Merengue vuelve a la tercera categoría!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Zapla",
+     "#FederalA2027",
+     "#Fútbol",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Confirmar oficialmente las fechas de inicio del Torneo Federal A 2027 (14 y 21 de marzo)"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/deportes/palpala-fiesta-miles-hinchas-recibieron-zapla-el-historico-ascenso-al-federal-a-n300463"
+  },
+  "c7af7cebcc": {
+   "nota": {
+    "titulo": "Salta: Independiente se corona campeón del básquet femenino y se registran incidentes",
+    "bajada": "Independiente venció a Villa Soledad y ganó el Clausura femenino, pero el festejo se vio empañado por agresiones a los árbitros, según informó Radio Impacto Salta Deportes.",
+    "cuerpo": "Independiente se impuso a Villa Soledad en su cancha y se quedó con el Torneo Clausura de Primera División del básquet femenino salteño, según informó el medio Qué Pasa Salta.\n\nAl terminar el partido, se produjo una invasión de la cancha y varias personas ingresaron al vestuario para agredir a los árbitros, quienes se atrincheraron en un costado del mismo, informó Radio Impacto Salta Deportes.\n\nEl medio señaló que entre los presuntos agresores estarían dirigentes y jugadores de Villa Soledad, aunque no se ha podido confirmar ni obtener un descargo del club ni una resolución oficial de la organización del torneo.\n\nHasta el momento no se verificó si los árbitros sufrieron lesiones ni si se emitió algún informe disciplinario; la reconstrucción oficial de lo ocurrido sigue pendiente.",
+    "seccion": "deportes",
+    "copy_facebook": "Independiente se llevó el título del Clausura femenino de básquet en Salta, pero el triunfo quedó ensombrecido por agresiones a los árbitros al final del partido. Según Radio Impacto Salta Deportes, dirigentes y jugadores de Villa Soledad estarían entre los presuntos agresores. ⚽️🚨",
+    "copy_instagram": "🏀 Independiente campeón del Clausura femenino en Salta.\n⚠️ Tras el partido, árbitros fueron agredidos en el vestuario.\nSe esperan sanciones y una investigación oficial.\n#Deportes",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Salta",
+     "#BásquetFemenino",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar si los árbitros presentaron lesiones.",
+     "Obtener respuesta oficial del club Villa Soledad.",
+     "Conocer si la organización del torneo emitió sanciones."
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/policiales/2026/12/21/independiente-vencio-a-villa-soledad-y-la-final-termino-con-incidentes-396929.html"
+  },
+  "f0f7b21e64": {
+   "nota": {
+    "titulo": "Zapla vuelve al Federal A 2027: qué rivales le esperan en Palpalá",
+    "bajada": "El Merengue, tras ascender en el Regional Amateur, se prepara para competir en la tercera categoría del fútbol argentino y ya se perfilan posibles rivales para la temporada 2027.",
+    "cuerpo": "La vuelta de Altos Hornos Zapla al Federal A ha despertado expectativa en Palpalá. Tras lograr el ascenso en el Regional Amateur, el equipo de Martín Martos vuelve a la tercera categoría del fútbol argentino y empieza a planificar su próxima campaña (fuente: Que Pasa Jujuy).\n\nSegún la organización regional de las últimas temporadas, la primera fase del Federal A 2027 agruparía a los clubes por cercanía geográfica. En un posible grupo del norte del país, Zapla podría medirse con Juventud Antoniana (Salta), Güemes y Sarmiento de La Banda (Santiago del Estero), Boca Unidos (Corrientes), Bartolomé Mitre (Misiones), Sol de América (Formosa), Defensores de Puerto Vilelas (Chaco) y, potencialmente, 9 de Julio de Rafaela.\n\nEl torneo reunirá a 36 equipos de 16 provincias, con un esquema que incluye una fase regional, una instancia de ascenso y una reválida para los que no avancen. Se jugarán dos ascensos a la Primera Nacional y cuatro descensos al Torneo Regional Amateur, según lo previsto por el Consejo Federal.\n\nZapla volverá a una categoría que conoce, pero que dejó en marzo de 2019. Con el ascenso ya conseguido, el club comienza a mirarse de frente la temporada que lo volverá a colocar en el mapa del fútbol nacional.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla vuelve al Federal A y ya se perfilan sus posibles rivales del norte argentino. ⚽️ La temporada 2027 promete viajes y duelos intensos. (Fuente: Que Pasa Jujuy)",
+    "copy_instagram": "Zapla está de regreso en el Federal A 2027 👏\nPosibles rivales: Juventud Antoniana, Güemes, Boca Unidos y más.\nDos ascensos a la Primera Nacional y cuatro descensos en juego.\n#Palpalá #Jujuy #Fútbol",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Zapla",
+     "#FederalA"
+    ],
+    "verificar": [
+     "Aún no está confirmada oficialmente la distribución de zonas y el fixture por parte del Consejo Federal",
+     "Los rivales listados son proyecciones y pueden cambiar antes de la publicación oficial"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/21/zapla-volvio-al-federal-a-contra-que-equipos-jugaria-en-2027-211534.html"
+  },
+  "6168ffb988": {
+   "nota": {
+    "titulo": "Palpalá celebra el regreso de Altos Hornos Zapla al Federal A",
+    "bajada": "El equipo dirigido por Martín Martos volvió a la tercera categoría tras vencer a Villa Cubas y fue recibido por una multitud de hinchas en las calles de Palpalá.",
+    "cuerpo": "Altos Hornos Zapla regresó a Palpalá después de lograr el ascenso al Torneo Federal A, tras vencer 2-0 a Villa Cubas en la final del Torneo Regional Amateur, según Que Pasa Jujuy.\n\nEl triunfo le otorgó el título del Torneo Regional Amateur y aseguró su regreso a la tercera categoría del fútbol argentino.\n\nLa afición salió a las calles para recibir al plantel de Martín Martos; cientos de jujeños acompañaron a jugadores y cuerpo técnico en una celebración que se extendió por la ciudad.\n\nEl club había descendido del Federal A en marzo de 2019 y, tras varios años en el fútbol regional, logró volver a competir a nivel nacional, cumpliendo una expectativa de años entre sus seguidores.\n\nAltos Hornos Zapla despide 2026 con la alegría de volver al Federal A, un objetivo que su gente esperaba desde hace tiempo.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla volvió al Federal A tras ganar 2-0 a Villa Cubas. La multitud de Palpalá salió a las calles a recibir a los campeones. 🎉⚽",
+    "copy_instagram": "¡Altos Hornos Zapla vuelve al Federal A!\nCelebración en Palpalá con cientos de hinchas.\n2-0 contra Villa Cubas y título del Regional Amateur. 🎉⚽",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#LaManchaDigital",
+     "#Deportes"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/21/llego-el-campeon-una-multitud-recibio-a-altos-hornos-zapla-en-palpala-211521.html"
+  },
+  "d2b1931bb7": {
+   "nota": {
+    "titulo": "Jujuy-Palpalá registra 2,3% de desempleo en 3er trimestre, pero el dato exige cautela",
+    "bajada": "El INDEC indica una tasa de desocupación del 2,3% en el aglomerado Jujuy‑Palpalá, aunque advierte baja confiabilidad y limitaciones en la medición.",
+    "cuerpo": "El Gobierno de Jujuy anunció que la tasa de desocupación del aglomerado Jujuy‑Palpalá fue 2,3% en el tercer trimestre de 2026, ubicándose en el tercer lugar entre 31 áreas medidas por el INDEC, por detrás de Santiago del Estero‑La Banda (0,8%) y Viedma‑Carmen de Patagones (1,5%).\n\nEl propio INDEC señala que la estimación para Jujuy‑Palpalá tiene baja confiabilidad estadística, ya que la muestra es pequeña y el coeficiente de variación supera el umbral de precisión; en la medición del primer trimestre del mismo año el coeficiente fue 31,7%.\n\nAdemás, la tasa varía considerablemente entre trimestres (2,2% en el último trimestre de 2025, 2,0% en el primero de 2026, 3,4% en el segundo y 2,3% en el tercero), lo que evidencia inestabilidad de los resultados.\n\nEl indicador solo abarca la capital y Palpalá, excluyendo otras localidades jujeñas, y la definición de “ocupado” incluye a quienes trabajaron al menos una hora, sin reflejar la calidad del empleo ni la informalidad.\n\nLa provincia atribuye el resultado a políticas de empleo, obra pública, turismo y minería, aunque el informe no muestra datos que vinculen directamente esas acciones con la cifra del INDEC.",
+    "seccion": "economia",
+    "copy_facebook": "El INDEC informó que la desocupación en Jujuy‑Palpalá fue de 2,3 % en el tercer trimestre de 2026, pero advierte que el dato tiene baja confiabilidad estadística. La cifra solo cubre la capital y Palpalá y varía mucho entre trimestres, por lo que no refleja toda la realidad laboral. 📊🤔",
+    "copy_instagram": "🔎 Desempleo en Jujuy‑Palpalá: 2,3 % (3er trimestre 2026)\n⚠️ INDEC advierte baja confiabilidad y alta variación\n📍 Solo capital y Palpalá, excluye otras ciudades\n🤝 Prov. lo vincula a empleo público, turismo y minería",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Desempleo",
+     "#INDEC",
+     "#LaManchaDigital",
+     "#Economía",
+     "#Trabajo"
+    ],
+    "verificar": [
+     "Confirmar la advertencia del INDEC sobre la baja confiabilidad estadística del dato para Jujuy‑Palpalá",
+     "Verificar si el informe provincial incluye indicadores de calidad del empleo o subocupación vinculados a sus políticas"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html"
   }
  },
  "offset": 914302361,
@@ -17001,11 +17114,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "festejo fuerte jujuy patronal tribuno",
-  "canal cayo conductor jujuy tribuno",
-  "accidentes celebra diario fatales fin jujuy movil panorama rutas semana",
-  "apuran biocombustibles debate diputados proyecto tribuno",
-  "anos casta cuatro judicial rechazada recusacion snopek tribuno",
   "banca fondos jujuy lleguen momento nacionales palpala pidio reclamar vecino",
   "concientiza gratuitos jujuy realizan test vih",
   "atenciones cronograma diciembre gratuitas inicio sanitarias",
@@ -17400,7 +17508,12 @@
   "alvear ciudades general gualeguaychu ingeniero nuevas palpala white",
   "2027 ascenso campeones interior regional torneo",
   "bono campeon festejos horario pasa salta transmision vivo zapla",
-  "ascender equipo expulsion favor gol jujeno primer suena tiempo zapla"
+  "ascender equipo expulsion favor gol jujeno primer suena tiempo zapla",
+  "ascenso federal fiesta hinchas historico miles palpala recibieron zapla",
+  "final incidentes independiente pasa salta soledad termino vencio villa",
+  "2027 contra equipos federal jugaria jujuy pasa volvio zapla",
+  "altos campeon hornos jujuy llego multitud palpala pasa recibio zapla",
+  "bajos cautela dato desempleos indec jujuy pais pide tiene uno"
  ],
  "cola_redes": [],
  "manuales": {
