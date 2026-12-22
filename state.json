@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15072286458846854496",
-  "tag:google.com,2013:googlealerts/feed:8992530018920551153",
-  "tag:google.com,2013:googlealerts/feed:15803080764588473682",
-  "tag:google.com,2013:googlealerts/feed:10224693525911377455",
-  "tag:google.com,2013:googlealerts/feed:4641840464665784002",
-  "tag:google.com,2013:googlealerts/feed:3481950021574798426",
-  "tag:google.com,2013:googlealerts/feed:862417694547530164",
-  "tag:google.com,2013:googlealerts/feed:6416528423695709427",
-  "tag:google.com,2013:googlealerts/feed:17948481924519591195",
-  "tag:google.com,2013:googlealerts/feed:18169698905095473255",
   "tag:google.com,2013:googlealerts/feed:13853177988669866211",
   "tag:google.com,2013:googlealerts/feed:6565557978121948851",
   "tag:google.com,2013:googlealerts/feed:1224320869932940324",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:9912212935229181909",
   "url:somosjujuy.com.ar/tags/hinchada-zapla-t40023",
   "tag:google.com,2013:googlealerts/feed:17148623194990828619",
-  "url:unjudiario.unju.edu.ar/tapa/legislatura-reconocieron-a-victoria-flexer-por-su-aporte-a-la-ciencia-y-al-desarrollo-del-litio-en-la-provincia"
+  "url:unjudiario.unju.edu.ar/tapa/legislatura-reconocieron-a-victoria-flexer-por-su-aporte-a-la-ciencia-y-al-desarrollo-del-litio-en-la-provincia",
+  "tag:google.com,2013:googlealerts/feed:16389186860929279564",
+  "url:jujuyalmomento.com/palpala/palpala-aprobo-el-presupuesto-2027-que-ronda-los-48000-millones-n211538",
+  "tag:google.com,2013:googlealerts/feed:11505529301725111068",
+  "url:jujuyalmomento.com/palpala/palpala-6-anos-carcel-vender-droga-inmediaciones-un-polideportivo-n211527",
+  "tag:google.com,2013:googlealerts/feed:5969526193596750370",
+  "url:jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534",
+  "tag:google.com,2013:googlealerts/feed:5153120227082427696",
+  "url:quepasajujuy.com.ar/archivos/lucas-saldano/qpj-narcotrafico-balance-11-17-dic.html",
+  "tag:google.com,2013:googlealerts/feed:7632595326824261422",
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-reunio-a-mas-de-200-emprendedores-en-la-segunda-edicion-de-su-paseo-navideno-201349514"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17263,6 +17263,121 @@
     "verificar": []
    },
    "fuente": "https://unjudiario.unju.edu.ar/tapa/legislatura-reconocieron-a-victoria-flexer-por-su-aporte-a-la-ciencia-y-al-desarrollo-del-litio-en-la-provincia"
+  },
+  "8d2a687312": {
+   "nota": {
+    "titulo": "Palpalá aprueba presupuesto 2027 de 48.000 millones: debate sobre festivales y tasas",
+    "bajada": "El Concejo de Palpalá dio luz verde al presupuesto de 48.000 millones, mientras el bloque de La Libertad Avanza rechaza la suba de tasas y el gasto de 402 millones en festivales.",
+    "cuerpo": "El Concejo municipal de Palpalá aprobó el presupuesto proyectado para 2027, que asciende a aproximadamente 48.000 millones de pesos, según informó Jujuy al Momento.\n\nEl bloque parlamentario de La Libertad Avanza votó en contra de la iniciativa y cuestionó las prioridades del Ejecutivo, especialmente la partida de 402 millones destinada exclusivamente a festivales.\n\nRodrigo Reynaga, edil del bloque, indicó que del total, 30.000 millones provienen de recursos propios y el resto de fondos afectados, y señaló la ausencia de obras puntuales para los barrios, proponiendo reasignar el dinero de los festivales a infraestructura.\n\nEn la discusión sobre la Ordenanza Impositiva, el mismo bloque rechazó acompañar la norma tras confirmar incrementos tributarios para vecinos y comerciantes: una suba del 20 % en un primer tramo y otro 20 % a partir de junio del próximo año, mientras se siguen reclamando cuentas públicas claras.",
+    "seccion": "politica",
+    "copy_facebook": "El Concejo de Palpalá aprobó un presupuesto de 48.000 millones para 2027, pero el bloque de La Libertad Avanza se opone a la suba de tasas y al gasto de 402 millones en festivales. Según la fuente, proponen reasignar ese dinero a obras de infraestructura. ⚖️🚧",
+    "copy_instagram": "📊 Palpalá aprueba presupuesto 2027 de 48.000 M.\n❗️ Bloque La Libertad Avanza rechaza subas de tasas y gasto en festivales.\n🔧 Piden dirigir fondos a infraestructura.\n#Palpalá #Jujuy #Presupuesto2027",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Presupuesto2027",
+     "#LaLibertadAvanza",
+     "#Infraestructura"
+    ],
+    "verificar": [
+     "Confirmar si la partida de 402 millones para festivales está incluida en el presupuesto oficial.",
+     "Verificar los porcentajes exactos y fechas de la suba tributaria anunciada (20 % en dos tramos).",
+     "Confirmar la composición exacta de los 30.000 millones de recursos propios y fondos afectados."
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-el-presupuesto-2027-que-ronda-los-48000-millones-n211538"
+  },
+  "51ba157e7f": {
+   "nota": {
+    "titulo": "Palpalá: 6 años de cárcel por venta de droga en inmediaciones de un polideportivo",
+    "bajada": "Una sentencia de seis años fue dictada en diciembre de 2026 contra dos acusados por tenencia y comercialización de cocaína cerca del polideportivo Belgrano.",
+    "cuerpo": "Una jueza de Palpalá homologó, en diciembre de 2026, el acuerdo al que llegaron la representante del Ministerio Público de la Acusación y los imputados Vélez y Avilés, quienes aceptaron la responsabilidad penal y la pena establecida.\n\nSegún la investigación, el 16 de abril de 2026 la Brigada de Narcotráfico vigiló una vivienda del barrio Carolina y vio a los dos hombres salir en motocicleta hacia el polideportivo del barrio Belgrano, donde se detectaron movimientos compatibles con venta de droga. En la detención se incautaron siete envoltorios con cocaína o pasta base, dos celulares y $42.500 en efectivo.\n\nHoras después, bajo orden del juez Pablo Martín Pullen Llermanos, se allanó el domicilio de los acusados, hallándose 12,3 g de cocaína o pasta base, una balanza de precisión, material de fraccionamiento y $46.000 en efectivo, además de una motocicleta.\n\nLa magistrada también ordenó el decomiso y destrucción de la sustancia y de los objetos vinculados al fraccionamiento, y el pago de una suma para el recupero de los costos de la investigación.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos hombres fueron condenados a seis años de prisión por vender cocaína cerca del polideportivo Belgrano en Palpalá. La sentencia incluye decomiso de droga y pago de costos de la investigación. 🚔💰",
+    "copy_instagram": "⚖️ Sentencia de 6 años por venta de droga en Palpalá.\n🚓 Detención en el polideportivo Belgrano.\n💸 Decomiso de droga y efectivo.\n#Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Narcotráfico"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-6-anos-carcel-vender-droga-inmediaciones-un-polideportivo-n211527"
+  },
+  "f0dc77bfc6": {
+   "nota": {
+    "titulo": "Palpalá aprueba proyecto para reconocer a exsoldados de Malvinas",
+    "bajada": "El Concejo Deliberante aprobó una iniciativa para otorgar reconocimiento moral, histórico y económico a los veteranos de la Guerra de Malvinas, con perspectiva de enviarla a la Legislatura en 2025.",
+    "cuerpo": "El Concejo Deliberante de Palpalá dio luz verde a un proyecto que busca reconocer a los exsoldados que combatieron en Malvinas. La propuesta cuenta con el respaldo de los concejales locales y se espera que sea remitida a la Legislatura provincial el próximo año.\n\nRolando Cruz, quien representa a los veteranos continentales, agradeció al cuerpo deliberativo y al autor del proyecto, y resaltó la necesidad de lograr un reconocimiento moral, histórico y económico.\n\nEl sector no dispone de un censo actualizado, aunque estiman que supera los 500 exsoldados en la provincia, debido a fallecimientos y problemas de salud que dificultan el registro.\n\nProyectos similares ya fueron aprobados en otras provincias como Chaco, Misiones, Buenos Aires y Salta, lo que sirve de precedente para impulsar la medida en Jujuy.\n\nLos representantes de los veteranos esperan reunirse con sus camaradas y presentar la iniciativa en la Legislatura para que se concrete el reconocimiento solicitado.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Concejo de Palpalá aprobó un proyecto para reconocer a los exsoldados de Malvinas, con apoyo de la comunidad y vista a la Legislatura provincial. 👏🤝",
+    "copy_instagram": "✅ Palpalá dio luz verde a la medida de reconocimiento a los veteranos de Malvinas.\n👥 La propuesta será enviada a la Legislatura en 2025.\n🔎 Se estima más de 500 exsoldados en la provincia.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Veteranos",
+     "#Malvinas",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#Reconocimiento"
+    ],
+    "verificar": [
+     "fecha exacta de aprobación del proyecto",
+     "cifra oficial del número de exsoldados en Jujuy",
+     "detalle del contenido económico del reconocimiento",
+     "nombre del autor del proyecto",
+     "estatus de tramitación en la Legislatura"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534"
+  },
+  "f19cfd739b": {
+   "nota": {
+    "titulo": "Narcotráfico en Palpalá: 25 procedimientos y 24 personas demoradas en una semana",
+    "bajada": "La Dirección General de Narcotráfico de la Provincia detuvo 24 personas tras 25 procedimientos en una semana, según la prensa oficial.",
+    "cuerpo": "La Dirección General de Narcotráfico, adscrita a la Agencia Provincial de Delitos Complejos, informó que en la última semana realizó 25 procedimientos en investigaciones por infracción a la ley de drogas.\n\nComo consecuencia, 24 personas fueron demoradas y pusieron a disposición de la Justicia. Todos los elementos quedaron bajo custodia judicial.\n\nEl informe aclara que la conversión a dosis es una estimación policial y no corresponde a un análisis de laboratorio.\n\nEn los balances semanales anteriores, la Dirección había registrado 22 detenciones en octubre, 20 en noviembre y 24 en diciembre, manteniendo una cifra estable de personas bajo proceso.\n\nSe recuerda que, según la presunción de inocencia, los detenidos no están condenados y será la Justicia quien determine su responsabilidad.",
+    "seccion": "policiales",
+    "copy_facebook": "En una semana, la Dirección General de Narcotráfico realizó 25 procedimientos y dejó a 24 personas bajo detención. Los involucrados quedaron a disposición de la Justicia. 📊🚔",
+    "copy_instagram": "🔎 25 procedimientos en una semana\n👥 24 personas demoradas\n⚖️ Todas a disposición de la Justicia",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Narcotráfico",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Falta información sobre las acusaciones específicas de cada detenido"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/archivos/lucas-saldano/qpj-narcotrafico-balance-11-17-dic.html"
+  },
+  "b5c51ec10b": {
+   "nota": {
+    "titulo": "Palpalá reunió a más de 200 emprendedores en su Paseo Navideño",
+    "bajada": "La segunda edición del Paseo Navideño, organizada por la municipalidad, reunió a más de 200 emprendedores y trasladó sus adornos a la Casa de la Cultura.",
+    "cuerpo": "La Municipalidad de Palpalá realizó la segunda edición del Paseo Navideño sobre la avenida África, en el barrio 9 de Julio, con la participación de más de 200 emprendedores de distintos barrios y la asistencia de familias.\n\nLos puestos ofrecieron productos gastronómicos, panificados, repostería, artesanías, marroquinería y artículos para el hogar, complementados con espectáculos en vivo y actividades recreativas para los visitantes.\n\nSegún la secretaria de Desarrollo Humano y Bienestar Social, Mariela Segovia, el objetivo es impulsar la economía local y mantener eventos gratuitos que conviertan a Palpalá en una ciudad pionera en este tipo de iniciativas.\n\nA partir del lunes, la ornamentación del paseo se trasladó a la Casa de la Cultura, donde las familias pueden recorrer el trineo, visitar el espacio de Papá Noel y tomarse fotos en los sectores temáticos. Los artesanos de la Casa de la Cultura presentaron un carruaje y motivos navideños hechos con materiales reciclados.\n\nEmprendedora como Agustina, que elabora dulces en el barrio Florida, agradeció el impulso del intendente para dar a conocer sus productos y facilitar su venta a la comunidad.",
+    "seccion": "economia",
+    "copy_facebook": "Más de 200 emprendedores se dieron cita en el Paseo Navideño de Palpalá, ofreciendo artesanías y comidas típicas. Los adornos ya están en la Casa de la Cultura para que las familias los disfruten 🎄✨",
+    "copy_instagram": "🎉 Más de 200 emprendedores en el Paseo Navideño de Palpalá\nArtesanías, dulces y música en vivo para toda la familia\nLos adornos ahora están en la Casa de la Cultura 🎅\n¡Vení a disfrutar!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PaseoNavideño",
+     "#Emprendedores",
+     "#EconomíaLocal"
+    ],
+    "verificar": [
+     "fecha exacta del lunes en que se trasladaron los adornos a la Casa de la Cultura",
+     "texto preciso de la cita de Mariela Segovia sobre el impulso al comercio local"
+    ]
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-reunio-a-mas-de-200-emprendedores-en-la-segunda-edicion-de-su-paseo-navideno-201349514"
   }
  },
  "offset": 914302365,
@@ -17379,11 +17494,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "asegura jujuy medicacion personas publico salud sistema vih viven",
-  "dejo gimnasia hernan jujuy pellerano tecnico",
-  "accidente conductor deja diario ileso jujuy panorama provincial ruta",
-  "combina conjunto embajadores escenarios experiencia salteno talento",
-  "feriantes jujuy tribuno verdurazo",
   "altos comparsas costos jujuy provincia rechazan servicios tribuno",
   "contra financia jujuy tratamientos vih",
   "bravo desmiente divisiones jujuy julio motoriza radicalismo tribuno unidad",
@@ -17778,7 +17888,12 @@
   "cuatro imputo jujuy justicia narcomenudeo personas tribuno",
   "concurso edicion fecha jujuy momento palpala puso tamal",
   "hinchada jujuy somos zapla",
-  "aporte ciencia desarrollo flexer legislatura litio reconocieron victoria"
+  "aporte ciencia desarrollo flexer legislatura litio reconocieron victoria",
+  "000 2027 aprobo jujuy millones momento palpala presupuesto ronda",
+  "anos carcel droga inmediaciones palpala polideportivo vender",
+  "aprobo jujuy malvinas momento palpala proyecto reconocer soldados",
+  "demoradas jujuy narcotrafico pasa personas procedimientos semana",
+  "200 edicion emprendedores navideno palpala paseo reunio segunda"
  ],
  "cola_redes": [],
  "manuales": {
