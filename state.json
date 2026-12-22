@@ -1,23 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:684725283339801069",
-  "tag:google.com,2013:googlealerts/feed:16452422523276511962",
-  "tag:google.com,2013:googlealerts/feed:11189672944685993974",
-  "tag:google.com,2013:googlealerts/feed:14720374171859998979",
-  "tag:google.com,2013:googlealerts/feed:6340718722810849742",
-  "tag:google.com,2013:googlealerts/feed:602402522365772343",
-  "tag:google.com,2013:googlealerts/feed:8087770571051215302",
-  "tag:google.com,2013:googlealerts/feed:13542636866033807823",
-  "tag:google.com,2013:googlealerts/feed:12507389650100553812",
-  "tag:google.com,2013:googlealerts/feed:12760977136614837521",
-  "tag:google.com,2013:googlealerts/feed:16295452550121059281",
-  "tag:google.com,2013:googlealerts/feed:15599744475367935514",
-  "tag:google.com,2013:googlealerts/feed:13387189973809287330",
-  "tag:google.com,2013:googlealerts/feed:7933576709980835491",
-  "tag:google.com,2013:googlealerts/feed:2305713691748913918",
-  "tag:google.com,2013:googlealerts/feed:10070124748365528453",
-  "tag:google.com,2013:googlealerts/feed:17326771317807161491",
-  "tag:google.com,2013:googlealerts/feed:8020722840799734932",
   "tag:google.com,2013:googlealerts/feed:8005501157612664587",
   "tag:google.com,2013:googlealerts/feed:10868647665190290655",
   "tag:google.com,2013:googlealerts/feed:7648889895534729487",
@@ -1999,7 +1981,25 @@
   "tag:google.com,2013:googlealerts/feed:12897558434457454343",
   "url:quepasajujuy.com.ar/deportes/2026/12/21/llego-el-campeon-una-multitud-recibio-a-altos-hornos-zapla-en-palpala-211521.html",
   "tag:google.com,2013:googlealerts/feed:10860508479741061991",
-  "url:quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html"
+  "url:quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html",
+  "tag:google.com,2013:googlealerts/feed:4240392099316719209",
+  "url:jujuyalmomento.com/ascenso/palpala-recibio-sus-campeones-zapla-celebro-el-ascenso-una-multitud-n211510",
+  "tag:google.com,2013:googlealerts/feed:13963409075739984423",
+  "url:diariolaventana.com.ar/se-definieron-los-cuatro-ascendidos-al-torneo-federal-a",
+  "tag:google.com,2013:googlealerts/feed:16613978062653986044",
+  "url:flipr.com.ar/neuquen/mejorinformado/torneo-federal-a-con-deportivo-rincon-ya-se-conocen-los-36-equipos-que-jugaran-en-el-2027",
+  "tag:google.com,2013:googlealerts/feed:7920261013316005045",
+  "url:mejorinformado.com/deportes/presidente-alianza-quejo-arbitros-aseguro-fue-robo_1797883331",
+  "tag:google.com,2013:googlealerts/feed:15734800677414847973",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-22-0-0-0-plantean-dificultades-para-sostener-el-servicio-y-salarios",
+  "tag:google.com,2013:googlealerts/feed:14110524795766121611",
+  "url:eltribunodejujuy.com/policiales/2026-12-21-23-11-0-tres-detenidos-por-el-crimen-de-un-hincha-de-central-norte",
+  "tag:google.com,2013:googlealerts/feed:364113371933342399",
+  "url:eltribunodejujuy.com/policiales/2026-12-21-23-12-0-murio-al-intentar-socorrer-a-su-hermano-en-una-balacera",
+  "tag:google.com,2013:googlealerts/feed:13090119119243370054",
+  "url:eltribunodejujuy.com/policiales/2026-12-22-0-0-0-perpetua-para-acusados-del-doble-crimen-de-pozo-cavado",
+  "tag:google.com,2013:googlealerts/feed:10326545095339641158",
+  "url:eltribunodejujuy.com/policiales/2026-12-21-23-14-0-la-justicia-imputo-a-cuatro-personas-por-narcomenudeo"
  ],
  "pendientes": {
   "a89a382273": {
@@ -16998,6 +16998,211 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/21/jujuy-tiene-uno-de-los-desempleos-mas-bajos-del-pais-el-dato-del-indec-que-pide-cautela-211495.html"
+  },
+  "3cae0e7ab4": {
+   "nota": {
+    "titulo": "Palpalá celebra el ascenso de Zapla al Federal A",
+    "bajada": "El plantel dirigido por Martín Martos volvió a la ciudad y fue recibido por una multitud que celebró su regreso a la tercera categoría del fútbol argentino.",
+    "cuerpo": "Una verdadera fiesta popular recorrió las calles de Palpalá cuando los jugadores, cuerpo técnico y dirigentes de Zapla llegaron en camión tras conseguir el ascenso al Torneo Federal A en Santiago del Están.\\n\\nLos hinchas se aglomeraron hasta el estadio Emilio Fabrizzi, donde cantos y abrazos marcaron el recibimiento del Merengue, que regresa a la tercera categoría después de siete años.\\n\\nEl ascenso pone fin a una espera que se iniciaba en 2019, cuando el club descendió y tuvo que recomenzar en el Torneo Regional Amateur. La comunidad local acompañó al equipo con lágrimas, cánticos y orgullo, consolidando un momento histórico para la ciudad.",
+    "seccion": "deportes",
+    "copy_facebook": "Zapla volvió a Palpalá tras conseguir el ascenso al Federal A. Los hinchas se congregaron en una fiesta popular en las calles y en el estadio Emilio Fabrizzi. 🎉⚽",
+    "copy_instagram": "¡Zapla vuelve a la tercera categoría!\\nCelebración en las calles de Palpalá 🎉\\nCuerpo técnico y jugadores en una caravana de orgullo.\\n",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Zapla",
+     "#FederalA",
+     "#DeporteLocal",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/ascenso/palpala-recibio-sus-campeones-zapla-celebro-el-ascenso-una-multitud-n211510"
+  },
+  "921787fa00": {
+   "nota": {
+    "titulo": "Palpalá y otras localidades: los cuatro ascendidos al Torneo Federal A",
+    "bajada": "Sport Club Pacífico, Huracán de Ingeniero White, Altos Hornos Zapla y Juventud Unida lograron el ascenso a la tercera categoría del fútbol argentino, según informó Diario la Ventana.",
+    "cuerpo": "El Torneo Regional Federal Amateur concluyó este domingo con la definición de los cuatro clubes que jugarán el Federal A 2027. En Río Cuarto, Sport Club Pacífico de General Alvear venció a Academia Javier Mascherano 3-0 y se aseguró el puesto, convirtiéndose en el primer ascendido histórico de la Región Cuyo.\n\nEn Santa Rosa (La Pampa), Huracán de Ingeniero White superó a Alianza de Cutral Có por 2-1, con goles de Facundo Aguirre y Leonel Navarro (penal). En Palpalá (Santiago del Estero), Altos Hornos Zapla volvió a la tercera división tras ganar 2-0 a Villa Cubas de Catamarca, con Lautaro Cardozo y Gonzalo Puntano como anotadores.\n\nPor último, en Corrientes, Juventud Unida de Gualeguaychú empató 1-1 con Municipal de Laishí y se impuso 4-3 en penales, completando la lista de ascendidos. Los cuatro equipos que quedaron fuera mantendrán su lugar en el nuevo Torneo Argentino del Interior 2027, también según la fuente.\n\nLos ascendidos se suman a Huracán Las Heras, Atlético San Martín y Fundación Amigos por el Deporte, garantizando a la provincia de Mendoza cuatro representantes en el Federal A del próximo año.",
+    "seccion": "deportes",
+    "copy_facebook": "Cuatro clubes se clasificaron para el Torneo Federal A 2027, entre ellos Altos Hornos Zapla de Palpalá ⚽️. El resto de los ascendidos son Sport Club Pacífico, Huracán de Ingeniero White y Juventud Unida. (Diario la Ventana)",
+    "copy_instagram": "📣 ¡Ascenso a la 3ª categoría!\nSport Club Pacífico, Huracán de Ingeniero White, Altos Hornos Zapla y Juventud Unida.\nLos cuatro volverán a competir en 2027.\n#Fútbol #FederalA",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#FederalA",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta confirmar la fecha exacta de cada final (solo se indica que fueron este domingo)"
+    ]
+   },
+   "fuente": "https://diariolaventana.com.ar/se-definieron-los-cuatro-ascendidos-al-torneo-federal-a/"
+  },
+  "654e3dbbeb": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla de Palpalá entre los 36 clubes del Torneo Federal A 2027",
+    "bajada": "El ascenso de Altos Hornos Zapla de Palpalá se confirmó entre los 36 equipos que disputarán el Torneo Federal A 2027.",
+    "cuerpo": "Este pasado fin de semana se dieron a conocer los clubes ascendidos desde el Torneo Federal Regional Amateur 2026, entre ellos Altos Hornos Zapla de Palpalá, que logró subir de categoría.\n\nTambién se confirmó el pase de Huracán de Ingeniero White (Bahía Blanca), Juventud Unida de Gualeguaychú (Entre Ríos) y Pacífico de General Alvear (Mendoza), que completan los cuatro equipos promovidos.\n\nCon estos cuatro clubes sumados, ya se conocen los 36 equipos que competirán en el Torneo Federal A 2027, la segunda categoría del fútbol argentino.\n\nLa información proviene de Flipr.news y corresponde a la publicación sobre los ascendidos y la conformación del cuadro para la próxima temporada.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla de Palpalá ascendió al Torneo Federal A 2027, sumándose a los 36 equipos confirmados. 🟢⚽️",
+    "copy_instagram": "Altos Hornos Zapla sube al Federal A 2027 🚀\nSe une a 35 clubes más en la competición\n¡Nuevo desafío para Palpalá!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deporte",
+     "#FútbolArgentino",
+     "#TorneoFederalA",
+     "#AltosHornosZapla",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se indica la fecha de inicio del Torneo Federal A 2027.",
+     "Falta la lista completa de los 36 clubes que participarán.",
+     "No se especifica el proceso exacto de confirmación de los ascendidos."
+    ]
+   },
+   "fuente": "https://flipr.com.ar/neuquen/mejorinformado/torneo-federal-a-con-deportivo-rincon-ya-se-conocen-los-36-equipos-que-jugaran-en-el-2027/"
+  },
+  "c4c762053f": {
+   "nota": {
+    "titulo": "Palpalá, Jujuy: Alianza de Cutral denuncia arbitraje \"robo\" en final",
+    "bajada": "El presidente de Alianza de Cutral acusó al árbitro de decisiones que, según él, le costaron la derrota 2‑1 ante Huracán de Ingeniero White, según Mejor Informado.",
+    "cuerpo": "El fin de semana se disputó la final del Torneo Regional Federal Amateur entre Alianza de Cutral y Huracán de Ingeniero White en el estadio All Boys de Santa Rosa, La Pampa. La designación de la cuaterna arbitral, que incluía a árbitros vinculados a equipos de la región, despertó sospechas entre los seguidores del certamen.\n\nTras el 2‑1 que selló la victoria de Huracán, el presidente de Alianza, Fabián Vega, afirmó que la actuación del árbitro José Manuel Díaz fue un \"robo\" y que la decisión le dejó ultrajado, según informó Interior Futbolero y citado por Mejor Informado.\n\nVega señaló dos momentos clave: un penal a favor de Huracán tras la caída de Iván Agudiak, que el equipo local consideró inexistente, y la expulsión de Matías Kucich con tarjeta roja aunque no había intervenido en la jugada.\n\nEn la segunda mitad, Alianza también cuestionó decisiones de los asistentes, en especial de Oscar Bono, a quienes atribuyó off‑sides que impidieron ataques del conjunto neuquino.\n\nEl dirigente cerró su declaración expresando que la polémica “daña el fútbol” y que, a pesar de la derrota, el club sigue adelante, según la cobertura de Mejor Informado.",
+    "seccion": "deportes",
+    "copy_facebook": "El presidente de Alianza de Cutral denunció que la arbitración le costó la final ante Huracán, calificándola de \"robo\" 🏟️. Penal y expulsión dudosa dejaron al equipo con diez jugadores (Mejor Informado).",
+    "copy_instagram": "Alianza de Cutral perdió 2‑1 en la final del Torneo Regional.\nSu presidente denunció decisiones arbitrales como un robo.\nPenal y expulsión polémica dejaron al equipo con diez.\nSeguimos al club con esperanza. ⚽️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#Fútbol",
+     "#LaManchaDigital",
+     "#TorneoRegional",
+     "#AlianzaCutral"
+    ],
+    "verificar": [
+     "Confirmar la presencia y rol exacto de Oscar Bono como asistente en el partido",
+     "Verificar si la declaración de Fabián Vega incluye citas textuales oficiales",
+     "Corroborar la procedencia de la cuaterna arbitral según la AFA"
+    ]
+   },
+   "fuente": "https://www.mejorinformado.com/deportes/presidente-alianza-quejo-arbitros-aseguro-fue-robo_1797883331"
+  },
+  "941cae21d9": {
+   "nota": {
+    "titulo": "Jujuy: transportistas alertan dificultades para sostener el servicio y salarios",
+    "bajada": "Empresarios del sector de transporte de Jujuy denuncian que los subsidios actuales y los altos costos salariales amenazan la continuidad y calidad del servicio.",
+    "cuerpo": "En la provincia de Jujuy, la Comisión de Transporte y Comunicaciones de la Legislatura se reunió con representantes de la Cámara de Transporte para exponer la insuficiencia de los subsidios, el elevado costo salarial, la carga impositiva y los problemas para mantener la calidad del servicio.\n\nLos empresarios señalaron que el aporte estatal, que pasaría de 480 a 960 millones de pesos, aún no garantiza cubrir los gastos operativos, la mantención de unidades ante calles en mal estado y los costos vinculados al Sistema Único de Boleto Electrónico, el traslado de personas con discapacidad y el transporte gratuito de efectivos policiales, lo que reduce su rentabilidad a menos del 40%.\n\nEl sector advierte que la falta de recursos afecta a unas 1.200 familias que dependen del empleo en la UTA y podría derivar en procesos judiciales, embargos y, en el peor caso, la interrupción del servicio. Los planteos se llevarán ante el ministro de Hacienda para buscar alternativas que mantengan la operatividad de las empresas y el empleo provincial.",
+    "seccion": "economia",
+    "copy_facebook": "Empresarios de transporte de Jujuy advierten que los subsidios actuales no cubren los costos y ponen en riesgo el servicio 🚍. Solicitan al gobierno un refuerzo que eleve el aporte de 480 a 960 millones de pesos y la actualización de salarios.",
+    "copy_instagram": "🚍 Transportistas de Jujuy alzan la voz: los subsidios no alcanzan.\nExigen más apoyo y ajustes salariales para evitar recortes.\n1200 familias dependen del colectivo provincial.\n#Jujuy #Transporte",
+    "hashtags": [
+     "#Jujuy",
+     "#Transporte",
+     "#LaManchaDigital",
+     "#Economía",
+     "#Salarios",
+     "#Trabajo"
+    ],
+    "verificar": [
+     "Confirmar si el aumento del subsidio a 960 millones de pesos ya fue aprobado",
+     "Verificar la fecha exacta de la reunión entre la Comisión y la Cámara de Transporte",
+     "Confirmar si el ministro de Hacienda asistirá a la reunión prevista"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-22-0-0-0-plantean-dificultades-para-sostener-el-servicio-y-salarios"
+  },
+  "b426c92334": {
+   "nota": {
+    "titulo": "Tres detenidos en Salta por el asesinato de un hincha de Central Norte",
+    "bajada": "Tres personas fueron arrestadas en Salta tras el tiroteo que dejó muerto a Santiago Bazán, aficionado al club.",
+    "cuerpo": "En la ciudad de Salta, en el barrio 20 de Febrero frente a un local gastronómico de la calle Ibazeta, un joven de 23 años identificado como Santiago Bazán, hincha de Central Norte, recibió disparos que le causaron la muerte horas después de ser trasladado al Hospital San Bernardo.\n\nTras el hecho, la Policía de Salta desplegó un operativo en la zona, restringió la circulación y recolectó pruebas. En las horas posteriores, tres hombres de 20, 25 y 51 años fueron detenidos mientras se desplazaban en dos motocicletas; fueron puestos a disposición de la Fiscalía, que investigará su posible participación en el tiroteo.",
+    "seccion": "policiales",
+    "copy_facebook": "En Salta, un tiroteo dejó muerto al hincha de Central Norte, Santiago Bazán. La policía detuvo a tres sospechosos y continúa investigando. 🚔🔍",
+    "copy_instagram": "⚽️ Un hincha de Central Norte perdió la vida en un tiroteo en Salta.\n👮‍♂️ Tres sospechosos fueron arrestados.\n🔎 La investigación sigue en curso.",
+    "hashtags": [
+     "#Salta",
+     "#CentralNorte",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Identidades completas de los detenidos no fueron reveladas",
+     "Motivo del ataque sigue sin confirmarse",
+     "No se confirmó vínculo con facciones de la barra del club"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-11-0-tres-detenidos-por-el-crimen-de-un-hincha-de-central-norte"
+  },
+  "df73f1661d": {
+   "nota": {
+    "titulo": "Balacera en Barranqueras (Chaco) deja muerto al intentar socorrer a su hermano",
+    "bajada": "Una disputa armada frente a una vivienda en el barrio 2 de Abril de Barranqueras terminó con la muerte de Iván Kevin García, de 33 años, según la policía.",
+    "cuerpo": "En la madrugada del 21 de diciembre, una balacera se desató frente a una casa ubicada en la calle San Juan 3430, en el barrio 2 de Abril Ampliación de Barranqueras, provincia de Chaco. Según testigos, dos hombres llegaron en moto, dispararon contra la vivienda y, tras alejarse, volvieron a pasar, amenazando a una mujer que se encontraba allí.\n\nEl hermano de la víctima, conocido como \"El Viejo\", se dirigió al domicilio y fue atacado nuevamente. Iván Kevin García, de 33 años, salió a auxiliarlo y recibió varios disparos; logró regresar al interior, pero falleció por las heridas. La Fiscalía detuvo a dos jóvenes de 18 y 24 años, considerados presuntos autores del hecho.\n\nUn hombre de 25 años, cuñado de García, resultó herido de bala y fue atendido en el Hospital Perrando; no fue detenido en la causa de homicidio. La investigación se apoya en cámaras de seguridad y testimonios, y cuenta con la intervención del Gabinete Científico y la División de Delitos contra las Personas.",
+    "seccion": "policiales",
+    "copy_facebook": "Una balacera en Barranqueras (Chaco) dejó muerto a Iván Kevin García mientras intentaba ayudar a su hermano. La policía detuvo a dos jóvenes presuntos responsables y continúa la investigación. 🚔",
+    "copy_instagram": "🔊 Balacera en Barranqueras (Chaco)\n🕒 13:00 hrs, calle San Juan 3430\n👤 Iván Kevin García falleció al intentar socorrer a su hermano\n#Policía #Jujuy",
+    "hashtags": [
+     "#Barranqueras",
+     "#Chaco",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Jujuy"
+    ],
+    "verificar": [
+     "No se confirma si el hermano resultó herido",
+     "Estado de salud del cuñado de 25 años tras el traslado al hospital",
+     "Identidad completa y rol del hombre de 25 años en la causa de homicidio"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-12-0-murio-al-intentar-socorrer-a-su-hermano-en-una-balacera"
+  },
+  "f2d07afff9": {
+   "nota": {
+    "titulo": "Condenan a prisión perpetua en Puesto Viejo por doble homicidio",
+    "bajada": "Diego Monaldi, Luis Escobar y Vanesa Yanaje fueron sentenciados a cadena perpetua por el doble asesinato de Lucía Lera y Matías Pérez en Pozo Cavado, localidad de Puesto Viejo.",
+    "cuerpo": "Los hechos se produjeron el 30 de abril de 2025 en la zona rural de Pozo Cavado, en la localidad de Puesto Viejo, cuando Lucía del Carmen Lera y su pareja Matías Nicolás Pérez fueron interceptados y asesinados tras ser obligados a ingresar a su propio vehículo.\n\nEl Tribunal de Jujuy dictó cadena perpetua para Diego Fernando Monaldi y Luis Gustavo Escobar, considerados coautores, y para Vanesa Gisela Yanaje, calificada como partícipe primaria. Yanaje permanecerá bajo prisión domiciliaria por ser madre de un niño menor de cinco años, con custodia policial en su domicilio.\n\nAdemás, se ordenó el decomiso del arma de fuego y del Ford EcoSport utilizado en el delito, y los condenados deberán abonar de forma solidaria los costos de la investigación al Ministerio Público de la Acusación.",
+    "seccion": "policiales",
+    "copy_facebook": "Los juzgadores de Jujuy condenaron a cadena perpetua a tres acusados del doble homicidio en Pozo Cavado. La sentencia incluye prisión domiciliaria para Yanaje y el decomiso de arma y vehículo 🚔🔒",
+    "copy_instagram": "⚖️ Tres condenados a cadena perpetua por doble asesinato en Puesto Viejo.\n🔒 Yanaje quedará en prisión domiciliaria.\n🚗 Se decomisaron arma y el auto usado.",
+    "hashtags": [
+     "#Jujuy",
+     "#PuestoViejo",
+     "#PozoCavado",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Justicia"
+    ],
+    "verificar": [
+     "Confirmar la edad exacta del menor bajo custodia de Yanaje",
+     "Verificar si existe recurso de apelación interpuesto contra la sentencia"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-22-0-0-0-perpetua-para-acusados-del-doble-crimen-de-pozo-cavado"
+  },
+  "297ef76d71": {
+   "nota": {
+    "titulo": "Perico (Jujuy): cuatro imputados por narcomenudeo tras operativos policiales",
+    "bajada": "Según el Tribuno de Jujuy, la Fiscalía de Narcomenudeo de Perico imputó a cuatro personas por tenencia de estupefacientes con fines de comercialización tras cinco allanamientos que lograron incautar drogas y efectivo.",
+    "cuerpo": "En la ciudad de Perico, en la provincia de Jujuy, la Fiscalía de Narcomenudeo Nº 4, bajo la conducción del fiscal Luis Marcelo De Aparici, ejecutó el 15 de diciembre cinco allanamientos simultáneos en los barrios La Esperanza, La Nueva Ciudad, Los Soles y Luján, según informó el Tribuno de Jujuy.\n\nEn los domicilios se confiscaron aproximadamente 250 g de cocaína o pasta base, 297 g de marihuana, alrededor de siete millones de pesos, balanzas de precisión y otros elementos para la fabricación de drogas. Tres mujeres y un hombre fueron detenidos y, junto a tres personas que no fueron localizadas, fueron imputados por tenencia de estupefacientes con fines de comercialización; el juez Pablo Pullen Llermanos ordenó prisión preventiva de 30 días.",
+    "seccion": "policiales",
+    "copy_facebook": "Cuatro personas fueron imputadas por narcomenudeo en Perico tras cinco allanamientos que resultaron en la incautación de drogas y siete millones de pesos 🚔. El juez decretó prisión preventiva de 30 días para los detenidos.",
+    "copy_instagram": "📍 Perico, Jujuy: cinco allanamientos policiales\n🔍 Se incautaron cocaína, marihuana y cerca de $7 millones\n👮‍♂️ Cuatro imputados; prisión preventiva de 30 días",
+    "hashtags": [
+     "#Perico",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Narcomenudeo",
+     "#Policía",
+     "#Justicia"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-14-0-la-justicia-imputo-a-cuatro-personas-por-narcomenudeo"
   }
  },
  "offset": 914302365,
@@ -17114,15 +17319,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "banca fondos jujuy lleguen momento nacionales palpala pidio reclamar vecino",
-  "concientiza gratuitos jujuy realizan test vih",
-  "atenciones cronograma diciembre gratuitas inicio sanitarias",
-  "cannava gobierno interpelacion jujuy momento municipal palpala piden secretario",
-  "2026 jujuy mil realizaron testeos vih",
-  "amenazaron amigos celulares demorados grupo palpala robaron tres",
-  "100 alumnos educativa expo mostraron noticias palpala proyectos",
-  "amenazaron arma blanca celulares palpala robarles victimas",
-  "controles durante horas jujuy motocicletas palpala preventivos secuestraron",
   "detuvieron jujuy personas procedimientos realizaron semanas somos ultimas",
   "300 atenciones confirmo diciembre movil nuevos operativos sanitario supero",
   "control descubrieron escapar intento jujuy moto pedido secuestro tenia",
@@ -17513,7 +17709,16 @@
   "final incidentes independiente pasa salta soledad termino vencio villa",
   "2027 contra equipos federal jugaria jujuy pasa volvio zapla",
   "altos campeon hornos jujuy llego multitud palpala pasa recibio zapla",
-  "bajos cautela dato desempleos indec jujuy pais pide tiene uno"
+  "bajos cautela dato desempleos indec jujuy pais pide tiene uno",
+  "ascenso campeones celebro jujuy momento multitud palpala recibio zapla",
+  "ascendidos cuatro definieron diario federal torneo ventana",
+  "2027 conocen deportivo equipos federal jugaran rincon torneo",
+  "alianza arbitros aseguro informado mejor presidente quejo robo",
+  "dificultades jujuy plantean salarios servicio sostener tribuno",
+  "central crimen detenidos hincha jujuy norte tres tribuno",
+  "balacera hermano intentar jujuy murio socorrer tribuno",
+  "acusados cavado crimen doble jujuy perpetua pozo tribuno",
+  "cuatro imputo jujuy justicia narcomenudeo personas tribuno"
  ],
  "cola_redes": [],
  "manuales": {
