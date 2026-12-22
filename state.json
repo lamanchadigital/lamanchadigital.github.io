@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13853177988669866211",
-  "tag:google.com,2013:googlealerts/feed:6565557978121948851",
-  "tag:google.com,2013:googlealerts/feed:1224320869932940324",
-  "tag:google.com,2013:googlealerts/feed:9106728342502288898",
   "tag:google.com,2013:googlealerts/feed:9280627338722332693",
   "url:jujuyalmomento.com/alerta/alerta-liquidos-cloacales-el-arroyo-las-martas-altura-alto-comedero-n209106",
   "tag:google.com,2013:googlealerts/feed:16687603106892856505",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:5153120227082427696",
   "url:quepasajujuy.com.ar/archivos/lucas-saldano/qpj-narcotrafico-balance-11-17-dic.html",
   "tag:google.com,2013:googlealerts/feed:7632595326824261422",
-  "url:noticiasd.com/argentina/jujuy/palpala/palpala-reunio-a-mas-de-200-emprendedores-en-la-segunda-edicion-de-su-paseo-navideno-201349514"
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-reunio-a-mas-de-200-emprendedores-en-la-segunda-edicion-de-su-paseo-navideno-201349514",
+  "tag:google.com,2013:googlealerts/feed:8475022349659996250",
+  "url:somosjujuy.com.ar/jujuy/palpala-suma-10-nuevos-bomberos-voluntarios-siete-mujeres-tres-hombres-incorporan-cuerpo-n129069",
+  "tag:google.com,2013:googlealerts/feed:11676402094378139437",
+  "url:todojujuy.com/luis-rodriguez-le-quito-un-ascenso-zapla-sarmiento-y-ahora-lo-subio-al-federal-a-n300494"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17333,6 +17333,52 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534"
+  },
+  "d4d53e618d": {
+   "nota": {
+    "titulo": "Palpalá incorpora 10 nuevos bomberos voluntarios, siete mujeres y tres hombres",
+    "bajada": "El cuerpo de Bomberos Voluntarios de Palpalá sumó siete mujeres y tres hombres tras aprobar el curso anual y las evaluaciones.",
+    "cuerpo": "El cuerpo de Bomberos Voluntarios de Palpalá incorporó a diez nuevos integrantes, siete mujeres y tres hombres, luego de concluir su etapa de formación y aprobar las evaluaciones teóricas y prácticas. En las próximas horas recibirán sus designaciones para iniciar los turnos de guardia.\n\nAlejandro Pérez, referente del cuerpo, explicó que los aspirantes finalizaron el curso anual y superaron satisfactoriamente todas las instancias de evaluación, lo que fortalece el trabajo institucional.\n\nDurante la preparación recibieron capacitación en trabajo con cuerdas, socorrismo, rescate vehicular, incendios forestales y estructurales, además de acompañamiento psicológico para manejar el impacto de situaciones complejas.\n\nCon la incorporación comienza una etapa de guardias y aprendizaje continuo; la institución enfatiza la actualización permanente, especialmente frente a nuevos riesgos como los incendios provocados por baterías de litio.",
+    "seccion": "sociedad",
+    "copy_facebook": "El cuerpo de Bomberos Voluntarios de Palpalá incorpora a diez nuevos integrantes, siete mujeres y tres hombres, tras aprobar su curso anual. La formación incluyó rescate, incendios y apoyo psicológico. 👩‍🚒👨‍🚒",
+    "copy_instagram": "Nuevo refuerzo en Bomberos Voluntarios de Palpalá 🚒\n7 bomberas y 3 bomberos listos para la guardia\nCapacitación en cuerdas, rescate y salud mental\n¡Seguimos protegiendo a la comunidad! 🔥",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Bomberos",
+     "#Voluntarios",
+     "#LaManchaDigital",
+     "#Comunidad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/palpala-suma-10-nuevos-bomberos-voluntarios-siete-mujeres-tres-hombres-incorporan-cuerpo-n129069"
+  },
+  "077a15a6a6": {
+   "nota": {
+    "titulo": "Luis Rodríguez vuelve a Palpalá y celebra nuevo ascenso de Zapla al Federal A",
+    "bajada": "El arquero Luis Rodríguez, que había ascendió con Sarmiento de La Banda, vuelve a Palpalá para jugar en Altos Hornos Zapla y celebra el ascenso del club al Federal A.",
+    "cuerpo": "Luis Rodríguez, guardameta, celebró en 2024 un ascenso con Sarmiento de La Banda al superar a Altos Hornos Zapla.\n\nEste domingo volvió a la provincia, incorporándose al arco de Zapla y acompañando al equipo en la conquista del Federal A, tras vencer a Villa Cubas 2‑0 en Santiago del Estero y romper una espera de siete años.\n\nRodríguez contó que su paso a Zapla surgió tras rescindir su contrato con Sol de América de Formosa y contactar a Martín, quien lo había tenido en la mira para un club de Salta. Desde 2018 había manifestado el deseo de jugar en Palpalá.\n\nDespués de la final perdida con Sarmiento contra Central Norte y una lesión de rodilla que lo dejó 1,5 años sin continuidad, el arquero vuelve con la fe y la satisfacción de estar en su mejor momento, según su entrevista con TodoJujuy.\n\nActualmente su familia está asentada en la zona, su hijo asiste a la escuelita de Zapla y dirigentes del club ya lo han invitado a seguir, aunque aún no hay confirmación oficial del contrato.",
+    "seccion": "deportes",
+    "copy_facebook": "El arquero Luis Rodríguez vuelve a Palpalá y celebra que Altos Hornos Zapla ascienda al Federal A. Después de una lesión y un año y medio sin jugar, vuelve a estar bajo los tres palos del club que sueña. ⚽️🎉",
+    "copy_instagram": "Luis Rodríguez, arquero que subió con Sarmiento, regresa a Zapla. ⚽️\nAltos Hornos Zapla celebra el ascenso al Federal A. 🎉\nSu familia está asentada y el club lo quiere quedarse.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#LuisRodríguez",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar la fecha exacta del ascenso a Federal A",
+     "Confirmar el nombre completo del presidente con quien habló Rodríguez en 2018",
+     "Confirmar si el club de Salta mencionado por Martín fue efectivamente considerado",
+     "Confirmar si el hijo de Rodríguez está matriculado en la escuelita de Zapla"
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/luis-rodriguez-le-quito-un-ascenso-zapla-sarmiento-y-ahora-lo-subio-al-federal-a-n300494"
   }
  },
  "offset": 914302381,
@@ -17449,8 +17495,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "altos comparsas costos jujuy provincia rechazan servicios tribuno",
-  "contra financia jujuy tratamientos vih",
   "bravo desmiente divisiones jujuy julio motoriza radicalismo tribuno unidad",
   "gimnasia jujuy pellerano seguira tribuno",
   "arma atacaron blanca comisario jujuy tribuno",
@@ -17848,7 +17892,9 @@
   "anos carcel droga inmediaciones palpala polideportivo vender",
   "aprobo jujuy malvinas momento palpala proyecto reconocer soldados",
   "demoradas jujuy narcotrafico pasa personas procedimientos semana",
-  "200 edicion emprendedores navideno palpala paseo reunio segunda"
+  "200 edicion emprendedores navideno palpala paseo reunio segunda",
+  "bomberos hombres jujuy mujeres nuevos palpala siete somos suma tres voluntarios",
+  "ahora ascenso federal luis quito rodriguez sarmiento subio zapla"
  ],
  "cola_redes": [],
  "manuales": {
