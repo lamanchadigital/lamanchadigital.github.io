@@ -16975,7 +16975,7 @@
   "assets/fondos/sociedad/images (6).jpg": 9,
   "assets/fondos/policiales/images (4).jpg": 10,
   "assets/fondos/deportes/images (6).jpg": 6,
-  "assets/fondos/resumen/images (1).jpg": 23,
+  "assets/fondos/resumen/images (1).jpg": 24,
   "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 6,
   "assets/fondos/deportes/images (4).jpg": 6,
@@ -16989,7 +16989,7 @@
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 10,
-  "assets/fondos/resumen/images.jpg": 23,
+  "assets/fondos/resumen/images.jpg": 24,
   "assets/fondos/policiales/images (2).jpg": 9,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 27,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -17735,9 +17735,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261221": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 21 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/21/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-21-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: lunes 21 de diciembre\n\n• Altos Hornos Zapla de Palpalá asciende al Federal A 2027\n• Calles destruidas en Palpalá: vecinos exigen arreglos antes de las lluvias\n• Palpalá: Altos Hornos Zapla asciende al Federal A y vuelve a la 3ª categoría\n• Palpalá celebra el ascenso de Altos Hornos Zapla al Federal A\n• Palpalá: taxista asaltado y le robaron 70 mil pesos en la ruta N° 21\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: lunes 21 de diciembre\n\n• Altos Hornos Zapla de Palpalá asciende al Federal A 2027\n• Calles destruidas en Palpalá: vecinos exigen arreglos antes de las lluvias\n• Palpalá: Altos Hornos Zapla asciende al Federal A y vuelve a la 3ª categoría\n• Palpalá celebra el ascenso de Altos Hornos Zapla al Federal A\n• Palpalá: taxista asaltado y le robaron 70 mil pesos en la ruta N° 21\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-20",
+ "resumen_redes": "2026-12-21",
  "ig_dia": {
   "fecha": "2026-12-21",
   "n": 6
