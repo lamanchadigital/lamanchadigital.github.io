@@ -17850,42 +17850,7 @@
   "demoradas jujuy narcotrafico pasa personas procedimientos semana",
   "200 edicion emprendedores navideno palpala paseo reunio segunda"
  ],
- "cola_redes": [
-  {
-   "titulo": "Palpalá reunió a más de 200 emprendedores en su Paseo Navideño",
-   "url": "https://lamanchadigital.github.io/2026/12/22/palpala-reunio-a-mas-de-200-emprendedores-en-su-paseo-navide-c401.html",
-   "imagen": "/assets/placas/2026-12-22-palpala-reunio-a-mas-de-200-emprendedores-en-su-paseo-navide-c401.jpg",
-   "copy_facebook": "Más de 200 emprendedores se dieron cita en el Paseo Navideño de Palpalá, ofreciendo artesanías y comidas típicas. Los adornos ya están en la Casa de la Cultura para que las familias los disfruten 🎄✨",
-   "copy_instagram": "🎉 Más de 200 emprendedores en el Paseo Navideño de Palpalá\nArtesanías, dulces y música en vivo para toda la familia\nLos adornos ahora están en la Casa de la Cultura 🎅\n¡Vení a disfrutar!",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#PaseoNavideño",
-    "#Emprendedores",
-    "#EconomíaLocal"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Narcotráfico en Palpalá: 25 procedimientos y 24 personas demoradas en una semana",
-   "url": "https://lamanchadigital.github.io/2026/12/22/narcotrafico-en-palpala-25-procedimientos-y-24-personas-demo-8993.html",
-   "imagen": "/assets/placas/2026-12-22-narcotrafico-en-palpala-25-procedimientos-y-24-personas-demo-8993.jpg",
-   "copy_facebook": "En una semana, la Dirección General de Narcotráfico realizó 25 procedimientos y dejó a 24 personas bajo detención. Los involucrados quedaron a disposición de la Justicia. 📊🚔",
-   "copy_instagram": "🔎 25 procedimientos en una semana\n👥 24 personas demoradas\n⚖️ Todas a disposición de la Justicia",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Narcotráfico",
-    "#LaManchaDigital",
-    "#Policía",
-    "#Seguridad"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18223,6 +18188,6 @@
  "resumen_redes": "2026-12-21",
  "ig_dia": {
   "fecha": "2026-12-22",
-  "n": 1
+  "n": 3
  }
 }
