@@ -17351,29 +17351,9 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-23-0-0-0-condenado-a-quince-anos-de-prision-por-abusar-de-una-nina"
-  },
-  "1295af99ea": {
-   "nota": {
-    "titulo": "Jujuy celebra el ascenso a embajador de carrera de Atilio Berardi Hueda",
-    "bajada": "El Senado aprobó por unanimidad el nombramiento de Atilio Berardi Hueda como embajador de carrera, el primer jujeño en alcanzar la máxima jerarquía del Servicio Exterior argentino.",
-    "cuerpo": "San Salvador de Jujuy fue protagonista el lunes cuando el Boletín Oficial de la Nación publicó el decreto 1.505 que nombra a Atilio Berardi Hueda como embajador de carrera de la República Argentina, con vigencia a partir del 1 de enero de 2027.\n\nEl diplomático, actualmente en Argelia, obtuvo el acuerdo unánime del Senado para ascender a la categoría “A” de Embajador Extraordinario y Plenipotenciario, convirtiéndose en el primer funcionario de carrera nacido en Jujuy en llegar a la máxima jerarquía del Servicio Exterior.\n\nBerardi Hueda, egresado con Medalla de Oro del ISEN en 2003 y con estudios en Brasil, Japón y la Universidad Torcuato Di Tella, ha desempeñado cargos en Chicago, Bruselas y, desde 2024, en Argelia, consolidando una trayectoria de más de dos décadas al servicio de la diplomacia argentina.",
-    "seccion": "politica",
-    "copy_facebook": "Atilio Berardi Hueda, diplomático originario de Jujuy, fue nombrado embajador de carrera, la máxima categoría del Servicio Exterior argentino 🇦🇷. El Senado aprobó el decreto por unanimidad, un hecho histórico para la provincia. Felicitamos su trayectoria y representación internacional.",
-    "copy_instagram": "✨ Atilio Berardi Hueda, de Jujuy, alcanza la categoría más alta del Servicio Exterior.\n🚀 Primer embajador de carrera nacido en la provincia.\n#Jujuy #Diplomacia",
-    "hashtags": [
-     "#Jujuy",
-     "#Argentina",
-     "#Diplomacia",
-     "#LaManchaDigital",
-     "#Embajador",
-     "#Noticias"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-23-0-35-0-un-jujeno-alcanzo-el-rango-de-embajador-de-carrera"
   }
  },
- "offset": 914302410,
+ "offset": 914302413,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -17448,7 +17428,7 @@
   "assets/fondos/deportes/deportes3.jpg": 3,
   "assets/fondos/deportes/deportes5.jpg": 6,
   "assets/fondos/deportes/deportes4.jpg": 6,
-  "assets/fondos/politica/politica5.jpg": 5,
+  "assets/fondos/politica/politica5.jpg": 6,
   "assets/fondos/politica/politica8.jpg": 6,
   "assets/fondos/deportes/images (5).jpg": 6,
   "assets/fondos/cultura/1794528060383.jpg": 3,
@@ -17888,7 +17868,25 @@
   "abusar anos condenado jujuy nina prision quince tribuno",
   "alcanzo carrera embajador jujeno jujuy rango tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy celebra el ascenso a embajador de carrera de Atilio Berardi Hueda",
+   "url": "https://lamanchadigital.github.io/2026/12/23/jujuy-celebra-el-ascenso-a-embajador-de-carrera-de-atilio-be-b8f2.html",
+   "imagen": "/assets/placas/2026-12-23-jujuy-celebra-el-ascenso-a-embajador-de-carrera-de-atilio-be-b8f2.jpg",
+   "copy_facebook": "Atilio Berardi Hueda, diplomático originario de Jujuy, fue nombrado embajador de carrera, la máxima categoría del Servicio Exterior argentino 🇦🇷. El Senado aprobó el decreto por unanimidad, un hecho histórico para la provincia. Felicitamos su trayectoria y representación internacional.",
+   "copy_instagram": "✨ Atilio Berardi Hueda, de Jujuy, alcanza la categoría más alta del Servicio Exterior.\n🚀 Primer embajador de carrera nacido en la provincia.\n#Jujuy #Diplomacia",
+   "hashtags": [
+    "#Jujuy",
+    "#Argentina",
+    "#Diplomacia",
+    "#LaManchaDigital",
+    "#Embajador",
+    "#Noticias"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
