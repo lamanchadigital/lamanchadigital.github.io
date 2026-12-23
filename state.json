@@ -17267,7 +17267,7 @@
    "fuente": "https://prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados/"
   }
  },
- "offset": 914302404,
+ "offset": 914302406,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -18138,5 +18138,13 @@
  "ig_dia": {
   "fecha": "2026-12-22",
   "n": 6
+ },
+ "media_espera": {
+  "fotos": [
+   "AgACAgEAAxkBAAIMC2srNzTBPpGDTFfIK3wyxNtBfC8SAALODGsbqRBgRVtKpIWhGnt2AQADAgADeQADPQQ"
+  ],
+  "video": "",
+  "video_tam": 0,
+  "ts": 1797994524.2015936
  }
 }
