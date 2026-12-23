@@ -17370,32 +17370,9 @@
     ]
    },
    "fuente": "https://unjudiario.unju.edu.ar/tapa/a-los-70-anos-daniel-fin-se-recibio-en-la-unju-y-cumplio-el-sueno-que-nunca-dejo-de-perseguir"
-  },
-  "2eb68edfcb": {
-   "nota": {
-    "titulo": "Palpalá: conductor ebrio choca y queda sobre la platabanda en barrio Malvinas",
-    "bajada": "Según la policía, dos hombres con niveles de alcohol casi 2 g/l perdieron el control del auto en la avenida 10 de Junio y terminaron sobre la platabanda, sin que se registraran lesionados.",
-    "cuerpo": "Este miércoles 23 de diciembre, un automóvil circulaba por la avenida 10 de Junio, a la altura de la calle Arismendi, en el barrio Malvinas de San Salvador de Jujuy, cuando el conductor perdió el control y el vehículo terminó sobre la platabanda central.\n\nAl llegar al lugar, efectivos de la policía y de Seguridad Vial verificaron que dentro del auto viajaban dos personas. Los controles de alcoholemia mostraron que el conductor tenía 1,99 g/l y su acompañante 2,19 g/l, valores que la normativa provincial define como altamente positivos.\n\nAmbos hombres fueron detenidos y trasladados a la comisaría bajo la normativa de Tolerancia Cero vigente en la provincia. Las ruedas del vehículo quedaron sin tracción, lo que obligó a los agentes a evaluar el uso de una grúa para retirarlo, mientras se mantuvo el orden del tránsito en una de las arterias más transitadas de la zona. La policía reiteró la recomendación de conducir con precaución en la previa de las fiestas de fin de año.",
-    "seccion": "policiales",
-    "copy_facebook": "Un conductor con 1,99 g/l de alcohol en sangre chocó en la avenida 10 de Junio y quedó sobre la platabanda. No hubo heridos, pero el incidente obligó a retirar el vehículo y a desviar el tránsito durante varias horas. 🚧⚠️",
-    "copy_instagram": "🚗💥 Conductor ebrio pierde el control en la avenida 10 de Junio.\nNadie resultó herido, pero el auto quedó sobre la platabanda.\nPolicía detuvo a los dos ocupantes bajo la normativa de Tolerancia Cero.\nSe pide precaución en la previa de las fiestas.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#SanSalvadorDeJujuy",
-     "#ToleranciaCero",
-     "#SeguridadVial",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Confirmar si finalmente se utilizó una grúa para retirar el vehículo.",
-     "Precisar la sanción concreta aplicada a los ocupantes bajo la normativa de Tolerancia Cero."
-    ]
-   },
-   "fuente": "https://palpalainforma.com/manejaba-alcoholizado-con-casi-dos-gramos-en-sangre-choco-y-quedo-arriba-de-la-platabanda-en-barrio-malvinas/"
   }
  },
- "offset": 914302420,
+ "offset": 914302421,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17502,7 +17479,7 @@
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 29,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 10,
-  "assets/fondos/policiales/images (6).jpg": 10,
+  "assets/fondos/policiales/images (6).jpg": 11,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
   "assets/fondos/cultura/images (2).jpg": 3,
@@ -17910,7 +17887,25 @@
   "anos cumplio daniel dejo fin nunca perseguir recibio sueno unju",
   "alcoholizado arriba casi choco dos gramos manejaba palpalainforma quedo sangre"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: conductor ebrio choca y queda sobre la platabanda en barrio Malvinas",
+   "url": "https://lamanchadigital.github.io/2026/12/23/palpala-conductor-ebrio-choca-y-queda-sobre-la-platabanda-en-3fa1.html",
+   "imagen": "/assets/placas/2026-12-23-palpala-conductor-ebrio-choca-y-queda-sobre-la-platabanda-en-3fa1.jpg",
+   "copy_facebook": "Un conductor con 1,99 g/l de alcohol en sangre chocó en la avenida 10 de Junio y quedó sobre la platabanda. No hubo heridos, pero el incidente obligó a retirar el vehículo y a desviar el tránsito durante varias horas. 🚧⚠️",
+   "copy_instagram": "🚗💥 Conductor ebrio pierde el control en la avenida 10 de Junio.\nNadie resultó herido, pero el auto quedó sobre la platabanda.\nPolicía detuvo a los dos ocupantes bajo la normativa de Tolerancia Cero.\nSe pide precaución en la previa de las fiestas.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#SanSalvadorDeJujuy",
+    "#ToleranciaCero",
+    "#SeguridadVial",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
