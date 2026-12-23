@@ -17243,28 +17243,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534"
   },
-  "622256d5e1": {
-   "nota": {
-    "titulo": "Palpalá: detuvieron a dos mujeres por presunto robo de ropa en una galería",
-    "bajada": "Según la fuente, la policía de la Unidad Regional 8 detuvo a dos mujeres sospechosas de robar prendas de una tienda de la avenida Libertad.",
-    "cuerpo": "Según la fuente, el personal del Grupo Dinámico de la Unidad Regional 8 intervino en Palpalá alrededor de las 20:50 del lunes, tras recibir una alerta del 911 en la intersección de avenida Libertad y Malvinas Argentinas.\n\nLas policías se desplazaron al barrio San José y, con base en la información de la propietaria del comercio, localizaron a dos mujeres que guardaban en una mochila negra prendas de vestir sustraídas de una galería comercial de la avenida Libertad.\n\nDurante el control, la mochila contenía ropa aún con perchas, etiquetas y precios, lo que coincidió con la descripción suministrada.\n\nLas detenidas fueron trasladadas a la comisaría correspondiente para quedar a disposición de las autoridades competentes.",
-    "seccion": "policiales",
-    "copy_facebook": "Policía de la UR8 detuvo a dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad. Las prendas fueron encontradas en una mochila con etiquetas y perchas intactas. 👮‍♀️🛍️",
-    "copy_instagram": "🔎 Detención en Palpalá\nDos sospechosas fueron interceptadas con ropa robada en mochila\nIntervención de la UR8 a las 20:50\n👮‍♀️ #Seguridad",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policía",
-     "#Seguridad",
-     "#GaleríaComercial"
-    ],
-    "verificar": [
-     "No se dispone de información sobre la edad o identidad completa de las detenidas"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-demoraron-dos-mecheras-el-robo-ropa-una-galeria-comercial-n211559"
-  },
   "275a8a32e7": {
    "nota": {
     "titulo": "Palpalá (Jujuy) registra 2,3% de desempleo, la tercera tasa más baja",
@@ -17289,7 +17267,7 @@
    "fuente": "https://prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados/"
   }
  },
- "offset": 914302400,
+ "offset": 914302404,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -17371,7 +17349,7 @@
   "assets/fondos/cultura/images (1).jpg": 4,
   "assets/fondos/deportes/images (2).jpg": 6,
   "assets/fondos/cultura/images (7).jpg": 3,
-  "assets/fondos/policiales/images (3).jpg": 9,
+  "assets/fondos/policiales/images (3).jpg": 10,
   "assets/fondos/policiales/images.jpg": 10,
   "assets/fondos/policiales/images (5).jpg": 10,
   "assets/fondos/sociedad/images (6).jpg": 9,
@@ -17804,7 +17782,25 @@
   "comercial demoraron dos galeria mecheras palpala robo ropa",
   "aglomerados baja desempleo jujuy palpala registra tasa tercera"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: detuvieron a dos mujeres por presunto robo de ropa en una galería",
+   "url": "https://lamanchadigital.github.io/2026/12/22/palpala-detuvieron-a-dos-mujeres-por-presunto-robo-de-ropa-e-1a4c.html",
+   "imagen": "/assets/placas/2026-12-22-palpala-detuvieron-a-dos-mujeres-por-presunto-robo-de-ropa-e-1a4c.jpg",
+   "copy_facebook": "Policía de la UR8 detuvo a dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad. Las prendas fueron encontradas en una mochila con etiquetas y perchas intactas. 👮‍♀️🛍️",
+   "copy_instagram": "🔎 Detención en Palpalá\nDos sospechosas fueron interceptadas con ropa robada en mochila\nIntervención de la UR8 a las 20:50\n👮‍♀️ #Seguridad",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policía",
+    "#Seguridad",
+    "#GaleríaComercial"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
