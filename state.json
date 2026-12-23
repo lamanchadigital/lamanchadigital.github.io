@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:9280627338722332693",
-  "url:jujuyalmomento.com/alerta/alerta-liquidos-cloacales-el-arroyo-las-martas-altura-alto-comedero-n209106",
-  "tag:google.com,2013:googlealerts/feed:16687603106892856505",
-  "url:info135.com.ar/2026/10/31/kicillof-y-sadir-firmaron-un-acuerdo-de-colaboracion-entre-las-provincias-de-buenos-aires-y-jujuy",
   "tag:google.com,2013:googlealerts/feed:10792224520974007569",
   "url:noticiabaires.com.ar/nota/11642/kicillof-quotel-ano-que-viene-vamos-a-cambiar-la-historia-de-jujuy-y-de-la-argentina.html",
   "tag:google.com,2013:googlealerts/feed:10751455628778769708",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:8475022349659996250",
   "url:somosjujuy.com.ar/jujuy/palpala-suma-10-nuevos-bomberos-voluntarios-siete-mujeres-tres-hombres-incorporan-cuerpo-n129069",
   "tag:google.com,2013:googlealerts/feed:11676402094378139437",
-  "url:todojujuy.com/luis-rodriguez-le-quito-un-ascenso-zapla-sarmiento-y-ahora-lo-subio-al-federal-a-n300494"
+  "url:todojujuy.com/luis-rodriguez-le-quito-un-ascenso-zapla-sarmiento-y-ahora-lo-subio-al-federal-a-n300494",
+  "tag:google.com,2013:googlealerts/feed:12454431549808042461",
+  "url:jujuyalmomento.com/palpala/palpala-demoraron-dos-mecheras-el-robo-ropa-una-galeria-comercial-n211559",
+  "tag:google.com,2013:googlealerts/feed:17735810694054153156",
+  "url:prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17242,6 +17242,51 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534"
+  },
+  "622256d5e1": {
+   "nota": {
+    "titulo": "Palpalá: detuvieron a dos mujeres por presunto robo de ropa en una galería",
+    "bajada": "Según la fuente, la policía de la Unidad Regional 8 detuvo a dos mujeres sospechosas de robar prendas de una tienda de la avenida Libertad.",
+    "cuerpo": "Según la fuente, el personal del Grupo Dinámico de la Unidad Regional 8 intervino en Palpalá alrededor de las 20:50 del lunes, tras recibir una alerta del 911 en la intersección de avenida Libertad y Malvinas Argentinas.\n\nLas policías se desplazaron al barrio San José y, con base en la información de la propietaria del comercio, localizaron a dos mujeres que guardaban en una mochila negra prendas de vestir sustraídas de una galería comercial de la avenida Libertad.\n\nDurante el control, la mochila contenía ropa aún con perchas, etiquetas y precios, lo que coincidió con la descripción suministrada.\n\nLas detenidas fueron trasladadas a la comisaría correspondiente para quedar a disposición de las autoridades competentes.",
+    "seccion": "policiales",
+    "copy_facebook": "Policía de la UR8 detuvo a dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad. Las prendas fueron encontradas en una mochila con etiquetas y perchas intactas. 👮‍♀️🛍️",
+    "copy_instagram": "🔎 Detención en Palpalá\nDos sospechosas fueron interceptadas con ropa robada en mochila\nIntervención de la UR8 a las 20:50\n👮‍♀️ #Seguridad",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad",
+     "#GaleríaComercial"
+    ],
+    "verificar": [
+     "No se dispone de información sobre la edad o identidad completa de las detenidas"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-demoraron-dos-mecheras-el-robo-ropa-una-galeria-comercial-n211559"
+  },
+  "275a8a32e7": {
+   "nota": {
+    "titulo": "Palpalá (Jujuy) registra 2,3% de desempleo, la tercera tasa más baja",
+    "bajada": "Según el INDEC, el aglomerado Jujuy‑Palpalá tuvo una tasa de desempleo del 2,3 % en el tercer trimestre de 2026, la tercera más baja entre 31 centros urbanos del país.",
+    "cuerpo": "El Instituto Nacional de Estadística y Censos (INDEC) informó que en el periodo julio‑septiembre 2026 el aglomerado Jujuy‑Palpalá registró una tasa de desocupación del 2,3 %, situándose entre los valores más bajos de los 31 centros urbanos analizados.\n\nEn contraste, el promedio nacional alcanzó el 8,3 %, el nivel más alto desde el segundo trimestre de 2021. En la Encuesta Permanente de Hogares, el Noroeste Argentino mostró el menor promedio con 4,5 %, mientras que la región Pampeana y el Gran Buenos Aires superaron el 9 %.\n\nEl gobierno provincial vinculó este resultado a sus políticas de formación para el trabajo, la articulación con el sector privado y el apoyo a actividades productivas locales.\n\nJujuy‑Palpalá quedó en el tercer lugar del ranking nacional, detrás de Santiago del Estero‑La Banda (0,8 %) y Viedma‑Carmen de Patagones (1,5 %). El INDEC advierte que la estimación tiene limitaciones de precisión estadística y debe interpretarse con cautela.",
+    "seccion": "economia",
+    "copy_facebook": "Jujuy‑Palpalá registró solo 2,3 % de desempleo en el último trimestre, la tercera tasa más baja del país. 🇦🇷 El dato contrasta con el 8,3 % a nivel nacional. #LaManchaDigital",
+    "copy_instagram": "📊 Jujuy‑Palpalá: 2,3 % de desempleo en el 3° trimestre.\n🚀 La tasa más baja entre 31 aglomerados.\n🔍 El INDEC advierte cautela en la estimación.\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Desempleo",
+     "#Economía",
+     "#LaManchaDigital",
+     "#INDEC"
+    ],
+    "verificar": [
+     "Confirmar la precisión estadística del dato según el INDEC",
+     "Verificar si existen actualizaciones posteriores del empleo en Jujuy‑Palpalá"
+    ]
+   },
+   "fuente": "https://prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados/"
   }
  },
  "offset": 914302400,
@@ -17358,8 +17403,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "bravo desmiente divisiones jujuy julio motoriza radicalismo tribuno unidad",
-  "gimnasia jujuy pellerano seguira tribuno",
   "arma atacaron blanca comisario jujuy tribuno",
   "amplio blanca celeste jujuy lista peronista respaldo tribuno",
   "asesinaron cabeza disparo motociclista",
@@ -17757,7 +17800,9 @@
   "demoradas jujuy narcotrafico pasa personas procedimientos semana",
   "200 edicion emprendedores navideno palpala paseo reunio segunda",
   "bomberos hombres jujuy mujeres nuevos palpala siete somos suma tres voluntarios",
-  "ahora ascenso federal luis quito rodriguez sarmiento subio zapla"
+  "ahora ascenso federal luis quito rodriguez sarmiento subio zapla",
+  "comercial demoraron dos galeria mecheras palpala robo ropa",
+  "aglomerados baja desempleo jujuy palpala registra tasa tercera"
  ],
  "cola_redes": [],
  "manuales": {
