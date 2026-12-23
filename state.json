@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10792224520974007569",
-  "url:noticiabaires.com.ar/nota/11642/kicillof-quotel-ano-que-viene-vamos-a-cambiar-la-historia-de-jujuy-y-de-la-argentina.html",
-  "tag:google.com,2013:googlealerts/feed:10751455628778769708",
-  "url:prensa.jujuy.gob.ar/ley-micaela/finalizo-un-nuevo-ciclo-formacion-ley-micaela-palpala-n125808",
-  "tag:google.com,2013:googlealerts/feed:10215260677062363927",
-  "url:somosjujuy.com.ar/deportes/zapla-derroto-talleres-perico-consagro-campeon-anual-liga-jujena-futbol-n126443",
-  "tag:google.com,2013:googlealerts/feed:6150976964895062643",
-  "url:elsubmarinojujuy.com.ar/retrato-de-la-brecha-estructural-en-el-aglomerado-jujuy-palpala",
-  "tag:google.com,2013:googlealerts/feed:12111279140710666639",
-  "url:jujuyalmomento.com/propuestas/usando-la-banca-9-presentaran-propuestas-mejoras-palpala-n209391",
   "tag:google.com,2013:googlealerts/feed:7454591657442710763",
   "url:viapais.com.ar/jujuy/dejo-visita-gobernador-buenos-aires-axel-kicillof-jujuy_0_GIaPSKzGer.html",
   "tag:google.com,2013:googlealerts/feed:14997501302234933353",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:12454431549808042461",
   "url:jujuyalmomento.com/palpala/palpala-demoraron-dos-mecheras-el-robo-ropa-una-galeria-comercial-n211559",
   "tag:google.com,2013:googlealerts/feed:17735810694054153156",
-  "url:prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados"
+  "url:prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados",
+  "tag:google.com,2013:googlealerts/feed:4747446339603575018",
+  "url:todojujuy.com/policiales/perico-condenaron-15-anos-prision-un-hombre-abusar-sexualmente-una-menor-n300530",
+  "tag:google.com,2013:googlealerts/feed:10622907136496070005",
+  "url:examedia.com.ar/portada/post/88481352",
+  "tag:google.com,2013:googlealerts/feed:15141802574919124665",
+  "url:eltribunodejujuy.com/policiales/2026-12-23-0-0-0-narcomenudeo-24-detenidos",
+  "tag:google.com,2013:googlealerts/feed:9819329687426233924",
+  "url:eltribunodejujuy.com/policiales/2026-12-23-0-0-0-condenado-a-quince-anos-de-prision-por-abusar-de-una-nina",
+  "tag:google.com,2013:googlealerts/feed:8503133930679188864",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-23-0-35-0-un-jujeno-alcanzo-el-rango-de-embajador-de-carrera"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17265,6 +17265,112 @@
     ]
    },
    "fuente": "https://prensamercosur.org/2026/12/22/argentina-jujuy-palpala-registra-23-de-desempleo-la-tercera-tasa-mas-baja-entre-31-aglomerados/"
+  },
+  "af6992d8a3": {
+   "nota": {
+    "titulo": "Condenan a 15 años de prisión por abuso sexual en Perico",
+    "bajada": "Un hombre fue condenado a 15 años de prisión efectiva por abusar sexualmente de una menor en Perico, según informó el Ministerio Público de la Acusación de Jujuy.",
+    "cuerpo": "En la localidad de Perico, Jujuy, un hombre identificado con las iniciales D.J.F. fue condenado a 15 años de prisión efectiva por abuso sexual con acceso carnal agravado contra una menor de 18 años, según la sentencia del Tribunal.\n\nEl proceso, llevado a cabo por el Ministerio Público de la Acusación y la Fiscalía Especializada en Violencia de Género, contó con la participación del Centro de Asistencia a la Víctima, que acompañó a la denunciante. Los jueces Leonardo Ariel Zazzali (presidente), Marcelo Juárez Almaraz y María Margarita Nallar resolvieron por unanimidad aplicar también una inhabilitación del mismo plazo y la toma de su perfil genético para el registro nacional.\n\nLos hechos investigados ocurrieron entre abril de 2024 y marzo de 2026 en un domicilio donde el condenado convivía con la víctima. Con la condena, se busca garantizar la protección y la justicia para la menor.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre fue sentenciado a 15 años de prisión efectiva por abusar sexualmente de una menor en Perico. La sentencia incluye inhabilitación y la toma de su perfil genético. 👩‍⚖️⚖️",
+    "copy_instagram": "🔨 condena de 15 años en Perico\n🙅‍♂️ por abuso sexual a una menor\n⚖️ inhabilitación y registro genético",
+    "hashtags": [
+     "#Perico",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Justicia",
+     "#AbusoSexual",
+     "#Policiales"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todojujuy.com/policiales/perico-condenaron-15-anos-prision-un-hombre-abusar-sexualmente-una-menor-n300530"
+  },
+  "8b0a3fe622": {
+   "nota": {
+    "titulo": "Jujuy: la culpa personal como explicación de la crisis económica",
+    "bajada": "Según un artículo de Examedia, la cultura del coaching financiero atribuye a los hogares la responsabilidad de la inflación y la morosidad.",
+    "cuerpo": "En la provincia de Jujuy se ha difundido la reflexión de Examedia sobre cómo el discurso del coaching y la autoayuda financiera convence a muchos argentinos de que la dificultad económica es culpa suya.\n\nEl texto advierte que esa narrativa oculta factores estructurales como la caída del poder adquisitivo, el aumento de precios y la falta de políticas que regulen la inflación, convirtiendo un problema colectivo en una carga individual.",
+    "seccion": "sociedad",
+    "copy_facebook": "Examedia señala que el coaching financiero culpa a los hogares de su propia situación económica. La reflexión advierte que la crisis tiene causas estructurales que no se resuelven con esfuerzo individual. 📊🤔",
+    "copy_instagram": "🗣️ El coaching financiero culpa al individuo.\n🔎 La crisis es estructural, no personal.\n💡 Reflexión de Examedia.",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Economía",
+     "#Sociedad",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta precisar el lugar exacto dentro de Jujuy donde se difundió el análisis.",
+     "Confirmar si la fuente se refiere a una reflexión nacional y no a un hecho local."
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88481352"
+  },
+  "e3b4ad0a25": {
+   "nota": {
+    "titulo": "Narcomenudeo: 24 detenidos en San Martín y otras ciudades de Jujuy",
+    "bajada": "En una semana, la Dirección General de Narcotráfico detuvo a 24 personas y confiscó más de 80 dosis de droga en operativos realizados en varios municipios jujuyenses.",
+    "cuerpo": "Los operativos se llevaron a cabo entre el 11 y el 17 de diciembre en la capital provincial, San Martín, y en Perico, Monterrico, San Pedro, Palpalá y La Quiaca, bajo la coordinación de la Dirección General de Narcotráfico y la Agencia Provincial de Delitos Complejos.\n\nDurante esas intervenciones se detuvieron a 24 personas vinculadas a causas de narcomenudeo y se incautaron 35,19 g de cocaína o pasta base (≈177 dosis) y 46,73 g de marihuana (≈235 dosis), sumando 412 dosis en total. Además, se confiscaron 13 celulares, una balanza y una camioneta.\n\nLas acciones incluyeron allanamientos en bocas de expendio, intervenciones en la vía pública y operativos dentro del Servicio Penitenciario, con la participación de las Unidades Fiscales, distintas brigadas de narcotráfico y la Policía, en conjunto con el Ministerio Público de la Acusación.",
+    "seccion": "policiales",
+    "copy_facebook": "La DG de Narcotráfico detuvo a 24 personas y confiscó 412 dosis de droga en operativos en San Martín, Perico, Monterrico, San Pedro, Palpalá y La Quiaca. 🚔💊",
+    "copy_instagram": "🔎 Operativos contra el narcomenudeo en Jujuy\n⏱️ 24 detenidos y 412 dosis incautadas en una semana\n🚚 Se apoderaron de celulares, balanza y una camioneta",
+    "hashtags": [
+     "#Jujuy",
+     "#Narcomenudeo",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#SanMartín",
+     "#Perico",
+     "#LaQuiaca"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-23-0-0-0-narcomenudeo-24-detenidos"
+  },
+  "c32a8c89e3": {
+   "nota": {
+    "titulo": "Condenan a 15 años de prisión por abuso sexual en Perico, Jujuy",
+    "bajada": "Un hombre fue sentenciado a quince años de cárcel por abusar sexualmente de una niña en reiteradas ocasiones en Perico, según la sentencia del Tribunal de la localidad.",
+    "cuerpo": "En la ciudad de Perico, Jujuy, un hombre que convivía con la madre de la víctima fue condenado a quince años de prisión de cumplimiento efectivo por abusar sexualmente de una niña de entre ocho y nueve años, según informó el Tribunal que dictó sentencia el lunes pasado.\n\nEl juzgamiento, llevado a cabo por el Tribunal integrado por los jueces Leonardo Ariel Zazzali, María Margarita Nallar y Marcelo Juárez Almaraz, determinó la responsabilidad del acusado por varios hechos de abuso sexual con acceso carnal agravado, en concurso real, y ordenó la toma de su perfil genético para el Registro Nacional de Datos Genéticos.\n\nEl Ministerio Público estuvo representado por la fiscal Romina Nuñez, mientras que la querella la encarnó Paola Zambrano del Centro de Asistencia a la Víctima; la defensa estuvo a cargo de Christian Claudio Darío González.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre fue condenado a 15 años de prisión por abusar de una niña en Perico, Jujuy. La sentencia, dictada por unanimidad, incluye la toma de su perfil genético. ⚖️🚨",
+    "copy_instagram": "🛑 condena en Perico: 15 años de prisión por abuso sexual.\n👧 víctima de 8‑9 años, el acusado convivía con su madre.\n📜 el tribunal ordenó su perfil genético.\n#Justicia",
+    "hashtags": [
+     "#Perico",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Justicia",
+     "#AbusoSexual"
+    ],
+    "verificar": [
+     "Falta la fecha exacta de la sentencia (solo se indica “el lunes pasado”).",
+     "No se indica el nombre del acusado en la información disponible."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-23-0-0-0-condenado-a-quince-anos-de-prision-por-abusar-de-una-nina"
+  },
+  "1295af99ea": {
+   "nota": {
+    "titulo": "Jujuy celebra el ascenso a embajador de carrera de Atilio Berardi Hueda",
+    "bajada": "El Senado aprobó por unanimidad el nombramiento de Atilio Berardi Hueda como embajador de carrera, el primer jujeño en alcanzar la máxima jerarquía del Servicio Exterior argentino.",
+    "cuerpo": "San Salvador de Jujuy fue protagonista el lunes cuando el Boletín Oficial de la Nación publicó el decreto 1.505 que nombra a Atilio Berardi Hueda como embajador de carrera de la República Argentina, con vigencia a partir del 1 de enero de 2027.\n\nEl diplomático, actualmente en Argelia, obtuvo el acuerdo unánime del Senado para ascender a la categoría “A” de Embajador Extraordinario y Plenipotenciario, convirtiéndose en el primer funcionario de carrera nacido en Jujuy en llegar a la máxima jerarquía del Servicio Exterior.\n\nBerardi Hueda, egresado con Medalla de Oro del ISEN en 2003 y con estudios en Brasil, Japón y la Universidad Torcuato Di Tella, ha desempeñado cargos en Chicago, Bruselas y, desde 2024, en Argelia, consolidando una trayectoria de más de dos décadas al servicio de la diplomacia argentina.",
+    "seccion": "politica",
+    "copy_facebook": "Atilio Berardi Hueda, diplomático originario de Jujuy, fue nombrado embajador de carrera, la máxima categoría del Servicio Exterior argentino 🇦🇷. El Senado aprobó el decreto por unanimidad, un hecho histórico para la provincia. Felicitamos su trayectoria y representación internacional.",
+    "copy_instagram": "✨ Atilio Berardi Hueda, de Jujuy, alcanza la categoría más alta del Servicio Exterior.\n🚀 Primer embajador de carrera nacido en la provincia.\n#Jujuy #Diplomacia",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Diplomacia",
+     "#LaManchaDigital",
+     "#Embajador",
+     "#Noticias"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-23-0-35-0-un-jujeno-alcanzo-el-rango-de-embajador-de-carrera"
   }
  },
  "offset": 914302410,
@@ -17381,11 +17487,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "arma atacaron blanca comisario jujuy tribuno",
-  "amplio blanca celeste jujuy lista peronista respaldo tribuno",
-  "asesinaron cabeza disparo motociclista",
-  "asesoramiento jornada jubilados jujuy momento palpala pami realizaran",
-  "300 alto anuncio atenciones brindo comedero movil perico sanitario",
   "controles diferentes durante jujuy motos secuestraron",
   "25n contra jornada mujeres palpala prevenir realizo violencia",
   "100 buscan cartita jujuy momento navidena ninos padrinos palpala",
@@ -17780,7 +17881,12 @@
   "bomberos hombres jujuy mujeres nuevos palpala siete somos suma tres voluntarios",
   "ahora ascenso federal luis quito rodriguez sarmiento subio zapla",
   "comercial demoraron dos galeria mecheras palpala robo ropa",
-  "aglomerados baja desempleo jujuy palpala registra tasa tercera"
+  "aglomerados baja desempleo jujuy palpala registra tasa tercera",
+  "abusar anos condenaron hombre menor perico prision sexualmente",
+  "culpa estafa examedia propia",
+  "detenidos jujuy narcomenudeo tribuno",
+  "abusar anos condenado jujuy nina prision quince tribuno",
+  "alcanzo carrera embajador jujeno jujuy rango tribuno"
  ],
  "cola_redes": [],
  "manuales": {
