@@ -17137,30 +17137,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-11-0-tres-detenidos-por-el-crimen-de-un-hincha-de-central-norte"
   },
-  "df73f1661d": {
-   "nota": {
-    "titulo": "Balacera en Barranqueras (Chaco) deja muerto al intentar socorrer a su hermano",
-    "bajada": "Una disputa armada frente a una vivienda en el barrio 2 de Abril de Barranqueras terminó con la muerte de Iván Kevin García, de 33 años, según la policía.",
-    "cuerpo": "En la madrugada del 21 de diciembre, una balacera se desató frente a una casa ubicada en la calle San Juan 3430, en el barrio 2 de Abril Ampliación de Barranqueras, provincia de Chaco. Según testigos, dos hombres llegaron en moto, dispararon contra la vivienda y, tras alejarse, volvieron a pasar, amenazando a una mujer que se encontraba allí.\n\nEl hermano de la víctima, conocido como \"El Viejo\", se dirigió al domicilio y fue atacado nuevamente. Iván Kevin García, de 33 años, salió a auxiliarlo y recibió varios disparos; logró regresar al interior, pero falleció por las heridas. La Fiscalía detuvo a dos jóvenes de 18 y 24 años, considerados presuntos autores del hecho.\n\nUn hombre de 25 años, cuñado de García, resultó herido de bala y fue atendido en el Hospital Perrando; no fue detenido en la causa de homicidio. La investigación se apoya en cámaras de seguridad y testimonios, y cuenta con la intervención del Gabinete Científico y la División de Delitos contra las Personas.",
-    "seccion": "policiales",
-    "copy_facebook": "Una balacera en Barranqueras (Chaco) dejó muerto a Iván Kevin García mientras intentaba ayudar a su hermano. La policía detuvo a dos jóvenes presuntos responsables y continúa la investigación. 🚔",
-    "copy_instagram": "🔊 Balacera en Barranqueras (Chaco)\n🕒 13:00 hrs, calle San Juan 3430\n👤 Iván Kevin García falleció al intentar socorrer a su hermano\n#Policía #Jujuy",
-    "hashtags": [
-     "#Barranqueras",
-     "#Chaco",
-     "#Policiales",
-     "#LaManchaDigital",
-     "#Argentina",
-     "#Jujuy"
-    ],
-    "verificar": [
-     "No se confirma si el hermano resultó herido",
-     "Estado de salud del cuñado de 25 años tras el traslado al hospital",
-     "Identidad completa y rol del hombre de 25 años en la causa de homicidio"
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-21-23-12-0-murio-al-intentar-socorrer-a-su-hermano-en-una-balacera"
-  },
   "f2d07afff9": {
    "nota": {
     "titulo": "Condenan a prisión perpetua en Puesto Viejo por doble homicidio",
@@ -17315,7 +17291,7 @@
    "fuente": "https://www.jujuyalmomento.com/palpala/palpala-aprobo-un-proyecto-reconocer-los-ex-soldados-malvinas-n211534"
   }
  },
- "offset": 914302391,
+ "offset": 914302398,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 10,
@@ -17421,7 +17397,7 @@
   "assets/fondos/policiales/images (2).jpg": 10,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 28,
   "assets/fondos/deportes/images (7).jpg": 6,
-  "assets/fondos/policiales/images (8).jpg": 9,
+  "assets/fondos/policiales/images (8).jpg": 10,
   "assets/fondos/policiales/images (6).jpg": 9,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
@@ -17830,7 +17806,25 @@
   "bomberos hombres jujuy mujeres nuevos palpala siete somos suma tres voluntarios",
   "ahora ascenso federal luis quito rodriguez sarmiento subio zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Balacera en Barranqueras (Chaco) deja muerto al intentar socorrer a su hermano",
+   "url": "https://lamanchadigital.github.io/2026/12/22/balacera-en-barranqueras-chaco-deja-muerto-al-intentar-socor-dd40.html",
+   "imagen": "/assets/placas/2026-12-22-balacera-en-barranqueras-chaco-deja-muerto-al-intentar-socor-dd40.jpg",
+   "copy_facebook": "Una balacera en Barranqueras (Chaco) dejó muerto a Iván Kevin García mientras intentaba ayudar a su hermano. La policía detuvo a dos jóvenes presuntos responsables y continúa la investigación. 🚔",
+   "copy_instagram": "🔊 Balacera en Barranqueras (Chaco)\n🕒 13:00 hrs, calle San Juan 3430\n👤 Iván Kevin García falleció al intentar socorrer a su hermano\n#Policía #Jujuy",
+   "hashtags": [
+    "#Barranqueras",
+    "#Chaco",
+    "#Policiales",
+    "#LaManchaDigital",
+    "#Argentina",
+    "#Jujuy"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
