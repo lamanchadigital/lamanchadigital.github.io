@@ -17364,12 +17364,12 @@
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 9,
-  "assets/fondos/resumen/1764872970097.webp": 24,
+  "assets/fondos/resumen/1764872970097.webp": 25,
   "assets/fondos/sociedad/images (1).jpg": 9,
   "assets/fondos/sociedad/images (5).jpg": 9,
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 10,
-  "assets/fondos/resumen/images.jpg": 25,
+  "assets/fondos/resumen/images.jpg": 26,
   "assets/fondos/policiales/images (2).jpg": 10,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 28,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -17793,23 +17793,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261207": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 7 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/07/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-07-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: lunes 7 de diciembre\n\n• Bomberos de Palpalá organizan rifa solidaria para los Reyes Magos\n• Zapla espera su rival para la fase final del ascenso al Federal A 2027\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: lunes 7 de diciembre\n\n• Bomberos de Palpalá organizan rifa solidaria para los Reyes Magos\n• Zapla espera su rival para la fase final del ascenso al Federal A 2027\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261208": {
    "titulo": "El tiempo en Palpalá: martes 8 de diciembre",
    "tipo": "foto",
@@ -18132,9 +18115,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261223": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (miércoles 23 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/23/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-23-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: miércoles 23 de diciembre\n\n• CLINT EASTWOOD: UNA LEYENDA QUE HIZO HISTORIA EN EL CINE\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: miércoles 23 de diciembre\n\n• CLINT EASTWOOD: UNA LEYENDA QUE HIZO HISTORIA EN EL CINE\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-22",
+ "resumen_redes": "2026-12-23",
  "ig_dia": {
   "fecha": "2026-12-23",
   "n": 1
