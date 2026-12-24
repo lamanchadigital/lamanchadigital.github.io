@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:18002443014760011296",
-  "url:ayacuchoaldia.com.ar/una-camioneta-con-la-leyenda-axel-presidente-2027-fue-vista-en-jujuy",
   "tag:google.com,2013:googlealerts/feed:17507217842139785571",
   "url:las24horasdejujuy.com.ar/rio-blanco-celebro-su-fiesta-patronal-con-la-declaracion-del-santuario-como-patrimonio-historico-cultural",
   "tag:google.com,2013:googlealerts/feed:17243392888015396708",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:470420614922886451",
   "url:somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145",
   "tag:google.com,2013:googlealerts/feed:12555566467168947797",
-  "url:quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html"
+  "url:quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html",
+  "tag:google.com,2013:googlealerts/feed:3708665508284192549",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/24/nochebuena-solidaria-en-jujuy-entregaron-300-bandejas-de-comida-y-mercaderia-en-palpala-211664.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17628,6 +17628,26 @@
     "verificar": []
    },
    "fuente": "https://www.quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html"
+  },
+  "3088e8b4de": {
+   "nota": {
+    "titulo": "Palpalá celebra Nochebuena Solidaria con 300 bandejas de comida",
+    "bajada": "El comedor Bajo el Árbol entregó cerca de 300 bandejas y ropa a familias palpaleñas en la previa de Navidad.",
+    "cuerpo": "En la previa de Navidad, el comedor Bajo el Árbol volvió a organizar su iniciativa \"Nochebuena Solidaria\" en Palpalá, entregando cerca de 300 bandejas de comida, mercadería y productos navideños a familias de la ciudad. Que Pasa Jujuy acompañó la jornada.\n\nLa actividad incluyó un ropero solidario donde los vecinos pudieron acceder a prendas de vestir, ampliando la ayuda más allá de la alimentación.\n\nImpulsada por Facundo García y su equipo, la propuesta lleva seis años asistiendo a los palpaleños, especialmente en momentos difíciles, con el objetivo de brindar apoyo concreto en fechas especiales.\n\nEsta edición reafirmó el compromiso comunitario y la voluntad de que la Navidad llegue a más hogares de Palpalá.",
+    "seccion": "sociedad",
+    "copy_facebook": "En Palpalá, el comedor Bajo el Árbol entregó 300 bandejas de comida y un ropero solidario a familias durante la Nochebuena Solidaria. La acción, que lleva seis años apoyando a la comunidad, contó también con la presencia de Que Pasa Jujuy. 🎁🤝",
+    "copy_instagram": "Nochebuena Solidaria en Palpalá 🎄\n≈300 bandejas y ropa para familias\nGracias a Bajo el Árbol y sus colaboradores\n#NavidadConTodos",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#NochebuenaSolidaria",
+     "#Solidaridad",
+     "#Comunidad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/24/nochebuena-solidaria-en-jujuy-entregaron-300-bandejas-de-comida-y-mercaderia-en-palpala-211664.html"
   }
  },
  "offset": 914302430,
@@ -17744,7 +17764,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "2026 blanca cena hoy jovenes jujuy luciran miles tribuno",
   "adolescentes derechos jujuy ninos promocion tribuno",
   "diciembre el13 elecciones internas jujeno jujuy seran tribuno",
   "cabeza discutio disparo hermano joven",
@@ -18143,7 +18162,8 @@
   "compras filas jujuy largas momento navidad supermercados ultimo",
   "chicos hoy juguetes jujuy noel palpala papa pasa recorre regala",
   "alerta dias esperan extendieron fuertes jujuy lluvias tormentas tres",
-  "cerca jujuy noel papa pasa recorrido seguir vivo"
+  "cerca jujuy noel papa pasa recorrido seguir vivo",
+  "300 bandejas comida entregaron jujuy mercaderia nochebuena palpala solidaria"
  ],
  "cola_redes": [],
  "manuales": {
