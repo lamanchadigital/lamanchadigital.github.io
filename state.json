@@ -17434,49 +17434,9 @@
     ]
    },
    "fuente": "https://www.somosjujuy.com.ar/jujuy/alerta-roja-temperaturas-extremas-jujuy-zonas-estan-afectadas-n129132"
-  },
-  "6655110391": {
-   "nota": {
-    "titulo": "Alerta roja y naranja en Palpalá y Jujuy por calor extremo y tormentas",
-    "bajada": "El Servicio Meteorológico Nacional emitió alertas roja, naranja y amarilla para gran parte de la provincia, incluyendo Palpalá, ante altas temperaturas y tormentas previstas para la tarde.",
-    "cuerpo": "El Servicio Meteorológico Nacional (SMN) declaró jornada de alto riesgo climático en Jujuy, con alertas roja y naranja en simultáneo por calor extremo y una alerta amarilla por tormentas que podrían iniciarse desde la tarde.\n\nLa alerta roja, la máxima, afecta a la zona de la Puna y a la Cordillera de Cochinoca, abarcando localidades como Cochinoca, Humahuaca, Rinconada, Santa Catalina, Tilcara, Tumbaya, Susques y Yavi.\n\nEn los valles, Yungas y Quebrada la alerta es naranja; entre esas áreas se encuentran El Carmen, Ledesma, Palpalá, San Antonio, San Pedro, Santa Bárbara, Valle Grande y las zonas bajas de Doctor Manuel Belgrano y Tilcara.\n\nLa alerta amarilla advierte tormentas aisladas con lluvias de 20 a 40 mm, granizo ocasional, vientos de hasta 90 km/h y actividad eléctrica frecuente, cubriendo tanto la Puna como los valles y áreas bajas, incluida Palpalá.\n\nEl SMN recomienda extremar los cuidados, evitar exposición prolongada al sol, hidratarse y estar atentos a avisos de emergencias ante posibles inundaciones o cortes de energía.",
-    "seccion": "sociedad",
-    "copy_facebook": "Jujuy vive una jornada de calor extremo y tormentas. El SMN mantiene alertas roja, naranja y amarilla para la provincia, incluida Palpalá. Tomá medidas de precaución y mantenete informado 🌡️⚡",
-    "copy_instagram": "⚠️ Calor extremo y tormentas en Jujuy\nAlertas roja, naranja y amarilla activas\nPalpalá está bajo alerta naranja y de tormentas\nHidratate, evitá el sol y seguí los avisos del SMN",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Clima",
-     "#Alerta",
-     "#Temperatura",
-     "#Tormentas"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://elsubmarinojujuy.com.ar/triple-alerta-en-jujuy-calor-extremo-y-tormentas-fuertes/"
-  },
-  "d7bff52e4d": {
-   "nota": {
-    "titulo": "Palpalá (San José): vecinos retuvieron a un pitbull que atacó a otros perros",
-    "bajada": "Vecinos del barrio San José lograron contener al pitbull que atacó a otros canes, y la Policía lo retiró mientras el dueño recibió una infracción.",
-    "cuerpo": "En el barrio San José, Palpalá, un perro de raza pitbull atacó a varios perros que circulaban por la zona, generando alarma entre los residentes.\n\nLos vecinos intervinieron de inmediato y lograron reducir al animal hasta que llegó la División Canes, que se hizo cargo del pitbull y lo retiró del lugar.\n\nEl Área Contravencional identificó al propietario del perro y le emitió un acta de infracción por la tenencia del animal y el ataque ocurrido.",
-    "seccion": "policiales",
-    "copy_facebook": "En el barrio San José, Palpalá, vecinos detuvieron a un pitbull que atacó a otros perros. La División Canes lo retiró y el dueño recibió una multa. 🐕🚓",
-    "copy_instagram": "vecinos de san josé retuvieron al pitbull agresor 🐾\nla policía lo retiró y sancionó al dueño 🚔\n#Palpalá #Jujuy #LaManchaDigital",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#SanJosé",
-     "#PolicíaCanina"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-vecinos-contuvieron-un-pitbull-que-ataco-otros-perros-n211620"
   }
  },
- "offset": 914302421,
+ "offset": 914302424,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17528,7 +17488,7 @@
   "assets/fondos/politica/politica3.jpg": 6,
   "assets/fondos/cultura/musica.jpg": 2,
   "assets/fondos/sociedad/plaza3.jpg": 2,
-  "assets/fondos/policiales/policía6.jpg": 10,
+  "assets/fondos/policiales/policía6.jpg": 11,
   "assets/fondos/policiales/policia5.jpg": 3,
   "assets/fondos/sociedad/autos2.jpg": 2,
   "assets/fondos/politica/politica.jpg": 6,
@@ -17572,7 +17532,7 @@
   "assets/fondos/sociedad/images (2).jpg": 9,
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 7,
-  "assets/fondos/sociedad/images.jpg": 9,
+  "assets/fondos/sociedad/images.jpg": 10,
   "assets/fondos/resumen/1764872970097.webp": 25,
   "assets/fondos/sociedad/images (1).jpg": 9,
   "assets/fondos/sociedad/images (5).jpg": 9,
@@ -17991,7 +17951,42 @@
   "alerta calor extremo fuertes jujuy tormentas triple",
   "ataco contuvieron jujuy momento otros palpala perros pitbull vecinos"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá (San José): vecinos retuvieron a un pitbull que atacó a otros perros",
+   "url": "https://lamanchadigital.github.io/2026/12/24/palpala-san-jose-vecinos-retuvieron-a-un-pitbull-que-ataco-a-ead8.html",
+   "imagen": "/assets/placas/2026-12-24-palpala-san-jose-vecinos-retuvieron-a-un-pitbull-que-ataco-a-ead8.jpg",
+   "copy_facebook": "En el barrio San José, Palpalá, vecinos detuvieron a un pitbull que atacó a otros perros. La División Canes lo retiró y el dueño recibió una multa. 🐕🚓",
+   "copy_instagram": "vecinos de san josé retuvieron al pitbull agresor 🐾\nla policía lo retiró y sancionó al dueño 🚔\n#Palpalá #Jujuy #LaManchaDigital",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#SanJosé",
+    "#PolicíaCanina"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Alerta roja y naranja en Palpalá y Jujuy por calor extremo y tormentas",
+   "url": "https://lamanchadigital.github.io/2026/12/24/alerta-roja-y-naranja-en-palpala-y-jujuy-por-calor-extremo-y-16b9.html",
+   "imagen": "/assets/placas/2026-12-24-alerta-roja-y-naranja-en-palpala-y-jujuy-por-calor-extremo-y-16b9.jpg",
+   "copy_facebook": "Jujuy vive una jornada de calor extremo y tormentas. El SMN mantiene alertas roja, naranja y amarilla para la provincia, incluida Palpalá. Tomá medidas de precaución y mantenete informado 🌡️⚡",
+   "copy_instagram": "⚠️ Calor extremo y tormentas en Jujuy\nAlertas roja, naranja y amarilla activas\nPalpalá está bajo alerta naranja y de tormentas\nHidratate, evitá el sol y seguí los avisos del SMN",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Clima",
+    "#Alerta",
+    "#Temperatura",
+    "#Tormentas"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
