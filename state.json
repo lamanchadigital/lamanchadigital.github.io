@@ -1,23 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15284591771849350480",
-  "url:jujuyalmomento.com/cementerios/masiva-concurrencia-los-cementerios-jujenos-recordar-los-fieles-difuntos-n209385/amp",
-  "tag:google.com,2013:googlealerts/feed:14779998002453601708",
-  "url:jujuyaldia.com.ar/2026/11/02/palpala-detuvieron-a-un-hombre-que-robo-una-puerta",
-  "tag:google.com,2013:googlealerts/feed:5740835635120751343",
-  "url:flipr.com.ar/jujuy/palpala/jujuygrafico/kicillof-en-jujuy-7-convenios-1-foto-y-la-clave-de-un-pj-sin-paz",
-  "tag:google.com,2013:googlealerts/feed:4990886200618201793",
-  "url:quepasajujuy.com.ar/9/palpala-recibio-por-primera-vez-una-fecha-del-torneo-del-motor-club-el-carmen",
-  "tag:google.com,2013:googlealerts/feed:5272988467210623807",
-  "url:eltribunodejujuy.com/policiales/2026-11-3-0-0-0-jujeno-detenido-tras-robar-2-500-dolares-en-un-colectivo",
-  "tag:google.com,2013:googlealerts/feed:7339571267598678613",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-3-0-0-0-analizan-el-avance-de-la-caza-furtiva-de-vicunas-en-la-puna",
-  "tag:google.com,2013:googlealerts/feed:543513488994065930",
-  "url:eltribunodejujuy.com/municipios/2026-11-3-0-0-0-conociendo-el-patrimonio",
-  "tag:google.com,2013:googlealerts/feed:17145860069962964865",
-  "url:eltribunodejujuy.com/espectaculos/2026-11-3-0-0-0-tras-las-huellas-de-medardo-pantoja-en-el-camino-dejado-por-el-genial-pintor-tilcareno",
-  "tag:google.com,2013:googlealerts/feed:15736042464386531695",
-  "url:eltribunodejujuy.com/espectaculos/2026-11-3-0-0-0-celebro-su-cumpleanos-numero-30-a-lo-halloween",
   "tag:google.com,2013:googlealerts/feed:12054845992719316914",
   "url:jujuyalmomento.com/proyecto/uso-la-banca-9-presentaron-un-proyecto-integral-mejoras-palpala-n209441/amp",
   "tag:google.com,2013:googlealerts/feed:2851359507317023555",
@@ -1999,7 +1981,25 @@
   "tag:google.com,2013:googlealerts/feed:16544897998409871569",
   "url:elsubmarinojujuy.com.ar/triple-alerta-en-jujuy-calor-extremo-y-tormentas-fuertes",
   "tag:google.com,2013:googlealerts/feed:13862554172267402567",
-  "url:jujuyalmomento.com/palpala/palpala-vecinos-contuvieron-un-pitbull-que-ataco-otros-perros-n211620"
+  "url:jujuyalmomento.com/palpala/palpala-vecinos-contuvieron-un-pitbull-que-ataco-otros-perros-n211620",
+  "tag:google.com,2013:googlealerts/feed:13457934398821483415",
+  "url:quepasajujuy.com.ar/policiales/2026/12/23/alerta-por-dos-mecheras-en-palpala-las-encontraron-con-una-mochila-llena-de-ropa-211623.html",
+  "tag:google.com,2013:googlealerts/feed:6090727859351292488",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/23/como-estara-el-clima-en-jujuy-para-navidad-pronostico-de-cada-zona-211622.html",
+  "tag:google.com,2013:googlealerts/feed:7764917810405095568",
+  "url:jujuyalmomento.com/victoria/el-misil-carabajal-cerro-el-ano-una-gran-victoria-palpala-n211616",
+  "tag:google.com,2013:googlealerts/feed:7214696054534624241",
+  "url:eltribunodejujuy.com/policiales/2026-12-24-0-0-0-agredio-a-sus-padres-les-robo-herramientas-y-juro-que-volveria",
+  "tag:google.com,2013:googlealerts/feed:16341666244822619938",
+  "url:eltribunodejujuy.com/policiales/2026-12-24-0-0-0-denuncio-a-la-exmujer-de-su-pareja-por-hostigamiento",
+  "tag:google.com,2013:googlealerts/feed:16318721891339555877",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-24-0-0-0-este-fue-un-ano-malisimo-para-el-sector-comercial",
+  "tag:google.com,2013:googlealerts/feed:17580877964374344745",
+  "url:eltribunodejujuy.com/policiales/2026-12-24-0-0-0-mecheras-demoradas",
+  "tag:google.com,2013:googlealerts/feed:14187211132863536085",
+  "url:eltribunodejujuy.com/policiales/2026-12-24-0-0-0-empujaba-una-motocicleta-y-fue-demorado-por-los-efectivos",
+  "tag:google.com,2013:googlealerts/feed:2198208003086646273",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-23-22-33-0-navidad-en-jujuy-compras-de-ultimo-momento-y-largas-filas-en-supermercados"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17434,6 +17434,203 @@
     ]
    },
    "fuente": "https://www.somosjujuy.com.ar/jujuy/alerta-roja-temperaturas-extremas-jujuy-zonas-estan-afectadas-n129132"
+  },
+  "3f367f5b44": {
+   "nota": {
+    "titulo": "Alerta en Palpalá: dos mujeres detenidas con mochila de ropa robada",
+    "bajada": "Dos mujeres fueron detenidas la noche del lunes en Palpalá tras ser señaladas por llevar en una mochila negra varias prendas sustraídas de una tienda de la avenida Libertad.",
+    "cuerpo": "El lunes, alrededor de las 20:50, el número 911 recibió un aviso sobre dos sospechosas que supuestamente guardaban ropa en una mochila negra en el barrio San José.\n\nCon la información de la propietaria del comercio, el Grupo Dinámico de Prevención del Delito de la UR8 patrulló la zona y, a los pocos minutos, localizó a las mujeres en la esquina de avenida Libertad y Vicente López y Planes.\n\nEn el interior de la mochila se encontraron varias prendas con sus perchas, etiquetas y precios, lo que indica que recién habían sido sustraídas del local.\n\nLas detenidas fueron trasladadas a una dependencia policial y quedaron a disposición de las autoridades competentes.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos mujeres fueron detenidas con una mochila llena de ropa robada en la esquina de Libertad y Vicente López. La ropa aún tenía perchas, etiquetas y precios. 👮‍♀️🔎",
+    "copy_instagram": "🚨 Alerta en Palpalá: dos sospechosas detenidas.\nLlevaban una mochila negra con prendas robadas.\nLa ropa seguía con perchas y precios.\nLas autoridades la trasladaron a la comisaría.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/23/alerta-por-dos-mecheras-en-palpala-las-encontraron-con-una-mochila-llena-de-ropa-211623.html"
+  },
+  "0c905f7ce4": {
+   "nota": {
+    "titulo": "Navidad en Palpalá: calor de 36 °C y probabilidad de tormentas el 24",
+    "bajada": "El Servicio Meteorológico Nacional avisa altas temperaturas y tormentas fuertes para la noche de Nochebuena en Palpalá y otras zonas de la provincia.",
+    "cuerpo": "Los jujeños ya están organizando la cena de Navidad y muchos se preguntan si podrán celebrarla al aire libre. El Servicio Meteorológico Nacional (SMN) pronostica un jueves 24 de diciembre con mucho calor y probabilidad de tormentas fuertes en la tarde y noche.\n\nEn Palpalá, San Salvador de Jujuy y Perico se esperan máximas de 36 °C; en San Pedro y Libertador General San Martín el termómetro podría llegar a los 38 °C. Estas temperaturas se mantendrán en la mayor parte de la provincia.\n\nPara la tarde y la noche el SMN indica tormentas fuertes en Palpalá, San Salvador, Perico, San Pedro, Libertador, Humahuaca y La Quiaca, con probabilidades de precipitación entre el 40 % y el 70 %. Se recomienda seguir las actualizaciones del pronóstico y disponer de un plan B bajo techo.\n\nEn otras áreas, como Susques, se esperan máximas de 26 °C y tormentas aisladas acompañadas de ráfagas de 42‑50 km/h. La recomendación general es mantenerse atento a las alertas antes de decidir el lugar de la cena.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SMN prevé hasta 36 °C y tormentas fuertes en Palpalá para la cena de Navidad 🌡️⚡. Mantente atento al pronóstico y planifica un plan B bajo techo.",
+    "copy_instagram": "Navidad caliente en Palpalá: 36 °C 🌞\nTormentas fuertes con 40‑70 % de probabilidad 🌩️\nRevisá el pronóstico del SMN antes de armar la mesa.\nTené una opción bajo techo.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Navidad",
+     "#Clima"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/23/como-estara-el-clima-en-jujuy-para-navidad-pronostico-de-cada-zona-211622.html"
+  },
+  "38b7cb938c": {
+   "nota": {
+    "titulo": "El Misil Carabajal triunfa en Palpalá y cierra el año con victoria",
+    "bajada": "El púgil de Chunay Boxing Club, “El Misil” Carabajal, se impuso por decisión mayoritaria frente a “La Joya” Alcocer en el Estadio Olímpico de Palpalá.",
+    "cuerpo": "El boxeador conocido como “El Misil” Carabajal, representante del Chunay Boxing Club, ganó por decisión mayoritaria en la categoría superwélter contra “La Joya” Alcocer. La pelea tuvo lugar en el Estadio Olímpico de Palpalá, ofreciendo una noche de alto nivel al público local.\n\nLos jueces otorgaron la mayoría de sus puntos a Carabajal, lo que le dio la victoria oficial. El club celebró el triunfo con entusiasmo, destacando la preparación del atleta y el apoyo de su familia.\n\nDesde el Chunay Boxing Club también se valoró el desempeño del rival y el respeto mostrado durante el combate, subrayando la importancia de seguir impulsando el boxeo como disciplina de esfuerzo y superación. (Fuente: Jujuy al Momento)",
+    "seccion": "deportes",
+    "copy_facebook": "Carabajal, alias “El Misil”, ganó por decisión mayoritaria contra “La Joya” Alcocer en el Estadio Olímpico de Palpalá. El Chunay Boxing Club celebró el triunfo con gran emoción. 🥊👏",
+    "copy_instagram": "🏆 “El Misil” Carabajal se llevó la victoria en Palpalá.\n🥊 Decisión mayoritaria contra “La Joya” Alcocer.\n👏 El Chunay Boxing Club festejó el triunfo.\n#BoxeoJujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Boxeo",
+     "#Deportes",
+     "#Superwélter"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/victoria/el-misil-carabajal-cerro-el-ano-una-gran-victoria-palpala-n211616"
+  },
+  "44c345be36": {
+   "nota": {
+    "titulo": "Agresión familiar en Palpalá: hijo golpea a sus padres y roba herramientas",
+    "bajada": "Según el Tribuno de Jujuy, un joven de Palpalá agredió con piedras a sus progenitores, los amenazó y les sustrajo herramientas antes de ser detenido por la Seccional 47° de Paso de Jama.",
+    "cuerpo": "Un vecino de Palpalá denunció que su hijo, mientras descansaba en la vivienda, se presentó fuera del inmueble gritando insultos contra su madre y golpeó violentamente el portón de ingreso.\n\nEl joven empujó a la mujer contra una pared, provocándole una herida en la espalda, y luego lanzó una piedra que alcanzó la pierna izquierda de su padre. Con otra piedra envuelta en una remera, lo amenazó de muerte y anunció que seguiría robando sus pertenencias, intentando también agredir a un vecino que se acercó.\n\nLa mujer llamó al 911 y, al llegar la patrulla de la Seccional 47° del barrio Paso de Jama, el agresor huyó a pie pero fue interceptado a pocos metros y trasladado a la comisaría.\n\nEn su declaración, el padre informó que durante la semana el hijo ya le había sustraído varias herramientas y señaló que la comunidad vive con temor por los recurrentes desmanes. Las víctimas solicitaron una medida cautelar de restricción perimetral para garantizar su seguridad. (fuente: el Tribuno de Jujuy)",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven de Palpalá atacó a sus padres con piedras, les robó herramientas y fue detenido por la policía. La familia pidió una medida cautelar para protegerse. 🚨",
+    "copy_instagram": "⚡️ Agresión familiar en Palpalá\n👥 Padres agredidos con piedras\n🔧 Herramientas robadas, detenido\n🔒 Se solicita orden de restricción",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad",
+     "#Familia"
+    ],
+    "verificar": [
+     "Identidad completa del agresor",
+     "Edad del agresor",
+     "Cantidad exacta de herramientas sustraídas",
+     "Detalle de lesiones graves, si las hubo",
+     "Fecha exacta del incidente"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-24-0-0-0-agredio-a-sus-padres-les-robo-herramientas-y-juro-que-volveria"
+  },
+  "5f1c1aeeda": {
+   "nota": {
+    "titulo": "Denuncian a exesposa de pareja por hostigamiento en San Salvador de Jujuy",
+    "bajada": "Claudia Guzmán, conductora radial, denunció que la exesposa de su pareja la persigue y amenaza en la zona de la ruta 66, mientras la justicia no habría tomado medidas definitivas.",
+    "cuerpo": "En la zona de la ruta nacional 66, cerca del control policial de Suri, la conductora radial Claudia Guzmán denunció haber sido hostigada por la exesposa de su actual pareja, según informó El Tribuno de Jujuy.\n\nGuzmán relató varios episodios de persecución, incluyendo el seguimiento de su vehículo por un automóvil rojo y una agresión física a su pareja instigada por la misma mujer, hechos que fueron denunciados en las seccionales 33º y 4º del barrio Cuyaya.\n\nLa afectada manifestó temor por su seguridad y la de su pareja, señalando que la presunta agresora habría utilizado un arma reglamentaria y continuaba realizando llamadas amenazantes, mientras la justicia no habría tomado medidas definitivas.",
+    "seccion": "policiales",
+    "copy_facebook": "Claudia Guzmán, conductora radial, denunció que la exesposa de su pareja la hostiga y persigue en la ruta 66 de Jujuy. La policía recibió la denuncia y trasladó a los involucrados a la Seccional 4º de Cuyaya. Guzmán afirma sentirse desprotegida y teme por su vida. 🚨📞",
+    "copy_instagram": "🚗 Hostigamiento en ruta 66, Jujuy\n📻 Conductora radial denuncia agresiones\n⚠️ Aún sin protección judicial",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#ViolenciaDeGenero",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Confirmar si la exesposa trabaja en el Servicio Penitenciario",
+     "Verificar si la mujer posee arma reglamentaria",
+     "Confirmar la fecha exacta de la denuncia en la Seccional 33º",
+     "Corroborar la identidad completa de la presunta agresora"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-24-0-0-0-denuncio-a-la-exmujer-de-su-pareja-por-hostigamiento"
+  },
+  "3fe060dc62": {
+   "nota": {
+    "titulo": "Jujuy: 2026, año crítico para el sector comercial",
+    "bajada": "El vicepresidente de la Cámara de Comercio de Jujuy describió 2026 como un año extremadamente difícil para pymes y locales, con ventas muy por debajo de la inflación.",
+    "cuerpo": "Jujuy vive un escenario comercial complicado: el vicepresidente de la Cámara de Comercio, Guillermo Bustamante, declaró que 2026 fue “un año malísimo” para las pymes y los locales de la provincia, y que la actividad apenas se recupera en la última semana del año debido al consumo estacional.\n\nSegún el mismo dirigente, la facturación quedó muy rezagada frente a una inflación proyectada entre el 30% y el 35%; las ventas apenas alcanzan entre el 5% y el 15% según el rubro. Además, el aumento exponencial de los costos operativos y la competencia desleal del comercio informal, que paga hasta un 60% menos de impuestos, obligaron a muchos comerciantes a cerrar o a operar fuera de la formalidad.\n\nEl deterioro también impactó el empleo: de los 60.000 asalariados que el sector privado mantenía hace unos años, hoy se estiman entre 50.000 y 51.000. La Cámara trabaja con autoridades locales y provinciales para obtener reducciones en Ingresos Brutos y flexibilizaciones de tasas, pero señaló que soluciones estructurales dependen del ámbito nacional. (Fuente: El Tribuno de Jujuy).",
+    "seccion": "economia",
+    "copy_facebook": "El vicepresidente de la Cámara de Comercio de Jujuy advirtió que 2026 fue un año muy malo para las pymes, con ventas entre 5% y 15% y una inflación del 30% al 35% 📉. La informalidad y el aumento de costos obligaron a muchos comercios a cerrar o operar bajo la mesa. #Jujuy #Economía",
+    "copy_instagram": "⚖️ 2026, año crítico para el comercio en Jujuy\n📉 Ventas muy por debajo de la inflación\n🛍️ Muchos locales cerraron o pasaron a la informalidad\n#Jujuy #Economía",
+    "hashtags": [
+     "#Jujuy",
+     "#Economía",
+     "#Comercio",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-24-0-0-0-este-fue-un-ano-malisimo-para-el-sector-comercial"
+  },
+  "2f90cbfbe3": {
+   "nota": {
+    "titulo": "Detención en San José, Jujuy, por presunta sustracción de prendas",
+    "bajada": "Policía de la UR8 de Palpalá detuvo a dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad.",
+    "cuerpo": "El día de ayer, efectivos del Grupo Dinámico UR8, adscritos a la Policía de Palpalá, respondieron a una alerta del 911 y se desplazaron a la intersección de la avenida Libertad con Malvinas Argentinas, en el barrio San José, Jujuy.\n\nEn el lugar fueron informados de la presencia de dos mujeres que, según testigos, portaban una mochila negra con prendas de vestir, perchas, etiquetas y precios, supuestamente sustraídas de una galería comercial de la avenida Libertad. Las autoridades las detuvieron bajo sospecha de cometer el delito conocido como “mecheras”.",
+    "seccion": "policiales",
+    "copy_facebook": "Policía de Palpalá detuvo a dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad, en San José, Jujuy. La detención se produjo tras una alerta del 911 y la presencia de una mochila con prendas, perchas y etiquetas. 👮‍♀️🛍️",
+    "copy_instagram": "🚨 Detención en San José, Jujuy\n👗 Dos mujeres sospechosas de robar ropa en una galería de la avenida Libertad\n🛍️ Portaban una mochila con prendas, perchas y precios",
+    "hashtags": [
+     "#SanJosé",
+     "#Jujuy",
+     "#Policía",
+     "#Mecheras",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Identidad de las detenidas",
+     "Cantidad exacta de prendas sustraídas",
+     "Confirmación de la denuncia formal",
+     "Detalles de la alerta 911",
+     "Confirmación de la ubicación exacta de la galería comercial"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-24-0-0-0-mecheras-demoradas"
+  },
+  "ab99a1c545": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: detuvieron a quien empujaba una moto con pedido de secuestro",
+    "bajada": "Según la policía, el sujeto fue detenido después de que cámaras del 911 lo captaran empujando una motocicleta con pedido de secuestro.",
+    "cuerpo": "En el barrio Centro de la capital jujeña, el personal del Centro de Gestión para la Seguridad Ciudadana detectó a un hombre empujando una motocicleta que presentaba un pedido de secuestro, según registraron las cámaras del Centro de Monitoreo 911.\n\nTras la alerta, se movilizaron unidades policiales y el Grupo Dinámico de Prevención del Delito, que lograron interceptar al protagonista. Mediante el sistema Sifcop se confirmó el pedido de secuestro del vehículo, y en la requisa se halló un celular sin chip y con restablecimiento de fábrica.\n\nEl ayudante fiscal zonal del Ministerio Público de la Acusación solicitó la detención del sospechoso y el traslado a la sede policial; la moto quedó retenida como secuestro preventivo hasta que el propietario presente la documentación correspondiente. Las actuaciones quedaron a cargo de la Seccional 1º del barrio Centro.",
+    "seccion": "policiales",
+    "copy_facebook": "Un individuo fue detenido en el centro de San Salvador de Jujuy después de que cámaras lo captaran empujando una moto con pedido de secuestro 🚓. La policía confirmó que el vehículo quedó retenido y se está investigando su posible origen. La fiscalía solicitó su detención inmediata.",
+    "copy_instagram": "🚨 Detuvieron a quien empujaba una moto con pedido de secuestro en el centro de Jujuy.\nEl vehículo quedó retenido como medida preventiva.\nLa fiscalía ya pidió su detención.\n#Jujuy #Policiales",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se indica la identidad del detenido",
+     "No se conoce si el propietario de la moto se presentó",
+     "Falta confirmar si el móvil encontrado pertenece al sospechoso"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-24-0-0-0-empujaba-una-motocicleta-y-fue-demorado-por-los-efectivos"
+  },
+  "0cccd3cb8d": {
+   "nota": {
+    "titulo": "Navidad en Jujuy: largas filas y compras de último minuto",
+    "bajada": "Los jujeños acaparan los supermercados en la noche previa a Navidad, generando largas filas mientras buscan los últimos productos para la cena.",
+    "cuerpo": "En la capital, San Salvador de Jujuy, la noche previa a la Navidad se convirtió en una jornada de compras de último momento. Según El Tribuno de Jujuy, el flujo de peatones fue moderado en comparación con la tarde del martes, pero los supermercados concentraron a muchos clientes.\n\nLos locales de indumentaria y heladerías registraron mayor afluencia, impulsados por el calor que se sintió durante la noche. En los supermercados se formaron filas extensas en las cajas, donde los vecinos buscaban completar la cena de Nochebuena.\n\nEl ambiente se completó con la aparición de Papá Noel, que recorrió las calles centrales en una camioneta y saludó a los presentes, añadiendo un toque festivo al escenario de compras.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los supermercados del centro de Jujuy se llenaron de jujeños que buscaban los últimos ingredientes para la cena de Nochebuena. Las filas se alargaron mientras la temperatura seguía alta. 🎄🛒",
+    "copy_instagram": "🏬 Supermercados abarrotados en San Salvador de Jujuy\n🕒 Últimas compras antes de Navidad\n🎅 Papá Noel pasó saludando a los vecinos",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Navidad",
+     "#Compras",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se indica la cantidad exacta de personas en fila",
+     "No se especifica si hubo incidentes o problemas de seguridad"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-23-22-33-0-navidad-en-jujuy-compras-de-ultimo-momento-y-largas-filas-en-supermercados"
   }
  },
  "offset": 914302424,
@@ -17550,15 +17747,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "750 aspirantes escuela jujuy minas rinden tribuno",
-  "apedreo casa derribo expareja jujuy patadas puerta tribuno",
-  "demoras depende jubilados palpala pami reclaman recortes remedio vida",
-  "afiliados demoras expusieron falta medicamentos medicos palpala pami",
-  "amigos jujuy momento palpala prepara rugby tercer tiempo tocata",
-  "agua anos hidrico jujuy medidas nuevas obras optimizar plan proyecta uso",
-  "ambiental jujuy megaevento reciclables recupero residuos toneladas",
-  "dia eleccion jujuy otro sentarse todos tribuno",
-  "agua jujuy maestro plan potenciar",
   "favor gran jujuy pronuncio travesia urbana",
   "busca construir fuerte jujuy lista participativo peronismo tribuno",
   "comienza humahuaca jujuy recibir tribuno visitantes",
@@ -17949,7 +18137,16 @@
   "capital completo cronograma interior jujuy misas navidad nochebuena",
   "afectadas alerta estan extremas jujuy roja temperaturas zonas",
   "alerta calor extremo fuertes jujuy tormentas triple",
-  "ataco contuvieron jujuy momento otros palpala perros pitbull vecinos"
+  "ataco contuvieron jujuy momento otros palpala perros pitbull vecinos",
+  "alerta dos encontrado habrian llena mecheras mochila palpala ropa",
+  "aire brindar jujuy libre navidad podra pronostico",
+  "ano carabajal cerro gran jujuy misil momento palpala victoria",
+  "agredio herramientas jujuy juro padres robo tribuno volveria",
+  "denuncio exmujer hostigamiento jujuy pareja tribuno",
+  "ano comercial jujuy malisimo sector tribuno",
+  "demoradas jujuy mecheras tribuno",
+  "demorado efectivos empujaba jujuy motocicleta tribuno",
+  "compras filas jujuy largas momento navidad supermercados ultimo"
  ],
  "cola_redes": [],
  "manuales": {
