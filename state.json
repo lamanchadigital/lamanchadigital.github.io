@@ -17951,42 +17951,7 @@
   "alerta calor extremo fuertes jujuy tormentas triple",
   "ataco contuvieron jujuy momento otros palpala perros pitbull vecinos"
  ],
- "cola_redes": [
-  {
-   "titulo": "Palpalá (San José): vecinos retuvieron a un pitbull que atacó a otros perros",
-   "url": "https://lamanchadigital.github.io/2026/12/24/palpala-san-jose-vecinos-retuvieron-a-un-pitbull-que-ataco-a-ead8.html",
-   "imagen": "/assets/placas/2026-12-24-palpala-san-jose-vecinos-retuvieron-a-un-pitbull-que-ataco-a-ead8.jpg",
-   "copy_facebook": "En el barrio San José, Palpalá, vecinos detuvieron a un pitbull que atacó a otros perros. La División Canes lo retiró y el dueño recibió una multa. 🐕🚓",
-   "copy_instagram": "vecinos de san josé retuvieron al pitbull agresor 🐾\nla policía lo retiró y sancionó al dueño 🚔\n#Palpalá #Jujuy #LaManchaDigital",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#SanJosé",
-    "#PolicíaCanina"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Alerta roja y naranja en Palpalá y Jujuy por calor extremo y tormentas",
-   "url": "https://lamanchadigital.github.io/2026/12/24/alerta-roja-y-naranja-en-palpala-y-jujuy-por-calor-extremo-y-16b9.html",
-   "imagen": "/assets/placas/2026-12-24-alerta-roja-y-naranja-en-palpala-y-jujuy-por-calor-extremo-y-16b9.jpg",
-   "copy_facebook": "Jujuy vive una jornada de calor extremo y tormentas. El SMN mantiene alertas roja, naranja y amarilla para la provincia, incluida Palpalá. Tomá medidas de precaución y mantenete informado 🌡️⚡",
-   "copy_instagram": "⚠️ Calor extremo y tormentas en Jujuy\nAlertas roja, naranja y amarilla activas\nPalpalá está bajo alerta naranja y de tormentas\nHidratate, evitá el sol y seguí los avisos del SMN",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#Clima",
-    "#Alerta",
-    "#Temperatura",
-    "#Tormentas"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18323,7 +18288,7 @@
  },
  "resumen_redes": "2026-12-23",
  "ig_dia": {
-  "fecha": "2026-12-23",
-  "n": 6
+  "fecha": "2026-12-24",
+  "n": 2
  }
 }
