@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:8090966502227963112",
-  "url:eltribunodejujuy.com/policiales/2026-11-3-0-0-0-acuso-a-su-amigo-de-estar-con-su-pareja-y-lo-ataco-con-un-hierro",
-  "tag:google.com,2013:googlealerts/feed:5237759116033600905",
-  "url:eltribunodejujuy.com/nota/2026-11-3-0-0-0-la-lista-celeste-y-blanca-ganara-la-interna-del-pj",
-  "tag:google.com,2013:googlealerts/feed:17876946864037405220",
-  "url:eltribunodejujuy.com/policiales/2026-11-3-0-0-0-fallecio-un-hombre-tras-el-vuelco-de-una-camioneta",
-  "tag:google.com,2013:googlealerts/feed:11845018889273535089",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-3-0-0-0-fortalecen-liderazgo-y-nuevas-oportunidades-de-desarrollo",
-  "tag:google.com,2013:googlealerts/feed:16871207448103850553",
-  "url:elsubmarinojujuy.com.ar/jujuy-llego-a-mar-del-plata-y-espera-el-inicio-de-los-juegos-evita-2026",
   "tag:google.com,2013:googlealerts/feed:15284591771849350480",
   "url:jujuyalmomento.com/cementerios/masiva-concurrencia-los-cementerios-jujenos-recordar-los-fieles-difuntos-n209385/amp",
   "tag:google.com,2013:googlealerts/feed:14779998002453601708",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:16581011724180937047",
   "url:unjudiario.unju.edu.ar/tapa/a-los-70-anos-daniel-fin-se-recibio-en-la-unju-y-cumplio-el-sueno-que-nunca-dejo-de-perseguir",
   "tag:google.com,2013:googlealerts/feed:17866578980514289074",
-  "url:palpalainforma.com/manejaba-alcoholizado-con-casi-dos-gramos-en-sangre-choco-y-quedo-arriba-de-la-platabanda-en-barrio-malvinas"
+  "url:palpalainforma.com/manejaba-alcoholizado-con-casi-dos-gramos-en-sangre-choco-y-quedo-arriba-de-la-platabanda-en-barrio-malvinas",
+  "tag:google.com,2013:googlealerts/feed:2909542442722525791",
+  "url:las24horasdejujuy.com.ar/palpala-demoraron-a-un-hombre-que-tenia-un-pedido-de-paradero-vigente-por-causas-judiciales",
+  "tag:google.com,2013:googlealerts/feed:17223655225423039299",
+  "url:somosjujuy.com.ar/jujuy/misas-nochebuena-navidad-jujuy-cronograma-completo-capital-interior-n129130",
+  "tag:google.com,2013:googlealerts/feed:8952090109059888718",
+  "url:somosjujuy.com.ar/jujuy/alerta-roja-temperaturas-extremas-jujuy-zonas-estan-afectadas-n129132",
+  "tag:google.com,2013:googlealerts/feed:16544897998409871569",
+  "url:elsubmarinojujuy.com.ar/triple-alerta-en-jujuy-calor-extremo-y-tormentas-fuertes",
+  "tag:google.com,2013:googlealerts/feed:13862554172267402567",
+  "url:jujuyalmomento.com/palpala/palpala-vecinos-contuvieron-un-pitbull-que-ataco-otros-perros-n211620"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17370,6 +17370,110 @@
     ]
    },
    "fuente": "https://unjudiario.unju.edu.ar/tapa/a-los-70-anos-daniel-fin-se-recibio-en-la-unju-y-cumplio-el-sueno-que-nunca-dejo-de-perseguir"
+  },
+  "9165012f60": {
+   "nota": {
+    "titulo": "Palpalá: Detienen a hombre con pedido de paradero vigente en San José",
+    "bajada": "Según la policía, el hombre fue detenido en la intersección de Huacalera y Yavi tras intentar huir cuando lo vieron en bicicleta.",
+    "cuerpo": "El martes por la tarde, efectivos del Grupo Dinámico de Prevención del Delito realizaban recorridos preventivos por el barrio San José, en Palpalá. Al llegar a la intersección de las calles Huacalera y Yavi, observaron a un hombre en bicicleta que merodeaba cerca de vehículos y viviendas, lo que despertó sospechas.\n\nAl percibir la presencia policial, el sujeto intentó escaparse, pero los agentes lo interceptaron rápidamente. Posteriormente, consultaron al Centro Integral de Atención Ciudadana y confirmaron que el individuo tenía una solicitud de paradero vigente por un comparendo en el Sistema Federal de Comunicaciones Policiales.\n\nPor esa razón, lo trasladaron a la dependencia policial correspondiente, donde quedó a disposición de la justicia.\n\nHasta el momento no se han divulgado datos sobre la identidad o antecedentes del detenido.",
+    "seccion": "policiales",
+    "copy_facebook": "Policía detuvo a un hombre en el barrio San José de Palpalá que tenía un pedido de paradero vigente. Lo interceptaron mientras intentaba escapar en bicicleta. 🚓",
+    "copy_instagram": "👮‍♂️ Detención en San José\nHombre con pedido de paradero fue interceptado en bicicleta\nQuedó a disposición de la justicia",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Policiales",
+     "#Seguridad",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Falta información sobre la identidad y edad del detenido",
+     "No se especifica la causa exacta del comparendo que generó el pedido de paradero"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-demoraron-a-un-hombre-que-tenia-un-pedido-de-paradero-vigente-por-causas-judiciales/"
+  },
+  "4bd06b288d": {
+   "nota": {
+    "titulo": "Misas de Navidad en Palpalá y Jujuy: horarios para Nochebuena y 25 de diciembre",
+    "bajada": "Según Somos Jujuy, se publicaron los horarios de misas en Palpalá, la capital y otras localidades para Nochebuena y el día de Navidad.",
+    "cuerpo": "Con motivo de las celebraciones navideñas, distintas parroquias y capillas de la provincia de Jujuy difundieron el cronograma de misas que se celebrarán el jueves 24 y el viernes 25 de diciembre. La información proviene de Somos Jujuy y cubre tanto la capital como varias localidades del interior.\n\nEn Palpalá, los feligreses podrán asistir a una amplia variedad de celebraciones: desde la mañana, Espíritu Santo ofrece misas a las 7:00 y 20:30 el 24, y a las 7:00, 10:30 y 20:00 el 25. Otros horarios incluyen San Ignacio a las 17:30, Señor y la Virgen del Milagro a las 18:30, y la última misa del día a las 22:30 (Medalla Milagrosa) en la jornada de Nochebuena; el viernes se repiten varias de estas celebraciones con añadidos como Sagrado Corazón de Jesús a las 9:20 y San Expedito a las 10:45.\n\nEn la capital, San Salvador de Jujuy tiene misas distribuidas entre 18:30 y 21:00 el 24, con la Catedral ofreciendo su celebración a las 20:00 y la Basílica San Francisco a las 21:00. El 25, la mayoría de las parroquias programan misas entre las 19:00 y 20:00, y la Catedral vuelve a recibir a los fieles a las 8:00 y 20:00.\n\nOtras localidades también publicaron sus horarios: Monterrico, Perico, San Pedro de Jujuy y El Carmen contarán con misas desde las 18:00 hasta las 22:00, cubriendo tanto la Nochebuena como el día de Navidad. Así, las comunidades católicas de la provincia se preparan para vivir la Navidad en comunión y fe.",
+    "seccion": "cultura",
+    "copy_facebook": "¿Ya sabés dónde celebrar la misa de Navidad en Palpalá? Encontrá todos los horarios para Nochebuena y el 25 de diciembre. 🙏⏰",
+    "copy_instagram": "🕊️ Misas navideñas en Palpalá y toda Jujuy\n🗓️ Horarios completos para 24 y 25 de dic\n✨ ¡Viví la fiesta con tu comunidad!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Navidad",
+     "#Misas",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/misas-nochebuena-navidad-jujuy-cronograma-completo-capital-interior-n129130"
+  },
+  "a55982b707": {
+   "nota": {
+    "titulo": "Alerta roja por calor extremo en Palpalá y zonas de Jujuy",
+    "bajada": "El Servicio Meteorológico Nacional declaró alerta roja por temperaturas extremas que afecta a Palpalá y a otras áreas de la provincia, y además emitió alerta amarilla por tormentas para la tarde del 24 de diciembre.",
+    "cuerpo": "El Servicio Meteorológico Nacional (SMN) mantuvo alerta roja en la provincia de Jujuy por temperaturas extremas, con efecto alto a extremo en la salud. La advertencia abarca la Puna (Cochinoca, Humahuaca, Rinconada, Santa Catalina, Tilcara, Tumbaya), así como localidades del valle y zona baja, entre ellas Palpalá, El Carmen, Ledesma, San Antonio, San Pedro, Santa Bárbara, Valle Grande y zonas bajas de Doctor Manuel Belgrano y Tilcara.\n\nParalelamente, el SMN activó alerta amarilla por tormentas para la tarde y noche del jueves 24 de diciembre, cubriendo los mismos municipios y zonas bajas. Se prevén lluvias aisladas de 20 a 40 mm, con posibilidad de intensidades mayores, actividad eléctrica frecuente, granizo ocasional y vientos que pueden superar los 70 km/h.\n\nAnte el riesgo de calor, las autoridades sanitarias recomiendan hidratarse con abundante agua, evitar la exposición solar en las horas pico, limitar esfuerzos físicos intensos al aire libre, vestir ropa ligera y prestar especial atención a niños, adultos mayores y personas con enfermedades crónicas. Se insta a la población a estar alerta a síntomas de malestar y a seguir las indicaciones oficiales.",
+    "seccion": "sociedad",
+    "copy_facebook": "⚠️ Alertas en Palpalá: calor extremo bajo nivel rojo y tormentas bajo nivel amarillo para el 24/12. Tomá medidas de prevención y mantenete informado. #Jujuy #Clima",
+    "copy_instagram": "Alerta roja por calor extremo en Palpalá y alrededores 🌡️\nAlertas amarillas por tormentas para la tarde del 24 dic.\nHidratación y cuidado con los niños son clave.\nSeguí las recomendaciones del SMN.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Alertas",
+     "#Clima",
+     "#Salud"
+    ],
+    "verificar": [
+     "Faltan los valores exactos de temperatura que motivan la alerta roja.",
+     "No se indica la duración exacta de la alerta roja ni de la alerta amarilla."
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/alerta-roja-temperaturas-extremas-jujuy-zonas-estan-afectadas-n129132"
+  },
+  "6655110391": {
+   "nota": {
+    "titulo": "Alerta roja y naranja en Palpalá y Jujuy por calor extremo y tormentas",
+    "bajada": "El Servicio Meteorológico Nacional emitió alertas roja, naranja y amarilla para gran parte de la provincia, incluyendo Palpalá, ante altas temperaturas y tormentas previstas para la tarde.",
+    "cuerpo": "El Servicio Meteorológico Nacional (SMN) declaró jornada de alto riesgo climático en Jujuy, con alertas roja y naranja en simultáneo por calor extremo y una alerta amarilla por tormentas que podrían iniciarse desde la tarde.\n\nLa alerta roja, la máxima, afecta a la zona de la Puna y a la Cordillera de Cochinoca, abarcando localidades como Cochinoca, Humahuaca, Rinconada, Santa Catalina, Tilcara, Tumbaya, Susques y Yavi.\n\nEn los valles, Yungas y Quebrada la alerta es naranja; entre esas áreas se encuentran El Carmen, Ledesma, Palpalá, San Antonio, San Pedro, Santa Bárbara, Valle Grande y las zonas bajas de Doctor Manuel Belgrano y Tilcara.\n\nLa alerta amarilla advierte tormentas aisladas con lluvias de 20 a 40 mm, granizo ocasional, vientos de hasta 90 km/h y actividad eléctrica frecuente, cubriendo tanto la Puna como los valles y áreas bajas, incluida Palpalá.\n\nEl SMN recomienda extremar los cuidados, evitar exposición prolongada al sol, hidratarse y estar atentos a avisos de emergencias ante posibles inundaciones o cortes de energía.",
+    "seccion": "sociedad",
+    "copy_facebook": "Jujuy vive una jornada de calor extremo y tormentas. El SMN mantiene alertas roja, naranja y amarilla para la provincia, incluida Palpalá. Tomá medidas de precaución y mantenete informado 🌡️⚡",
+    "copy_instagram": "⚠️ Calor extremo y tormentas en Jujuy\nAlertas roja, naranja y amarilla activas\nPalpalá está bajo alerta naranja y de tormentas\nHidratate, evitá el sol y seguí los avisos del SMN",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Clima",
+     "#Alerta",
+     "#Temperatura",
+     "#Tormentas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://elsubmarinojujuy.com.ar/triple-alerta-en-jujuy-calor-extremo-y-tormentas-fuertes/"
+  },
+  "d7bff52e4d": {
+   "nota": {
+    "titulo": "Palpalá (San José): vecinos retuvieron a un pitbull que atacó a otros perros",
+    "bajada": "Vecinos del barrio San José lograron contener al pitbull que atacó a otros canes, y la Policía lo retiró mientras el dueño recibió una infracción.",
+    "cuerpo": "En el barrio San José, Palpalá, un perro de raza pitbull atacó a varios perros que circulaban por la zona, generando alarma entre los residentes.\n\nLos vecinos intervinieron de inmediato y lograron reducir al animal hasta que llegó la División Canes, que se hizo cargo del pitbull y lo retiró del lugar.\n\nEl Área Contravencional identificó al propietario del perro y le emitió un acta de infracción por la tenencia del animal y el ataque ocurrido.",
+    "seccion": "policiales",
+    "copy_facebook": "En el barrio San José, Palpalá, vecinos detuvieron a un pitbull que atacó a otros perros. La División Canes lo retiró y el dueño recibió una multa. 🐕🚓",
+    "copy_instagram": "vecinos de san josé retuvieron al pitbull agresor 🐾\nla policía lo retiró y sancionó al dueño 🚔\n#Palpalá #Jujuy #LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SanJosé",
+     "#PolicíaCanina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/palpala-vecinos-contuvieron-un-pitbull-que-ataco-otros-perros-n211620"
   }
  },
  "offset": 914302421,
@@ -17486,11 +17590,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "estan internas jujuy suspendidas",
-  "amenaza fuerza jujuy luz movilizacion paro tribuno",
-  "ahora habria herida incendio mujer originado pasa resulto revelaron salta",
-  "acelera acuerdo comercial digital informe presupuesto senado",
-  "bioceanico obras reclaman tribuno",
   "750 aspirantes escuela jujuy minas rinden tribuno",
   "apedreo casa derribo expareja jujuy patadas puerta tribuno",
   "demoras depende jubilados palpala pami reclaman recortes remedio vida",
@@ -17885,7 +17984,12 @@
   "comercial demoraron dos galeria mujeres palpala prendas robo vestir",
   "anticipa intensifica limpieza microbasurales multas noticias palpala",
   "anos cumplio daniel dejo fin nunca perseguir recibio sueno unju",
-  "alcoholizado arriba casi choco dos gramos manejaba palpalainforma quedo sangre"
+  "alcoholizado arriba casi choco dos gramos manejaba palpalainforma quedo sangre",
+  "causas demoraron hombre judiciales palpala paradero pedido tenia vigente",
+  "capital completo cronograma interior jujuy misas navidad nochebuena",
+  "afectadas alerta estan extremas jujuy roja temperaturas zonas",
+  "alerta calor extremo fuertes jujuy tormentas triple",
+  "ataco contuvieron jujuy momento otros palpala perros pitbull vecinos"
  ],
  "cola_redes": [],
  "manuales": {
