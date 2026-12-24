@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:12054845992719316914",
-  "url:jujuyalmomento.com/proyecto/uso-la-banca-9-presentaron-un-proyecto-integral-mejoras-palpala-n209441/amp",
-  "tag:google.com,2013:googlealerts/feed:2851359507317023555",
-  "url:quepasajujuy.com.ar/policiales/t",
   "tag:google.com,2013:googlealerts/feed:2217154372660516659",
   "url:quepasajujuy.com.ar/policiales/ilusionaron-a-un-abuelito-jujeno-con-los-viajes-de-pami-y-le-robaron-todos-sus-ahorros",
   "tag:google.com,2013:googlealerts/feed:18002443014760011296",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:14187211132863536085",
   "url:eltribunodejujuy.com/policiales/2026-12-24-0-0-0-empujaba-una-motocicleta-y-fue-demorado-por-los-efectivos",
   "tag:google.com,2013:googlealerts/feed:2198208003086646273",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-23-22-33-0-navidad-en-jujuy-compras-de-ultimo-momento-y-largas-filas-en-supermercados"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-23-22-33-0-navidad-en-jujuy-compras-de-ultimo-momento-y-largas-filas-en-supermercados",
+  "tag:google.com,2013:googlealerts/feed:5014439405905225214",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/24/papa-noel-recorre-hoy-palpala-y-regala-juguetes-a-los-chicos-211636.html",
+  "tag:google.com,2013:googlealerts/feed:470420614922886451",
+  "url:somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17564,6 +17564,50 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-24-0-0-0-empujaba-una-motocicleta-y-fue-demorado-por-los-efectivos"
+  },
+  "b44ebd355a": {
+   "nota": {
+    "titulo": "Papá Noel recorre Palpalá con Que Pasa Jujuy y reparte juguetes",
+    "bajada": "Este jueves 24 de diciembre, Que Pasa Jujuy recorrerá Palpalá con Papá Noel para repartir juguetes a los niños.",
+    "cuerpo": "Papá Noel llegará a Palpalá este jueves 24 de diciembre, en la previa de Nochebuena, acompañado del equipo de Que Pasa Jujuy.\n\nEl recorrido está pensado para que los niños de la zona reciban un juguete y una sonrisa, por lo que se invita a los padres a salir a la vereda cuando escuchen la música de Santa.\n\nEl proyecto forma parte del compromiso de Que Pasa Jujuy de cerrar el año cercano a su comunidad, según declara la cadena.\n\nSe compartirán fotos y videos del evento en las redes del medio; quienes vean a Papá Noel pueden enviar sus imágenes por WhatsApp al 3885745630.",
+    "seccion": "sociedad",
+    "copy_facebook": "Papá Noel estará en Palpalá hoy junto al equipo de Que Pasa Jujuy, entregando juguetes a los chicos. ¡No te pierdas la oportunidad de compartir una sonrisa! 🎅🤗",
+    "copy_instagram": "Papá Noel llegó a Palpalá 🎅\nJuntos con Que Pasa Jujuy repartió juguetes 🎁\nSi lo viste, mandá tu foto por WhatsApp.\n¡Gracias por la alegría!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#PapáNoel",
+     "#QuePasaJujuy",
+     "#Navidad"
+    ],
+    "verificar": [
+     "Faltan datos sobre las marcas que acompañan al equipo de Que Pasa Jujuy",
+     "No se indica la hora exacta del recorrido"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/24/papa-noel-recorre-hoy-palpala-y-regala-juguetes-a-los-chicos-211636.html"
+  },
+  "1fbc9dd4f5": {
+   "nota": {
+    "titulo": "Alerta amarilla por fuertes tormentas en Palpalá y Jujuy hasta el 26/12",
+    "bajada": "El Servicio Meteorológico Nacional amplió la alerta amarilla por fuertes tormentas hasta el sábado 26, con lluvias intensas previstas para Palpalá y otras áreas de la provincia.",
+    "cuerpo": "El Servicio Meteorológico Nacional extendió la alerta amarilla por fuertes tormentas hasta el sábado 26 de diciembre, anticipando precipitaciones desde la tarde del jueves 24.\n\nEl jueves la alerta cubre amplias zonas, entre ellas la Cordillera de Cochinoca, la Puna de Humahuaca y, en la zona baja, Palpalá, El Carmen, Ledesma, San Antonio, San Pedro, Santa Bárbara y Valle Grande.\n\nPara la madrugada del viernes 25 se esperan lluvias continuas en Palpalá y alrededores, mientras que el sábado 26 la tormenta se desplazará nuevamente sobre la zona montañosa y la zona baja, manteniéndose la amenaza en Palpalá durante la mañana y la tarde.\n\nSe pronostican lluvias de 20 a 40 mm, vientos que pueden superar los 70 km/h, actividad eléctrica frecuente y granizo aislado, con tormentas de intensidad variable.\n\nRecomendaciones: evitar salir, no colocar basura en desagües, desconectar electrodomésticos si entra agua, cerrar puertas y ventanas, asegurar objetos que puedan ser arrastrados por el viento y buscar refugio inmediato en un edificio o vehículo cerrado si se está al aire libre.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SMN mantuvo la alerta amarilla por fuertes tormentas en Palpalá hasta el 26 de diciembre. Se esperan lluvias intensas, vientos de hasta 70 km/h y granizo en la zona. 🌧️⚡",
+    "copy_instagram": "⚡️ Alerta amarilla extendida para Palpalá y toda Jujuy.\n☔️ Lluvias intensas y vientos fuertes hasta el 26.\n🛑 Seguí las recomendaciones y cuidá tu hogar.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Tormentas",
+     "#AlertaAmarilla",
+     "#Clima",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145"
   }
  },
  "offset": 914302430,
@@ -17680,8 +17724,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "favor gran jujuy pronuncio travesia urbana",
-  "busca construir fuerte jujuy lista participativo peronismo tribuno",
   "comienza humahuaca jujuy recibir tribuno visitantes",
   "2026 blanca cena hoy jovenes jujuy luciran miles tribuno",
   "adolescentes derechos jujuy ninos promocion tribuno",
@@ -18079,7 +18121,9 @@
   "ano comercial jujuy malisimo sector tribuno",
   "demoradas jujuy mecheras tribuno",
   "demorado efectivos empujaba jujuy motocicleta tribuno",
-  "compras filas jujuy largas momento navidad supermercados ultimo"
+  "compras filas jujuy largas momento navidad supermercados ultimo",
+  "chicos hoy juguetes jujuy noel palpala papa pasa recorre regala",
+  "alerta dias esperan extendieron fuertes jujuy lluvias tormentas tres"
  ],
  "cola_redes": [],
  "manuales": {
