@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:2217154372660516659",
-  "url:quepasajujuy.com.ar/policiales/ilusionaron-a-un-abuelito-jujeno-con-los-viajes-de-pami-y-le-robaron-todos-sus-ahorros",
   "tag:google.com,2013:googlealerts/feed:18002443014760011296",
   "url:ayacuchoaldia.com.ar/una-camioneta-con-la-leyenda-axel-presidente-2027-fue-vista-en-jujuy",
   "tag:google.com,2013:googlealerts/feed:17507217842139785571",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:5014439405905225214",
   "url:quepasajujuy.com.ar/jujuy/2026/12/24/papa-noel-recorre-hoy-palpala-y-regala-juguetes-a-los-chicos-211636.html",
   "tag:google.com,2013:googlealerts/feed:470420614922886451",
-  "url:somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145"
+  "url:somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145",
+  "tag:google.com,2013:googlealerts/feed:12555566467168947797",
+  "url:quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17608,6 +17608,26 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/jujuy/extendieron-alerta-fuertes-tormentas-jujuy-esperan-tres-dias-lluvias-n129145"
+  },
+  "e013c7112f": {
+   "nota": {
+    "titulo": "Atención vecinos de Palpalá: seguí el recorrido de Papá Noel en vivo",
+    "bajada": "Google habilitó Santa Tracker, una página web gratuita donde se puede seguir en tiempo real el viaje de Papá Noel desde este jueves 24 de diciembre.",
+    "cuerpo": "El conteo regresivo para la Navidad ya arrancó y Papá Noel inició su tradicional gira alrededor del planeta. Según Que Pasa Jujuy, Google puso a disposición una herramienta en línea para seguir el trineo en vivo.\n\nPara verlo basta con ingresar a santatracker.google.com desde cualquier computadora, celular o tablet. No es necesario descargar ninguna aplicación ni pagar suscripciones; la página funciona directamente en el navegador.\n\nLa plataforma indica que el recorrido comenzará alrededor de las 7 a.m. del jueves 24 de diciembre, hora de Argentina, y se prolongará cerca de 25 horas, cubriendo múltiples continentes.\n\nAdemás del mapa, Santa Tracker ofrece una aldea virtual del Polo Norte con juegos, cuentos y otras actividades gratuitas, pensadas para que los niños se entretengan mientras esperan la noche de Nochebuena.",
+    "seccion": "sociedad",
+    "copy_facebook": "Papá Noel ya arrancó su vuelta mundial y podés seguirlo en vivo desde tu celular. Entrá a Santa Tracker (santatracker.google.com) y descubrí sus próximas paradas. 🎅🌍",
+    "copy_instagram": "¡Papá Noel ya está en ruta! 🎅\nSeguí su viaje en tiempo real con Santa Tracker.\nJuegos y cuentos en el Polo Norte mientras esperás.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Navidad",
+     "#SantaTracker",
+     "#Google"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html"
   }
  },
  "offset": 914302430,
@@ -17724,7 +17744,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "comienza humahuaca jujuy recibir tribuno visitantes",
   "2026 blanca cena hoy jovenes jujuy luciran miles tribuno",
   "adolescentes derechos jujuy ninos promocion tribuno",
   "diciembre el13 elecciones internas jujeno jujuy seran tribuno",
@@ -18123,7 +18142,8 @@
   "demorado efectivos empujaba jujuy motocicleta tribuno",
   "compras filas jujuy largas momento navidad supermercados ultimo",
   "chicos hoy juguetes jujuy noel palpala papa pasa recorre regala",
-  "alerta dias esperan extendieron fuertes jujuy lluvias tormentas tres"
+  "alerta dias esperan extendieron fuertes jujuy lluvias tormentas tres",
+  "cerca jujuy noel papa pasa recorrido seguir vivo"
  ],
  "cola_redes": [],
  "manuales": {
