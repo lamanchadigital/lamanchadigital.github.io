@@ -17711,28 +17711,9 @@
     "verificar": []
    },
    "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/25/palpala-cortaron-una-fiesta-clandestina-en-la-madrugada-de-navidad-211678.html"
-  },
-  "8676b6a923": {
-   "nota": {
-    "titulo": "Detuvieron a un merodeador en San José, Palpalá (Jujuy)",
-    "bajada": "Un hombre fue aprehendido por el Grupo Dinámico de Prevención del Delito alrededor de las 17 hs en las calles Huacalera y Yavi, tras intentar huir en bicicleta.",
-    "cuerpo": "El martes por la tarde, efectivos del Grupo Dinámico de Prevención del Delito realizaban recorridos en el barrio San José de Palpalá y observaron a un hombre desplazándose en bicicleta cerca de automóviles estacionados.\n\nAl intentar identificarlo, el sujeto intentó escapar y fue interceptado por los agentes.\n\nLos oficiales consultaron sus datos en el sistema CIAC y descubrieron un pedido de paradero por comparendo vigente, vinculado a causas judiciales.\n\nPor esa razón, fue trasladado a una dependencia policial y quedó a disposición de la justicia, según informó Jujuy al día.",
-    "seccion": "policiales",
-    "copy_facebook": "Un hombre fue detenido en San José, Palpalá, mientras circulaba en bicicleta y trató de huir al ver a la policía 🚲. El Grupo Dinámico de Prevención del Delito confirmó que tenía un pedido de paradero vigente. Ahora está bajo custodia judicial.",
-    "copy_instagram": "🛑 Detención en San José, Palpalá\n👮‍♂️ Policía interceptó a un hombre en bicicleta\n⚖️ Fue trasladado a la justicia\nSegún Jujuy al día",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policía",
-     "#Seguridad"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.jujuyaldia.com.ar/2026/12/24/jujuy-detuvieron-a-un-merodeador-que-era-buscado-por-la-justicia-2/"
   }
  },
- "offset": 914302437,
+ "offset": 914302447,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17833,7 +17814,7 @@
   "assets/fondos/sociedad/images (1).jpg": 10,
   "assets/fondos/sociedad/images (5).jpg": 10,
   "assets/fondos/sociedad/images (7).jpg": 10,
-  "assets/fondos/policiales/images (1).jpg": 10,
+  "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 26,
   "assets/fondos/policiales/images (2).jpg": 10,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 31,
@@ -18247,7 +18228,24 @@
   "clandestina cortaron fiesta jujuy madrugada navidad palpala pasa",
   "buscado detuvieron era jujuy justicia merodeador"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Detuvieron a un merodeador en San José, Palpalá (Jujuy)",
+   "url": "https://lamanchadigital.github.io/2026/12/25/detuvieron-a-un-merodeador-en-san-jose-palpala-jujuy-07dc.html",
+   "imagen": "/assets/placas/2026-12-25-detuvieron-a-un-merodeador-en-san-jose-palpala-jujuy-07dc.jpg",
+   "copy_facebook": "Un hombre fue detenido en San José, Palpalá, mientras circulaba en bicicleta y trató de huir al ver a la policía 🚲. El Grupo Dinámico de Prevención del Delito confirmó que tenía un pedido de paradero vigente. Ahora está bajo custodia judicial.",
+   "copy_instagram": "🛑 Detención en San José, Palpalá\n👮‍♂️ Policía interceptó a un hombre en bicicleta\n⚖️ Fue trasladado a la justicia\nSegún Jujuy al día",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policía",
+    "#Seguridad"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
