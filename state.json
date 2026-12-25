@@ -17588,29 +17588,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/jujuy/2026-12-24-11-29-0-palpala-es-un-municipio-que-puede-andar-por-si-solo"
   },
-  "09e7f13f3e": {
-   "nota": {
-    "titulo": "Jujuy: gobernador Sadir busca reelección y pide renuncias al gabinete",
-    "bajada": "El gobernador Carlos Sadir anunció su intención de postularse en 2027 y solicitó la renuncia de todo su gabinete, en medio de un conflicto con su predecesor Gerardo Morales.",
-    "cuerpo": "En la provincia de Jujuy, el gobernador Carlos Sadir confirmó que pretende presentarse a la reelección en las elecciones de 2027 y, al mismo tiempo, pidió la renuncia de todos los miembros de su gabinete, incluidos ministros, secretarios y directores. El comunicado interno les dio plazo hasta el lunes 28 de diciembre para entregar sus cargos.\n\nLa medida apunta a apartar a funcionarios vinculados estrechamente a Gerardo Morales, hermano del exgobernador, como el jefe de Gabinete Héctor \"Freddy\" Morales y el ministro de Producción Juan Carlos Abud Robles. Desde el entorno de Morales se califica la acción como un intento de Sadir de reforzar su autoridad y depurar la imagen del Ejecutivo.\n\nEl anuncio se acompañó de un video de pocos minutos en el que Sadir reiteró su compromiso con la \"autonomía política\" y prometió una gestión \"sin imposiciones\". La jugada intensifica la fractura dentro del oficialismo radical jujeño y abre la posibilidad de que se adelanten las internas partidarias para definir candidatos a gobernador y a intendencias, según informó La Gaceta.",
-    "seccion": "politica",
-    "copy_facebook": "El gobernador de Jujuy, Carlos Sadir, anunció que buscará la reelección en 2027 y solicitó la renuncia de todo su gabinete. La medida intensifica el enfrentamiento con su predecesor Gerardo Morales. 🚀🤝",
-    "copy_instagram": "📢 Sadir quiere volver a ser gobernador en 2027.\n🛑 Pide dimisiones a todo su gabinete.\n⚔️ La disputa con Gerardo Morales se intensifica.\n#Jujuy",
-    "hashtags": [
-     "#Jujuy",
-     "#CarlosSadir",
-     "#GerardoMorales",
-     "#Política",
-     "#LaManchaDigital",
-     "#Elecciones2027"
-    ],
-    "verificar": [
-     "Confirmar si la fecha límite para presentar renuncias es el lunes 28 de diciembre",
-     "Verificar la fecha exacta de difusión del video anunciando la reelección"
-    ]
-   },
-   "fuente": "https://www.lagaceta.com.ar/nota/1168416/politica/carlos-sadir-anuncio-deseo-ir-reeleccion-jujuy-desafio-gerardo-morales.html"
-  },
   "513809efbc": {
    "nota": {
     "titulo": "Altos Hornos Zapla vuelve al Federal A tras siete años, Jujuy",
@@ -17634,25 +17611,6 @@
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/24/debuto-en-un-river-boca-y-ahora-fue-parte-del-historico-ascenso-de-zap-211632.html"
   },
-  "db66c3e6b8": {
-   "nota": {
-    "titulo": "Jujuy: la NASA captura el cúmulo “Árbol de Navidad” a 2.500 años luz",
-    "bajada": "Una imagen del espacio muestra al cúmulo NGC 2264 con forma de árbol festivo, difundida por la NASA.",
-    "cuerpo": "Desde la provincia de Jujuy, El Tribuno de Jujuy informa que la NASA ha publicado una fotografía de un cúmulo estelar situado a 2.500 años luz de la Tierra, que recuerda a un árbol de Navidad iluminado.\n\nEl conjunto, conocido como NGC 2264 o “Cúmulo del Árbol de Navidad”, combina estrellas jóvenes de entre uno y cinco millones de años y nubes de gas que forman ramas verdes. La imagen se construyó con datos de rayos X del observatorio Chandra, ópticos del telescopio WIYN y el proyecto Two Micron All Sky Survey, y fue rotada 160 grados para resaltar su forma navideña.",
-    "seccion": "cultura",
-    "copy_facebook": "La NASA difundió una foto del cúmulo NGC 2264, que parece un árbol de Navidad en el espacio 🌌🎄. La imagen combina datos de varios observatorios y destaca por su brillo festivo.",
-    "copy_instagram": "NASA revela el “árbol de Navidad” cósmico 🌟\nNGC 2264 a 2.500 años luz\nEstrellas jóvenes y nubes verdes forman su forma única 🎄",
-    "hashtags": [
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#NASA",
-     "#Astronomía",
-     "#CúmuloEstelar"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-24-16-19-0-la-nasa-capto-un-arbol-de-navidad-entre-las-estrellas"
-  },
   "706f63cf66": {
    "nota": {
     "titulo": "San Salvador de Jujuy: cómo prevenir intoxicaciones en mayores estas fiestas",
@@ -17674,7 +17632,7 @@
    "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-24-9-16-0-fiestas-seguras-como-prevenir-intoxicaciones-en-personas-mayores"
   }
  },
- "offset": 914302453,
+ "offset": 914302457,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17740,7 +17698,7 @@
   "assets/fondos/policiales/policía7.jpg": 11,
   "assets/fondos/cultura/cultura4.jpg": 3,
   "assets/fondos/policiales/policía.jpg": 3,
-  "assets/fondos/politica/politica1.jpg": 5,
+  "assets/fondos/politica/politica1.jpg": 6,
   "assets/fondos/sociedad/calle2.jpg": 2,
   "assets/fondos/sociedad/escuela.jpg": 10,
   "assets/fondos/politica/politica2.jpg": 6,
@@ -17784,7 +17742,7 @@
   "assets/fondos/policiales/images (6).jpg": 11,
   "assets/fondos/cultura/images (4).jpg": 3,
   "assets/fondos/cultura/images (3).jpg": 3,
-  "assets/fondos/cultura/images (2).jpg": 3,
+  "assets/fondos/cultura/images (2).jpg": 4,
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
@@ -18189,7 +18147,41 @@
   "chi comerciantes jujuy noel palpala papa pasa regalos sumaron",
   "furiosos jujenos jujuy navidad pasa pasaron pirotecnia proteccionistas pura"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy: gobernador Sadir busca reelección y pide renuncias al gabinete",
+   "url": "https://lamanchadigital.github.io/2026/12/25/jujuy-gobernador-sadir-busca-reeleccion-y-pide-renuncias-al-602a.html",
+   "imagen": "/assets/placas/2026-12-25-jujuy-gobernador-sadir-busca-reeleccion-y-pide-renuncias-al-602a.jpg",
+   "copy_facebook": "El gobernador de Jujuy, Carlos Sadir, anunció que buscará la reelección en 2027 y solicitó la renuncia de todo su gabinete. La medida intensifica el enfrentamiento con su predecesor Gerardo Morales. 🚀🤝",
+   "copy_instagram": "📢 Sadir quiere volver a ser gobernador en 2027.\n🛑 Pide dimisiones a todo su gabinete.\n⚔️ La disputa con Gerardo Morales se intensifica.\n#Jujuy",
+   "hashtags": [
+    "#Jujuy",
+    "#CarlosSadir",
+    "#GerardoMorales",
+    "#Política",
+    "#LaManchaDigital",
+    "#Elecciones2027"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Jujuy: la NASA captura el cúmulo “Árbol de Navidad” a 2.500 años luz",
+   "url": "https://lamanchadigital.github.io/2026/12/25/jujuy-la-nasa-captura-el-cumulo-arbol-de-navidad-a-2-500-ano-3fc1.html",
+   "imagen": "/assets/placas/2026-12-25-jujuy-la-nasa-captura-el-cumulo-arbol-de-navidad-a-2-500-ano-3fc1.jpg",
+   "copy_facebook": "La NASA difundió una foto del cúmulo NGC 2264, que parece un árbol de Navidad en el espacio 🌌🎄. La imagen combina datos de varios observatorios y destaca por su brillo festivo.",
+   "copy_instagram": "NASA revela el “árbol de Navidad” cósmico 🌟\nNGC 2264 a 2.500 años luz\nEstrellas jóvenes y nubes verdes forman su forma única 🎄",
+   "hashtags": [
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#NASA",
+    "#Astronomía",
+    "#CúmuloEstelar"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
