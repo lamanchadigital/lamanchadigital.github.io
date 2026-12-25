@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:16676280732872019946",
-  "url:jujuyaldia.com.ar/2026/11/03/jujuy-enganaron-a-un-jubilado-con-un-falso-beneficio-del-pami-y-le-robaron-990-mil",
-  "tag:google.com,2013:googlealerts/feed:9704022122750868100",
-  "url:jujuyalmomento.com/insolito/insolito-palpala-desarmo-el-ingreso-una-casa-y-fue-visto-cargando-la-puerta-cuestas-n209446/amp",
   "tag:google.com,2013:googlealerts/feed:7515158637139713611",
   "url:jujuyalmomento.com/palpala/palpala-le-robaron-la-moto-del-patio-una-amiga-y-la-recupero-el-dato-los-vecinos-n209475",
   "tag:google.com,2013:googlealerts/feed:1435447625910931866",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:8728188183350516725",
   "url:eltribunodejujuy.com/vida-y-tendencia/2026-12-24-9-16-0-fiestas-seguras-como-prevenir-intoxicaciones-en-personas-mayores",
   "tag:google.com,2013:googlealerts/feed:4701022213560462228",
-  "url:eltribunodejujuy.com/nacionales/2026-12-24-9-8-0-jubilados-cuanto-cobraran-en-enero-con-el-bono-incluido"
+  "url:eltribunodejujuy.com/nacionales/2026-12-24-9-8-0-jubilados-cuanto-cobraran-en-enero-con-el-bono-incluido",
+  "tag:google.com,2013:googlealerts/feed:11411960470375021251",
+  "url:quepasajujuy.com.ar/policiales/2026/12/25/palpala-cortaron-una-fiesta-clandestina-en-la-madrugada-de-navidad-211678.html",
+  "tag:google.com,2013:googlealerts/feed:17044369112253162060",
+  "url:jujuyaldia.com.ar/2026/12/24/jujuy-detuvieron-a-un-merodeador-que-era-buscado-por-la-justicia-2"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17691,6 +17691,45 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-24-9-8-0-jubilados-cuanto-cobraran-en-enero-con-el-bono-incluido"
+  },
+  "6739ac3f73": {
+   "nota": {
+    "titulo": "Palpalá: la policía detuvo una fiesta clandestina en la madrugada de Navidad",
+    "bajada": "La Policía de la Unidad Regional 8 cerró un local bailable sin habilitación en el barrio Antártida Argentina alrededor de las 4 a.m. del viernes 25 de diciembre.",
+    "cuerpo": "Según Que Pasa Jujuy, en la madrugada del viernes 25 de diciembre, alrededor de las 4 a.m., efectivos del Área Contravencional de la Unidad Regional 8 intervinieron en un local bailable del barrio Antártida Argentina que funcionaba sin habilitación.\n\nLos policías constataron la venta de entradas y de bebidas alcohólicas en el establecimiento, por lo que levantaron el acta de infracción correspondiente y ordenaron la suspensión del evento.\n\nEl operativo forma parte de los dos registros policiales comunicados en las últimas horas; el otro tuvo lugar el jueves 24 en el barrio San José, donde un hombre fue detenido por un comparendo vigente. La ciudadanía puede denunciar cualquier evento sin autorización llamando al 911.",
+    "seccion": "policiales",
+    "copy_facebook": "La policía de Palpalá puso fin a una fiesta clandestina en la madrugada de Navidad. El local del barrio Antártida Argentina operaba sin autorización y vendía alcohol. 🚔👮‍♂️",
+    "copy_instagram": "🔍 La policía cerró una fiesta sin habilitación en Palpalá.\n⏰ El operativo se dio a las 4 a.m. del 25/12.\n🍹 Se vendían bebidas alcohólicas sin permiso.\n📞 Recordá llamar al 911 ante sospechas.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#FiestaClandestina",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/25/palpala-cortaron-una-fiesta-clandestina-en-la-madrugada-de-navidad-211678.html"
+  },
+  "8676b6a923": {
+   "nota": {
+    "titulo": "Detuvieron a un merodeador en San José, Palpalá (Jujuy)",
+    "bajada": "Un hombre fue aprehendido por el Grupo Dinámico de Prevención del Delito alrededor de las 17 hs en las calles Huacalera y Yavi, tras intentar huir en bicicleta.",
+    "cuerpo": "El martes por la tarde, efectivos del Grupo Dinámico de Prevención del Delito realizaban recorridos en el barrio San José de Palpalá y observaron a un hombre desplazándose en bicicleta cerca de automóviles estacionados.\n\nAl intentar identificarlo, el sujeto intentó escapar y fue interceptado por los agentes.\n\nLos oficiales consultaron sus datos en el sistema CIAC y descubrieron un pedido de paradero por comparendo vigente, vinculado a causas judiciales.\n\nPor esa razón, fue trasladado a una dependencia policial y quedó a disposición de la justicia, según informó Jujuy al día.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre fue detenido en San José, Palpalá, mientras circulaba en bicicleta y trató de huir al ver a la policía 🚲. El Grupo Dinámico de Prevención del Delito confirmó que tenía un pedido de paradero vigente. Ahora está bajo custodia judicial.",
+    "copy_instagram": "🛑 Detención en San José, Palpalá\n👮‍♂️ Policía interceptó a un hombre en bicicleta\n⚖️ Fue trasladado a la justicia\nSegún Jujuy al día",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/24/jujuy-detuvieron-a-un-merodeador-que-era-buscado-por-la-justicia-2/"
   }
  },
  "offset": 914302437,
@@ -17807,8 +17846,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "dedo dias dos industria jujuy pasa perdio puesto trabajador zapla",
-  "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
   "400 adaptado cierre deporte deportistas liga noticias palpala",
   "ampliar busca consolidar empleo generacion industrias productiva recuperacion zapla",
   "cierre deportiva horas inclusion jujuy liga palpala provincial sede",
@@ -18206,7 +18243,9 @@
   "ahora ascenso boca debuto historico jujuy parte pasa river zap",
   "arbol capto estrellas jujuy nasa navidad tribuno",
   "fiestas intoxicaciones jujuy mayores personas prevenir seguras tribuno",
-  "bono cobraran cuanto enero incluido jubilados jujuy tribuno"
+  "bono cobraran cuanto enero incluido jubilados jujuy tribuno",
+  "clandestina cortaron fiesta jujuy madrugada navidad palpala pasa",
+  "buscado detuvieron era jujuy justicia merodeador"
  ],
  "cola_redes": [],
  "manuales": {
