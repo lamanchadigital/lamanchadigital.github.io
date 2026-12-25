@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17507217842139785571",
-  "url:las24horasdejujuy.com.ar/rio-blanco-celebro-su-fiesta-patronal-con-la-declaracion-del-santuario-como-patrimonio-historico-cultural",
-  "tag:google.com,2013:googlealerts/feed:17243392888015396708",
-  "url:jujuyalmomento.com/palpala/palpala-lo-acuso-estar-su-pareja-lo-ataco-un-hierro-y-le-destrozo-el-auto-n209422",
-  "tag:google.com,2013:googlealerts/feed:12640033321181289239",
-  "url:jujuyalmomento.com/palpala/palpala-jubilado-fue-victima-una-estafa-virtual-casi-un-millon-pesos-n209325",
-  "tag:google.com,2013:googlealerts/feed:2495517630921033650",
-  "url:jujuyalmomento.com/comedores/comedores-jubilados-estricto-control-pami-cruda-realidad-jujuy-n209243",
-  "tag:google.com,2013:googlealerts/feed:3759276460287047464",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-3-0-0-0-ruben-eduardo-rivarola-es-un-intendente-muy-experimentado",
-  "tag:google.com,2013:googlealerts/feed:11388517523400207945",
-  "url:jujuyalmomento.com/feria/feriantes-palpala-expusieron-su-malestar-el-rechazo-la-reduccion-tasas-n209452/amp",
   "tag:google.com,2013:googlealerts/feed:16676280732872019946",
   "url:jujuyaldia.com.ar/2026/11/03/jujuy-enganaron-a-un-jubilado-con-un-falso-beneficio-del-pami-y-le-robaron-990-mil",
   "tag:google.com,2013:googlealerts/feed:9704022122750868100",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:12555566467168947797",
   "url:quepasajujuy.com.ar/sociedad/2026/12/24/papa-noel-ya-esta-cerca-como-seguir-su-recorrido-en-vivo-211639.html",
   "tag:google.com,2013:googlealerts/feed:3708665508284192549",
-  "url:quepasajujuy.com.ar/jujuy/2026/12/24/nochebuena-solidaria-en-jujuy-entregaron-300-bandejas-de-comida-y-mercaderia-en-palpala-211664.html"
+  "url:quepasajujuy.com.ar/jujuy/2026/12/24/nochebuena-solidaria-en-jujuy-entregaron-300-bandejas-de-comida-y-mercaderia-en-palpala-211664.html",
+  "tag:google.com,2013:googlealerts/feed:9626008692431927338",
+  "url:eltribunodejujuy.com/jujuy/2026-12-24-11-29-0-palpala-es-un-municipio-que-puede-andar-por-si-solo",
+  "tag:google.com,2013:googlealerts/feed:14654118832630479769",
+  "url:lagaceta.com.ar/nota/1168416/politica/carlos-sadir-anuncio-deseo-ir-reeleccion-jujuy-desafio-gerardo-morales.html",
+  "tag:google.com,2013:googlealerts/feed:11738585154059751851",
+  "url:quepasajujuy.com.ar/deportes/2026/12/24/debuto-en-un-river-boca-y-ahora-fue-parte-del-historico-ascenso-de-zap-211632.html",
+  "tag:google.com,2013:googlealerts/feed:8806909823324977657",
+  "url:eltribunodejujuy.com/vida-y-tendencia/2026-12-24-16-19-0-la-nasa-capto-un-arbol-de-navidad-entre-las-estrellas",
+  "tag:google.com,2013:googlealerts/feed:8728188183350516725",
+  "url:eltribunodejujuy.com/vida-y-tendencia/2026-12-24-9-16-0-fiestas-seguras-como-prevenir-intoxicaciones-en-personas-mayores",
+  "tag:google.com,2013:googlealerts/feed:4701022213560462228",
+  "url:eltribunodejujuy.com/nacionales/2026-12-24-9-8-0-jubilados-cuanto-cobraran-en-enero-con-el-bono-incluido"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17564,6 +17564,133 @@
     ]
    },
    "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/24/papa-noel-recorre-hoy-palpala-y-regala-juguetes-a-los-chicos-211636.html"
+  },
+  "4aa6986dac": {
+   "nota": {
+    "titulo": "Palpalá, Jujuy: municipio con finanzas sólidas y creciente demanda social",
+    "bajada": "El intendente Rubén Eduardo Rivarola resaltó la estabilidad económica de la comuna y, al mismo tiempo, la profundización de la crisis social que afecta a sus vecinos.",
+    "cuerpo": "El intendente Rubén Eduardo Rivarola realizó hoy un balance de gestión en la que destacó la solidez financiera de Palpalá, calificando al municipio como capaz de “andar por sí solo”, según El Tribuno de Jujuy.\n\nEn el ámbito administrativo, la comuna avanzó en infraestructura, aunque la obra de la calle Pellegrini y Susques se retrasó por lluvias intensas que impidieron iniciar los trabajos en los plazos previstos.\n\nParalelamente, la demanda de asistencia social creció: durante la Nochebuena se entregaron entre cien y mil bandejas de comida y la escuela de formación profesional recibió casi 350 inscripciones, duplicando la participación de la última feria navideña.\n\nRivarola criticó la visión del gobierno nacional sobre la situación económica, recordó que el desempleo oficial es de 2,3 % y anunció planes para 2027 que incluyen convocar cooperativas, invertir en el parque industrial y mantener la ayuda diaria a 180 adultos mayores y a casi 460 familias en situación de urgencia.",
+    "seccion": "sociedad",
+    "copy_facebook": "El intendente Rubén Rivarola resaltó la estabilidad financiera de Palpalá, pero advirtió que la crisis social sigue en aumento. Se entregaron cientos de bandejas de comida y la demanda de capacitación se duplicó. 🍽️📚",
+    "copy_instagram": "✅ Palpalá muestra finanzas fuertes, pero la necesidad social crece.\n🔧 Obras retrasadas por la lluvia, mientras la gente busca empleo y asistencia.\n🤝 El municipio seguirá apoyando a adultos mayores y familias vulnerables.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#EconomíaLocal",
+     "#Solidaridad",
+     "#Emprendimientos"
+    ],
+    "verificar": [
+     "Rango amplio de bandejas de comida entregadas (entre cien y mil) necesita precisar número exacto",
+     "Cifras de matriculados en la escuela de formación profesional (80‑150 vs 350) requieren confirmar"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/jujuy/2026-12-24-11-29-0-palpala-es-un-municipio-que-puede-andar-por-si-solo"
+  },
+  "09e7f13f3e": {
+   "nota": {
+    "titulo": "Jujuy: gobernador Sadir busca reelección y pide renuncias al gabinete",
+    "bajada": "El gobernador Carlos Sadir anunció su intención de postularse en 2027 y solicitó la renuncia de todo su gabinete, en medio de un conflicto con su predecesor Gerardo Morales.",
+    "cuerpo": "En la provincia de Jujuy, el gobernador Carlos Sadir confirmó que pretende presentarse a la reelección en las elecciones de 2027 y, al mismo tiempo, pidió la renuncia de todos los miembros de su gabinete, incluidos ministros, secretarios y directores. El comunicado interno les dio plazo hasta el lunes 28 de diciembre para entregar sus cargos.\n\nLa medida apunta a apartar a funcionarios vinculados estrechamente a Gerardo Morales, hermano del exgobernador, como el jefe de Gabinete Héctor \"Freddy\" Morales y el ministro de Producción Juan Carlos Abud Robles. Desde el entorno de Morales se califica la acción como un intento de Sadir de reforzar su autoridad y depurar la imagen del Ejecutivo.\n\nEl anuncio se acompañó de un video de pocos minutos en el que Sadir reiteró su compromiso con la \"autonomía política\" y prometió una gestión \"sin imposiciones\". La jugada intensifica la fractura dentro del oficialismo radical jujeño y abre la posibilidad de que se adelanten las internas partidarias para definir candidatos a gobernador y a intendencias, según informó La Gaceta.",
+    "seccion": "politica",
+    "copy_facebook": "El gobernador de Jujuy, Carlos Sadir, anunció que buscará la reelección en 2027 y solicitó la renuncia de todo su gabinete. La medida intensifica el enfrentamiento con su predecesor Gerardo Morales. 🚀🤝",
+    "copy_instagram": "📢 Sadir quiere volver a ser gobernador en 2027.\n🛑 Pide dimisiones a todo su gabinete.\n⚔️ La disputa con Gerardo Morales se intensifica.\n#Jujuy",
+    "hashtags": [
+     "#Jujuy",
+     "#CarlosSadir",
+     "#GerardoMorales",
+     "#Política",
+     "#LaManchaDigital",
+     "#Elecciones2027"
+    ],
+    "verificar": [
+     "Confirmar si la fecha límite para presentar renuncias es el lunes 28 de diciembre",
+     "Verificar la fecha exacta de difusión del video anunciando la reelección"
+    ]
+   },
+   "fuente": "https://www.lagaceta.com.ar/nota/1168416/politica/carlos-sadir-anuncio-deseo-ir-reeleccion-jujuy-desafio-gerardo-morales.html"
+  },
+  "513809efbc": {
+   "nota": {
+    "titulo": "Altos Hornos Zapla vuelve al Federal A tras siete años, Jujuy",
+    "bajada": "El club de la zona sur de la provincia de Jujuy ascendió al Federal A luego de siete temporadas en categoría inferior.",
+    "cuerpo": "En la zona sur de la provincia de Jujuy, Altos Hornos Zapla consiguió el ascenso al Federal A, logrando uno de los objetivos más importantes de su historia reciente tras siete años fuera de esa categoría.\n\nEl plantel contó con la participación del delantero Daniel Lucero, de 24 años, quien había debutado en Primera División con River Plate en un Superclásico contra Boca Juniors y, tras pasar por varios equipos, se sumó a Zapla en agosto de 2026, disputando diez partidos en la campaña que culminó con la victoria 2‑0 frente a Villa Cubas.\n\nCon el ascenso, Zapla disputará el Federal A en 2027, compartiendo la categoría con otros equipos que lograron el mismo objetivo, como Huracán de Ingeniero White, Pacífico de General Alvear y Juventud Unida de Gualeguaychú.",
+    "seccion": "deportes",
+    "copy_facebook": "Altos Hornos Zapla ascendió al Federal A después de siete años en la categoría inferior. El equipo contó con Daniel Lucero, quien debutó en un Superclásico con River. 🚀⚽",
+    "copy_instagram": "🔝 Altos Hornos Zapla vuelve al Federal A\n🏆 Después de 7 años fuera, el club de Jujuy celebra el ascenso\n⚽ Daniel Lucero, ex River, fue parte del plantel\n¡Vamos, Merengue!",
+    "hashtags": [
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#Ascenso"
+    ],
+    "verificar": [
+     "Verificar la ubicación exacta de Altos Hornos Zapla dentro de Jujuy",
+     "Confirmar el número exacto de partidos jugados por Daniel Lucero en Zapla"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/24/debuto-en-un-river-boca-y-ahora-fue-parte-del-historico-ascenso-de-zap-211632.html"
+  },
+  "db66c3e6b8": {
+   "nota": {
+    "titulo": "Jujuy: la NASA captura el cúmulo “Árbol de Navidad” a 2.500 años luz",
+    "bajada": "Una imagen del espacio muestra al cúmulo NGC 2264 con forma de árbol festivo, difundida por la NASA.",
+    "cuerpo": "Desde la provincia de Jujuy, El Tribuno de Jujuy informa que la NASA ha publicado una fotografía de un cúmulo estelar situado a 2.500 años luz de la Tierra, que recuerda a un árbol de Navidad iluminado.\n\nEl conjunto, conocido como NGC 2264 o “Cúmulo del Árbol de Navidad”, combina estrellas jóvenes de entre uno y cinco millones de años y nubes de gas que forman ramas verdes. La imagen se construyó con datos de rayos X del observatorio Chandra, ópticos del telescopio WIYN y el proyecto Two Micron All Sky Survey, y fue rotada 160 grados para resaltar su forma navideña.",
+    "seccion": "cultura",
+    "copy_facebook": "La NASA difundió una foto del cúmulo NGC 2264, que parece un árbol de Navidad en el espacio 🌌🎄. La imagen combina datos de varios observatorios y destaca por su brillo festivo.",
+    "copy_instagram": "NASA revela el “árbol de Navidad” cósmico 🌟\nNGC 2264 a 2.500 años luz\nEstrellas jóvenes y nubes verdes forman su forma única 🎄",
+    "hashtags": [
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#NASA",
+     "#Astronomía",
+     "#CúmuloEstelar"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-24-16-19-0-la-nasa-capto-un-arbol-de-navidad-entre-las-estrellas"
+  },
+  "706f63cf66": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: cómo prevenir intoxicaciones en mayores estas fiestas",
+    "bajada": "Especialistas advierten sobre la deshidratación y recomiendan una hidratación adecuada y una alimentación equilibrada para los mayores durante la Navidad y Año Nuevo.",
+    "cuerpo": "En la capital jujeña, San Salvador de Jujuy, el director de la carrera de Medicina de la UAI Rosario, Jorge Kilstein, y la licenciada en Nutrición Gabriela Pérez, dieron pautas para evitar intoxicaciones y deshidratación en personas mayores durante las celebraciones navideñas.\n\nRecomiendan que los mayores ingieran entre 1,5 y 2 litros de líquido al día, ofreciendo sopas, caldos y agua a mano, sin esperar a la sensación de sed. Además, sugieren priorizar frutas, verduras y preparaciones caseras, moderar bebidas azucaradas y adaptar texturas cuando haya dificultades para masticar o tragar.\n\nMercedes Burgos, nutricionista del Hospital de Clínicas de la UBA, aconseja planificar el menú, mantener las comidas habituales y conservar los alimentos perecederos a 4 °C o menos para prevenir infecciones alimentarias. También alerta que la deshidratación en los ancianos puede manifestarse como confusión o caídas, sobre todo en pacientes con enfermedades crónicas o que toman diuréticos.",
+    "seccion": "sociedad",
+    "copy_facebook": "En San Salvador de Jujuy, expertos recuerdan la importancia de hidratar a los mayores durante las fiestas 🎄💧. Consumir 1,5‑2 L de líquidos y evitar excesos de alimentos procesados ayuda a prevenir confusión y caídas.",
+    "copy_instagram": "👵💧 Hidratación esencial en Navidad y Año Nuevo.\nOfrece sopas, caldos y agua a mano.\nPlanifica el menú y cuida la conservación de carnes.",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Navidad",
+     "#AñoNuevo",
+     "#Salud",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-24-9-16-0-fiestas-seguras-como-prevenir-intoxicaciones-en-personas-mayores"
+  },
+  "4e7019c667": {
+   "nota": {
+    "titulo": "Jujuy: jubilados recibirán bono de $70.000 en enero 2027",
+    "bajada": "A partir de enero, la ANSES aumentará un 1,52 % las jubilaciones y otorgará un bono de hasta $70.000 a los beneficiarios con ingresos más bajos.",
+    "cuerpo": "En la provincia de Jujuy, la Administración Nacional de la Seguridad Social (ANSES) anunció que en enero de 2027 aplicará un aumento del 1,52 % a las jubilaciones, pensiones y asignaciones, de acuerdo con la fórmula de movilidad establecida por el Decreto 274/2024.\n\nAdemás, el Decreto 1524/2026 dispone un bono extraordinario de hasta $70.000 para los beneficiarios cuyos ingresos previsionales sean iguales o inferiores al haber mínimo garantizado. Así, la jubilación mínima pasará de $460.694,41 a $530.694,41 pesos con el bono completo.\n\nLas demás prestaciones también se actualizarán; la PUAM quedará en $368.555,53 (o $438.555,53 con bono) y las pensiones no contributivas en $322.486,09 (o $392.486,09 con bono). El bono no será remunerativo ni sufrirá descuentos.",
+    "seccion": "economia",
+    "copy_facebook": "La ANSES incrementará 1,52 % las jubilaciones en enero y añadirá un bono de hasta $70.000 para los ingresos más bajos. La jubilación mínima llegará a $530.694,41 con el refuerzo. 📈💰",
+    "copy_instagram": "🚀 En enero 2027 la ANSES sube 1,52 % las jubilaciones.\n💸 Bono extra de $70.000 para quienes perciben la mínima.\nJubilación mínima será $530.694,41 con el bono.\n#Jujuy #Jubilados #LaManchaDigital",
+    "hashtags": [
+     "#Jujuy",
+     "#Jubilados",
+     "#ANSES",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-24-9-8-0-jubilados-cuanto-cobraran-en-enero-con-el-bono-incluido"
   }
  },
  "offset": 914302437,
@@ -17680,12 +17807,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "adolescentes derechos jujuy ninos promocion tribuno",
-  "diciembre el13 elecciones internas jujeno jujuy seran tribuno",
-  "cabeza discutio disparo hermano joven",
-  "blancos directora educacion exigen jujuy momento reclamo restitucion",
-  "barbara barrio dia honra jujuy momento palpala patrona santa",
-  "chin combate copa destreza jornada jujuy momento puro vuelve wan",
   "dedo dias dos industria jujuy pasa perdio puesto trabajador zapla",
   "2027 argentino consejo crucero evalua guarani interior invitaciones torneo",
   "400 adaptado cierre deporte deportistas liga noticias palpala",
@@ -18079,7 +18200,13 @@
   "chicos hoy juguetes jujuy noel palpala papa pasa recorre regala",
   "alerta dias esperan extendieron fuertes jujuy lluvias tormentas tres",
   "cerca jujuy noel papa pasa recorrido seguir vivo",
-  "300 bandejas comida entregaron jujuy mercaderia nochebuena palpala solidaria"
+  "300 bandejas comida entregaron jujuy mercaderia nochebuena palpala solidaria",
+  "andar jujuy municipio palpala puede solo tribuno",
+  "anuncio carlos desafio deseo gerardo jujuy morales reeleccion sadir",
+  "ahora ascenso boca debuto historico jujuy parte pasa river zap",
+  "arbol capto estrellas jujuy nasa navidad tribuno",
+  "fiestas intoxicaciones jujuy mayores personas prevenir seguras tribuno",
+  "bono cobraran cuanto enero incluido jubilados jujuy tribuno"
  ],
  "cola_redes": [],
  "manuales": {
