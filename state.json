@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:7515158637139713611",
-  "url:jujuyalmomento.com/palpala/palpala-le-robaron-la-moto-del-patio-una-amiga-y-la-recupero-el-dato-los-vecinos-n209475",
-  "tag:google.com,2013:googlealerts/feed:1435447625910931866",
-  "url:jujuyalmomento.com/palpala/palpala-vivio-una-historica-jornada-automovilismo-un-circuito-callejero-n209470/amp",
-  "tag:google.com,2013:googlealerts/feed:16136151196462650716",
-  "url:diariojujuy.com.ar/index.php/locales/item/32878-jujuy-supero-operativos-de-ablacion-realizados-en-2025",
   "tag:google.com,2013:googlealerts/feed:5913901173231476267",
   "url:eltribunodejujuy.com/municipios/2026-11-3-7-41-0-homenaje-en-humahuaca",
   "tag:google.com,2013:googlealerts/feed:8932078751085016347",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:11411960470375021251",
   "url:quepasajujuy.com.ar/policiales/2026/12/25/palpala-cortaron-una-fiesta-clandestina-en-la-madrugada-de-navidad-211678.html",
   "tag:google.com,2013:googlealerts/feed:17044369112253162060",
-  "url:jujuyaldia.com.ar/2026/12/24/jujuy-detuvieron-a-un-merodeador-que-era-buscado-por-la-justicia-2"
+  "url:jujuyaldia.com.ar/2026/12/24/jujuy-detuvieron-a-un-merodeador-que-era-buscado-por-la-justicia-2",
+  "tag:google.com,2013:googlealerts/feed:9488811564180115097",
+  "url:las24horasdejujuy.com.ar/palpala-demoraron-a-un-hombre-con-pedido-judicial-y-desarticularon-una-fiesta-clandestina",
+  "tag:google.com,2013:googlealerts/feed:17800595204350342058",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/25/papa-noel-en-palpala-comerciantes-se-sumaron-con-regalos-para-los-chi-211674.html",
+  "tag:google.com,2013:googlealerts/feed:3364076867550262191",
+  "url:quepasajujuy.com.ar/jujuy/2026/12/25/pirotecnia-en-palpala-piden-mas-controles-para-ano-nuevo-211670.html"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17711,6 +17711,72 @@
     "verificar": []
    },
    "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/25/palpala-cortaron-una-fiesta-clandestina-en-la-madrugada-de-navidad-211678.html"
+  },
+  "70d3ed69f8": {
+   "nota": {
+    "titulo": "Palpalá: detuvieron a un hombre con orden judicial y clausuraron una fiesta clandestina",
+    "bajada": "Durante operativos de prevención, la policía detuvo a una persona con pedido judicial por amenazas agravadas y cerró una fiesta sin habilitación en el barrio Antártida Argentina.",
+    "cuerpo": "En el marco de los operativos de prevención de la Policía de la Provincia en Palpalá, la Unidad Regional 8 realizó dos procedimientos distintos.\n\nEl jueves en la mañana, efectivos del Grupo Dinámico patrullaban las calles Yavi y Huacalera, barrio San José, y al avistar a un hombre que intentó evadirlos, lo detuvieron. Las verificaciones confirmaron que tenía un pedido activo de comparendo judicial vinculado a una causa por amenazas agravadas con armas.\n\nEn la madrugada del viernes, alrededor de las 4 hs, el Área Contravencional de la misma unidad acudió a un local bailable en la calle Bahía Esperanza 2058, barrio Antártida Argentina, donde se llevaba a cabo una fiesta sin habilitación. Los agentes constataron la venta de bebidas alcohólicas y la ausencia de permiso.\n\nAnte esas irregularidades se levantó acta de infracción y se ordenó el cese inmediato del evento. La medida busca prevenir riesgos y reforzar la normativa de convivencia.\n\nLa información proviene de Las 24 Horas de Jujuy.",
+    "seccion": "policiales",
+    "copy_facebook": "La Policía de la Provincia detuvo a un hombre con orden judicial por amenazas agravadas en el barrio San José. Asimismo, cerró una fiesta clandestina en Antártida Argentina, donde se vendían bebidas sin habilitación. 🚔🔒",
+    "copy_instagram": "👮‍♂️ Operativos en Palpalá: detención y cierre de fiesta.\n👥 Hombre con pedido judicial interceptado en San José.\n🎉 Evento nocturno sin habilitación clausurado en Antártida.\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad",
+     "#AntártidaArgentina"
+    ],
+    "verificar": [
+     "Identidad y edad del detenido",
+     "Número de comparendo judicial",
+     "Cantidad de asistentes y duración exacta de la fiesta"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-demoraron-a-un-hombre-con-pedido-judicial-y-desarticularon-una-fiesta-clandestina/"
+  },
+  "05d619e063": {
+   "nota": {
+    "titulo": "Papá Noel en Palpalá: comerciantes entregan regalos a los niños",
+    "bajada": "Los comerciantes de la ciudad se sumaron al recorrido de Papá Noel entregando golosinas y juguetes a los niños, con el apoyo de la Municipalidad y la Policía.",
+    "cuerpo": "Papá Noel recorrió las calles de Palpalá en la víspera de Navidad, llevando una camioneta cargada de juguetes para los niños de la localidad.\n\nA medida que avanzaba, varios comerciantes salieron de sus locales con golosinas y regalitos, ofreciendo su ayuda de forma espontánea y colaborando en la carga de la camioneta para que llegara a todos.\n\nLa Municipalidad de Palpalá acompañó la iniciativa con personal de Tránsito, mientras que la Unidad Regional N.º 8 de la Policía estuvo presente para garantizar la seguridad del recorrido.\n\nEl gesto solidario de los comerciantes y el acompañamiento institucional generaron sonrisas y reforzaron el sentido de comunidad en la ciudad.",
+    "seccion": "sociedad",
+    "copy_facebook": "Papá Noel recorrió Palpalá y los comerciantes entregaron golosinas y juguetes a los niños 🎁. La Municipalidad y la Policía aseguraron un recorrido seguro para todos.",
+    "copy_instagram": "🎅 Papá Noel recorre Palpalá y entrega alegría.\nLos comerciantes suman regalos y golosinas.\nMunicipalidad y Policía acompañan la jornada.\n¡Gracias a la comunidad por una Navidad solidaria!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Navidad",
+     "#Comerciantes",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/25/papa-noel-en-palpala-comerciantes-se-sumaron-con-regalos-para-los-chi-211674.html"
+  },
+  "4f3bd6ebdd": {
+   "nota": {
+    "titulo": "Palpalá: proteccionistas piden más controles de pirotecnia para Año Nuevo",
+    "bajada": "Según la protectora independiente de Palpalá, la noche de Navidad se vivió con un intenso uso de fuegos artificiales pese a la ordenanza municipal, y se solicita mayor empatía y controles para el 31 de diciembre.",
+    "cuerpo": "La pirotecnia volvió a sentirse con fuerza en la noche de Navidad en Palpalá, y la protectora independiente de la ciudad, liderada por Elizabeth Gutiérrez, señaló que la cantidad de fuegos artificiales superó lo esperado a pesar de la ordenanza vigente.\n\nGutiérrez advirtió que los estruendos afectan a los animales y a personas sensibles al ruido, como niños, adultos con trastorno del espectro autista, bebés y adultos mayores.\n\nDesde la protectora se solicita que se intensifiquen los controles y se refuercen las campañas de difusión para que la ordenanza se cumpla el 31 de diciembre, pidiendo mayor empatía de cara al Año Nuevo.\n\nSe ofrecieron recomendaciones para cuidar a mascotas esa noche: mantenerlas dentro de la casa en un espacio tranquilo, cerrar puertas y ventanas, ofrecerles refugio con una cama o manta, poner música o tele para amortiguar el ruido, asegurarse de que tengan chapita o collar con datos y consultar al veterinario si la mascota sufre mucho.",
+    "seccion": "sociedad",
+    "copy_facebook": "En Palpalá la Navidad volvió a resonar con pirotecnia, según la protectora local. Se pide más controles y campañas de difusión para que la ordenanza se respete en Año Nuevo. 🐾✨",
+    "copy_instagram": "🎆 Palpalá: la noche de Navidad se llenó de fuegos artificiales.\n🐶 Proteccionistas piden más controles para el 31/12.\n💡 Tips: mantené a tus mascotas dentro y en un lugar tranquilo.\n🔔 ¡Cuidemos a los más sensibles!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Proteccionista",
+     "#Pirotecnia",
+     "#Animales",
+     "#AñoNuevo"
+    ],
+    "verificar": [
+     "No se dispone de una cifra exacta de la cantidad de fuegos artificiales utilizados en la noche de Navidad."
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2026/12/25/pirotecnia-en-palpala-piden-mas-controles-para-ano-nuevo-211670.html"
   }
  },
  "offset": 914302447,
@@ -17827,9 +17893,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "400 adaptado cierre deporte deportistas liga noticias palpala",
-  "ampliar busca consolidar empleo generacion industrias productiva recuperacion zapla",
-  "cierre deportiva horas inclusion jujuy liga palpala provincial sede",
   "habilitados jujuy precios requisitos rtv talleres",
   "creo declaro hospital interes legislativo legislatura programa",
   "atraparon bolso cargada jujena mano marimba pesaba tucuman",
@@ -18226,7 +18289,10 @@
   "fiestas intoxicaciones jujuy mayores personas prevenir seguras tribuno",
   "bono cobraran cuanto enero incluido jubilados jujuy tribuno",
   "clandestina cortaron fiesta jujuy madrugada navidad palpala pasa",
-  "buscado detuvieron era jujuy justicia merodeador"
+  "buscado detuvieron era jujuy justicia merodeador",
+  "clandestina demoraron desarticularon fiesta hombre judicial palpala pedido",
+  "chi comerciantes jujuy noel palpala papa pasa regalos sumaron",
+  "furiosos jujenos jujuy navidad pasa pasaron pirotecnia proteccionistas pura"
  ],
  "cola_redes": [],
  "manuales": {
