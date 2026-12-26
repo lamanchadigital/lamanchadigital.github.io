@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:5913901173231476267",
-  "url:eltribunodejujuy.com/municipios/2026-11-3-7-41-0-homenaje-en-humahuaca",
   "tag:google.com,2013:googlealerts/feed:8932078751085016347",
   "url:diariopanorama.com/noticia/571814/comienza-juicio-homicidio-jujuy-contra-micaela-rivadeneira",
   "tag:google.com,2013:googlealerts/feed:9585818451188962835",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:17800595204350342058",
   "url:quepasajujuy.com.ar/jujuy/2026/12/25/papa-noel-en-palpala-comerciantes-se-sumaron-con-regalos-para-los-chi-211674.html",
   "tag:google.com,2013:googlealerts/feed:3364076867550262191",
-  "url:quepasajujuy.com.ar/jujuy/2026/12/25/pirotecnia-en-palpala-piden-mas-controles-para-ano-nuevo-211670.html"
+  "url:quepasajujuy.com.ar/jujuy/2026/12/25/pirotecnia-en-palpala-piden-mas-controles-para-ano-nuevo-211670.html",
+  "tag:google.com,2013:googlealerts/feed:107565559339192873",
+  "url:diariopanorama.com/noticia/577430/posible-zona-guemes-sarmiento-banda-torneo-federal-a-2027"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17630,6 +17630,30 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-24-9-16-0-fiestas-seguras-como-prevenir-intoxicaciones-en-personas-mayores"
+  },
+  "7d54621acc": {
+   "nota": {
+    "titulo": "Jujuy y la zona posible para Güemes y Sarmiento de La Banda en el Torneo Federal A 2027",
+    "bajada": "Según el Diario Panorama, se baraja que ambos equipos santiagueños formen parte de un grupo con rivales de Jujuy, Salta y otras provincias del norte y litoral.",
+    "cuerpo": "El Torneo Federal A 2027 arrancaría a mediados de marzo con 36 equipos repartidos en varios grupos, según informó el Diario Panorama.\n\nAunque todavía no hay confirmación oficial, se estima que el Consejo Federal mantendrá el criterio de cercanía geográfica usado en temporadas anteriores, lo que ubicaría a Güemes y Sarmiento de La Banda en una zona con clubes de Jujuy, Salta, Formosa, Chaco, Corrientes, Misiones y Santa Fe.\n\nEn esa hipotética agrupación, los dos representantes santiagueños —conocidos como el Gaucho y el Profe— se enfrentarían entre sí y con los demás equipos, buscando los dos ascensos directos a la Primera Nacional y una plaza de promoción.\n\nEl torneo también preveía que cuatro equipos descendieran, mientras que los clubes esperan la oficialización de la zona, el formato de disputa y el calendario para organizar sus planteles.",
+    "seccion": "deportes",
+    "copy_facebook": "Se rumorea la zona del Torneo Federal A 2027 para Güemes y Sarmiento de La Banda, con rivales del norte y litoral. El certamen arrancaría a mediados de marzo y ofrecerá dos ascensos directos a la Primera Nacional. ⚽📅",
+    "copy_instagram": "🔜 Torneo Federal A 2027 arranca a marzo\nGüemes y Sarmiento podrían compartir zona con equipos de Jujuy, Salta y más\nDos ascensos directos y una promoción en juego\nA la espera de la confirmación oficial",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#TorneoFederalA",
+     "#Güemes",
+     "#Sarmiento",
+     "#LaBanda",
+     "#Deportes"
+    ],
+    "verificar": [
+     "Confirmación oficial de la zona de Güemes y Sarmiento",
+     "Formato definitivo de disputa y calendario aún no publicados"
+    ]
+   },
+   "fuente": "https://www.diariopanorama.com/noticia/577430/posible-zona-guemes-sarmiento-banda-torneo-federal-a-2027"
   }
  },
  "offset": 914302457,
@@ -17746,7 +17770,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "habilitados jujuy precios requisitos rtv talleres",
   "creo declaro hospital interes legislativo legislatura programa",
   "atraparon bolso cargada jujena mano marimba pesaba tucuman",
   "eliminacion examedia hacia mujeres trabajan violencias",
@@ -18145,7 +18168,8 @@
   "buscado detuvieron era jujuy justicia merodeador",
   "clandestina demoraron desarticularon fiesta hombre judicial palpala pedido",
   "chi comerciantes jujuy noel palpala papa pasa regalos sumaron",
-  "furiosos jujenos jujuy navidad pasa pasaron pirotecnia proteccionistas pura"
+  "furiosos jujenos jujuy navidad pasa pasaron pirotecnia proteccionistas pura",
+  "2027 banda federal guemes posible sarmiento torneo zona"
  ],
  "cola_redes": [],
  "manuales": {
