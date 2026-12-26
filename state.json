@@ -17713,53 +17713,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-25-19-44-0-asesino-a-punaladas-a-su-padre-tras-discutir-en-nochebuena"
   },
-  "62fa0ab173": {
-   "nota": {
-    "titulo": "Palpalá: nueva ordenanza impositiva aumentará costos a feriantes",
-    "bajada": "El Concejo municipal aprobó fijar la Unidad Tributaria Municipal en $40 y prever un aumento promedio del 20 % para el próximo año, lo que según el concejal Ortega elevaría en torno al 60 % los costos de los puesteros de Palpalá.",
-    "cuerpo": "En el Concejo municipal de Palpalá se aprobó fijar la Unidad Tributaria Municipal (UTM) en $40, frente a los $29,30 que se manejaban, y se incluyó un incremento promedio del 20 % para el próximo ejercicio.\n\nEl concejal Ortega se opuso al cálculo, alegando que el salto real de la UTM rondaría el 60 % y que el esquema impositivo, idéntico a otros municipios, aumentaría desproporcionadamente los cánones a los sectores laborables.\n\nComo ejemplo, indicó que un puesto ferial que hoy paga $50.000 al mes podría pasar a costar hasta $75.000, sin que se garantice una mejora correspondiente en los servicios municipales.\n\nOrtega también cuestionó el presupuesto municipal de $48 000 millones, señalando que gran parte se destina a salarios, y advirtió que se sigue cobrando más a la población mientras los presupuestos provinciales no se discuten.",
-    "seccion": "economia",
-    "copy_facebook": "El Concejo de Palpalá aprobó una nueva ordenanza que eleva la Unidad Tributaria Municipal a $40 y prevé un aumento del 20 % para el próximo año. Según el concejal Ortega, los feriantes podrían ver sus costos subir hasta un 60 % sin mejoras en los servicios. 📈💰",
-    "copy_instagram": "⚖️ Palpalá aprueba nueva ordenanza impositiva\n🚚 Feriante paga hasta $75.000 por puesto\n📊 Aumento estimado en torno al 60 %\n#Palpalá #Jujuy",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#economía",
-     "#tributación",
-     "#feriantes",
-     "#ordenanza"
-    ],
-    "verificar": [
-     "No se indica el porcentaje exacto de incremento que aplicará a cada sector",
-     "Falta información sobre cómo se traducirán los mayores ingresos en mejoras de servicios municipales",
-     "No se especifican los criterios de cálculo utilizados para fijar la UTM en $40"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/ordenanza/advierten-que-la-nueva-ordenanza-impositiva-golpeara-los-feriantes-palpala-n211597"
-  },
-  "a79dab7a7c": {
-   "nota": {
-    "titulo": "Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo",
-    "bajada": "El centro vecinal, bajo la presidencia de Liliana Coria, avanza en la renovación del SUM y la remodelación del polideportivo, además de trabajar en seguridad comunitaria.",
-    "cuerpo": "El encuentro convocado por la comisión directiva del barrio Savio tuvo como eje central la revisión del balance de la gestión anterior, que según la presidenta Liliana Coria será presentado entre enero y marzo del próximo año.\n\nEn el SUM se sustituyó el tanque de agua por uno plástico de mayor capacidad y se renovó la cañería exterior mediante termofusión. El siguiente paso es la renovación total de la instalación eléctrica e iluminación; los materiales ya están adquiridos y esperan la mano de obra.\n\nA nivel provincial se gestionan obras de remodelación integral del polideportivo, con la instalación de una jaula perimetral o mallas de contención para evitar que las pelotas caigan al desnivel de la cancha inferior o al arroyo.\n\nEn materia de seguridad, la dirigencia vecinal colabora con la Unidad Regional N° 8 para relevar las alarmas comunitarias; se detectó que cuatro baterías deben ser reemplazadas, tarea que la policía realizará en marzo. También se valoran los recorridos policiales permanentes, especialmente los sábados durante la feria, donde se busca ordenar los puestos y evitar conflictos.",
-    "seccion": "sociedad",
-    "copy_facebook": "El barrio Savio de Palpalá avanza con mejoras en el SUM y el polideportivo. Se reemplazó el tanque de agua y se planifica renovar la electricidad. ⚡🏀",
-    "copy_instagram": "🔧 Mejoras en el SUM: nuevo tanque y cañería.\n💡 Próxima renovación eléctrica e iluminación.\n🏟️ Polideportivo con jaula perimetral.\n👮‍♀️ Seguridad reforzada en la feria de los sábados.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#SUM",
-     "#Polideportivo"
-    ],
-    "verificar": [
-     "Confirmar si el balance corresponde al 2025 o a otro año",
-     "Confirmar la fecha exacta de presentación del balance entre enero y marzo"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/palpala/el-barrio-savio-palpala-proyecta-mejoras-el-sum-y-el-polideportivo-n211584"
-  },
   "5fabfd88c7": {
    "nota": {
     "titulo": "Violento asalto con arma en barrio Cuyaya, San Salvador de Jujuy",
@@ -17785,7 +17738,7 @@
    "fuente": "https://palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres/"
   }
  },
- "offset": 914302460,
+ "offset": 914302462,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17815,7 +17768,7 @@
   "assets/fondos/economia/economía5.jpg": 7,
   "assets/fondos/sociedad/autos4.jpg": 10,
   "assets/fondos/sociedad/plaza.jpg": 10,
-  "assets/fondos/economia/economía1.jpg": 7,
+  "assets/fondos/economia/economía1.jpg": 8,
   "assets/fondos/deportes/deportes1.jpg": 2,
   "assets/fondos/sociedad/autos5.jpg": 9,
   "assets/fondos/cultura/musica1.jpg": 3,
@@ -17879,7 +17832,7 @@
   "assets/fondos/deportes/images (4).jpg": 7,
   "assets/fondos/sociedad/images (3).jpg": 9,
   "assets/fondos/sociedad/images (2).jpg": 10,
-  "assets/fondos/sociedad/images (4).jpg": 9,
+  "assets/fondos/sociedad/images (4).jpg": 10,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 10,
   "assets/fondos/resumen/1764872970097.webp": 27,
@@ -18300,7 +18253,42 @@
   "barrio jujuy mejoras momento palpala polideportivo proyecta savio sum",
   "arma asalto barrio casa cuyaya irrumpieron palpalainforma violento"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: nueva ordenanza impositiva aumentará costos a feriantes",
+   "url": "https://lamanchadigital.github.io/2026/12/26/palpala-nueva-ordenanza-impositiva-aumentara-costos-a-ferian-682e.html",
+   "imagen": "/assets/placas/2026-12-26-palpala-nueva-ordenanza-impositiva-aumentara-costos-a-ferian-682e.jpg",
+   "copy_facebook": "El Concejo de Palpalá aprobó una nueva ordenanza que eleva la Unidad Tributaria Municipal a $40 y prevé un aumento del 20 % para el próximo año. Según el concejal Ortega, los feriantes podrían ver sus costos subir hasta un 60 % sin mejoras en los servicios. 📈💰",
+   "copy_instagram": "⚖️ Palpalá aprueba nueva ordenanza impositiva\n🚚 Feriante paga hasta $75.000 por puesto\n📊 Aumento estimado en torno al 60 %\n#Palpalá #Jujuy",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#economía",
+    "#tributación",
+    "#feriantes",
+    "#ordenanza"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo",
+   "url": "https://lamanchadigital.github.io/2026/12/26/palpala-barrio-savio-impulsa-mejoras-en-el-sum-y-el-polidepo-a47c.html",
+   "imagen": "/assets/placas/2026-12-26-palpala-barrio-savio-impulsa-mejoras-en-el-sum-y-el-polidepo-a47c.jpg",
+   "copy_facebook": "El barrio Savio de Palpalá avanza con mejoras en el SUM y el polideportivo. Se reemplazó el tanque de agua y se planifica renovar la electricidad. ⚡🏀",
+   "copy_instagram": "🔧 Mejoras en el SUM: nuevo tanque y cañería.\n💡 Próxima renovación eléctrica e iluminación.\n🏟️ Polideportivo con jaula perimetral.\n👮‍♀️ Seguridad reforzada en la feria de los sábados.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#SUM",
+    "#Polideportivo"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
