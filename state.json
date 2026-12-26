@@ -17712,52 +17712,9 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-25-19-44-0-asesino-a-punaladas-a-su-padre-tras-discutir-en-nochebuena"
-  },
-  "2187642e83": {
-   "nota": {
-    "titulo": "Jujuy: Faustino Oro rompe el silencio y donará su Olimpia de Oro al club Torre Blanca",
-    "bajada": "El joven Gran Maestro de ajedrez anunció que entregará su estatuilla del Olimpia de Oro al club que lo formó, tras la polémica por la omisión en la ceremonia.",
-    "cuerpo": "En la provincia de Jujuy, el joven Gran Maestro de ajedrez Faustino Oro, de 13 años, rompió el silencio luego de la controversia generada en los Premios Olimpia 2026, en la que su nombre fue omitido durante la entrega del galardón.\n\nA través de su cuenta en X, Oro agradeció el reconocimiento y comparó el ajedrez con la vida, señalando la importancia de aprender de los errores. Asimismo, anunció que donará la estatuilla del Olimpia de Oro al Círculo Torre Blanca, su club formador, y la dedicará al deporte argentino.\n\nLa organización encargada de los Premios Olimpia confirmó el error y anunció una nueva ceremonia para entregarle la estatua al joven ajedrecista.",
-    "seccion": "deportes",
-    "copy_facebook": "Faustino Oro, el gran maestro de ajedrez de 13 años, anunció que donará su Olimpia de Oro al club Torre Blanca después de la polémica por la omisión de su nombre en la entrega 🏆. Agradeció a su familia y entrenadores y pidió que el premio siga celebrando el deporte argentino.",
-    "copy_instagram": "🗣️ Faustino Oro rompe el silencio tras la polémica de los Premios Olimpia.\n🎉 Donará su estatuilla al club Torre Blanca, su casa de ajedrez.\nGracias a su familia y entrenadores por el apoyo.",
-    "hashtags": [
-     "#Jujuy",
-     "#Ajedrez",
-     "#FaustinoOro",
-     "#PremiosOlimpia",
-     "#Deportes",
-     "#LaManchaDigital"
-    ],
-    "verificar": [
-     "Verificar la ubicación exacta del club Torre Blanca en Jujuy.",
-     "Confirmar la fecha de la nueva entrega de la estatuilla."
-    ]
-   },
-   "fuente": "https://www.somosjujuy.com.ar/deportes/faustino-oro-rompio-silencio-tras-polemica-premios-olimpia-anuncio-donara-su-estatuilla-n129195"
-  },
-  "db07bbf9e4": {
-   "nota": {
-    "titulo": "Jujuy: los destinos más elegidos por los argentinos para viajar en 2026",
-    "bajada": "Según el informe de Almundo publicado por Somos Jujuy, los viajeros argentinos mantuvieron su preferencia por destinos tradicionales y añadieron nuevas opciones.",
-    "cuerpo": "En San Salvador de Jujuy, el balance anual de la agencia Almundo, citado por Somos Jujuy, muestra cuáles fueron los destinos más demandados por los argentinos durante 2026.\n\nEn el plano internacional, Río de Janeiro lideró con el 12 % de los pasajeros, seguido por Madrid (9 %) y Punta Cana; también se ubicaron Miami y Florianópolis entre los cinco más elegidos. Dentro del país, Buenos Aires concentró el 32 % de los viajeros en vuelos domésticos, con Bariloche y Puerto Iguazú en los siguientes puestos. Algunos destinos mostraron fuerte crecimiento: Bayahibe (+140 %), Aruba (+96,7 %) y Recife (+79 %).\n\nEl informe indica que mayo concentró el 10,5 % de las compras de pasajes y julio el 12,2 % de los viajes. Los argentinos pagaron el 63 % de sus reservas en pesos, mientras que las tarjetas de crédito pasaron del 12 % al 25 % del total de transacciones.",
-    "seccion": "sociedad",
-    "copy_facebook": "Los argentinos prefirieron Río de Janeiro y Buenos Aires, pero también aumentó la demanda por destinos como Bayahibe y Salta. El informe de Almundo destaca cambios en la forma de pago y la anticipación de los viajes. 🌎✈️",
-    "copy_instagram": "📊 Informe Almundo 2026\nRío de Janeiro lidera los viajes internacionales; Buenos Aires lidera los nacionales.\nCrecen destinos como Bayahibe y Salta. 🚀",
-    "hashtags": [
-     "#Jujuy",
-     "#Argentina",
-     "#Viajes",
-     "#Turismo",
-     "#LaManchaDigital",
-     "#Almundo"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.somosjujuy.com.ar/nacionales/cuales-fueron-destinos-mas-elegidos-argentinos-viajar-2026-n129191"
   }
  },
- "offset": 914302457,
+ "offset": 914302460,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17848,9 +17805,9 @@
   "assets/fondos/resumen/images (1).jpg": 26,
   "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 6,
-  "assets/fondos/deportes/images (4).jpg": 6,
+  "assets/fondos/deportes/images (4).jpg": 7,
   "assets/fondos/sociedad/images (3).jpg": 9,
-  "assets/fondos/sociedad/images (2).jpg": 9,
+  "assets/fondos/sociedad/images (2).jpg": 10,
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 10,
@@ -18272,7 +18229,42 @@
   "anuncio faustino jujuy olimpia oro polemica premios rompio silencio somos",
   "2026 argentinos cuales destinos elegidos fueron jujuy somos viajar"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy: Faustino Oro rompe el silencio y donará su Olimpia de Oro al club Torre Blanca",
+   "url": "https://lamanchadigital.github.io/2026/12/26/jujuy-faustino-oro-rompe-el-silencio-y-donara-su-olimpia-de-618d.html",
+   "imagen": "/assets/placas/2026-12-26-jujuy-faustino-oro-rompe-el-silencio-y-donara-su-olimpia-de-618d.jpg",
+   "copy_facebook": "Faustino Oro, el gran maestro de ajedrez de 13 años, anunció que donará su Olimpia de Oro al club Torre Blanca después de la polémica por la omisión de su nombre en la entrega 🏆. Agradeció a su familia y entrenadores y pidió que el premio siga celebrando el deporte argentino.",
+   "copy_instagram": "🗣️ Faustino Oro rompe el silencio tras la polémica de los Premios Olimpia.\n🎉 Donará su estatuilla al club Torre Blanca, su casa de ajedrez.\nGracias a su familia y entrenadores por el apoyo.",
+   "hashtags": [
+    "#Jujuy",
+    "#Ajedrez",
+    "#FaustinoOro",
+    "#PremiosOlimpia",
+    "#Deportes",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "Jujuy: los destinos más elegidos por los argentinos para viajar en 2026",
+   "url": "https://lamanchadigital.github.io/2026/12/26/jujuy-los-destinos-mas-elegidos-por-los-argentinos-para-viaj-9486.html",
+   "imagen": "/assets/placas/2026-12-26-jujuy-los-destinos-mas-elegidos-por-los-argentinos-para-viaj-9486.jpg",
+   "copy_facebook": "Los argentinos prefirieron Río de Janeiro y Buenos Aires, pero también aumentó la demanda por destinos como Bayahibe y Salta. El informe de Almundo destaca cambios en la forma de pago y la anticipación de los viajes. 🌎✈️",
+   "copy_instagram": "📊 Informe Almundo 2026\nRío de Janeiro lidera los viajes internacionales; Buenos Aires lidera los nacionales.\nCrecen destinos como Bayahibe y Salta. 🚀",
+   "hashtags": [
+    "#Jujuy",
+    "#Argentina",
+    "#Viajes",
+    "#Turismo",
+    "#LaManchaDigital",
+    "#Almundo"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
