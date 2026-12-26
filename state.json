@@ -18253,42 +18253,7 @@
   "barrio jujuy mejoras momento palpala polideportivo proyecta savio sum",
   "arma asalto barrio casa cuyaya irrumpieron palpalainforma violento"
  ],
- "cola_redes": [
-  {
-   "titulo": "Palpalá: nueva ordenanza impositiva aumentará costos a feriantes",
-   "url": "https://lamanchadigital.github.io/2026/12/26/palpala-nueva-ordenanza-impositiva-aumentara-costos-a-ferian-682e.html",
-   "imagen": "/assets/placas/2026-12-26-palpala-nueva-ordenanza-impositiva-aumentara-costos-a-ferian-682e.jpg",
-   "copy_facebook": "El Concejo de Palpalá aprobó una nueva ordenanza que eleva la Unidad Tributaria Municipal a $40 y prevé un aumento del 20 % para el próximo año. Según el concejal Ortega, los feriantes podrían ver sus costos subir hasta un 60 % sin mejoras en los servicios. 📈💰",
-   "copy_instagram": "⚖️ Palpalá aprueba nueva ordenanza impositiva\n🚚 Feriante paga hasta $75.000 por puesto\n📊 Aumento estimado en torno al 60 %\n#Palpalá #Jujuy",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#economía",
-    "#tributación",
-    "#feriantes",
-    "#ordenanza"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo",
-   "url": "https://lamanchadigital.github.io/2026/12/26/palpala-barrio-savio-impulsa-mejoras-en-el-sum-y-el-polidepo-a47c.html",
-   "imagen": "/assets/placas/2026-12-26-palpala-barrio-savio-impulsa-mejoras-en-el-sum-y-el-polidepo-a47c.jpg",
-   "copy_facebook": "El barrio Savio de Palpalá avanza con mejoras en el SUM y el polideportivo. Se reemplazó el tanque de agua y se planifica renovar la electricidad. ⚡🏀",
-   "copy_instagram": "🔧 Mejoras en el SUM: nuevo tanque y cañería.\n💡 Próxima renovación eléctrica e iluminación.\n🏟️ Polideportivo con jaula perimetral.\n👮‍♀️ Seguridad reforzada en la feria de los sábados.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#LaManchaDigital",
-    "#SUM",
-    "#Polideportivo"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18643,6 +18608,6 @@
  "resumen_redes": "2026-12-25",
  "ig_dia": {
   "fecha": "2026-12-26",
-  "n": 2
+  "n": 4
  }
 }
