@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:8932078751085016347",
-  "url:diariopanorama.com/noticia/571814/comienza-juicio-homicidio-jujuy-contra-micaela-rivadeneira",
-  "tag:google.com,2013:googlealerts/feed:9585818451188962835",
-  "url:eltribuno.com/opiniones/2026-11-3-22-24-0-menos-inflacion-no-significa-menos-pobreza",
-  "tag:google.com,2013:googlealerts/feed:9051936425267871412",
-  "url:eltribunodejujuy.com/municipios/2026-11-4-0-0-0-en-el-cementerio-de-altura-en-huacalera-honra-a-fallecidos",
-  "tag:google.com,2013:googlealerts/feed:12969567497209440884",
-  "url:eltribunodejujuy.com/municipios/2026-11-4-0-0-0-en-uquia-despidieron-con-dolor-a-una-buena-vecina",
-  "tag:google.com,2013:googlealerts/feed:9138630166889251199",
-  "url:eltribunodejujuy.com/policiales/2026-11-4-0-0-0-narcomenudeo-26-personas-demoradas-en-una-semana",
   "tag:google.com,2013:googlealerts/feed:14872484044175398882",
   "url:eltribunodejujuy.com/informacion-general/2026-11-4-0-0-0-un-gobierno-peronista-dara-vuelta-esta-historia",
   "tag:google.com,2013:googlealerts/feed:12062573835563658109",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:3364076867550262191",
   "url:quepasajujuy.com.ar/jujuy/2026/12/25/pirotecnia-en-palpala-piden-mas-controles-para-ano-nuevo-211670.html",
   "tag:google.com,2013:googlealerts/feed:107565559339192873",
-  "url:diariopanorama.com/noticia/577430/posible-zona-guemes-sarmiento-banda-torneo-federal-a-2027"
+  "url:diariopanorama.com/noticia/577430/posible-zona-guemes-sarmiento-banda-torneo-federal-a-2027",
+  "tag:google.com,2013:googlealerts/feed:8670214481699837359",
+  "url:eltribunodejujuy.com/vida-y-tendencia/2026-12-25-17-48-0-los-looks-navidenos-que-eligieron-los-futbolistas-argentinos",
+  "tag:google.com,2013:googlealerts/feed:2262644151866518143",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-25-16-9-0-como-funcionaran-los-servicios-publicos-este-viernes-25",
+  "tag:google.com,2013:googlealerts/feed:17275911549330168018",
+  "url:eltribunodejujuy.com/policiales/2026-12-25-19-44-0-asesino-a-punaladas-a-su-padre-tras-discutir-en-nochebuena",
+  "tag:google.com,2013:googlealerts/feed:17969844784886467394",
+  "url:somosjujuy.com.ar/deportes/faustino-oro-rompio-silencio-tras-polemica-premios-olimpia-anuncio-donara-su-estatuilla-n129195",
+  "tag:google.com,2013:googlealerts/feed:2714752339112948457",
+  "url:somosjujuy.com.ar/nacionales/cuales-fueron-destinos-mas-elegidos-argentinos-viajar-2026-n129191"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17654,6 +17654,107 @@
     ]
    },
    "fuente": "https://www.diariopanorama.com/noticia/577430/posible-zona-guemes-sarmiento-banda-torneo-federal-a-2027"
+  },
+  "017b7ffbc9": {
+   "nota": {
+    "titulo": "Los looks navideños de futbolistas argentinos deslumbran en Jujuy",
+    "bajada": "Los jugadores de la Selección compartieron sus estilos festivos, desde elegantes a descontracturados, en fotos publicadas en redes sociales.",
+    "cuerpo": "Desde la provincia de Jujuy, El Tribuno de Jujuy recopiló las imágenes que varios futbolistas argentinos difundieron en sus redes para celebrar la Navidad. Lionel Messi optó por una camisa ligera a rayas sobre una camiseta blanca, bermuda azul y zapatillas blancas, mientras que su esposa Antonela Roccuzzo lució un vestido largo con estampado geométrico y una delicada gargantilla de Tiffany & Co.\n\nOtros jugadores, como Lautaro Martínez, Leandro Paredes y Paulo Dybala, también mostraron looks que combinaron comodidad y elegancia, acompañados de sus parejas e hijos en escenarios familiares y festivos. Cada publicación reflejó un estilo distinto, desde trajes sobrios hasta pijamas a juego, resaltando la variedad de propuestas que marcaron la temporada navideña entre los integrantes de la Selección argentina.",
+    "seccion": "deportes",
+    "copy_facebook": "Los futbolistas argentinos mostraron sus outfits navideños: desde la elegancia de Messi hasta los pijamas familiares de Barco. 🎄✨ ¡Descubrí los looks que marcaron la fiesta!",
+    "copy_instagram": "🎅 looks navideños de la Selección\n👗 elegancia y estilo familiar\n📸 fotos que contagian alegría",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Futbol",
+     "#Navidad",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2026-12-25-17-48-0-los-looks-navidenos-que-eligieron-los-futbolistas-argentinos"
+  },
+  "e331a3ee3d": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: servicios públicos con horarios especiales este viernes 25",
+    "bajada": "Este viernes 25 de diciembre, varios servicios municipales y privados operarán con horarios reducidos o estarán suspendidos por el feriado navideño.",
+    "cuerpo": "San Salvador de Jujuy adoptará un esquema especial de funcionamiento el viernes 25 de diciembre por el feriado nacional de Navidad. El transporte público de pasajeros retomará la actividad sólo a las 17 hs con menos unidades, mientras que los taxis mantendrán tarifa 2 durante todo el día. La recolección de residuos domiciliarios, comerciales y patógenos, así como tareas de limpieza y servicios especiales, estará suspendida.\n\nLos ascensores urbanos 1 y 2 y el estacionamiento tarifado no funcionarán. Las estaciones de servicio volverán a atender al público a partir de las 6 hs, y durante la noche del 24 al 25 habrá sólo una guardia mínima para emergencias. Las guardias hospitalarias permanecerán operativas para atender cualquier urgencia médica.",
+    "seccion": "sociedad",
+    "copy_facebook": "Este 25 de diciembre, en San Salvador de Jujuy los colectivos volverán a circular solo a partir de las 17 hs y la recolección de residuos estará suspendida. Los taxis mantendrán tarifa 2 y las guardias hospitalarias seguirán operativas. 🚍🗑️",
+    "copy_instagram": "⚡️ Servicios públicos con horarios especiales en San Salvador de Jujuy\n🚌 Colectivos desde 17 hs; recolección de basura suspendida\n🚕 Taxis con tarifa 2 todo el día\n🏥 Guardias hospitalarias operativas",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ServiciosPúblicos",
+     "#Navidad"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-25-16-9-0-como-funcionaran-los-servicios-publicos-este-viernes-25"
+  },
+  "7fad9fae35": {
+   "nota": {
+    "titulo": "La Plata (Jujuy): presunto hijo de 25 años asesina a su padre en Nochebuena",
+    "bajada": "Según la policía, un joven de 25 años habría apuñalado a su padre de 64 años tras una fuerte discusión en la vivienda del barrio San Carlos, en La Plata, Jujuy.",
+    "cuerpo": "La Plata, Jujuy, barrio San Carlos (calle 49 entre 143 y 144) fue escenario de una tragedia en la Nochebuena, cuando una fuerte discusión culminó con la muerte de un hombre de 64 años.\n\nLos efectivos policiales acudieron al llamado de emergencia al 911, ingresaron al domicilio y encontraron al adulto con múltiples heridas de arma blanca y sin signos vitales; junto a él había una cuchilla con sangre. En el interior, un hombre de 25 años mostró manchas de sangre en la ropa y el cuerpo, y fue detenido bajo sospecha de homicidio.\n\nLos fiscales investigan antecedentes de violencia entre ambos y la causa ha sido calificada como homicidio agravado por vínculo. La Unidad Funcional de Instrucción N° 16 de La Plata, a cargo del fiscal Álvaro Garganta, continuará con las pericias y la toma de declaración (fuente: El Tribuno de Jujuy).",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven de 25 años fue detenido tras presuntamente apuñalar a su padre de 64 años en una vivienda del barrio San Carlos, en La Plata, Jujuy. La denuncia llegó al 911 y la policía encontró al detenido con manchas de sangre. ⚖️🚔",
+    "copy_instagram": "🔪 Presunto hijo de 25 años detenido por apuñalar a su padre en La Plata, Jujuy.\n🕵️‍♂️ La policía recibió la alerta por 911 y halló al joven con sangre.\n🚨 La investigación sigue en curso.",
+    "hashtags": [
+     "#LaPlata",
+     "#Jujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#homicidio"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-25-19-44-0-asesino-a-punaladas-a-su-padre-tras-discutir-en-nochebuena"
+  },
+  "2187642e83": {
+   "nota": {
+    "titulo": "Jujuy: Faustino Oro rompe el silencio y donará su Olimpia de Oro al club Torre Blanca",
+    "bajada": "El joven Gran Maestro de ajedrez anunció que entregará su estatuilla del Olimpia de Oro al club que lo formó, tras la polémica por la omisión en la ceremonia.",
+    "cuerpo": "En la provincia de Jujuy, el joven Gran Maestro de ajedrez Faustino Oro, de 13 años, rompió el silencio luego de la controversia generada en los Premios Olimpia 2026, en la que su nombre fue omitido durante la entrega del galardón.\n\nA través de su cuenta en X, Oro agradeció el reconocimiento y comparó el ajedrez con la vida, señalando la importancia de aprender de los errores. Asimismo, anunció que donará la estatuilla del Olimpia de Oro al Círculo Torre Blanca, su club formador, y la dedicará al deporte argentino.\n\nLa organización encargada de los Premios Olimpia confirmó el error y anunció una nueva ceremonia para entregarle la estatua al joven ajedrecista.",
+    "seccion": "deportes",
+    "copy_facebook": "Faustino Oro, el gran maestro de ajedrez de 13 años, anunció que donará su Olimpia de Oro al club Torre Blanca después de la polémica por la omisión de su nombre en la entrega 🏆. Agradeció a su familia y entrenadores y pidió que el premio siga celebrando el deporte argentino.",
+    "copy_instagram": "🗣️ Faustino Oro rompe el silencio tras la polémica de los Premios Olimpia.\n🎉 Donará su estatuilla al club Torre Blanca, su casa de ajedrez.\nGracias a su familia y entrenadores por el apoyo.",
+    "hashtags": [
+     "#Jujuy",
+     "#Ajedrez",
+     "#FaustinoOro",
+     "#PremiosOlimpia",
+     "#Deportes",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Verificar la ubicación exacta del club Torre Blanca en Jujuy.",
+     "Confirmar la fecha de la nueva entrega de la estatuilla."
+    ]
+   },
+   "fuente": "https://www.somosjujuy.com.ar/deportes/faustino-oro-rompio-silencio-tras-polemica-premios-olimpia-anuncio-donara-su-estatuilla-n129195"
+  },
+  "db07bbf9e4": {
+   "nota": {
+    "titulo": "Jujuy: los destinos más elegidos por los argentinos para viajar en 2026",
+    "bajada": "Según el informe de Almundo publicado por Somos Jujuy, los viajeros argentinos mantuvieron su preferencia por destinos tradicionales y añadieron nuevas opciones.",
+    "cuerpo": "En San Salvador de Jujuy, el balance anual de la agencia Almundo, citado por Somos Jujuy, muestra cuáles fueron los destinos más demandados por los argentinos durante 2026.\n\nEn el plano internacional, Río de Janeiro lideró con el 12 % de los pasajeros, seguido por Madrid (9 %) y Punta Cana; también se ubicaron Miami y Florianópolis entre los cinco más elegidos. Dentro del país, Buenos Aires concentró el 32 % de los viajeros en vuelos domésticos, con Bariloche y Puerto Iguazú en los siguientes puestos. Algunos destinos mostraron fuerte crecimiento: Bayahibe (+140 %), Aruba (+96,7 %) y Recife (+79 %).\n\nEl informe indica que mayo concentró el 10,5 % de las compras de pasajes y julio el 12,2 % de los viajes. Los argentinos pagaron el 63 % de sus reservas en pesos, mientras que las tarjetas de crédito pasaron del 12 % al 25 % del total de transacciones.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los argentinos prefirieron Río de Janeiro y Buenos Aires, pero también aumentó la demanda por destinos como Bayahibe y Salta. El informe de Almundo destaca cambios en la forma de pago y la anticipación de los viajes. 🌎✈️",
+    "copy_instagram": "📊 Informe Almundo 2026\nRío de Janeiro lidera los viajes internacionales; Buenos Aires lidera los nacionales.\nCrecen destinos como Bayahibe y Salta. 🚀",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Viajes",
+     "#Turismo",
+     "#LaManchaDigital",
+     "#Almundo"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/nacionales/cuales-fueron-destinos-mas-elegidos-argentinos-viajar-2026-n129191"
   }
  },
  "offset": 914302457,
@@ -17770,11 +17871,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "creo declaro hospital interes legislativo legislatura programa",
-  "atraparon bolso cargada jujena mano marimba pesaba tucuman",
-  "eliminacion examedia hacia mujeres trabajan violencias",
-  "3x3 club copa examedia gorriti manana realiza tade torneo",
-  "acuerdos advirtio fuera jujuy lula mercosur milei tribuno",
   "blanca cena jujuy monterrico pasarela reprograman tribuno",
   "corrio expresidente interna interventor jujuy justicia puso removio",
   "arbitros capacita desarrollo fortalecer handbol jujuy provincia",
@@ -18169,7 +18265,12 @@
   "clandestina demoraron desarticularon fiesta hombre judicial palpala pedido",
   "chi comerciantes jujuy noel palpala papa pasa regalos sumaron",
   "furiosos jujenos jujuy navidad pasa pasaron pirotecnia proteccionistas pura",
-  "2027 banda federal guemes posible sarmiento torneo zona"
+  "2027 banda federal guemes posible sarmiento torneo zona",
+  "argentinos eligieron futbolistas jujuy looks navidenos tribuno",
+  "funcionaran jujuy publicos servicios tribuno viernes",
+  "asesino discutir jujuy nochebuena padre punaladas tribuno",
+  "anuncio faustino jujuy olimpia oro polemica premios rompio silencio somos",
+  "2026 argentinos cuales destinos elegidos fueron jujuy somos viajar"
  ],
  "cola_redes": [],
  "manuales": {
