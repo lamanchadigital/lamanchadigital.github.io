@@ -17760,7 +17760,7 @@
   "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 27,
   "assets/fondos/policiales/images (2).jpg": 10,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 31,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 32,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 10,
   "assets/fondos/policiales/images (6).jpg": 11,
@@ -18182,23 +18182,6 @@
   }
  },
  "pendientes_redes": {
-  "c20261212": {
-   "titulo": "El tiempo en Palpalá: sábado 12 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-12-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 12 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con chubascos\n☔ Probabilidad de lluvia: 86%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 12 de diciembre:\n\n🌡️ Mínima 18° · Máxima 27°\nCielo con chubascos\n☔ Probabilidad de lluvia: 86%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261212": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 12 de diciembre)",
    "tipo": "foto",
@@ -18517,6 +18500,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261226": {
+   "titulo": "El tiempo en Palpalá: sábado 26 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-26-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 26 de diciembre:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 26 de diciembre:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
