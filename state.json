@@ -17729,12 +17729,12 @@
   "assets/fondos/sociedad/images (4).jpg": 9,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 10,
-  "assets/fondos/resumen/1764872970097.webp": 26,
+  "assets/fondos/resumen/1764872970097.webp": 27,
   "assets/fondos/sociedad/images (1).jpg": 10,
   "assets/fondos/sociedad/images (5).jpg": 10,
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 11,
-  "assets/fondos/resumen/images.jpg": 26,
+  "assets/fondos/resumen/images.jpg": 27,
   "assets/fondos/policiales/images (2).jpg": 10,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 31,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -18158,23 +18158,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261211": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 11 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/11/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-11-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: viernes 11 de diciembre\n\n• Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio\n• Educación define los momentos de ingreso a primer año 2027 en siete secundarias\n• Gremios estatales de Jujuy rechazan bono de fin de año de $360.000\n• Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria\n• Lista Negra y Marrón disputan la conducción de la UTA en Jujuy\n• Poder Judicial de Jujuy firma tres convenios para gestión electrónica de oficios\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: viernes 11 de diciembre\n\n• Calendario escolar 2027 de Jujuy: clases inician el 1 de marzo y vacaciones del 19 al 30 de julio\n• Educación define los momentos de ingreso a primer año 2027 en siete secundarias\n• Gremios estatales de Jujuy rechazan bono de fin de año de $360.000\n• Jujuy Básquet vence a Amancay en La Rioja y suma su segunda victoria\n• Lista Negra y Marrón disputan la conducción de la UTA en Jujuy\n• Poder Judicial de Jujuy firma tres convenios para gestión electrónica de oficios\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261212": {
    "titulo": "El tiempo en Palpalá: sábado 12 de diciembre",
    "tipo": "foto",
@@ -18497,9 +18480,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261225": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 25 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/25/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-25-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: viernes 25 de diciembre\n\n• Detuvieron a un merodeador en San José, Palpalá (Jujuy)\n• Jujuy: gobernador Sadir busca reelección y pide renuncias al gabinete\n• Jujuy: jubilados recibirán bono de $70.000 en enero 2027\n• Jujuy: la NASA captura el cúmulo “Árbol de Navidad” a 2.500 años luz\n• Palpalá: detuvieron a un hombre con orden judicial y clausuraron una fiesta clandestina\n• Palpalá: la policía detuvo una fiesta clandestina en la madrugada de Navidad\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: viernes 25 de diciembre\n\n• Detuvieron a un merodeador en San José, Palpalá (Jujuy)\n• Jujuy: gobernador Sadir busca reelección y pide renuncias al gabinete\n• Jujuy: jubilados recibirán bono de $70.000 en enero 2027\n• Jujuy: la NASA captura el cúmulo “Árbol de Navidad” a 2.500 años luz\n• Palpalá: detuvieron a un hombre con orden judicial y clausuraron una fiesta clandestina\n• Palpalá: la policía detuvo una fiesta clandestina en la madrugada de Navidad\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-24",
+ "resumen_redes": "2026-12-25",
  "ig_dia": {
   "fecha": "2026-12-25",
   "n": 6
