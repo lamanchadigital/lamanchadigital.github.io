@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:14872484044175398882",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-4-0-0-0-un-gobierno-peronista-dara-vuelta-esta-historia",
-  "tag:google.com,2013:googlealerts/feed:12062573835563658109",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-4-0-0-0-tras-las-mejoras-en-las-rutas-recien-se-debera-cobrar-peaje",
-  "tag:google.com,2013:googlealerts/feed:1841696468627670063",
-  "url:eltribunodejujuy.com/policiales/2026-11-4-0-0-0-hirio-con-un-arma-blanca-a-su-hermano-tras-una-discusion",
   "tag:google.com,2013:googlealerts/feed:5167020047007256483",
   "url:jujuyalmomento.com/alumnos/alumnos-la-tecnica-palpala-viajan-junin-competir-el-desafio-eco-ypf-n209503",
   "tag:google.com,2013:googlealerts/feed:14309676594767745638",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:17969844784886467394",
   "url:somosjujuy.com.ar/deportes/faustino-oro-rompio-silencio-tras-polemica-premios-olimpia-anuncio-donara-su-estatuilla-n129195",
   "tag:google.com,2013:googlealerts/feed:2714752339112948457",
-  "url:somosjujuy.com.ar/nacionales/cuales-fueron-destinos-mas-elegidos-argentinos-viajar-2026-n129191"
+  "url:somosjujuy.com.ar/nacionales/cuales-fueron-destinos-mas-elegidos-argentinos-viajar-2026-n129191",
+  "tag:google.com,2013:googlealerts/feed:3240786291724853545",
+  "url:jujuyalmomento.com/ordenanza/advierten-que-la-nueva-ordenanza-impositiva-golpeara-los-feriantes-palpala-n211597",
+  "tag:google.com,2013:googlealerts/feed:14564226258656971190",
+  "url:jujuyalmomento.com/palpala/el-barrio-savio-palpala-proyecta-mejoras-el-sum-y-el-polideportivo-n211584",
+  "tag:google.com,2013:googlealerts/feed:13302426229651756002",
+  "url:palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17712,6 +17712,77 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-25-19-44-0-asesino-a-punaladas-a-su-padre-tras-discutir-en-nochebuena"
+  },
+  "62fa0ab173": {
+   "nota": {
+    "titulo": "Palpalá: nueva ordenanza impositiva aumentará costos a feriantes",
+    "bajada": "El Concejo municipal aprobó fijar la Unidad Tributaria Municipal en $40 y prever un aumento promedio del 20 % para el próximo año, lo que según el concejal Ortega elevaría en torno al 60 % los costos de los puesteros de Palpalá.",
+    "cuerpo": "En el Concejo municipal de Palpalá se aprobó fijar la Unidad Tributaria Municipal (UTM) en $40, frente a los $29,30 que se manejaban, y se incluyó un incremento promedio del 20 % para el próximo ejercicio.\n\nEl concejal Ortega se opuso al cálculo, alegando que el salto real de la UTM rondaría el 60 % y que el esquema impositivo, idéntico a otros municipios, aumentaría desproporcionadamente los cánones a los sectores laborables.\n\nComo ejemplo, indicó que un puesto ferial que hoy paga $50.000 al mes podría pasar a costar hasta $75.000, sin que se garantice una mejora correspondiente en los servicios municipales.\n\nOrtega también cuestionó el presupuesto municipal de $48 000 millones, señalando que gran parte se destina a salarios, y advirtió que se sigue cobrando más a la población mientras los presupuestos provinciales no se discuten.",
+    "seccion": "economia",
+    "copy_facebook": "El Concejo de Palpalá aprobó una nueva ordenanza que eleva la Unidad Tributaria Municipal a $40 y prevé un aumento del 20 % para el próximo año. Según el concejal Ortega, los feriantes podrían ver sus costos subir hasta un 60 % sin mejoras en los servicios. 📈💰",
+    "copy_instagram": "⚖️ Palpalá aprueba nueva ordenanza impositiva\n🚚 Feriante paga hasta $75.000 por puesto\n📊 Aumento estimado en torno al 60 %\n#Palpalá #Jujuy",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#economía",
+     "#tributación",
+     "#feriantes",
+     "#ordenanza"
+    ],
+    "verificar": [
+     "No se indica el porcentaje exacto de incremento que aplicará a cada sector",
+     "Falta información sobre cómo se traducirán los mayores ingresos en mejoras de servicios municipales",
+     "No se especifican los criterios de cálculo utilizados para fijar la UTM en $40"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/ordenanza/advierten-que-la-nueva-ordenanza-impositiva-golpeara-los-feriantes-palpala-n211597"
+  },
+  "a79dab7a7c": {
+   "nota": {
+    "titulo": "Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo",
+    "bajada": "El centro vecinal, bajo la presidencia de Liliana Coria, avanza en la renovación del SUM y la remodelación del polideportivo, además de trabajar en seguridad comunitaria.",
+    "cuerpo": "El encuentro convocado por la comisión directiva del barrio Savio tuvo como eje central la revisión del balance de la gestión anterior, que según la presidenta Liliana Coria será presentado entre enero y marzo del próximo año.\n\nEn el SUM se sustituyó el tanque de agua por uno plástico de mayor capacidad y se renovó la cañería exterior mediante termofusión. El siguiente paso es la renovación total de la instalación eléctrica e iluminación; los materiales ya están adquiridos y esperan la mano de obra.\n\nA nivel provincial se gestionan obras de remodelación integral del polideportivo, con la instalación de una jaula perimetral o mallas de contención para evitar que las pelotas caigan al desnivel de la cancha inferior o al arroyo.\n\nEn materia de seguridad, la dirigencia vecinal colabora con la Unidad Regional N° 8 para relevar las alarmas comunitarias; se detectó que cuatro baterías deben ser reemplazadas, tarea que la policía realizará en marzo. También se valoran los recorridos policiales permanentes, especialmente los sábados durante la feria, donde se busca ordenar los puestos y evitar conflictos.",
+    "seccion": "sociedad",
+    "copy_facebook": "El barrio Savio de Palpalá avanza con mejoras en el SUM y el polideportivo. Se reemplazó el tanque de agua y se planifica renovar la electricidad. ⚡🏀",
+    "copy_instagram": "🔧 Mejoras en el SUM: nuevo tanque y cañería.\n💡 Próxima renovación eléctrica e iluminación.\n🏟️ Polideportivo con jaula perimetral.\n👮‍♀️ Seguridad reforzada en la feria de los sábados.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#SUM",
+     "#Polideportivo"
+    ],
+    "verificar": [
+     "Confirmar si el balance corresponde al 2025 o a otro año",
+     "Confirmar la fecha exacta de presentación del balance entre enero y marzo"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/el-barrio-savio-palpala-proyecta-mejoras-el-sum-y-el-polideportivo-n211584"
+  },
+  "5fabfd88c7": {
+   "nota": {
+    "titulo": "Violento asalto con arma en barrio Cuyaya, San Salvador de Jujuy",
+    "bajada": "Dos hombres armados irrumpieron en una vivienda del barrio Cuyaya y robaron a tres mujeres, según informó la policía.",
+    "cuerpo": "Alrededor de la 13:00 del miércoles, dos individuos ingresaron a una casa situada en la calle San Pablo, en el barrio Cuyaya de San Salvador de Jujuy, amenazando a las tres mujeres que se encontraban en el interior con un arma de fuego y un cuchillo.\n\nLos asaltantes exigieron objetos de valor y se llevaron aproximadamente 30 mil pesos, 25 dólares, dos teléfonos móviles y una notebook, antes de huir sin que se conozca su rumbo.\n\nUna de las víctimas, una joven de 20 años, presentó la denuncia en la Seccional 4ª, aportó la descripción física y de vestimenta de los agresores y la policía emitió una circular interna, realizando recorridos preventivos en la zona sin resultados inmediatos.\n\nEl caso fue remitido al ayudante fiscal zonal del Ministerio Público de la Acusación, quien ordenó la revisión de cámaras de seguridad y la toma de declaraciones a posibles testigos. La Brigada de Investigaciones del barrio Coronel Arias continúa la investigación para identificar y detener a los responsables.",
+    "seccion": "policiales",
+    "copy_facebook": "Dos hombres armados asaltaron una casa en barrio Cuyaya y robaron 30 mil pesos, dólares y electrónica. La policía ya investiga y revisa cámaras de seguridad. 🚓🔎",
+    "copy_instagram": "⚠️ Asalto violento en Cuyaya\n🚨 Dos agresores armados robaron efectivo y dispositivos electrónicos\n📹 La investigación sigue con revisión de cámaras y testigos",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Cuyaya",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "Identidad de los agresores desconocida",
+     "Motivo del robo no especificado",
+     "No se indica si se recuperó el botín",
+     "Falta información sobre posibles testigos adicionales"
+    ]
+   },
+   "fuente": "https://palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres/"
   }
  },
  "offset": 914302460,
@@ -17828,9 +17899,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "blanca cena jujuy monterrico pasarela reprograman tribuno",
-  "corrio expresidente interna interventor jujuy justicia puso removio",
-  "arbitros capacita desarrollo fortalecer handbol jujuy provincia",
   "atencion esto jujuy pirotecnia poner puesto tener tenes",
   "fiesta huacalera jujuy martes patronal proximo tribuno",
   "educativo jujuy notable proyecto puna tribuno",
@@ -18227,7 +18295,10 @@
   "funcionaran jujuy publicos servicios tribuno viernes",
   "asesino discutir jujuy nochebuena padre punaladas tribuno",
   "anuncio faustino jujuy olimpia oro polemica premios rompio silencio somos",
-  "2026 argentinos cuales destinos elegidos fueron jujuy somos viajar"
+  "2026 argentinos cuales destinos elegidos fueron jujuy somos viajar",
+  "advierten feriantes golpeara impositiva jujuy momento nueva ordenanza palpala",
+  "barrio jujuy mejoras momento palpala polideportivo proyecta savio sum",
+  "arma asalto barrio casa cuyaya irrumpieron palpalainforma violento"
  ],
  "cola_redes": [],
  "manuales": {
