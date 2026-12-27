@@ -17826,7 +17826,7 @@
   "assets/fondos/sociedad/images (6).jpg": 10,
   "assets/fondos/policiales/images (4).jpg": 11,
   "assets/fondos/deportes/images (6).jpg": 6,
-  "assets/fondos/resumen/images (1).jpg": 26,
+  "assets/fondos/resumen/images (1).jpg": 27,
   "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 6,
   "assets/fondos/deportes/images (4).jpg": 7,
@@ -17835,7 +17835,7 @@
   "assets/fondos/sociedad/images (4).jpg": 10,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 10,
-  "assets/fondos/resumen/1764872970097.webp": 27,
+  "assets/fondos/resumen/1764872970097.webp": 28,
   "assets/fondos/sociedad/images (1).jpg": 10,
   "assets/fondos/sociedad/images (5).jpg": 10,
   "assets/fondos/sociedad/images (7).jpg": 10,
@@ -18264,23 +18264,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261212": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 12 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/12/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-12-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: sábado 12 de diciembre\n\n• 900 docentes y directivos se capacitan en Palpalá sobre responsabilidad penal\n• Buscan a hombre acusado de golpear y retener a expareja en San Pedro de Jujuy\n• Diputado Trotta presenta denuncia penal contra TikTok por abuso sexual infantil\n• Junta Electoral del PJ de Jujuy proclama lista “Celeste y Blanca” como conducción única\n• Pre‑promo 2027 celebra su primer banderazo en la capital jujeña\n• Rivarola celebra la proclamación de la Lista Celeste y Blanca en Jujuy\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: sábado 12 de diciembre\n\n• 900 docentes y directivos se capacitan en Palpalá sobre responsabilidad penal\n• Buscan a hombre acusado de golpear y retener a expareja en San Pedro de Jujuy\n• Diputado Trotta presenta denuncia penal contra TikTok por abuso sexual infantil\n• Junta Electoral del PJ de Jujuy proclama lista “Celeste y Blanca” como conducción única\n• Pre‑promo 2027 celebra su primer banderazo en la capital jujeña\n• Rivarola celebra la proclamación de la Lista Celeste y Blanca en Jujuy\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261213": {
    "titulo": "El tiempo en Palpalá: domingo 13 de diciembre",
    "tipo": "foto",
@@ -18603,9 +18586,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261226": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 26 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/26/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-26-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: sábado 26 de diciembre\n\n• Jujuy: Faustino Oro rompe el silencio y donará su Olimpia de Oro al club Torre Blanca\n• Jujuy: los destinos más elegidos por los argentinos para viajar en 2026\n• Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo\n• Palpalá: nueva ordenanza impositiva aumentará costos a feriantes\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: sábado 26 de diciembre\n\n• Jujuy: Faustino Oro rompe el silencio y donará su Olimpia de Oro al club Torre Blanca\n• Jujuy: los destinos más elegidos por los argentinos para viajar en 2026\n• Palpalá: barrio Savio impulsa mejoras en el SUM y el polideportivo\n• Palpalá: nueva ordenanza impositiva aumentará costos a feriantes\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-25",
+ "resumen_redes": "2026-12-26",
  "ig_dia": {
   "fecha": "2026-12-26",
   "n": 4
