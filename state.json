@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10487491963825223574",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-4-16-17-0-el-gobierno-habilita-el-tramite-para-extrabajadores-del-banco-provincia",
-  "tag:google.com,2013:googlealerts/feed:15490250253832765546",
-  "url:eltribuno.com/espectaculos/2026-11-4-9-2-0-un-monton-de-gente-quiere-apostar-tambien-a-que-se-siga-haciendo-cine-aca-en-la-provincia",
   "tag:google.com,2013:googlealerts/feed:10065302072533688648",
   "url:todojujuy.com/alumnos-la-eet-n1-palpala-construyeron-dos-autos-competir-nivel-nacional-n298417",
   "tag:google.com,2013:googlealerts/feed:13824593311296275452",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:2500644758464955763",
   "url:somosjujuy.com.ar/jujuy/menos-accidentes-pero-mas-muertes-jujuy-preocupante-advertencia-same-sobre-siniestralidad-vial-n129227",
   "tag:google.com,2013:googlealerts/feed:1679437370034182464",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-27-9-42-0-palpala-baja-presion-o-cortes-de-agua-por-la-tarde"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-27-9-42-0-palpala-baja-presion-o-cortes-de-agua-por-la-tarde",
+  "tag:google.com,2013:googlealerts/feed:10224230782505145998",
+  "url:todojujuy.com/buscan-patricia-micaela-mamani-aleman-una-joven-22-anos-palpala-n300672",
+  "tag:google.com,2013:googlealerts/feed:14436903978649543351",
+  "url:jujuyaldia.com.ar/2026/12/27/atencion-vecinos-de-palpala-20"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17783,6 +17783,50 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-27-9-42-0-palpala-baja-presion-o-cortes-de-agua-por-la-tarde"
+  },
+  "e234518388": {
+   "nota": {
+    "titulo": "Buscan a Patricia Micaela Mamani Alemán, 22, en Palpalá",
+    "bajada": "Según Todo Jujuy, la joven de 22 años está desaparecida y la provincia se encuentra bajo alerta amarilla por tormentas.",
+    "cuerpo": "Según Todo Jujuy, la joven Patricia Micaela Mamani Alemán, de 22 años y residente de Palpalá, está desaparecida.\n\nLas autoridades piden la colaboración de la comunidad para localizarla y solicitan que se informe cualquier avistamiento.\n\nAl mismo tiempo, la provincia de Jujuy se encuentra bajo alerta amarilla por tormentas, con pronóstico de lluvias intensas, granizo y ráfagas superiores a los 70 km/h para este domingo y lunes, según el SMN.\n\nSe recomienda a la población mantenerse informada y tomar precauciones frente al temporal mientras continúan las búsquedas.\n\nFuente: Todo Jujuy.",
+    "seccion": "policiales",
+    "copy_facebook": "La familia de Patricia Micaela Mamani Alemán, de 22 años, sigue buscándola en Palpalá. La provincia está bajo alerta amarilla por tormentas intensas. 🙏⚡",
+    "gancho": "¡Desaparecida de 22 años en Palpalá y alerta de tormentas!",
+    "copy_instagram": "📍 Palpalá: buscan a Patricia M. Alemán, 22 años. ⛑️\n⚠️ Jujuy bajo alerta amarilla por fuertes tormentas.\nColaborá con cualquier información.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Desaparecidos",
+     "#AlertaAmarilla",
+     "#TodoJujuy"
+    ],
+    "verificar": [
+     "Faltan datos sobre la fecha y lugar exactos de la desaparición de Patricia Mamani.",
+     "No se dispone de información sobre la causa específica de la alerta meteorológica."
+    ]
+   },
+   "fuente": "https://www.todojujuy.com/buscan-patricia-micaela-mamani-aleman-una-joven-22-anos-palpala-n300672"
+  },
+  "71d8237db3": {
+   "nota": {
+    "titulo": "Atención vecinos de Palpalá: posible baja presión de agua por lluvias",
+    "bajada": "Agua Potable de Jujuy advierte que la obstrucción de la válvula del Dique Los Molinos puede provocar baja presión o falta de agua en Palpalá durante la tarde.",
+    "cuerpo": "Según informó Agua Potable de Jujuy, las intensas lluvias de la madrugada aumentaron la turbiedad del agua y obstruyeron la válvula del Dique Los Molinos, dejando fuera de servicio temporalmente la Planta Snopek.\n\nEl equipo de Recursos Hídricos y la planta de la empresa ya están trabajando en el sitio para restablecer el flujo.\n\nSe estima que la falta de suministro podría presentarse en las primeras horas de la tarde y afectar la presión del agua en la zona de Palpalá.\n\nSe solicita a los vecinos cuidar las reservas domiciliarias hasta que se normalice la situación y agradecen la comprensión.",
+    "seccion": "sociedad",
+    "copy_facebook": "⚠️ Agua Potable de Jujuy avisa que la obstrucción de una válvula por la lluvia puede dejar sin agua a Palpalá esta tarde. Se recomienda ahorrar el consumo hasta que se restablezca el servicio. 🙏",
+    "copy_instagram": "🚱 Lluvias intensas obstruyeron la válvula del Dique Los Molinos.\n⚡ Posible baja presión de agua en Palpalá esta tarde.\n💧 Ahorrá tu consumo hasta que el servicio vuelva a la normalidad.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Agua",
+     "#ServicioPúblico",
+     "#Aviso"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/27/atencion-vecinos-de-palpala-20/"
   }
  },
  "offset": 914302473,
@@ -17899,8 +17943,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "acceso lideran pensiones reclamos salud",
-  "2026 blanca cena jujuy operativo pedro prepara san tribuno",
   "anos despues jujuy promo reunirse tribuno volvio",
   "jujuy puesteros reclaman seguir solucion trabajando tribuno",
   "cambian capital colectivos desvios donde palpala paradas tomar",
@@ -18298,7 +18340,9 @@
   "agua baja cortes emergencia palpala podria presion registrar trabajos",
   "advierte agua baja cortes intensas lluvias palpala posibles potable presion servicio",
   "accidentes advertencia jujuy menos muertes pero preocupante same",
-  "agua baja cortes jujuy palpala presion tarde tribuno"
+  "agua baja cortes jujuy palpala presion tarde tribuno",
+  "aleman anos buscan joven jujuy mamani micaela palpala patricia todo",
+  "atencion dia jujuy palpala vecinos"
  ],
  "cola_redes": [],
  "manuales": {
