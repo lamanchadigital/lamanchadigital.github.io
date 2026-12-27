@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:3922813299804277802",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-4-16-45-0-claudia-sanchez-exigio-internas-inmediatas-en-el-pj-de-jujuy",
   "tag:google.com,2013:googlealerts/feed:10487491963825223574",
   "url:eltribunodejujuy.com/informacion-general/2026-11-4-16-17-0-el-gobierno-habilita-el-tramite-para-extrabajadores-del-banco-provincia",
   "tag:google.com,2013:googlealerts/feed:15490250253832765546",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:12060614203518406147",
   "url:todojujuy.com/jujuy/palpala-agua-potable-advierte-posibles-cortes-del-servicio-o-baja-presion-las-intensas-lluvias-n300667",
   "tag:google.com,2013:googlealerts/feed:2500644758464955763",
-  "url:somosjujuy.com.ar/jujuy/menos-accidentes-pero-mas-muertes-jujuy-preocupante-advertencia-same-sobre-siniestralidad-vial-n129227"
+  "url:somosjujuy.com.ar/jujuy/menos-accidentes-pero-mas-muertes-jujuy-preocupante-advertencia-same-sobre-siniestralidad-vial-n129227",
+  "tag:google.com,2013:googlealerts/feed:1679437370034182464",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-27-9-42-0-palpala-baja-presion-o-cortes-de-agua-por-la-tarde"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17760,6 +17760,29 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-27-0-0-0-asesino-a-punaladas-a-su-expareja-de-34-anos-y-fue-detenido"
+  },
+  "351a489200": {
+   "nota": {
+    "titulo": "Palpalá: baja presión y cortes de agua en la tarde, según El Tribuno",
+    "bajada": "El aumento de turbiedad por lluvias provocó la obstrucción de una válvula, lo que puede generar baja presión o falta de agua en Palpalá durante la tarde.",
+    "cuerpo": "Agua Potable de Jujuy comunicó que la alta turbiedad generada por intensas lluvias en la madrugada obstruyó la válvula del Dique Los Molinos, dejando fuera de servicio temporalmente la Planta Snopek.\n\nLos equipos de Recursos Hídricos y de la planta ya están trabajando en el sitio para restablecer el suministro.\n\nComo consecuencia, los vecinos de Palpalá podrían registrar baja presión o faltante de agua en las primeras horas de la tarde.\n\nLa empresa agradeció la comprensión de la comunidad y recomendó cuidar las reservas domiciliarias hasta que el servicio se normalice.\n\n(Según El Tribuno de Jujuy)",
+    "seccion": "sociedad",
+    "copy_facebook": "Agua Potable de Jujuy informó que la turbiedad de las lluvias obstruyó la válvula del Dique Los Molinos, dejando fuera de servicio la planta Snopek. Los vecinos de Palpalá podrían sentir baja presión o falta de agua esta tarde. 🚱",
+    "copy_instagram": "⚠️ Lluvias intensas elevaron la turbiedad del agua.\n🚱 Obstrucción en el Dique Los Molinos dejó fuera de servicio la planta Snopek.\n🔧 Equipos trabajan para restablecer el servicio.\n💧 Se recomienda cuidar el consumo hasta que normalice.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AguaPotable",
+     "#LaManchaDigital",
+     "#Servicio",
+     "#CorteAgua"
+    ],
+    "verificar": [
+     "Confirmar horario exacto de la posible baja presión",
+     "Verificar si otras zonas de Jujuy están afectadas"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-27-9-42-0-palpala-baja-presion-o-cortes-de-agua-por-la-tarde"
   }
  },
  "offset": 914302473,
@@ -17876,7 +17899,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "culmino deportiva dia inclusion jujuy liga provincial",
   "acceso lideran pensiones reclamos salud",
   "2026 blanca cena jujuy operativo pedro prepara san tribuno",
   "anos despues jujuy promo reunirse tribuno volvio",
@@ -18275,7 +18297,8 @@
   "anos asesino detenido expareja jujuy punaladas tribuno",
   "agua baja cortes emergencia palpala podria presion registrar trabajos",
   "advierte agua baja cortes intensas lluvias palpala posibles potable presion servicio",
-  "accidentes advertencia jujuy menos muertes pero preocupante same"
+  "accidentes advertencia jujuy menos muertes pero preocupante same",
+  "agua baja cortes jujuy palpala presion tarde tribuno"
  ],
  "cola_redes": [],
  "manuales": {
