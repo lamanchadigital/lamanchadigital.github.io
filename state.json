@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:5167020047007256483",
-  "url:jujuyalmomento.com/alumnos/alumnos-la-tecnica-palpala-viajan-junin-competir-el-desafio-eco-ypf-n209503",
-  "tag:google.com,2013:googlealerts/feed:14309676594767745638",
-  "url:jujuyalmomento.com/jujuy/sobremesa-dr-ruben-gonzalez-concejal-palpala-n209523",
-  "tag:google.com,2013:googlealerts/feed:17429821023384091680",
-  "url:pregon.com.ar/nota/31374/2026/11/festival-del-acero-2026-con-entrada-libre-y-gratuita",
-  "tag:google.com,2013:googlealerts/feed:816157400241926297",
-  "url:ellibertario.com/2026/11/04/estudiantes-jujenos-representaran-a-la-provincia-en-una-competencia-nacional-de-autos-electricos",
-  "tag:google.com,2013:googlealerts/feed:2856174848800796047",
-  "url:las24horasdejujuy.com.ar/estudiantes-de-palpala-representaran-a-jujuy-en-el-desafio-eco-ypf-de-autos-electricos",
   "tag:google.com,2013:googlealerts/feed:8534492381108889803",
   "url:somosjujuy.com.ar/jujuy/la-eet-n-1-palpala-representara-jujuy-una-competencia-nacional-autos-electricos-n126651",
   "tag:google.com,2013:googlealerts/feed:1147617049044613350",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:14564226258656971190",
   "url:jujuyalmomento.com/palpala/el-barrio-savio-palpala-proyecta-mejoras-el-sum-y-el-polideportivo-n211584",
   "tag:google.com,2013:googlealerts/feed:13302426229651756002",
-  "url:palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres"
+  "url:palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres",
+  "tag:google.com,2013:googlealerts/feed:10471406613491018426",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-26-12-20-0-el-gobierno-exige-a-ejesa-reforzar-las-guardias-por-la-alerta-roja",
+  "tag:google.com,2013:googlealerts/feed:2538908273175589723",
+  "url:eltribuno.com/salta/2026-12-27-0-0-0-crece-el-enojo-por-los-cortes-de-luz-y-los-intendentes-salen-a-advertir-conflictos-sociales",
+  "tag:google.com,2013:googlealerts/feed:5571675824723755095",
+  "url:eltribuno.com/salta/2026-12-27-0-0-0-sin-inversiones-ni-control-no-habra-ninguna-seguridad-energetica",
+  "tag:google.com,2013:googlealerts/feed:10656044207177316896",
+  "url:eltribuno.com/salta/2026-12-27-0-0-0-cortes-de-energia-electrica-desde-el-enresp-admiten-deficit-y-fallas-del-sistema",
+  "tag:google.com,2013:googlealerts/feed:11318090317910750645",
+  "url:eltribunodejujuy.com/policiales/2026-12-27-0-0-0-asesino-a-punaladas-a-su-expareja-de-34-anos-y-fue-detenido"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17736,6 +17736,121 @@
     ]
    },
    "fuente": "https://palpalainforma.com/violento-asalto-en-barrio-cuyaya-irrumpieron-en-una-casa-con-un-arma-y-un-cuchillo-y-robaron-a-tres-mujeres/"
+  },
+  "ef6222b8d7": {
+   "nota": {
+    "titulo": "Jujuy: Gobierno exige a EJESA reforzar guardias por alerta roja",
+    "bajada": "La Secretaría de Energía y la SUSEPU instaron a EJESA a activar protocolos y reforzar sus guardias técnicas ante la alerta roja por tormentas.",
+    "cuerpo": "Ante la alerta roja por tormentas que afecta a la provincia, la Secretaría de Energía y la Superintendencia de Servicios Públicos y Otras Concesiones (SUSEPU) le exigieron a la Empresa Jujeña de Energía S.A. (EJESA) activar sus protocolos de contingencia y disponer de todos sus recursos operativos.\n\nEl objetivo es garantizar la continuidad del servicio eléctrico, reforzando guardias técnicas y cuadrillas en todo el territorio para atender posibles fallas, prevenir interrupciones y restablecer el suministro lo antes posible.\n\nLos usuarios deben presentar reclamos primero en los canales oficiales de EJESA (ejesa.com.ar) y, si no reciben respuesta, pueden formalizar la denuncia ante la SUSEPU a través de su sitio web.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Gobierno de Jujuy pidió a la empresa eléctrica EJESA reforzar sus guardias técnicas por la alerta roja de tormentas. La medida busca evitar cortes y garantizar el suministro. ⚡️🌧️",
+    "copy_instagram": "EJESA reforzará sus guardias técnicas en la provincia.\n🔧⚡️\nTodo bajo la alerta roja por tormentas.\n#Jujuy",
+    "hashtags": [
+     "#Jujuy",
+     "#EJESA",
+     "#AlertaRoja",
+     "#Energía",
+     "#LaManchaDigital",
+     "#SUSEPU"
+    ],
+    "verificar": [
+     "No se indica la fecha exacta de inicio de la alerta roja.",
+     "No se especifica cuántas guardias o cuadrillas serán reforzadas."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-26-12-20-0-el-gobierno-exige-a-ejesa-reforzar-las-guardias-por-la-alerta-roja"
+  },
+  "7c3e29c415": {
+   "nota": {
+    "titulo": "Crecen las quejas por cortes de luz en Salta: municipios piden respuestas",
+    "bajada": "En nueve días la provincia registró cuatro colapsos eléctricos que dejaron sin energía a la mayor parte de la población y generaron reclamos a autoridades municipales.",
+    "cuerpo": "Salta vivió cuatro episodios de colapso eléctrico los 17, 22, 23 y 25 de diciembre, según el Foro de Intendentes. El día 23 fue el más crítico, con un 98 % de usuarios sin suministro y pérdidas de cerca de 1 900 MW en el NOA y 1 100 MW en el NEA.\n\nLos municipios, encabezados por el presidente del Foro Marcelo Moisés, solicitaron la publicación de informes posoperativos, auditorías al transporte eléctrico y la restitución de inversiones retrasadas, advirtiendo que la falta de explicaciones podría escalar a conflictos sociales.\n\nEl interventor de Aguas Blancas, Adrián Zigarán, señaló que la distribución recae en EDESA, pero el problema radicaría en el transporte y la escasa inversión, instando a que las obras previstas para 2030 no se pospongan.",
+    "seccion": "politica",
+    "copy_facebook": "Los cortes de luz en Salta se intensificaron en diciembre, dejando a casi todo el province sin energía. Los intendentes exigen respuestas y una auditoría al sistema eléctrico. ⚡️🚨",
+    "copy_instagram": "⚡️ Salta sufrió 4 apagones en 9 días\n👥 Municipios piden explicaciones y planes de inversión\n🔧 Reclaman auditorías y compensaciones por daños",
+    "hashtags": [
+     "#Salta",
+     "#Argentina",
+     "#cortedeenergia",
+     "#electricidad",
+     "#LaManchaDigital",
+     "#politica"
+    ],
+    "verificar": [
+     "Los datos provienen de Salta, no de Jujuy; confirmar si la nota debe referirse a Salta en lugar de Jujuy."
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-27-0-0-0-crece-el-enojo-por-los-cortes-de-luz-y-los-intendentes-salen-a-advertir-conflictos-sociales"
+  },
+  "080dc11a3a": {
+   "nota": {
+    "titulo": "Jujuy: 90% sin luz tras apagón masivo y reclamos por falta de inversión",
+    "bajada": "El 23 de diciembre, el 90 % de los usuarios de Jujuy quedó sin energía tras un corte masivo que pone en evidencia la escasa inversión y control del sistema eléctrico, según informó El Tribuno.",
+    "cuerpo": "El 23 de diciembre, un apagón dejó sin suministro eléctrico al 90 % de los usuarios de Jujuy, según reportó El Tribuno. El corte se produjo en medio de una ola de calor y afectó a millones de habitantes del noroeste argentino.\n\nLas causas apuntan a fallas en instalaciones de extra alta tensión (500 kV) operadas por Transener y de alta tensión (132 kV) a cargo de Transnoa, más que al aumento de la demanda. Además, el Ente Nacional Regulador del Gas y la Electricidad (ENReGE) redujo en un 25 % las obligaciones de inversión de las concesionarias para el quinquenio 2025‑2030, un beneficio de 186,319 millones de pesos que no se trasladó a las tarifas.\n\nLos analistas advierten que sin mayores inversiones y una fiscalización más estricta, la seguridad energética de la región seguirá en riesgo, limitando el desarrollo productivo de provincias como Jujuy y Salta.",
+    "seccion": "economia",
+    "copy_facebook": "El 23/12, el 90 % de Jujuy se quedó sin luz en un apagón masivo. Las fallas en líneas de alta tensión y la reciente reducción del 25 % en obligaciones de inversión de las concesionarias, según El Tribuno, generan dudas sobre la seguridad energética del norte. ⚡️🚨",
+    "copy_instagram": "⚡️ 90 % de Jujuy sin energía el 23/12\n🔧 Fallas en líneas de alta y extra alta tensión\n💡 Reducción del 25 % en inversión según ENReGE\n📢 Exige obras y mayor control",
+    "hashtags": [
+     "#Jujuy",
+     "#Salta",
+     "#ElTribuno",
+     "#LaManchaDigital",
+     "#Energía",
+     "#Argentina",
+     "#Noroeste"
+    ],
+    "verificar": [
+     "Confirmar la cifra exacta de $186.319 millones de beneficio anunciado por ENReGE",
+     "Verificar la composición exacta del consorcio de Transener y la participación accionaria de Elecnorte en Transnoa"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-27-0-0-0-sin-inversiones-ni-control-no-habra-ninguna-seguridad-energetica"
+  },
+  "e8b5b9f5cf": {
+   "nota": {
+    "titulo": "Cortes de energía eléctrica en Jujuy: déficit y fallas del sistema",
+    "bajada": "El Ente Regulador señala falta de infraestructura y problemas en la cadena de suministro como causas de los apagones que afectan a la provincia.",
+    "cuerpo": "En Jujuy, el presidente del Ente Regulador de los Servicios Públicos, Carlos Saravia, explicó que el principal problema no es el consumo residencial, sino la insuficiente infraestructura para atender una demanda en crecimiento sostenido.\n\nSegún el organismo, tres factores inciden: la vulnerabilidad de las instalaciones de transporte eléctrico, la falta de previsibilidad en el despacho de energía –especialmente por la ausencia temporal de la generación boliviana de Yaguacua– y dificultades operativas de Transnoa, que el Ente lleva a cabo en instancias administrativas y judiciales.\n\nAnte estas fallas, el Ente, junto con autoridades de Salta y Jujuy, presentó una denuncia a la Secretaría de Energía de la Nación para solicitar auditorías y medidas urgentes, y busca simplificar los trámites para que los usuarios reciban compensaciones por daños en sus electrodomésticos.",
+    "seccion": "economia",
+    "copy_facebook": "El Ente Regulador de Jujuy denuncia déficit de infraestructura y pide auditorías tras los cortes de luz ⚡️. La falta de energía boliviana y problemas en el transporte eléctrico agravan la situación. #Jujuy #energía",
+    "copy_instagram": "⚡️ Cortes de luz en Jujuy\n- Falta de infraestructura y fallas en el transporte\n- Ausencia de generación boliviana temporaria\n- El Ente pide auditorías urgentes\n#Jujuy #energía",
+    "hashtags": [
+     "#Jujuy",
+     "#Salta",
+     "#energia",
+     "#EnteRegulador",
+     "#cortesdeenergia"
+    ],
+    "verificar": [
+     "Confirmar la cifra exacta de inversión que Saravia menciona (cerca de $189.000 millones)",
+     "Verificar si la denuncia fue presentada conjuntamente por Salta y Jujuy o solo por Jujuy"
+    ]
+   },
+   "fuente": "https://www.eltribuno.com/salta/2026-12-27-0-0-0-cortes-de-energia-electrica-desde-el-enresp-admiten-deficit-y-fallas-del-sistema"
+  },
+  "161d0494cf": {
+   "nota": {
+    "titulo": "Asesinato a puñaladas de una mujer de 34 años en San José, Colón",
+    "bajada": "Una mujer fue hallada mortecida en su vivienda y su ex pareja quedó detenido, según la policía.",
+    "cuerpo": "El sábado, alrededor de las 6:50, una mujer de 34 años fue encontrada sin vida en su casa ubicada en el cruce de 17 de Agosto y La Picada, en el barrio El Brillante de San José, departamento Colón, Jujuy.\n\nSegún la Fiscalía y la Policía de la zona, la pareja actual de la víctima avisó a la Comisaría La Picada y, al llegar los agentes, hallaron a la mujer tendida en el piso con heridas de arma blanca y al presunto autor, su ex pareja de 37 años, dentro del domicilio, quien fue reducido de inmediato. La investigación está a cargo del fiscal Sebastián Blanc y se realizó la autopsia correspondiente.\n\nLa víctima, oriunda de Misiones, tenía un pequeño emprendimiento de flores con cintas de raso y era madre de tres hijos. En redes sociales se conocieron antecedentes de violencia y acoso por parte del detenido, quien había cumplido una condena anterior y había sido liberado hace cuatro meses. La Policía Científica sigue analizando pruebas, incluido un cuchillo de 18 cm con manchas de sangre y cabellos, y se mantiene la investigación bajo la normativa vigente.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer de 34 años fue encontrada asesinada a puñaladas en San José, y su ex pareja quedó detenido, según la policía. Se investiga su historial de violencia. 🕯️🔪",
+    "copy_instagram": "🔔 Asesinato en San José: mujer de 34 años hallada sin vida.\n👤 Su ex pareja está bajo detención.\n🕵️ Investigación en marcha, con antecedentes de violencia.",
+    "hashtags": [
+     "#SanJosé",
+     "#Colón",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#policiales",
+     "#Argentina"
+    ],
+    "verificar": [
+     "No se ha informado el móvil exacto del ataque.",
+     "No se confirmó si la víctima contaba con una orden de restricción vigente al momento del hecho.",
+     "Los resultados de la autopsia aún no se han publicado."
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-27-0-0-0-asesino-a-punaladas-a-su-expareja-de-34-anos-y-fue-detenido"
   }
  },
  "offset": 914302462,
@@ -17852,11 +17967,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "atencion esto jujuy pirotecnia poner puesto tener tenes",
-  "fiesta huacalera jujuy martes patronal proximo tribuno",
-  "educativo jujuy notable proyecto puna tribuno",
-  "aumento comedor demanda jujuy momento navidad palpala pedido solidario",
-  "convocante emprendedores expo jujuy palpala tribuno venta",
   "cambian colectivos jujuy palpala paradas salvador san van",
   "anos beba gisela meses ocho palpalainforma salio tiene",
   "adultos compromiso jujuy mayores palpala refuerza tribuno",
@@ -18251,7 +18361,12 @@
   "2026 argentinos cuales destinos elegidos fueron jujuy somos viajar",
   "advierten feriantes golpeara impositiva jujuy momento nueva ordenanza palpala",
   "barrio jujuy mejoras momento palpala polideportivo proyecta savio sum",
-  "arma asalto barrio casa cuyaya irrumpieron palpalainforma violento"
+  "arma asalto barrio casa cuyaya irrumpieron palpalainforma violento",
+  "alerta ejesa exige gobierno guardias jujuy reforzar roja tribuno",
+  "advertir conflictos cortes crece enojo intendentes luz salen sociales",
+  "control energetica habra inversiones ninguna seguridad tribuno",
+  "admiten cortes deficit electrica energia enresp fallas sistema tribuno",
+  "anos asesino detenido expareja jujuy punaladas tribuno"
  ],
  "cola_redes": [],
  "manuales": {
