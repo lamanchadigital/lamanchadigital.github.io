@@ -18277,93 +18277,7 @@
   "admiten cortes deficit electrica energia enresp fallas sistema tribuno",
   "anos asesino detenido expareja jujuy punaladas tribuno"
  ],
- "cola_redes": [
-  {
-   "titulo": "El tiempo en Palpalá: domingo 27 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-27-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, domingo 27 de diciembre:\n\n🌡️ Mínima 16° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 74%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, domingo 27 de diciembre:\n\n🌡️ Mínima 16° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 74%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Jujuy: Gobierno exige a EJESA reforzar guardias por alerta roja",
-   "url": "https://lamanchadigital.github.io/2026/12/27/jujuy-gobierno-exige-a-ejesa-reforzar-guardias-por-alerta-ro-f68d.html",
-   "imagen": "/assets/placas/2026-12-27-jujuy-gobierno-exige-a-ejesa-reforzar-guardias-por-alerta-ro-f68d.jpg",
-   "copy_facebook": "El Gobierno de Jujuy pidió a la empresa eléctrica EJESA reforzar sus guardias técnicas por la alerta roja de tormentas. La medida busca evitar cortes y garantizar el suministro. ⚡️🌧️",
-   "copy_instagram": "EJESA reforzará sus guardias técnicas en la provincia.\n🔧⚡️\nTodo bajo la alerta roja por tormentas.\n#Jujuy",
-   "hashtags": [
-    "#Jujuy",
-    "#EJESA",
-    "#AlertaRoja",
-    "#Energía",
-    "#LaManchaDigital",
-    "#SUSEPU"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Crecen las quejas por cortes de luz en Salta: municipios piden respuestas",
-   "url": "https://lamanchadigital.github.io/2026/12/27/crecen-las-quejas-por-cortes-de-luz-en-salta-municipios-pide-9af0.html",
-   "imagen": "/assets/placas/2026-12-27-crecen-las-quejas-por-cortes-de-luz-en-salta-municipios-pide-9af0.jpg",
-   "copy_facebook": "Los cortes de luz en Salta se intensificaron en diciembre, dejando a casi todo el province sin energía. Los intendentes exigen respuestas y una auditoría al sistema eléctrico. ⚡️🚨",
-   "copy_instagram": "⚡️ Salta sufrió 4 apagones en 9 días\n👥 Municipios piden explicaciones y planes de inversión\n🔧 Reclaman auditorías y compensaciones por daños",
-   "hashtags": [
-    "#Salta",
-    "#Argentina",
-    "#cortedeenergia",
-    "#electricidad",
-    "#LaManchaDigital",
-    "#politica"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Jujuy: 90% sin luz tras apagón masivo y reclamos por falta de inversión",
-   "url": "https://lamanchadigital.github.io/2026/12/27/jujuy-90-sin-luz-tras-apagon-masivo-y-reclamos-por-falta-de-44a8.html",
-   "imagen": "/assets/placas/2026-12-27-jujuy-90-sin-luz-tras-apagon-masivo-y-reclamos-por-falta-de-44a8.jpg",
-   "copy_facebook": "El 23/12, el 90 % de Jujuy se quedó sin luz en un apagón masivo. Las fallas en líneas de alta tensión y la reciente reducción del 25 % en obligaciones de inversión de las concesionarias, según El Tribuno, generan dudas sobre la seguridad energética del norte. ⚡️🚨",
-   "copy_instagram": "⚡️ 90 % de Jujuy sin energía el 23/12\n🔧 Fallas en líneas de alta y extra alta tensión\n💡 Reducción del 25 % en inversión según ENReGE\n📢 Exige obras y mayor control",
-   "hashtags": [
-    "#Jujuy",
-    "#Salta",
-    "#ElTribuno",
-    "#LaManchaDigital",
-    "#Energía",
-    "#Argentina",
-    "#Noroeste"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Cortes de energía eléctrica en Jujuy: déficit y fallas del sistema",
-   "url": "https://lamanchadigital.github.io/2026/12/27/cortes-de-energia-electrica-en-jujuy-deficit-y-fallas-del-si-f28d.html",
-   "imagen": "/assets/placas/2026-12-27-cortes-de-energia-electrica-en-jujuy-deficit-y-fallas-del-si-f28d.jpg",
-   "copy_facebook": "El Ente Regulador de Jujuy denuncia déficit de infraestructura y pide auditorías tras los cortes de luz ⚡️. La falta de energía boliviana y problemas en el transporte eléctrico agravan la situación. #Jujuy #energía",
-   "copy_instagram": "⚡️ Cortes de luz en Jujuy\n- Falta de infraestructura y fallas en el transporte\n- Ausencia de generación boliviana temporaria\n- El Ente pide auditorías urgentes\n#Jujuy #energía",
-   "hashtags": [
-    "#Jujuy",
-    "#Salta",
-    "#energia",
-    "#EnteRegulador",
-    "#cortesdeenergia"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18700,7 +18614,7 @@
  },
  "resumen_redes": "2026-12-26",
  "ig_dia": {
-  "fecha": "2026-12-26",
-  "n": 4
+  "fecha": "2026-12-27",
+  "n": 5
  }
 }
