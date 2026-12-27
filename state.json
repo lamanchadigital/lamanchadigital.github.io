@@ -18277,58 +18277,7 @@
   "advierte agua baja cortes intensas lluvias palpala posibles potable presion servicio",
   "accidentes advertencia jujuy menos muertes pero preocupante same"
  ],
- "cola_redes": [
-  {
-   "titulo": "Palpalá: posible baja presión y cortes de agua por trabajos de emergencia",
-   "url": "https://lamanchadigital.github.io/2026/12/27/palpala-posible-baja-presion-y-cortes-de-agua-por-trabajos-d-8e78.html",
-   "imagen": "/assets/placas/2026-12-27-palpala-posible-baja-presion-y-cortes-de-agua-por-trabajos-d-8e78.jpg",
-   "copy_facebook": "Agua Potable de Jujuy informó que la planta Snopek quedó fuera de servicio por una obstrucción en la válvula del Dique Los Molinos. Se espera que los trabajos se concluyan en la tarde del domingo y se recomienda guardar reservas de agua. 💧",
-   "copy_instagram": "⚠️ Posible baja presión de agua en Palpalá\nObstrucción en la válvula del Dique Los Molinos por lluvias\nTrabajos hasta la tarde del domingo, guardá reservas 🏠",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#AguaPotable",
-    "#LaManchaDigital",
-    "#ServiciosPúblicos",
-    "#Emergencia"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Palpalá: posible corte de agua y baja presión tras intensas lluvias",
-   "url": "https://lamanchadigital.github.io/2026/12/27/palpala-posible-corte-de-agua-y-baja-presion-tras-intensas-l-54ba.html",
-   "imagen": "/assets/placas/2026-12-27-palpala-posible-corte-de-agua-y-baja-presion-tras-intensas-l-54ba.jpg",
-   "copy_facebook": "Este domingo, el suministro de agua en Palpalá podría sufrir cortes o baja presión por las intensas lluvias 🌧️. La empresa está trabajando para restablecer el servicio y pide usar el agua con responsabilidad. #Palpalá #Jujuy",
-   "copy_instagram": "⚠️ Posibles cortes de agua en Palpalá este domingo.\n🚱 La planta Snopek está fuera por lluvias intensas.\n💧 Conservá el agua hasta que restablezcan el servicio.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#AguaPotable",
-    "#TodoJujuy",
-    "#LaManchaDigital",
-    "#ServicioPúblico"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  {
-   "titulo": "Menos siniestros, pero más fallecimientos en Palpalá y Jujuy",
-   "url": "https://lamanchadigital.github.io/2026/12/27/menos-siniestros-pero-mas-fallecimientos-en-palpala-y-jujuy-c5f6.html",
-   "imagen": "/assets/placas/2026-12-27-menos-siniestros-pero-mas-fallecimientos-en-palpala-y-jujuy-c5f6.jpg",
-   "copy_facebook": "En 2026 Jujuy registró menos siniestros, pero aumentó la mortalidad vial. El SAME alerta que el 80 % de las asistencias involucran motos y el alcohol al volante sigue siendo un riesgo 🚦🚑",
-   "copy_instagram": "⚠️ Menos choques, más muertes en Jujuy\n🚗🚲 80 % de las asistencias son motos\n🍺 Conducir después de tomar sigue en aumento\n👥 Usá casco y respetá la norma",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#SeguridadVial",
-    "#SAME",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18666,6 +18615,6 @@
  "resumen_redes": "2026-12-26",
  "ig_dia": {
   "fecha": "2026-12-27",
-  "n": 5
+  "n": 6
  }
 }
