@@ -17917,7 +17917,7 @@
   "assets/fondos/sociedad/images (6).jpg": 10,
   "assets/fondos/policiales/images (4).jpg": 11,
   "assets/fondos/deportes/images (6).jpg": 6,
-  "assets/fondos/resumen/images (1).jpg": 27,
+  "assets/fondos/resumen/images (1).jpg": 28,
   "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 6,
   "assets/fondos/deportes/images (4).jpg": 7,
@@ -17931,7 +17931,7 @@
   "assets/fondos/sociedad/images (5).jpg": 11,
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 11,
-  "assets/fondos/resumen/images.jpg": 27,
+  "assets/fondos/resumen/images.jpg": 28,
   "assets/fondos/policiales/images (2).jpg": 10,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 33,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -18677,9 +18677,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20261227": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (domingo 27 de diciembre)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2026/12/27/resumen-del-dia.html",
+   "imagen": "/assets/placas/2026-12-27-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: domingo 27 de diciembre\n\n• Cortes de energía eléctrica en Jujuy: déficit y fallas del sistema\n• Crecen las quejas por cortes de luz en Salta: municipios piden respuestas\n• Jujuy: 90% sin luz tras apagón masivo y reclamos por falta de inversión\n• Jujuy: Gobierno exige a EJESA reforzar guardias por alerta roja\n• Menos siniestros, pero más fallecimientos en Palpalá y Jujuy\n• Palpalá: posible baja presión y cortes de agua por trabajos de emergencia\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: domingo 27 de diciembre\n\n• Cortes de energía eléctrica en Jujuy: déficit y fallas del sistema\n• Crecen las quejas por cortes de luz en Salta: municipios piden respuestas\n• Jujuy: 90% sin luz tras apagón masivo y reclamos por falta de inversión\n• Jujuy: Gobierno exige a EJESA reforzar guardias por alerta roja\n• Menos siniestros, pero más fallecimientos en Palpalá y Jujuy\n• Palpalá: posible baja presión y cortes de agua por trabajos de emergencia\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2026-12-26",
+ "resumen_redes": "2026-12-27",
  "ig_dia": {
   "fecha": "2026-12-27",
   "n": 6
