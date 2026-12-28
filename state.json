@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10065302072533688648",
-  "url:todojujuy.com/alumnos-la-eet-n1-palpala-construyeron-dos-autos-competir-nivel-nacional-n298417",
-  "tag:google.com,2013:googlealerts/feed:13824593311296275452",
-  "url:eltribunodejujuy.com/policiales/2026-11-4-11-20-0-patota-ataco-a-un-adolescente-de-15-anos",
   "tag:google.com,2013:googlealerts/feed:186771361343921846",
   "url:eltribunodejujuy.com/informacion-general/2026-11-4-10-47-0-ruta-9-se-esta-trabajando-en-la-sociabilizacion-del-proyecto",
   "tag:google.com,2013:googlealerts/feed:608618076543444458",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:10224230782505145998",
   "url:todojujuy.com/buscan-patricia-micaela-mamani-aleman-una-joven-22-anos-palpala-n300672",
   "tag:google.com,2013:googlealerts/feed:14436903978649543351",
-  "url:jujuyaldia.com.ar/2026/12/27/atencion-vecinos-de-palpala-20"
+  "url:jujuyaldia.com.ar/2026/12/27/atencion-vecinos-de-palpala-20",
+  "tag:google.com,2013:googlealerts/feed:13443606565454034825",
+  "url:jujuyalmomento.com/calor/calor-extremo-jujuy-piden-reforzar-los-cuidados-las-mascotas-n211531",
+  "tag:google.com,2013:googlealerts/feed:7336806287364111140",
+  "url:jujuyalmomento.com/violento-ataque/violento-ataque-familiar-palpala-hirio-sus-padres-y-fue-detenido-la-policia-n211656"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17827,6 +17827,54 @@
     "verificar": []
    },
    "fuente": "https://www.jujuyaldia.com.ar/2026/12/27/atencion-vecinos-de-palpala-20/"
+  },
+  "f13c3d7849": {
+   "nota": {
+    "titulo": "Palpalá y Jujuy: cómo cuidar a las mascotas en la ola de calor",
+    "bajada": "Ante el calor extremo y los ruidos de las fiestas, autoridades piden medidas para proteger a perros y gatos.",
+    "cuerpo": "En Jujuy se registran temperaturas muy altas y, según la fuente, la normativa vigente advierte sobre la venta ilegal de artefactos ruidosos en redes sociales, que pueden ser decomisados.\n\nPara evitar golpes de calor, se recomienda renovar a diario el agua fresca, no sacar a los animales entre las 10 h y el cierre de la tarde y vigilar que sus almohadillas no se quemen.\n\nFrente al ruido de las celebraciones, la recomendación es mantener a las mascotas dentro de la vivienda con puertas y ventanas bien cerradas, acondicionar una habitación tranquila con música y acompañarlas hasta que pase el estruendo.\n\nSe invita a los vecinos a colocar recipientes con agua limpia en la vía pública para ayudar a los perros de la calle y a denunciar cualquier intento de venta de dispositivos prohibidos en Facebook.",
+    "seccion": "sociedad",
+    "copy_facebook": "Con el calor extremo y el ruido de las fiestas, es clave cuidar a nuestros perros y gatos. Renová el agua a diario, evitá paseos en las horas más calientes y mantené a las mascotas dentro de casa con ventanas cerradas. 🐾☀️",
+    "copy_instagram": "🔥 ola de calor en Palpalá, protege a tu mascota\n💧 cambia el agua frecuentemente y evita paseos entre 10 h y el atardecer\n🏠 mantené puertas y ventanas cerradas, crea un espacio tranquilo con música\n🤝 dejá recipientes con agua en la calle para perros sin hogar",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Mascotas",
+     "#CalorExtremo",
+     "#CuidadoAnimal",
+     "#LaManchaDigital",
+     "#Verano2026"
+    ],
+    "verificar": [
+     "Falta dato exacto de la temperatura máxima registrada",
+     "No se especifica la normativa vigente a la que se refiere"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/calor/calor-extremo-jujuy-piden-reforzar-los-cuidados-las-mascotas-n211531"
+  },
+  "05c692fc65": {
+   "nota": {
+    "titulo": "Violento ataque familiar en Palpalá deja a padres heridos y detiene a su hijo",
+    "bajada": "Según la denuncia del padre, el joven agredió a sus progenitores y fue detenido por la Seccional 47 de la Policía tras varios llamados al 911.",
+    "cuerpo": "Según la denuncia del padre, el joven se presentó frente al domicilio con gritos e insultos, golpeó el portón y empujó a su madre contra una pared, causándole una herida en la espalda.\n\nLuego lanzó una piedra que alcanzó la pierna izquierda del padre y, mientras sostenía otro proyectil envuelto en una remera, lo amenazó de muerte y anunció que continuaría robándole pertenencias, además de intentar agredir a un vecino que se acercó.\n\nAl percibir la llegada del patrullero, intentó huir a pie pero fue interceptado a pocos metros y trasladado a la comisaría. El damnificado informó que el sospechoso ya le había sustraído varias herramientas durante la semana y que la familia y vecinos viven situaciones recurrentes de desmanes y hurtos. Las víctimas solicitaron urgentemente una restricción perimetral para proteger su seguridad.",
+    "seccion": "policiales",
+    "copy_facebook": "Un joven atacó a sus padres en Palpalá, dejándolos heridos, y fue detenido por la policía. Las víctimas pidieron una restricción perimetral. 🚔",
+    "copy_instagram": "⚡️ Ataque familiar en Palpalá\n👨‍👩‍👦 Padres heridos, agresor detenido\n🔒 Se solicita restricción perimetral",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Seguridad",
+     "#Familia"
+    ],
+    "verificar": [
+     "No se indica la edad del agresor",
+     "No se especifica la gravedad exacta de la herida en la espalda de la madre",
+     "Falta información sobre la decisión judicial respecto a la restricción perimetral"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/violento-ataque/violento-ataque-familiar-palpala-hirio-sus-padres-y-fue-detenido-la-policia-n211656"
   }
  },
  "offset": 914302473,
@@ -17943,8 +17991,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "anos despues jujuy promo reunirse tribuno volvio",
-  "jujuy puesteros reclaman seguir solucion trabajando tribuno",
   "cambian capital colectivos desvios donde palpala paradas tomar",
   "campeonas deportistas hockey jujuy libertador mamis pasa provinciales salieron",
   "creo distinguio iniciativa jujuy legislatura mental salud voz",
@@ -18342,7 +18388,9 @@
   "accidentes advertencia jujuy menos muertes pero preocupante same",
   "agua baja cortes jujuy palpala presion tarde tribuno",
   "aleman anos buscan joven jujuy mamani micaela palpala patricia todo",
-  "atencion dia jujuy palpala vecinos"
+  "atencion dia jujuy palpala vecinos",
+  "calor cuidados extremo jujuy mascotas piden reforzar",
+  "ataque detenido familiar hirio padres palpala policia violento"
  ],
  "cola_redes": [],
  "manuales": {
