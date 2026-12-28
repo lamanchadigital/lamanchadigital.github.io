@@ -17852,30 +17852,6 @@
    },
    "fuente": "https://www.jujuyalmomento.com/calor/calor-extremo-jujuy-piden-reforzar-los-cuidados-las-mascotas-n211531"
   },
-  "c79a8b4ce8": {
-   "nota": {
-    "titulo": "Palpalá: cambios en la recolección y horarios de servicios de fin de año",
-    "bajada": "La Municipalidad avisó la suspensión del recojo de residuos el 31 de diciembre y horarios especiales en el cementerio y el concurso del tamal.",
-    "cuerpo": "La Municipalidad de Palpalá informó que la recolección de residuos se realizará con normalidad el miércoles 30 de diciembre, pero el día 31 no habrá servicio. Se pide a los vecinos conservar la basura en sus domicilios hasta que se retome la actividad.\n\nEl Cementerio Virgen de Paypaya, por mandato municipal, abrirá de forma excepcional de 7 a 13 hs, y este horario se mantendrá hasta el 4 de enero de 2027.\n\nEl viernes 8 de enero se llevará a cabo el Concurso del Tamal en la calle África del barrio 9 de Julio, con presentaciones entre las 17 y 22 hs.\n\nLas inscripciones están abiertas hasta el 30 de diciembre, de 7:30 a 14, en la Coordinación de Adultos Mayores del Centro Cívico, y requieren DNI, carnet de manipulación de alimentos y un folio.",
-    "seccion": "sociedad",
-    "copy_facebook": "Este fin de año la recolección de basura no pasará el 31/12; el cementerio Virgen de Paypaya atenderá hasta el 4/1 y el 8 de enero se realizará el Concurso del Tamal. 📅🗑️",
-    "copy_instagram": "⚠️ Recolección de residuos: solo el 30/12, sin servicio el 31.\n⏰ Cementerio Virgen de Paypaya: 7‑13 hs hasta el 4/1.\n🥟 Concurso del Tamal: 8/1, 17‑22 hs en calle África.\nInscripciones hasta el 30/12 en el Centro Cívico.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Servicios",
-     "#FinDeAño",
-     "#Cementerio",
-     "#Tamal"
-    ],
-    "verificar": [
-     "Confirmar el año al que corresponde el Concurso del Tamal (se menciona 8 de enero sin indicar el año).",
-     "Verificar si la recolección de residuos se reanudará después del 31 de diciembre y la fecha exacta de regreso."
-    ]
-   },
-   "fuente": "https://eltribunodejujuy.com/municipios/2026-12-28-0-0-0-palpala-servicios-por-fin-de-ano"
-  },
   "0287848f2b": {
    "nota": {
     "titulo": "Jujuy destaca a actriz local que brilla en el Festival de Sitges",
@@ -17901,7 +17877,7 @@
    "fuente": "https://www.examedia.com.ar/portada/post/88506816"
   }
  },
- "offset": 914302489,
+ "offset": 914302492,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17994,7 +17970,7 @@
   "assets/fondos/deportes/images.jpg": 6,
   "assets/fondos/deportes/images (4).jpg": 7,
   "assets/fondos/sociedad/images (3).jpg": 10,
-  "assets/fondos/sociedad/images (2).jpg": 10,
+  "assets/fondos/sociedad/images (2).jpg": 11,
   "assets/fondos/sociedad/images (4).jpg": 11,
   "assets/fondos/deportes/images (1).jpg": 7,
   "assets/fondos/sociedad/images.jpg": 10,
@@ -18416,7 +18392,26 @@
   "apunalo dio fuga joven jujuy suegro torax tribuno",
   "allen examedia filma jujena woody"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: cambios en la recolección y horarios de servicios de fin de año",
+   "url": "https://lamanchadigital.github.io/2026/12/28/palpala-cambios-en-la-recoleccion-y-horarios-de-servicios-de-e02f.html",
+   "imagen": "/assets/placas/2026-12-28-palpala-cambios-en-la-recoleccion-y-horarios-de-servicios-de-e02f.jpg",
+   "copy_facebook": "Este fin de año la recolección de basura no pasará el 31/12; el cementerio Virgen de Paypaya atenderá hasta el 4/1 y el 8 de enero se realizará el Concurso del Tamal. 📅🗑️",
+   "copy_instagram": "⚠️ Recolección de residuos: solo el 30/12, sin servicio el 31.\n⏰ Cementerio Virgen de Paypaya: 7‑13 hs hasta el 4/1.\n🥟 Concurso del Tamal: 8/1, 17‑22 hs en calle África.\nInscripciones hasta el 30/12 en el Centro Cívico.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Servicios",
+    "#FinDeAño",
+    "#Cementerio",
+    "#Tamal"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
