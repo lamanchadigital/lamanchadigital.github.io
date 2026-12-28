@@ -17851,33 +17851,9 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/calor/calor-extremo-jujuy-piden-reforzar-los-cuidados-las-mascotas-n211531"
-  },
-  "05c692fc65": {
-   "nota": {
-    "titulo": "Violento ataque familiar en Palpalá deja a padres heridos y detiene a su hijo",
-    "bajada": "Según la denuncia del padre, el joven agredió a sus progenitores y fue detenido por la Seccional 47 de la Policía tras varios llamados al 911.",
-    "cuerpo": "Según la denuncia del padre, el joven se presentó frente al domicilio con gritos e insultos, golpeó el portón y empujó a su madre contra una pared, causándole una herida en la espalda.\n\nLuego lanzó una piedra que alcanzó la pierna izquierda del padre y, mientras sostenía otro proyectil envuelto en una remera, lo amenazó de muerte y anunció que continuaría robándole pertenencias, además de intentar agredir a un vecino que se acercó.\n\nAl percibir la llegada del patrullero, intentó huir a pie pero fue interceptado a pocos metros y trasladado a la comisaría. El damnificado informó que el sospechoso ya le había sustraído varias herramientas durante la semana y que la familia y vecinos viven situaciones recurrentes de desmanes y hurtos. Las víctimas solicitaron urgentemente una restricción perimetral para proteger su seguridad.",
-    "seccion": "policiales",
-    "copy_facebook": "Un joven atacó a sus padres en Palpalá, dejándolos heridos, y fue detenido por la policía. Las víctimas pidieron una restricción perimetral. 🚔",
-    "copy_instagram": "⚡️ Ataque familiar en Palpalá\n👨‍👩‍👦 Padres heridos, agresor detenido\n🔒 Se solicita restricción perimetral",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Policía",
-     "#Seguridad",
-     "#Familia"
-    ],
-    "verificar": [
-     "No se indica la edad del agresor",
-     "No se especifica la gravedad exacta de la herida en la espalda de la madre",
-     "Falta información sobre la decisión judicial respecto a la restricción perimetral"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/violento-ataque/violento-ataque-familiar-palpala-hirio-sus-padres-y-fue-detenido-la-policia-n211656"
   }
  },
- "offset": 914302473,
+ "offset": 914302477,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17980,7 +17956,7 @@
   "assets/fondos/sociedad/images (7).jpg": 10,
   "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 28,
-  "assets/fondos/policiales/images (2).jpg": 10,
+  "assets/fondos/policiales/images (2).jpg": 11,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 34,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 10,
@@ -18392,7 +18368,42 @@
   "calor cuidados extremo jujuy mascotas piden reforzar",
   "ataque detenido familiar hirio padres palpala policia violento"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Violento ataque familiar en Palpalá deja a padres heridos y detiene a su hijo",
+   "url": "https://lamanchadigital.github.io/2026/12/28/violento-ataque-familiar-en-palpala-deja-a-padres-heridos-y-5f69.html",
+   "imagen": "/assets/placas/2026-12-28-violento-ataque-familiar-en-palpala-deja-a-padres-heridos-y-5f69.jpg",
+   "copy_facebook": "Un joven atacó a sus padres en Palpalá, dejándolos heridos, y fue detenido por la policía. Las víctimas pidieron una restricción perimetral. 🚔",
+   "copy_instagram": "⚡️ Ataque familiar en Palpalá\n👨‍👩‍👦 Padres heridos, agresor detenido\n🔒 Se solicita restricción perimetral",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Policía",
+    "#Seguridad",
+    "#Familia"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  {
+   "titulo": "El tiempo en Palpalá: lunes 28 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-28-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 28 de diciembre:\n\n🌡️ Mínima 15° · Máxima 25°\nCielo con llovizna\n☔ Probabilidad de lluvia: 69%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 28 de diciembre:\n\n🌡️ Mínima 15° · Máxima 25°\nCielo con llovizna\n☔ Probabilidad de lluvia: 69%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -18721,23 +18732,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20261228": {
-   "titulo": "El tiempo en Palpalá: lunes 28 de diciembre",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2026-12-28-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 28 de diciembre:\n\n🌡️ Mínima 15° · Máxima 25°\nCielo con llovizna\n☔ Probabilidad de lluvia: 69%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, lunes 28 de diciembre:\n\n🌡️ Mínima 15° · Máxima 25°\nCielo con llovizna\n☔ Probabilidad de lluvia: 69%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
