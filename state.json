@@ -17876,30 +17876,6 @@
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88506816"
   },
-  "8e0bc92ced": {
-   "nota": {
-    "titulo": "Corte de agua y luz en el barrio San José de Palpalá, Jujuy",
-    "bajada": "Los vecinos del barrio San José denuncian falta de suministro de agua y energía eléctrica, agravada por obras viales intermitentes.",
-    "cuerpo": "Los residentes de San José, en Palpalá, sufren la ausencia de agua potable y de energía eléctrica en jornadas con temperaturas cercanas a los 40 °C, lo que empeora la situación de calor extremo.\n\nSegún los vecinos, varios comercios locales perdieron mercadería perecedera por la falta de refrigeración, mientras siguen pagando la factura mensual y los crecientes tarifarios.\n\nEn la vía pública, los trabajos sobre la Avenida Juella se desarrollan por semanas y se detienen sin avisar, generando barro, ripio y riesgos de caídas al circular.\n\nSilvia Mamani, vecina del barrio, pidió una intervención urgente de la municipalidad, destacando la vulnerabilidad de adultos mayores, niños y centros de salud ante la falta de agua y luz.",
-    "seccion": "sociedad",
-    "copy_facebook": "El barrio San José de Palpalá sufre cortes de agua y luz mientras la obra en Av. Juella avanza de forma intermitente. 🛠️ Los comercios pierden mercadería y la comunidad pide respuestas urgentes.",
-    "copy_instagram": "🔌💧 Sin agua ni luz en San José, Palpalá.\nComercios pierden alimentos refrigerados.\nObras en Av. Juella dejan barro y riesgos.\nSe solicita intervención municipal.",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#SanJosé",
-     "#LaManchaDigital",
-     "#Sociedad",
-     "#CorteDeAgua",
-     "#CorteDeLuz"
-    ],
-    "verificar": [
-     "No se dispone de un cronograma oficial de la obra en Av. Juella",
-     "No se ha publicado información oficial sobre la respuesta de la municipalidad a los reclamos"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/san-jose/el-barrio-san-jose-palpala-padece-cortes-agua-y-luz-n211700"
-  },
   "c70c5eeeec": {
    "nota": {
     "titulo": "Palpalá: Martos celebra el histórico ascenso de Zapla al Federal A",
@@ -17921,7 +17897,7 @@
    "fuente": "https://www.jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697"
   }
  },
- "offset": 914302492,
+ "offset": 914302493,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -17931,7 +17907,7 @@
   "assets/fondos/deportes/estadio4.jpg": 1,
   "assets/fondos/politica/politica4.jpg": 6,
   "assets/fondos/deportes/cancha2.jpg": 1,
-  "assets/fondos/sociedad/calle4.jpg": 10,
+  "assets/fondos/sociedad/calle4.jpg": 11,
   "assets/fondos/economia/economía.jpg": 8,
   "assets/fondos/policiales/oscuro2.jpg": 3,
   "assets/fondos/sociedad/bus1.jpg": 1,
@@ -18436,7 +18412,26 @@
   "agua barrio cortes jose jujuy luz momento padece palpala san",
   "ascenso celebra jujuy martos momento nada nadie nunca regalo zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Corte de agua y luz en el barrio San José de Palpalá, Jujuy",
+   "url": "https://lamanchadigital.github.io/2026/12/28/corte-de-agua-y-luz-en-el-barrio-san-jose-de-palpala-jujuy-3f9b.html",
+   "imagen": "/assets/placas/2026-12-28-corte-de-agua-y-luz-en-el-barrio-san-jose-de-palpala-jujuy-3f9b.jpg",
+   "copy_facebook": "El barrio San José de Palpalá sufre cortes de agua y luz mientras la obra en Av. Juella avanza de forma intermitente. 🛠️ Los comercios pierden mercadería y la comunidad pide respuestas urgentes.",
+   "copy_instagram": "🔌💧 Sin agua ni luz en San José, Palpalá.\nComercios pierden alimentos refrigerados.\nObras en Av. Juella dejan barro y riesgos.\nSe solicita intervención municipal.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#SanJosé",
+    "#LaManchaDigital",
+    "#Sociedad",
+    "#CorteDeAgua",
+    "#CorteDeLuz"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
