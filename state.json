@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:10374387967555894086",
-  "url:noticiasd.com/argentina/jujuy/palpala/palpala-se-alista-para-el-festival-del-acero-2026-conoce-las-fecha-y-grilla-201343040",
-  "tag:google.com,2013:googlealerts/feed:5691920015382291398",
-  "url:unjudiario.unju.edu.ar/tapa/los-detalles-del-nuevo-laboratorio-de-litio-en-palpala-la-unju-continua-capacitando-a-profesionales-para-la-extraccion-del-recurso-minero",
   "tag:google.com,2013:googlealerts/feed:11623207235699799982",
   "url:somosjujuy.com.ar/educacion/cinco-autos-escuelas-tecnicas-jujuy-compiten-desafio-eco-ypf-2026-como-ayudarlos-tu-voto-n126714",
   "tag:google.com,2013:googlealerts/feed:3914459169889313666",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:3882697865948663396",
   "url:eltribunodejujuy.com/judiciales/2026-12-28-0-0-0-joven-apunalo-en-el-torax-a-su-suegro-y-se-dio-a-la-fuga",
   "tag:google.com,2013:googlealerts/feed:11610600329535774471",
-  "url:examedia.com.ar/portada/post/88506816"
+  "url:examedia.com.ar/portada/post/88506816",
+  "tag:google.com,2013:googlealerts/feed:11166257230556336825",
+  "url:jujuyalmomento.com/san-jose/el-barrio-san-jose-palpala-padece-cortes-agua-y-luz-n211700",
+  "tag:google.com,2013:googlealerts/feed:1119283038018650949",
+  "url:jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17875,6 +17875,50 @@
     ]
    },
    "fuente": "https://www.examedia.com.ar/portada/post/88506816"
+  },
+  "8e0bc92ced": {
+   "nota": {
+    "titulo": "Corte de agua y luz en el barrio San José de Palpalá, Jujuy",
+    "bajada": "Los vecinos del barrio San José denuncian falta de suministro de agua y energía eléctrica, agravada por obras viales intermitentes.",
+    "cuerpo": "Los residentes de San José, en Palpalá, sufren la ausencia de agua potable y de energía eléctrica en jornadas con temperaturas cercanas a los 40 °C, lo que empeora la situación de calor extremo.\n\nSegún los vecinos, varios comercios locales perdieron mercadería perecedera por la falta de refrigeración, mientras siguen pagando la factura mensual y los crecientes tarifarios.\n\nEn la vía pública, los trabajos sobre la Avenida Juella se desarrollan por semanas y se detienen sin avisar, generando barro, ripio y riesgos de caídas al circular.\n\nSilvia Mamani, vecina del barrio, pidió una intervención urgente de la municipalidad, destacando la vulnerabilidad de adultos mayores, niños y centros de salud ante la falta de agua y luz.",
+    "seccion": "sociedad",
+    "copy_facebook": "El barrio San José de Palpalá sufre cortes de agua y luz mientras la obra en Av. Juella avanza de forma intermitente. 🛠️ Los comercios pierden mercadería y la comunidad pide respuestas urgentes.",
+    "copy_instagram": "🔌💧 Sin agua ni luz en San José, Palpalá.\nComercios pierden alimentos refrigerados.\nObras en Av. Juella dejan barro y riesgos.\nSe solicita intervención municipal.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#SanJosé",
+     "#LaManchaDigital",
+     "#Sociedad",
+     "#CorteDeAgua",
+     "#CorteDeLuz"
+    ],
+    "verificar": [
+     "No se dispone de un cronograma oficial de la obra en Av. Juella",
+     "No se ha publicado información oficial sobre la respuesta de la municipalidad a los reclamos"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/san-jose/el-barrio-san-jose-palpala-padece-cortes-agua-y-luz-n211700"
+  },
+  "c70c5eeeec": {
+   "nota": {
+    "titulo": "Palpalá: Martos celebra el histórico ascenso de Zapla al Federal A",
+    "bajada": "El técnico Martín Martos festejó el ascenso del club a la categoría Federal A, un objetivo que perseguían desde 2019.",
+    "cuerpo": "Martos, director técnico de Altos Hornos Zapla, celebró el ascenso del club al Federal A, un objetivo que buscaban desde 2019.\n\nEl equipo superó instancias clave contra Talleres de Perico y Concepción de Tucumán, logrando el pase pese a iniciar la temporada con un plantel armado de cero y varias bajas.\n\nEl DT resaltó la labor del cuerpo técnico, del personal y de los hinchas, recordando que nada le fue regalado y subrayando la entrega de los jugadores.\n\nDe cara al futuro, señaló que la próxima campaña exigirá reforzar el plantel, sumar experiencia y gestionar bien los viajes, con la intención de consolidar al Merengue en la categoría.\n\nTambién destacó la representación de Palpalá y del fútbol jujeño, deseando que más equipos provinciales alcancen logros similares.",
+    "seccion": "deportes",
+    "copy_facebook": "El técnico Martín Martos celebró el histórico ascenso de Zapla al Federal A, un sueño que el club persigue desde 2019. Destacó el trabajo de jugadores, cuerpo técnico e hinchas y anunció que el próximo año se buscarán refuerzos para mantenerse en la categoría. ⚽️🏆",
+    "copy_instagram": "⚽️ Zapla vuelve al Federal A\n👟 Martos agradece a jugadores y hinchas\n🛣️ El próximo año será de retos y refuerzos\n💙 Orgullo de Palpalá",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#AltosHornosZapla",
+     "#FederalA",
+     "#DeporteLocal",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697"
   }
  },
  "offset": 914302492,
@@ -17991,8 +18035,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "abuso diario dos hombres imputados jujuy movil panorama sexual",
-  "golpes hombre jujuy mujer redujeron robos sendos tribuno",
   "jujuy obras pedro remodelacion san tecnica tribuno",
   "campanas interior jujuy llevar proyectan reciclaje",
   "2027 altos hornos inaugura jujuy momento pileta temporada zapla",
@@ -18390,7 +18432,9 @@
   "automovil cuatro hospitalizados jujuy tribuno vuelco",
   "ciudad mantiene movimiento trabajo",
   "apunalo dio fuga joven jujuy suegro torax tribuno",
-  "allen examedia filma jujena woody"
+  "allen examedia filma jujena woody",
+  "agua barrio cortes jose jujuy luz momento padece palpala san",
+  "ascenso celebra jujuy martos momento nada nadie nunca regalo zapla"
  ],
  "cola_redes": [],
  "manuales": {
