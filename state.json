@@ -17920,29 +17920,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido"
   },
-  "279ede9433": {
-   "nota": {
-    "titulo": "Palpalá: vecinos reclaman control de ruidos de motos en la noche",
-    "bajada": "Cada vez más vecinos de Palpalá denuncian ruidos nocturnos de motocicletas y piden mayor control municipal, mientras en San Pedro se realizan operativos de destrucción de escapes.",
-    "cuerpo": "Los vecinos de la ciudad siderúrgica están sumando sus reclamos por la falta de control municipal ante los ruidos molestos de motocicletas, principalmente en horarios de descanso nocturno.\n\nSegún los testimonios, los escapes sin silenciador o modificados generan explosiones y aceleraciones bruscas que interrumpen el sueño, provocan estrés, irritabilidad y, en casos de exposición prolongada, pueden dañar la audición, sobre todo en adultos mayores y niños.\n\nEl problema se agrava por la menor presencia de ruidos ambientales durante la noche, lo que hace que los sonidos de los escapes se perciban con mayor intensidad y que conductores imprudentes realicen picadas o aceleren deliberadamente en calles residenciales.\n\nEn San Pedro de Jujuy la municipalidad ya lleva a cabo operativos de destrucción de caños de escape libres, una medida que los habitantes de Palpalá solicitan se repita en su localidad.\n\nLos vecinos piden reforzar los controles nocturnos, verificar escapes, medir niveles sonoros y aplicar sanciones conforme a la Ley Nacional de Tránsito 24.449, para equilibrar el derecho a circular con el derecho al descanso y a una convivencia saludable.",
-    "seccion": "sociedad",
-    "copy_facebook": "Los vecinos de Palpalá están cansados del ruido de motos sin silenciador que interrumpe el sueño de sus familias. Exigen más controles nocturnos, como los que ya se hacen en San Pedro. 🚨🔇",
-    "copy_instagram": "🔊 Vecinos de Palpalá denuncian ruidos nocturnos de motos.\n😴 El ruido afecta sueño y salud de adultos y niños.\n🚦 Piden más controles municipales como en San Pedro.\n#Palpalá #Jujuy #LaManchaDigital",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#RuidoNocturno",
-     "#Motocicletas",
-     "#CalidadDeVida"
-    ],
-    "verificar": [
-     "Confirmar si la Municipalidad de Palpalá tiene programados operativos contra escapes modificados.",
-     "Verificar la frecuencia exacta de motos con escapes libres que circulan en Palpalá."
-    ]
-   },
-   "fuente": "https://las24horasdejujuy.com.ar/por-que-en-san-pedro-si-y-en-palpala-no-crece-el-malestar-de-los-vecinos-por-los-ruidos-molestos-de-las-motos/"
-  },
   "8efc1db7ef": {
    "nota": {
     "titulo": "Palpalá: reclamos de usuarios a EJESA y críticas a obstáculos en SUSEPU",
@@ -18036,7 +18013,7 @@
    "fuente": "https://las24horasdejujuy.com.ar/palpala-secuestraron-nueve-motocicletas-tres-alcoholemias-positivas-y-demoraron-a-una-persona-durante-controles-nocturnos/"
   }
  },
- "offset": 914302518,
+ "offset": 914302519,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18065,7 +18042,7 @@
   "assets/fondos/sociedad/plaza1.jpg": 2,
   "assets/fondos/economia/economía5.jpg": 8,
   "assets/fondos/sociedad/autos4.jpg": 10,
-  "assets/fondos/sociedad/plaza.jpg": 10,
+  "assets/fondos/sociedad/plaza.jpg": 11,
   "assets/fondos/economia/economía1.jpg": 8,
   "assets/fondos/deportes/deportes1.jpg": 2,
   "assets/fondos/sociedad/autos5.jpg": 10,
@@ -18551,7 +18528,25 @@
   "ataco detenido jujuy padres palpala pasa pedradas",
   "alcoholemias demoraron motocicletas palpala persona positivas secuestraron"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Palpalá: vecinos reclaman control de ruidos de motos en la noche",
+   "url": "https://lamanchadigital.github.io/2026/12/29/palpala-vecinos-reclaman-control-de-ruidos-de-motos-en-la-no-17f2.html",
+   "imagen": "/assets/placas/2026-12-29-palpala-vecinos-reclaman-control-de-ruidos-de-motos-en-la-no-17f2.jpg",
+   "copy_facebook": "Los vecinos de Palpalá están cansados del ruido de motos sin silenciador que interrumpe el sueño de sus familias. Exigen más controles nocturnos, como los que ya se hacen en San Pedro. 🚨🔇",
+   "copy_instagram": "🔊 Vecinos de Palpalá denuncian ruidos nocturnos de motos.\n😴 El ruido afecta sueño y salud de adultos y niños.\n🚦 Piden más controles municipales como en San Pedro.\n#Palpalá #Jujuy #LaManchaDigital",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#RuidoNocturno",
+    "#Motocicletas",
+    "#CalidadDeVida"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
