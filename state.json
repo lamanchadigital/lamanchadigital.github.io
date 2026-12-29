@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:6887353034805860617",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-0-0-0-violentaron-los-ingresos-de-una-propiedad-y-robaron",
-  "tag:google.com,2013:googlealerts/feed:2529254952460001651",
-  "url:jujuyaldia.com.ar/2026/11/06/jujuy-requirieron-a-juicio-al-conductor-acusado-por-la-muerte-de-un-matrimonio-y-las-graves-lesiones-de-sus-hijas-en-rn-66",
-  "tag:google.com,2013:googlealerts/feed:8627224354832934699",
-  "url:pregon.com.ar/nota/31380/2026/11/estudiantes-de-palpala-representan-a-jujuy-en-el-concurso-desafio-eco-ypf-2026",
-  "tag:google.com,2013:googlealerts/feed:5147203588601769976",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-10-39-0-requieren-elevacion-a-juicio-por-la-muerte-de-un-matrimonio",
-  "tag:google.com,2013:googlealerts/feed:730811038319553394",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-10-27-0-peregrinos-embestidos-en-ruta-66-la-causa-entra-en-su-etapa-final",
   "tag:google.com,2013:googlealerts/feed:13058547210420675106",
   "url:jujuyalmomento.com/tragedia/tragedia-ruta-66-solicitan-el-juicio-doble-homicidio-dolo-eventual-n209631",
   "tag:google.com,2013:googlealerts/feed:12882829818999486573",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:15030806903120984119",
   "url:eltribuno.com/espectaculos/2026-12-29-0-0-0-diccionarios-historicos-culturales-del-noa",
   "tag:google.com,2013:googlealerts/feed:6320626775465385767",
-  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido"
+  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido",
+  "tag:google.com,2013:googlealerts/feed:6182359322213650210",
+  "url:las24horasdejujuy.com.ar/por-que-en-san-pedro-si-y-en-palpala-no-crece-el-malestar-de-los-vecinos-por-los-ruidos-molestos-de-las-motos",
+  "tag:google.com,2013:googlealerts/feed:7847472840730342681",
+  "url:jujuyalmomento.com/inversion/reclamos-inversion-ejesa-y-criticas-las-trabas-reclamar-susepu-n211729",
+  "tag:google.com,2013:googlealerts/feed:9995616193919442701",
+  "url:quepasajujuy.com.ar/politica/2026/12/29/palpala-vecinos-piden-que-el-concejo-sesione-en-verano-por-los-cauces-211787.html",
+  "tag:google.com,2013:googlealerts/feed:14273952323676469273",
+  "url:quepasajujuy.com.ar/policiales/2026/12/29/palpala-ataco-a-pedradas-a-sus-padres-y-fue-detenido-211776.html",
+  "tag:google.com,2013:googlealerts/feed:10030713637528575073",
+  "url:las24horasdejujuy.com.ar/palpala-secuestraron-nueve-motocicletas-tres-alcoholemias-positivas-y-demoraron-a-una-persona-durante-controles-nocturnos"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17919,6 +17919,121 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido"
+  },
+  "279ede9433": {
+   "nota": {
+    "titulo": "Palpalá: vecinos reclaman control de ruidos de motos en la noche",
+    "bajada": "Cada vez más vecinos de Palpalá denuncian ruidos nocturnos de motocicletas y piden mayor control municipal, mientras en San Pedro se realizan operativos de destrucción de escapes.",
+    "cuerpo": "Los vecinos de la ciudad siderúrgica están sumando sus reclamos por la falta de control municipal ante los ruidos molestos de motocicletas, principalmente en horarios de descanso nocturno.\n\nSegún los testimonios, los escapes sin silenciador o modificados generan explosiones y aceleraciones bruscas que interrumpen el sueño, provocan estrés, irritabilidad y, en casos de exposición prolongada, pueden dañar la audición, sobre todo en adultos mayores y niños.\n\nEl problema se agrava por la menor presencia de ruidos ambientales durante la noche, lo que hace que los sonidos de los escapes se perciban con mayor intensidad y que conductores imprudentes realicen picadas o aceleren deliberadamente en calles residenciales.\n\nEn San Pedro de Jujuy la municipalidad ya lleva a cabo operativos de destrucción de caños de escape libres, una medida que los habitantes de Palpalá solicitan se repita en su localidad.\n\nLos vecinos piden reforzar los controles nocturnos, verificar escapes, medir niveles sonoros y aplicar sanciones conforme a la Ley Nacional de Tránsito 24.449, para equilibrar el derecho a circular con el derecho al descanso y a una convivencia saludable.",
+    "seccion": "sociedad",
+    "copy_facebook": "Los vecinos de Palpalá están cansados del ruido de motos sin silenciador que interrumpe el sueño de sus familias. Exigen más controles nocturnos, como los que ya se hacen en San Pedro. 🚨🔇",
+    "copy_instagram": "🔊 Vecinos de Palpalá denuncian ruidos nocturnos de motos.\n😴 El ruido afecta sueño y salud de adultos y niños.\n🚦 Piden más controles municipales como en San Pedro.\n#Palpalá #Jujuy #LaManchaDigital",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#RuidoNocturno",
+     "#Motocicletas",
+     "#CalidadDeVida"
+    ],
+    "verificar": [
+     "Confirmar si la Municipalidad de Palpalá tiene programados operativos contra escapes modificados.",
+     "Verificar la frecuencia exacta de motos con escapes libres que circulan en Palpalá."
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/por-que-en-san-pedro-si-y-en-palpala-no-crece-el-malestar-de-los-vecinos-por-los-ruidos-molestos-de-las-motos/"
+  },
+  "8efc1db7ef": {
+   "nota": {
+    "titulo": "Palpalá: reclamos de usuarios a EJESA y críticas a obstáculos en SUSEPU",
+    "bajada": "El edil de Palpalá exigió respuestas a los usuarios que mantienen sus boletas al día y denunció las barreras para presentar reclamos ante la distribuidora eléctrica y el regulador.",
+    "cuerpo": "En entrevista con Radio 2, el edil afirmó que los usuarios que tienen sus boletas al día deben recibir el servicio garantizado, aun cuando el clima sea adverso, y adelantó que el Concejo Deliberante celebrará su última sesión del año legislativo este martes.\n\nLas interrupciones de energía dejaron sin suministro a viviendas, supermercados y carnicerías de las avenidas Libertad e Yrigoyen durante hasta 12 horas, obligando a descartar mercadería.\n\nDesde su bloque presentaron iniciativas para asegurar el suministro a personas electrodependientes y reducir cargos en la factura eléctrica, y criticaron las “barreras” que dificultan a los vecinos presentar reclamos digitales o presenciales ante EJESA y el ente regulador SUSEPU.\n\nEn el ámbito provincial, el edil recordó que la planta solar Cauchari tendría capacidad para cubrir el 75 % de la demanda de Jujuy, cuestionando la relación entre la deuda asumida y los ingresos generados, con una rentabilidad estimada en 50 millones de dólares frente a los 60 millones proyectados para pagar bonos verdes.\n\nAdvirtió que, además del déficit de mantenimiento en energía y agua, existe riesgo de desbordes en dos arroyos locales ante lluvias intensas.",
+    "seccion": "politica",
+    "copy_facebook": "El edil de Palpalá denunció que los cortes de energía dejaron sin servicio a hogares y comercios por hasta 12 horas, y criticó las barreras para reclamar a EJESA y SUSEPU. También señaló que la planta solar Cauchari podría cubrir la mayor parte de la demanda provincial. ⚡️🚱",
+    "copy_instagram": "📢 El edil de Palpalá alerta sobre cortes prolongados de luz y dificultades para reclamos.\n🔌 Se reclama a EJESA y a la regulación de SUSEPU.\n⚡️ La planta solar Cauchari podría cubrir 75 % de la demanda.\n🚨 Riesgo de desbordes por lluvias intensas.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#EJESA",
+     "#SUSEPU",
+     "#Energía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/inversion/reclamos-inversion-ejesa-y-criticas-las-trabas-reclamar-susepu-n211729"
+  },
+  "13f6d1a78a": {
+   "nota": {
+    "titulo": "Palpalá: vecinos piden sesiones de verano del Concejo por los cauces",
+    "bajada": "Los vecinos de Palpalá solicitaron al Concejo Deliberante que mantenga sesiones extraordinarias durante el receso de verano para avanzar en obras de cauces y muros de contención ante el riesgo de inundaciones.",
+    "cuerpo": "Los vecinos de Palpalá se reunieron y pidieron a los concejales que no detengan la actividad legislativa durante el receso de verano. Según Que Pasa Jujuy, solicitan que el Concejo Deliberante siga sesionando en enero, febrero y marzo, meses en los que las sesiones ordinarias solo retoman en abril.\n\nLa principal preocupación es la temporada de lluvias. Reclaman acelerar los trabajos en los cauces y la construcción de muros de contención para prevenir desbordes, especialmente por la posible influencia del fenómeno de El Niño, que suele intensificar las precipitaciones.\n\nEn Jujuy, el verano coincide con la época de lluvias (diciembre‑marzo), período en que el Concejo no tiene sesiones ordinarias. Por eso, los vecinos consideran que esperar hasta abril podría ser demasiado tarde para abordar la prevención de inundaciones.\n\nDurante el receso, los concejos pueden convocar sesiones extraordinarias para temas puntuales. El pedido apunta precisamente a que el cuerpo legislativo mantenga activo el debate sobre la prevención de inundaciones.\n\nQue Pasa Jujuy consultará al Concejo Deliberante y a la Municipalidad sobre el pedido y el estado de las obras en los cauces, y seguirá recabando testimonios de los vecinos que viven cerca de los ríos.",
+    "seccion": "politica",
+    "copy_facebook": "Los vecinos de Palpalá piden que el Concejo siga trabajando en enero, febrero y marzo para adelantar obras de cauces y evitar inundaciones. ⛈️🚧",
+    "copy_instagram": "🔊 Vecinos de Palpalá exigen sesiones de verano del Concejo.\nQuieren avanzar obras en cauces antes de las lluvias.\nPiden sesiones extraordinarias en enero‑marzo.\n¡La comunidad está atenta! 🌧️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ConcejoDeliberante",
+     "#Inundaciones",
+     "#ElNiño"
+    ],
+    "verificar": [
+     "Confirmar si el Concejo Deliberante tiene previstas sesiones extraordinarias en los meses de enero a marzo",
+     "Verificar el estado actual de las obras de cauces y muros de contención en Palpalá"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/politica/2026/12/29/palpala-vecinos-piden-que-el-concejo-sesione-en-verano-por-los-cauces-211787.html"
+  },
+  "67c760c8e4": {
+   "nota": {
+    "titulo": "Palpalá: hombre detenido tras agredir a sus padres con pedradas",
+    "bajada": "Un hombre fue detenido en Palpalá tras lanzar pedradas contra sus padres, amenazarlos y huir con herramientas de la vivienda, según informó Palpalá Informa.",
+    "cuerpo": "Un hombre fue detenido en Palpalá bajo la acusación de atacar a sus propios padres con pedradas dentro de la casa familiar, informó Palpalá Informa.\nLos padres resultaron heridos; hasta el momento no se ha precisado la gravedad de sus lesiones, su edad ni si requirieron atención hospitalaria.\nTras la denuncia, efectivos de la Seccional 47 del barrio Paso de Jama localizaron al agresor y lo arrestaron. La causa podría incluir lesiones, amenazas y el robo de herramientas, aunque la fiscalía determinará la calificación final.\nEl caso se remite al Ministerio Público de la Acusación, que decidirá la situación procesal del detenido. La violencia familiar a menudo queda oculta; se recomienda a quienes la sufran buscar ayuda llamando al 911 o a la Línea 144 si la víctima es mujer.",
+    "seccion": "policiales",
+    "copy_facebook": "Un hombre fue detenido en Palpalá luego de agredir a sus padres con pedradas y amenazarlos de muerte. La policía de la Seccional 47 lo capturó poco después. ⚖️🚓",
+    "copy_instagram": "👤 Detuvieron a un hombre en Palpalá por agredir a sus padres con pedradas.\n🚨 La policía lo capturó tras la denuncia vecinal.\n⚠️ Si sufrís violencia familiar, llamá al 911 o a la Línea 144.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#ViolenciaFamiliar",
+     "#Seguridad",
+     "#Policiales"
+    ],
+    "verificar": [
+     "Edad de los padres",
+     "Gravedad de las lesiones y si requirieron hospitalización",
+     "Motivo de la agresión",
+     "Tipo exacto de herramientas sustraídas"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/29/palpala-ataco-a-pedradas-a-sus-padres-y-fue-detenido-211776.html"
+  },
+  "1268df8985": {
+   "nota": {
+    "titulo": "Palpalá: policía secuestra 9 motos y registra 3 alcoholemias en controles nocturnos",
+    "bajada": "Durante la noche del 26 al 27 de diciembre la Policía de Palpalá realizó operativos preventivos que resultaron en el secuestro de nueve motocicletas, tres alcoholemias positivas y la incautación de un animal equino.",
+    "cuerpo": "La fuerza policial desplegó un amplio operativo en distintos sectores de Palpalá la noche del sábado 26 y la madrugada del domingo 27 de diciembre, con la participación de la Unidad Regional 8, el Centro de Gestión para la Seguridad Ciudadana, el dron 911, Seguridad Vial y la DATOP.\n\nSe levantaron 23 actas contravencionales y 9 infracciones a la Ley de Seguridad Vial, se registraron tres casos de alcoholemia positiva y, tras los controles, se confiscaron nueve motocicletas, ocho de ellas por maniobras peligrosas y una con pedido judicial vigente. Además, se detuvo a una persona en el marco de otro secuestro.\n\nEl Cuerpo de Caballería de la UR8 también incautó un caballo como parte de las acciones preventivas. Según el portal Las 24 Horas de Jujuy, los controles buscan reforzar la seguridad vial y ciudadana en Palpalá durante los horarios nocturnos.",
+    "seccion": "policiales",
+    "copy_facebook": "La Policía de Palpalá realizó operativos nocturnos que terminaron con el secuestro de 9 motos, tres alcoholemias positivas y la incautación de un caballo. Se levantaron 32 actas por infracciones. 🚔🔍",
+    "copy_instagram": "🚨 Operativo nocturno en Palpalá\n🔧 9 motos confiscadas y 3 conductores con alcoholemia positiva\n🐎 Incautaron también un caballo\nSeguridad reforzada en la madrugada",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#SeguridadVial",
+     "#Operativo",
+     "#Moto"
+    ],
+    "verificar": [
+     "Identidad de la persona demorada no se detalla",
+     "No se especifica la cantidad de multas económicas aplicadas"
+    ]
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/palpala-secuestraron-nueve-motocicletas-tres-alcoholemias-positivas-y-demoraron-a-una-persona-durante-controles-nocturnos/"
   }
  },
  "offset": 914302518,
@@ -18035,11 +18150,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "avance destacan jujuy puente tribuno",
-  "agredio anos futbol jugaba jujuy nino once patadas tribuno",
-  "desobedecio detenido hombre jujuy justicia tribuno",
-  "ataco buscado exmujer golpes jujuy operada recien tribuno",
-  "cuatro detenidos fueron jujuy luego robo sospechosos tribuno",
   "agua caneria interrumpieron palpala rotura sector servicio",
   "agua barrio cano jujuy mayo palpala pasa quedo rotura",
   "afectado agua barrio caneria corte jujuy palpala rotura todo",
@@ -18434,7 +18544,12 @@
   "electricos examedia excepcion impositiva vehiculos",
   "2027 alonso cambio examedia tendencia veo",
   "culturales diccionarios historicos noa tribuno",
-  "confeso crimen jujuy mato mujer sobrino suicido tribuno"
+  "confeso crimen jujuy mato mujer sobrino suicido tribuno",
+  "crece malestar palpala pedro ruidos san vecinos",
+  "criticas ejesa inversion jujuy momento reclamar reclamos susepu trabas",
+  "cauces concejo jujuy palpala pasa piden sesione vecinos verano",
+  "ataco detenido jujuy padres palpala pasa pedradas",
+  "alcoholemias demoraron motocicletas palpala persona positivas secuestraron"
  ],
  "cola_redes": [],
  "manuales": {
