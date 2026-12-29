@@ -17985,26 +17985,6 @@
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-28-9-21-0-chaya-de-mojones-precios-de-los-servicios-especiales"
   },
-  "04ba7cd594": {
-   "nota": {
-    "titulo": "Jujuy: UCSE abre inscripciones para el ciclo lectivo 2027 con más de 15 carreras",
-    "bajada": "La UCSE Jujuy lanzó la convocatoria online para ingresar a más de 15 carreras presenciales a partir del 15 de febrero de 2027.",
-    "cuerpo": "En la ciudad de San Salvador de Jujuy, la Universidad Católica de Santa Fe (UCSE) abrió las inscripciones para el ciclo lectivo 2027, ofreciendo 19 carreras presenciales en áreas como ciencias sociales, salud, tecnología, diseño y economía.\n\nLa oferta incluye Arquitectura, Abogacía, Ingeniería en Informática, Técnico en Automatización y Robótica, Kinesiología y Fisiatría, Psicología, Nutrición, Administración, Comercio Exterior, Contador Público, Psicopedagogía, Comunicación Social (con títulos intermedios en diseño multimedial, periodismo y community management) y Diseño de la Comunicación Visual, entre otras.\n\nEl trámite se realiza en línea a través de www.ucse.edu.ar/ingreso; el curso de ingreso obligatorio comienza el 15 febrero 2027. Para consultas, la universidad atiende por Instagram y Facebook @ucsejujuy o en su sitio web.",
-    "seccion": "sociedad",
-    "copy_facebook": "La UCSE Jujuy ya acepta inscripciones online para más de 15 carreras presenciales, desde arquitectura hasta informática. El ingreso obligatorio comienza el 15 febrero 2027. 🎓📚",
-    "copy_instagram": "🚀 ¡Inscribite ya en la UCSE Jujuy!\nMás de 15 carreras presenciales para estudiar en la provincia.\nIngreso obligatorio a partir del 15 feb 2027.\nConsultas en @ucsejujuy 📲",
-    "hashtags": [
-     "#Jujuy",
-     "#UCSE",
-     "#Educación",
-     "#CicloLectivo2027",
-     "#Universidad",
-     "#Palpalá"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-28-21-6-0-ucse-jujuy-abrio-las-inscripciones-para-el-ciclo-lectivo-2027-mas-de-15-carreras-presenciales-para-estudiar-en-la-provincia"
-  },
   "029c5ba127": {
    "nota": {
     "titulo": "Dos heridos en choque entre auto y moto en la avenida Savio, Jujuy",
@@ -18028,7 +18008,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur"
   }
  },
- "offset": 914302493,
+ "offset": 914302496,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18096,7 +18076,7 @@
   "assets/fondos/policiales/policía.jpg": 3,
   "assets/fondos/politica/politica1.jpg": 6,
   "assets/fondos/sociedad/calle2.jpg": 2,
-  "assets/fondos/sociedad/escuela.jpg": 10,
+  "assets/fondos/sociedad/escuela.jpg": 11,
   "assets/fondos/politica/politica2.jpg": 6,
   "assets/fondos/politica/politica9.jpg": 6,
   "assets/fondos/sociedad/calle.jpg": 10,
@@ -18543,7 +18523,25 @@
   "2027 abrio carreras ciclo inscripciones jujuy lectivo ucse",
   "acceso auto colisionaron jujuy moto sur tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy: UCSE abre inscripciones para el ciclo lectivo 2027 con más de 15 carreras",
+   "url": "https://lamanchadigital.github.io/2026/12/29/jujuy-ucse-abre-inscripciones-para-el-ciclo-lectivo-2027-con-215f.html",
+   "imagen": "/assets/placas/2026-12-29-jujuy-ucse-abre-inscripciones-para-el-ciclo-lectivo-2027-con-215f.jpg",
+   "copy_facebook": "La UCSE Jujuy ya acepta inscripciones online para más de 15 carreras presenciales, desde arquitectura hasta informática. El ingreso obligatorio comienza el 15 febrero 2027. 🎓📚",
+   "copy_instagram": "🚀 ¡Inscribite ya en la UCSE Jujuy!\nMás de 15 carreras presenciales para estudiar en la provincia.\nIngreso obligatorio a partir del 15 feb 2027.\nConsultas en @ucsejujuy 📲",
+   "hashtags": [
+    "#Jujuy",
+    "#UCSE",
+    "#Educación",
+    "#CicloLectivo2027",
+    "#Universidad",
+    "#Palpalá"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
