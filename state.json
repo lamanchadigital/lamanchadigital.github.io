@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:11623207235699799982",
-  "url:somosjujuy.com.ar/educacion/cinco-autos-escuelas-tecnicas-jujuy-compiten-desafio-eco-ypf-2026-como-ayudarlos-tu-voto-n126714",
-  "tag:google.com,2013:googlealerts/feed:3914459169889313666",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-0-0-0-robaron-una-motocicleta-estacionada-en-la-vereda",
-  "tag:google.com,2013:googlealerts/feed:16965114244854109554",
-  "url:ellibertario.com/2026/11/05/ciencia-y-educacion-el-gobierno-de-jujuy-acompana-a-los-estudiantes-que-participan-en-la-competencia-nacional-de-autos-electricos",
-  "tag:google.com,2013:googlealerts/feed:3362261600995852423",
-  "url:las24horasdejujuy.com.ar/jujuy-promociono-su-oferta-turistica-en-la-feria-internacional-wtm-londres",
-  "tag:google.com,2013:googlealerts/feed:3146837975910643591",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-0-0-0-caso-maria-luz-el-debate-oral-podria-ser-por-jurados",
-  "tag:google.com,2013:googlealerts/feed:13793083504157231399",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-6-0-0-0-encuentro-del-bandoneon",
   "tag:google.com,2013:googlealerts/feed:14318717184754843029",
   "url:eltribuno.com/salta/2026-11-5-20-59-0-nubicom-y-el-escandalo-en-paraguay-el-desembarco-la-venta-y-los-vinculos-investigados",
   "tag:google.com,2013:googlealerts/feed:718437420053265283",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:11166257230556336825",
   "url:jujuyalmomento.com/san-jose/el-barrio-san-jose-palpala-padece-cortes-agua-y-luz-n211700",
   "tag:google.com,2013:googlealerts/feed:1119283038018650949",
-  "url:jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697"
+  "url:jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697",
+  "tag:google.com,2013:googlealerts/feed:9844297126051264570",
+  "url:quepasajujuy.com.ar/policiales/2026/12/28/san-pedro-de-jujuy-conmocion-por-la-muerte-de-una-nina-de-12-anos-211741.html",
+  "tag:google.com,2013:googlealerts/feed:15395473100755854561",
+  "url:las24horasdejujuy.com.ar/interna-radical-en-jujuy-la-ucr-estiro-hasta-el-29-de-enero-el-cierre-de-listas",
+  "tag:google.com,2013:googlealerts/feed:3894536804189105815",
+  "url:fmdelcondado.com.ar/jujuy-con-la-ucr-casi-partida-los-libertarios-quieren-aprovechar-y-dar-pelea-por-la-gobernacion",
+  "tag:google.com,2013:googlealerts/feed:18161941736699137523",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-28-9-21-0-chaya-de-mojones-precios-de-los-servicios-especiales",
+  "tag:google.com,2013:googlealerts/feed:15034266932345524055",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-28-21-6-0-ucse-jujuy-abrio-las-inscripciones-para-el-ciclo-lectivo-2027-mas-de-15-carreras-presenciales-para-estudiar-en-la-provincia",
+  "tag:google.com,2013:googlealerts/feed:7650696288136609631",
+  "url:eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur"
  ],
  "pendientes": {
   "a89a382273": {
@@ -17895,6 +17895,137 @@
     "verificar": []
    },
    "fuente": "https://www.jujuyalmomento.com/altos-hornos-zapla/martos-celebra-el-ascenso-zapla-nunca-nadie-me-regalo-nada-n211697"
+  },
+  "2ecd337f79": {
+   "nota": {
+    "titulo": "Conmoción en San Pedro de Jujuy por la muerte de una niña de 12 años",
+    "bajada": "Una menor de 12 años falleció en su hogar en San Pedro de Jujuy en la madrugada del domingo 27 de diciembre, provocando una fuerte consternación y una investigación policial.",
+    "cuerpo": "La madrugada del domingo 27 de diciembre se registró el fallecimiento de una niña de 12 años en su vivienda de San Pedro de Jujuy; el llamado al 911 se efectuó alrededor de las 0:15 y la noticia fue publicada por Que Pasa Jujuy.\n\nAl sitio acudieron efectivos de la Seccional 48, una unidad del SAME y, por orden del ayudante fiscal, también intervinieron equipos de Criminalística, Bomberos y peritos del Ministerio Público de la Acusación, quienes iniciaron una investigación para determinar las circunstancias del hecho.\n\nPor respeto a la intimidad de la familia, Que Pasa Jujuy no ha revelado datos que permitan identificar a la menor ni a sus seres cercanos.\n\nLa nota incluye también una guía de líneas de ayuda en salud mental y centros de atención 24 hs en la provincia, con la intención de acompañar a la comunidad frente a este dolor.\n\nSe invita a la población a prestar atención a señales de sufrimiento en niños y adolescentes y a buscar apoyo profesional cuando sea necesario, recordando que la ayuda está disponible a través de los números 0800 888 4767, 107, 102 y 135, entre otros.",
+    "seccion": "policiales",
+    "copy_facebook": "Una niña de 12 años murió en su casa en San Pedro de Jujuy, generando consternación y una investigación policial. Las autoridades movilizaron a la Seccional 48, SAME y peritos para esclarecer los hechos. Si necesitás apoyo, hay líneas de ayuda disponibles. 📞💙",
+    "copy_instagram": "❗️Trágico fallecimiento de una niña de 12 años en San Pedro de Jujuy.\n🔎 La Fiscalía investiga y la policía está trabajando en el caso.\n🧠 Si vos o alguien que conocés está pasando un momento difícil, hay líneas de ayuda 24 hs.\n#LaManchaDigital",
+    "hashtags": [
+     "#SanPedroDeJujuy",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policiales",
+     "#SaludMental",
+     "#ApoyoComunitario"
+    ],
+    "verificar": [
+     "No se ha divulgado la causa del fallecimiento de la niña.",
+     "Faltan datos sobre posibles responsabilidades o circunstancias del suceso."
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/policiales/2026/12/28/san-pedro-de-jujuy-conmocion-por-la-muerte-de-una-nina-de-12-anos-211741.html"
+  },
+  "39f25d4f7f": {
+   "nota": {
+    "titulo": "UCR de Jujuy extiende hasta el 29 de enero el cierre de listas internas",
+    "bajada": "La Unión Cívica Radical de Jujuy prorrogó el plazo para presentar listas hasta el 29 de enero, buscando tiempo para negociar una fórmula de unidad de cara a las internas del 21 de marzo.",
+    "cuerpo": "Jujuy – La Unión Cívica Radical (UCR) de la provincia decidió ampliar, según informó Las 24 Horas de Jujuy, el plazo para la presentación de listas de candidatos internos hasta el 29 de enero, con el objetivo de ganar tiempo para las negociaciones internas.\n\nLa medida, anunciada por el presidente del Comité Provincial, Jorge Rizzotti, y el titular de la Junta Electoral, René González, responde al mandato de la última Convención Provincial de buscar una fórmula única que incluya la gubernatura y la candidatura a intendente de San Salvador de Jujuy. Se mantiene el esquema de alianzas con Cambia Jujuy y Jujuy Crece, descartando acuerdos con La Libertad Avanza o el kirchnerismo.\n\nRizzotti señaló que, si no se alcanza un consenso, la interna será el mecanismo democrático para definir las candidaturas. Mientras tanto, los procesos judiciales contra la Convención Provincial no alterarán el cronograma mientras no haya una resolución que lo suspenda.",
+    "seccion": "politica",
+    "copy_facebook": "La UCR de Jujuy amplió el plazo para presentar listas internas hasta el 29 enero, intentando lograr una fórmula de unidad para la Gobernación y la intendencia de San Salvador. La fecha de las internas sigue fijada para el 21 de marzo y no se esperan cambios en el calendario. 🤝🗓️",
+    "copy_instagram": "🗳️ La UCR de Jujuy amplió el cierre de listas hasta el 29 de enero.\nSe busca una candidatura conjunta para Gobernador y para intendente de San Salvador.\nLas internas siguen el 21 de marzo sin modificaciones.\n#Jujuy #UCR",
+    "hashtags": [
+     "#Jujuy",
+     "#UCR",
+     "#Política",
+     "#LaManchaDigital",
+     "#SanSalvador",
+     "#CambiaJujuy",
+     "#JujuyCrece"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://las24horasdejujuy.com.ar/interna-radical-en-jujuy-la-ucr-estiro-hasta-el-29-de-enero-el-cierre-de-listas/"
+  },
+  "96b633f4bf": {
+   "nota": {
+    "titulo": "Jujuy: la UCR dividida, libertarios buscan espacio para la gobernación",
+    "bajada": "Según FMDelCondado, la escisión de la UCR abre una ventana para que los libertarios intenten disputar la gobernación mientras el PJ vigila.",
+    "cuerpo": "En la provincia de Jujuy, la unidad del radicalismo se muestra fragmentada, con la UCR prácticamente partida.\n\nEl gobernador Sadir, radicante y aliado del gobierno nacional, se encuentra ahora en confrontación con su mentor, el ex gobernador Gerardo Morales.\n\nFrente a esa coyuntura, los sectores libertarios perciben una oportunidad para lanzar su candidatura a la gobernación, mientras el Partido Justicialista se mantiene atento y preparado para intervenir.",
+    "seccion": "politica",
+    "copy_facebook": "En Jujuy la UCR está dividida y los libertarios ven una oportunidad para pelear por la gobernación. El gobernador Sadir se enfrenta a su mentor Gerardo Morales, mientras el PJ observa. 📊🗳️",
+    "copy_instagram": "🔹 UCR dividida en Jujuy\n🔹 Sadir vs. Morales\n🔹 Libertarios buscan la gobernación\n#Política",
+    "hashtags": [
+     "#Jujuy",
+     "#UCR",
+     "#Libertarios",
+     "#Política",
+     "#LaManchaDigital",
+     "#PJ"
+    ],
+    "verificar": [
+     "Faltan datos sobre qué agrupaciones concretas integran a los libertarios que pretenden postularse",
+     "No se indica la fecha exacta de la posible candidatura libertaria",
+     "No se especifica la posición concreta del PJ respecto a la disputa",
+     "Es necesario confirmar que Sadir es el gobernador actual de la provincia"
+    ]
+   },
+   "fuente": "https://fmdelcondado.com.ar/jujuy-con-la-ucr-casi-partida-los-libertarios-quieren-aprovechar-y-dar-pelea-por-la-gobernacion"
+  },
+  "f07fec5bcf": {
+   "nota": {
+    "titulo": "Jujuy lanza servicios especiales de ómnibus para la Chaya de Mojones en Maimará",
+    "bajada": "La Terminal de Ómnibus de Jujuy ofrecerá a partir del 1 de enero de 2027 viajes 24 hs con tarifas diferenciadas hacia Maimará para la Chaya de Mojones del Carnaval 2027.",
+    "cuerpo": "En la ciudad de Jujuy, la Terminal de Ómnibus será el único punto de salida para los servicios especiales que llevan a la tradicional Chaya de Mojones en Maimará, prevista para la temporada de Carnaval 2027.\n\nLos recorridos estarán habilitados exclusivamente para empresas autorizadas y se aplicarán tarifas según la ciudad de origen: San Salvador de Jujuy‑Maimará $12.000, Perico‑Maimará $17.000 y Humahuaca‑Maimará $8.000, tanto ida como vuelta.\n\nLos ómnibus circularán las 24 horas, partiendo con todos sus asientos ocupados para evitar que viajeros queden sin cupo, y la autoridad insta a utilizar solo el transporte habilitado para garantizar la seguridad vial durante la alta demanda.",
+    "seccion": "sociedad",
+    "copy_facebook": "A partir del 1 de enero de 2027 la Terminal de Ómnibus de Jujuy pondrá en marcha servicios 24 hs hacia Maimará para la Chaya de Mojones del Carnaval. Las tarifas varían según la ciudad de origen: $12.000 desde Jujuy, $17.000 desde Perico y $8.000 desde Humahuaca. 🚌🎉",
+    "copy_instagram": "🚍 Servicios especiales de ómnibus desde Jujuy a Maimará\n🗓️ Salidas a partir del 1 ene 2027, 24 hs\n💰 Tarifas: $12 000 (Jujuy), $17 000 (Perico), $8 000 (Humahuaca)\n#Carnaval2027 #LaManchaDigital",
+    "hashtags": [
+     "#Jujuy",
+     "#Maimará",
+     "#Carnaval2027",
+     "#Ómnibus",
+     "#LaManchaDigital",
+     "#Turismo"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-28-9-21-0-chaya-de-mojones-precios-de-los-servicios-especiales"
+  },
+  "04ba7cd594": {
+   "nota": {
+    "titulo": "Jujuy: UCSE abre inscripciones para el ciclo lectivo 2027 con más de 15 carreras",
+    "bajada": "La UCSE Jujuy lanzó la convocatoria online para ingresar a más de 15 carreras presenciales a partir del 15 de febrero de 2027.",
+    "cuerpo": "En la ciudad de San Salvador de Jujuy, la Universidad Católica de Santa Fe (UCSE) abrió las inscripciones para el ciclo lectivo 2027, ofreciendo 19 carreras presenciales en áreas como ciencias sociales, salud, tecnología, diseño y economía.\n\nLa oferta incluye Arquitectura, Abogacía, Ingeniería en Informática, Técnico en Automatización y Robótica, Kinesiología y Fisiatría, Psicología, Nutrición, Administración, Comercio Exterior, Contador Público, Psicopedagogía, Comunicación Social (con títulos intermedios en diseño multimedial, periodismo y community management) y Diseño de la Comunicación Visual, entre otras.\n\nEl trámite se realiza en línea a través de www.ucse.edu.ar/ingreso; el curso de ingreso obligatorio comienza el 15 febrero 2027. Para consultas, la universidad atiende por Instagram y Facebook @ucsejujuy o en su sitio web.",
+    "seccion": "sociedad",
+    "copy_facebook": "La UCSE Jujuy ya acepta inscripciones online para más de 15 carreras presenciales, desde arquitectura hasta informática. El ingreso obligatorio comienza el 15 febrero 2027. 🎓📚",
+    "copy_instagram": "🚀 ¡Inscribite ya en la UCSE Jujuy!\nMás de 15 carreras presenciales para estudiar en la provincia.\nIngreso obligatorio a partir del 15 feb 2027.\nConsultas en @ucsejujuy 📲",
+    "hashtags": [
+     "#Jujuy",
+     "#UCSE",
+     "#Educación",
+     "#CicloLectivo2027",
+     "#Universidad",
+     "#Palpalá"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-28-21-6-0-ucse-jujuy-abrio-las-inscripciones-para-el-ciclo-lectivo-2027-mas-de-15-carreras-presenciales-para-estudiar-en-la-provincia"
+  },
+  "029c5ba127": {
+   "nota": {
+    "titulo": "Dos heridos en choque entre auto y moto en la avenida Savio, Jujuy",
+    "bajada": "Un choque entre un Fiat y una motocicleta dejó dos heridos en la zona sur de la ciudad.",
+    "cuerpo": "En la avenida Savio, en la zona sur de San Salvador de Jujuy, alrededor del mediodía, se produjo un choque entre un automóvil Fiat y una motocicleta que circulaba en sentido norte‑sur.\n\nLos dos ocupantes de la moto resultaron lesionados y fueron atendidos por el personal del Sistema de Atención Médica de Emergencias (SAME). Los pasajeros del auto, dos personas, no sufrieron daños.\n\nLas causas del siniestro siguen bajo investigación y se espera que en las próximas horas se conozcan más detalles sobre la mecánica del hecho y el estado de salud de los heridos, según informó El Tribuno de Jujuy.",
+    "seccion": "policiales",
+    "copy_facebook": "Un accidente en la avenida Savio dejó dos personas lesionadas. Los ocupantes de la moto fueron asistidos por SAME y el auto salió sin heridos. 🚗🚑",
+    "copy_instagram": "🚦 accidente en avenida Savio\nDos heridos de la moto, atendidos por SAME\nEl auto no sufrió daños\n#Jujuy",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#AccidenteVial"
+    ],
+    "verificar": [
+     "Causas del choque aún bajo investigación",
+     "Estado de salud de los heridos pendiente de actualización"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur"
   }
  },
  "offset": 914302493,
@@ -18011,12 +18142,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "jujuy obras pedro remodelacion san tecnica tribuno",
-  "campanas interior jujuy llevar proyectan reciclaje",
-  "2027 altos hornos inaugura jujuy momento pileta temporada zapla",
-  "concejal jujuy lla momento palpala reynaga rodrigo sobremesa",
-  "comedor convoca especial navidad ninos nolasco padrinos regalarles",
-  "buen elecciones jujuy momento reencontrarnos somos todos",
   "control humahuaca inspector lesionado resulto transito",
   "abandono alto atraviesa avenida comedero juellar palpala reclamo",
   "700 compras dos hicieron jujuy mil mujeres pasa perdio tarjeta tenian",
@@ -18410,7 +18535,13 @@
   "apunalo dio fuga joven jujuy suegro torax tribuno",
   "allen examedia filma jujena woody",
   "agua barrio cortes jose jujuy luz momento padece palpala san",
-  "ascenso celebra jujuy martos momento nada nadie nunca regalo zapla"
+  "ascenso celebra jujuy martos momento nada nadie nunca regalo zapla",
+  "anos conmocion jujuy muerte nina pedro san",
+  "cierre enero estiro interna jujuy listas radical ucr",
+  "aprovechar casi dar gobernacion jujuy libertarios partida pelea quieren ucr",
+  "chaya especiales jujuy mojones precios servicios tribuno",
+  "2027 abrio carreras ciclo inscripciones jujuy lectivo ucse",
+  "acceso auto colisionaron jujuy moto sur tribuno"
  ],
  "cola_redes": [],
  "manuales": {
