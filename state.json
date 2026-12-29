@@ -18112,7 +18112,7 @@
   "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 29,
   "assets/fondos/policiales/images (2).jpg": 11,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 34,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 35,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 11,
   "assets/fondos/policiales/images (6).jpg": 11,
@@ -18534,23 +18534,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261214": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (lunes 14 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/14/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-14-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: lunes 14 de diciembre\n\n• 900 docentes y asistentes se capacitaron en responsabilidad y protección infantil\n• Candlelight: tributo multisensorial a Coldplay y Ed Sheeran en el Teatro Mitre\n• Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín\n• Jornada de reciclaje de papel en el Parque San Martín\n• Leandro “Pipi” Romagnoli asume la dirección técnica de Gimnasia y Esgrima\n• Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: lunes 14 de diciembre\n\n• 900 docentes y asistentes se capacitaron en responsabilidad y protección infantil\n• Candlelight: tributo multisensorial a Coldplay y Ed Sheeran en el Teatro Mitre\n• Denuncian robo en vivienda tras sustracción de llave en Libertador General San Martín\n• Jornada de reciclaje de papel en el Parque San Martín\n• Leandro “Pipi” Romagnoli asume la dirección técnica de Gimnasia y Esgrima\n• Muerte de una joven por embarazo ectópico en Alto Comedero: la familia exige justicia\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "r20261215": {
    "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (martes 15 de diciembre)",
    "tipo": "foto",
@@ -18869,6 +18852,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261229": {
+   "titulo": "El tiempo en Palpalá: martes 29 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-29-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 29 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 86%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, martes 29 de diciembre:\n\n🌡️ Mínima 16° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 86%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
