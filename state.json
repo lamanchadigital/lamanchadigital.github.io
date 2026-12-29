@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:14318717184754843029",
-  "url:eltribuno.com/salta/2026-11-5-20-59-0-nubicom-y-el-escandalo-en-paraguay-el-desembarco-la-venta-y-los-vinculos-investigados",
-  "tag:google.com,2013:googlealerts/feed:718437420053265283",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-6-0-0-0-jujuy-llevo-la-agenda-hotelera-y-gastronomica-a-la-reunion-regional-de-fehgra-en-santiago",
-  "tag:google.com,2013:googlealerts/feed:15946963580004761765",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-6-0-0-0-conectividad-del-gran-jujuy-recibe-adhesion",
-  "tag:google.com,2013:googlealerts/feed:7092763361448313777",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-6-0-0-0-reafirman-a-jujuy-sede-del-cft",
-  "tag:google.com,2013:googlealerts/feed:14811971836868106497",
-  "url:eltribunodejujuy.com/policiales/2026-11-6-0-0-0-sujeto-fue-linchado-por-los-vecinos-mientras-escapaba",
   "tag:google.com,2013:googlealerts/feed:6887353034805860617",
   "url:eltribunodejujuy.com/policiales/2026-11-6-0-0-0-violentaron-los-ingresos-de-una-propiedad-y-robaron",
   "tag:google.com,2013:googlealerts/feed:2529254952460001651",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:15034266932345524055",
   "url:eltribunodejujuy.com/informacion-general/2026-12-28-21-6-0-ucse-jujuy-abrio-las-inscripciones-para-el-ciclo-lectivo-2027-mas-de-15-carreras-presenciales-para-estudiar-en-la-provincia",
   "tag:google.com,2013:googlealerts/feed:7650696288136609631",
-  "url:eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur"
+  "url:eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur",
+  "tag:google.com,2013:googlealerts/feed:8328685594196779960",
+  "url:jujuyaldia.com.ar/2026/12/29/jujuy-la-ucr-extendio-hasta-enero-el-plazo-para-presentar-listas-para-las-internas",
+  "tag:google.com,2013:googlealerts/feed:12166999791208406438",
+  "url:examedia.com.ar/portada/post/88513966",
+  "tag:google.com,2013:googlealerts/feed:17241225406687737700",
+  "url:examedia.com.ar/portada/post/88513940",
+  "tag:google.com,2013:googlealerts/feed:15030806903120984119",
+  "url:eltribuno.com/espectaculos/2026-12-29-0-0-0-diccionarios-historicos-culturales-del-noa",
+  "tag:google.com,2013:googlealerts/feed:6320626775465385767",
+  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18006,6 +18006,113 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-28-12-32-0-un-auto-y-una-moto-colisionaron-en-el-acceso-sur"
+  },
+  "5de9e9b5a1": {
+   "nota": {
+    "titulo": "Jujuy: la UCR amplía plazo para presentar listas internas hasta el 29 de enero",
+    "bajada": "La Junta Electoral de la UCR de Jujuy prorrogó hasta el 29 de enero la presentación de listas y al 30 de enero la de impugnaciones para las internas del 21 de marzo.",
+    "cuerpo": "La provincia de Jujuy decidió ampliar los plazos para la presentación de listas de candidatos a las internas de la Unión Cívica Radical. La Junta Electoral fijó el nuevo vencimiento de las listas al 29 de enero y de las impugnaciones al 30 de enero, manteniéndose la fecha de la elección interna para el 21 de marzo.\n\nEl presidente del Comité Provincia, Jorge Rizzotti, explicó que la prórroga responde a la solicitud de la Mesa del Comité y a los mandatos de la Convención Provincial, que busca priorizar acuerdos y la unidad del partido. Destacó la continuidad de conversaciones entre los distintos sectores para lograr consensos.\n\nRené González, presidente de la Junta Electoral, señaló que la decisión se tomó con quórum y tiene como objetivo brindar mayor participación a quienes cumplan los requisitos de la Carta Orgánica. La resolución será publicada y comunicada a los apoderados y listas.",
+    "seccion": "politica",
+    "copy_facebook": "La UCR de Jujuy extendió el plazo para presentar listas internas hasta el 29‑enero y las impugnaciones al 30‑enero. La interna se mantiene prevista para el 21 de marzo. 📅✍️",
+    "copy_instagram": "⚖️ La UCR de Jujuy amplió el plazo de listas internas hasta el 29/01.\n🗓️ Impugnaciones hasta el 30/01, interna el 21/03.\nSe busca mayor participación y unidad partidaria.",
+    "hashtags": [
+     "#Jujuy",
+     "#UCR",
+     "#Política",
+     "#EleccionesInternas",
+     "#LaManchaDigital",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyaldia.com.ar/2026/12/29/jujuy-la-ucr-extendio-hasta-enero-el-plazo-para-presentar-listas-para-las-internas/"
+  },
+  "23fab440f6": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy aprueba excepción impositiva para vehículos eléctricos",
+    "bajada": "El Concejo Deliberante sancionó la Ordenanza Nº 8.376 que crea un régimen de exención fiscal para autos eléctricos e híbridos, buscando impulsar la movilidad sustentable.",
+    "cuerpo": "San Salvador de Jujuy fue el escenario de la tercera sesión extraordinaria del Concejo Deliberante, donde se cerró el período legislativo 2026 y se debatieron varios proyectos, entre ellos incentivos a la movilidad sustentable (según Examedia).\n\nEn esa sesión se dio voto favorable a la Ordenanza Nº 8.376, que establece una excepción impositiva para vehículos eléctricos e híbridos, considerando la necesidad ambiental y el creciente número de estos automóviles en la ciudad.\n\nAdemás de la medida para los autos, se aprobaron otras iniciativas, como la simplificación del régimen para entidades civiles y un convenio municipal, y el cuerpo parlamentario destacó la intención de seguir trabajando en normativas que favorezcan el desarrollo local.",
+    "seccion": "politica",
+    "copy_facebook": "El Concejo de San Salvador de Jujuy aprobó una nueva ordenanza que exime del impuesto a los vehículos eléctricos e híbridos 🚗⚡. La medida busca fomentar la movilidad sustentable en la ciudad. Más info en Examedia.",
+    "copy_instagram": "🚗💡 San Salvador de Jujuy aprobó exención fiscal para autos eléctricos.\nSe creó la Ordenanza Nº 8.376 para impulsar la movilidad verde.\nUna iniciativa del Concejo Deliberante busca cuidar el ambiente.",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#MovilidadSustentable",
+     "#VehículosEléctricos",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88513966"
+  },
+  "6d1d15eb40": {
+   "nota": {
+    "titulo": "Jujuy: empresario alerta que sin reforma tributaria el comercio no cambiará en 2027",
+    "bajada": "Luis Alonso, presidente de la UEJ, advierte que sin medidas fiscales y de energía el sector pyme seguirá estancado.",
+    "cuerpo": "Jujuy – En entrevista con FM Sol y El Tribuno de Jujuy, Luis Alonso, presidente de la Unión de Empresarios de Jujuy (UEJ), señaló que el comercio y las pymes provinciales llevan once meses consecutivos de caída en las ventas y que, con las herramientas actuales, no prevé un cambio de tendencia para 2027. El dirigente recordó que el último relevamiento de la Came mostró un aumento interanual de apenas 0,1 % en las fiestas de fin de año, lo que se traduce en ventas prácticamente neutras respecto al año pasado.\n\nAlonso pidió una reforma tributaria integral que incluya la eliminación del impuesto al cheque, la reducción del Ingreso Bruto y la revisión de tasas municipales, además de impulsar cuotas sin interés y la reactivación de la obra pública para estimular la demanda interna. También denunció los recurrentes cortes de energía en diciembre y la gran cantidad de locales vacíos en el centro de la capital, que no se alquilan por los altos costos fijos y tributarios. Según el empresario, solo un trabajo coordinado entre sindicatos, gobierno y empresa podrá revertir la situación.",
+    "seccion": "economia",
+    "copy_facebook": "El presidente de la UEJ, Luis Alonso, advierte que sin una reforma tributaria integral y soluciones energéticas el comercio de Jujuy seguirá estancado. 🚧 #Jujuy #Economía",
+    "copy_instagram": "📢 Luis Alonso (UEJ) alerta sobre la falta de recuperación del comercio en Jujuy.\n🔧 Propone cuotas sin interés y obra pública.\n⚡️ Reclama solución a los frecuentes apagones.\n#Jujuy #PyME #LaManchaDigital",
+    "hashtags": [
+     "#Jujuy",
+     "#Economía",
+     "#PyME",
+     "#UEJ",
+     "#LaManchaDigital",
+     "#Comercio"
+    ],
+    "verificar": [
+     "Confirmar la cifra exacta de la caída de ventas en los últimos 11 meses",
+     "Obtener datos oficiales sobre la cantidad de locales vacíos en el casco céntrico"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88513940"
+  },
+  "43b22f1f84": {
+   "nota": {
+    "titulo": "Jujuy: entrega de diccionarios históricos culturales del NOA en la Biblioteca",
+    "bajada": "El escritor Eduardo Ceballos entregará seis diccionarios que recogen la memoria cultural del noroeste argentino en la Biblioteca Provincial de Jujuy.",
+    "cuerpo": "En la ciudad de Jujuy, la sala Walter Adet de la Biblioteca Provincial Dr. Victorino de la Plaza será el escenario de la entrega, el martes 29 de diciembre a partir de las 11 hs, del nuevo conjunto de trabajos del escritor Eduardo Ceballos.\n\nSe trata de seis \"Diccionarios históricos culturales\" dedicados a Catamarca, La Rioja, Santiago del Estero, Tucumán, Jujuy y Salta, que incluyen también efemérides de la región. La colección reúne a más de 4.000 escritores del NOA y se plantea como una herramienta para identificar los procesos culturales más relevantes del pasado y comprender el presente.\n\nCeballos, escritor, poeta, periodista y gestor cultural salteño, es director del Instituto Cultural Andino y cuenta con una larga trayectoria en radio, prensa y televisión, además de una destacada labor investigadora sobre la memoria literaria e histórica del noroeste argentino.",
+    "seccion": "cultura",
+    "copy_facebook": "Este martes 29 de diciembre, a las 11 hs, el escritor Eduardo Ceballos entregará seis diccionarios históricos culturales en la Biblioteca Provincial de Jujuy. La obra reúne a más de 4.000 escritores del NOA y será una herramienta clave para conocer nuestra cultura. 📚✨",
+    "copy_instagram": "📖 Este 29/12 a las 11 hs en la Biblioteca Provincial de Jujuy\nEntregamos 6 diccionarios históricos del NOA\nMás de 4 000 escritores regionales en sus páginas\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Jujuy",
+     "#Cultura",
+     "#LaManchaDigital",
+     "#Biblioteca",
+     "#DiccionariosNOA",
+     "#Historia",
+     "#NOA"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.eltribuno.com/espectaculos/2026-12-29-0-0-0-diccionarios-historicos-culturales-del-noa"
+  },
+  "4ea4a17b1f": {
+   "nota": {
+    "titulo": "San Carlos de La Plata (Buenos Aires): mujer asesinada y autor se suicida",
+    "bajada": "Una mujer de 36 años fue asesinada a balazos y su presunto agresor, de 50 años, se suicidó horas después, según informó la Policía Bonaerense.",
+    "cuerpo": "San Carlos de La Plata, en la provincia de Buenos Aires, fue escenario de un doble suceso este lunes por la tarde: Rocío Solange Díaz, de 36 años, recibió disparos en la avenida 32, entre los números 147 y 148, y falleció en el lugar. Según fuentes policiales, la víctima presentaba heridas en la cabeza y el abdomen y su identidad se confirmó cuando su hijo de 21 años la reconoció.\n\nA pocos metros del lugar, en una obra en construcción en la intersección de las calles 530 y 146, fue hallado sin vida un hombre de 50 años identificado como Rito Acosta. En el sitio se encontró un arma de fuego y un Chevrolet Onix negro. Según la investigación, Acosta habría confesado el crimen a su sobrino antes de suicidarse. La causa está a cargo de la Unidad Funcional de Instrucción Nº 11 bajo la carátula de femicidio seguido de suicidio, y la policía continúa trabajando para esclarecer el vínculo entre la víctima y el sospechoso.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer de 36 años perdió la vida en San Carlos de La Plata tras recibir disparos, y su presunto autor se quitó la vida minutos después. La Policía investigó posibles vínculos entre ambos. ⚠️🚨",
+    "copy_instagram": "🔍 Mujer asesinada en San Carlos de La Plata (Buenos Aires).\n🕵️‍♂️ Autor de 50 años se suicidó en obra cercana.\nInvestigación en curso, se esperan más datos.",
+    "hashtags": [
+     "#Jujuy",
+     "#LaPlata",
+     "#BuenosAires",
+     "#Policiales",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": [
+     "Se desconoce el vínculo confirmado entre la víctima y el sospechoso",
+     "No se ha confirmado oficialmente una relación sentimental",
+     "Faltan detalles sobre posibles denuncias previas"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-0-0-0-mato-a-una-mujer-confeso-el-crimen-a-su-sobrino-y-se-suicido"
   }
  },
  "offset": 914302496,
@@ -18122,11 +18229,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "control humahuaca inspector lesionado resulto transito",
-  "abandono alto atraviesa avenida comedero juellar palpala reclamo",
-  "700 compras dos hicieron jujuy mil mujeres pasa perdio tarjeta tenian",
-  "calle corte estacionamiento iguazu jujuy lunes obras parcial prohibicion todo",
-  "cannava concejo deliberante funcionarios interpelar palpala votara",
   "avance destacan jujuy puente tribuno",
   "agredio anos futbol jugaba jujuy nino once patadas tribuno",
   "desobedecio detenido hombre jujuy justicia tribuno",
@@ -18521,7 +18623,12 @@
   "aprovechar casi dar gobernacion jujuy libertarios partida pelea quieren ucr",
   "chaya especiales jujuy mojones precios servicios tribuno",
   "2027 abrio carreras ciclo inscripciones jujuy lectivo ucse",
-  "acceso auto colisionaron jujuy moto sur tribuno"
+  "acceso auto colisionaron jujuy moto sur tribuno",
+  "enero extendio internas jujuy listas plazo presentar ucr",
+  "electricos examedia excepcion impositiva vehiculos",
+  "2027 alonso cambio examedia tendencia veo",
+  "culturales diccionarios historicos noa tribuno",
+  "confeso crimen jujuy mato mujer sobrino suicido tribuno"
  ],
  "cola_redes": [],
  "manuales": {
