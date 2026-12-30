@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:988508119206336951",
-  "url:eltribunodejujuy.com/nota/2026-11-7-0-0-0-lo-amenazaron-con-un-cuhillo-y-le-robaron-todo-el-sueldo",
-  "tag:google.com,2013:googlealerts/feed:10316339130340693642",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-7-0-0-0-atsa-volvio-a-marchar-ayer-y-exigio-un-bono-de-1-500-000",
-  "tag:google.com,2013:googlealerts/feed:17441415772223784232",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-7-0-0-0-triunfo-del-peronismo-en-el-instituto-de-seguros-de-jujuy",
-  "tag:google.com,2013:googlealerts/feed:12656855171403737441",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-7-0-0-0-se-eligio-proyecto-de-refuncionalizacion",
-  "tag:google.com,2013:googlealerts/feed:10441847293782422648",
-  "url:eltribunodejujuy.com/policiales/2026-11-7-0-0-0-incautan-mas-22-kilogramos-de-cocaina-en-la-quiaca",
   "tag:google.com,2013:googlealerts/feed:18411445347406769029",
   "url:eltribunodejujuy.com/policiales/2026-11-7-0-0-0-tres-detenidos-y-una-moto-incautada-en-dos-operativos",
   "tag:google.com,2013:googlealerts/feed:1142223210477093885",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:1996008608748729797",
   "url:quepasajujuy.com.ar/politica/2026/12/29/sadir-reunio-al-radicalismo-jujeno-y-marco-diferencias-con-el-gobierno-nacional-211817.html",
   "tag:google.com,2013:googlealerts/feed:5240796225841664582",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-29-8-31-0-hoy-se-paga-la-primera-cuota-del-bono-de-fin-de-ano"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-29-8-31-0-hoy-se-paga-la-primera-cuota-del-bono-de-fin-de-ano",
+  "tag:google.com,2013:googlealerts/feed:8328272913437007277",
+  "url:eltribunodejujuy.com/nacionales/2026-12-29-12-22-0-juliana-marino-javier-milei-nos-hace-perder-respeto-internacional",
+  "tag:google.com,2013:googlealerts/feed:7440453610192822898",
+  "url:eldia.com/informacion-general/ola-de-calor-confirmaron-34-muertes-en-cuatro-dias-en-jujuy-informacion-general_1798554970",
+  "tag:google.com,2013:googlealerts/feed:887976811828534003",
+  "url:eltribunodejujuy.com/policiales/2026-12-29-9-42-0-postergaron-la-junta-medica-por-la-muerte-de-yamila-chavez-en-alto-comedero",
+  "tag:google.com,2013:googlealerts/feed:5834255169527714977",
+  "url:examedia.com.ar/portada/post/88515112",
+  "tag:google.com,2013:googlealerts/feed:3422510930483380923",
+  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-el-juicio-oral-por-el-crimen-de-lautaro-flores-sera-en-abril"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18168,6 +18168,119 @@
     ]
    },
    "fuente": "https://www.labrujula24.com/notas/2026/12/29/una-ola-de-calor-extremo-dejo-mas-de-30-muertos-en-el-norte-argentino-n537649/"
+  },
+  "d032cb7137": {
+   "nota": {
+    "titulo": "Juliana Marino, en Jujuy, dice que Javier Milei daña el respeto internacional de Argentina",
+    "bajada": "En la entrevista, la exembajadora criticó la alineación de la Casa Rosada con la política exterior de EE. UU.",
+    "cuerpo": "En la provincia de Jujuy, la exembajadora argentina en Cuba, Juliana Marino, concedió una entrevista a FM Sol. En la charla, la diplomática afirmó que “Javier Milei nos hace perder respeto internacional”, según El Tribuno de Jujuy.\n\nMarino señaló que el alineamiento automático del presidente con la administración de Donald Trump aísla al país en la región. Advirtió que la postura podría comprometer apoyos clave en foros multilaterales, como el respaldo cubano a la causa de las Islas Malvinas.\n\nLa exfuncionaria recordó la ley de 1997 que prohíbe aplicar sanciones extranjeras en territorio argentino y denunció su vulneración cuando se dejó de vender combustible a Cubana de Aviación. También calificó el ataque estadounidense a Cuba como una violación del derecho internacional.",
+    "seccion": "politica",
+    "copy_facebook": "Juliana Marino, exembajadora en Cuba, afirmó que Javier Milei está dañando el respeto internacional de Argentina. Señaló que la alineación con EE. UU. aisla al país en la región. 📢🇦🇷",
+    "gancho": "Juliana Marino advierte: Milei perjudica el respeto internacional de Argentina",
+    "copy_instagram": "Juliana Marino advierte sobre la política exterior de Milei.\nAislamiento regional y riesgo en foros multilaterales.\nCita: “Javier Milei nos hace perder respeto internacional”.\n⚖️🌎",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Política",
+     "#JulianaMarino",
+     "#Milei"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/nacionales/2026-12-29-12-22-0-juliana-marino-javier-milei-nos-hace-perder-respeto-internacional"
+  },
+  "d7b0ca5812": {
+   "nota": {
+    "titulo": "Jujuy registra 34 fallecimientos por ola de calor entre el 24 y 27 de diciembre",
+    "bajada": "El SAME confirmó la cifra y el Ministerio de Salud emitió recomendaciones de hidratación",
+    "cuerpo": "Jujuy registró 34 fallecimientos en cuatro días a causa de la ola de calor intensificada por el fenómeno El Niño. El Servicio de Asistencia Médica de Emergencia (SAME) confirmó los decesos entre el 24 y el 27 de diciembre. La mayoría de las víctimas fueron adultos mayores con antecedentes de diabetes, hipertensión, desnutrición u otras enfermedades crónicas. El director provincial del SAME, Pablo Jure, indicó que la cifra supera los registros habituales de seis a diez fallecimientos en el mismo período, convirtiendo a 2026 en el año con mayor mortalidad por calor en la provincia. El Ministerio de Salud de Jujuy emitió recomendaciones para afrontar las altas temperaturas, entre ellas consumir al menos 2 litros de agua segura al día y evitar bebidas alcohólicas, con cafeína o muy azucaradas.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SAME de Jujuy confirmó 34 fallecimientos por calor entre el 24 y el 27 de diciembre. La mayoría fueron adultos mayores con enfermedades crónicas. El Ministerio de Salud recomendó hidratarse con al menos 2 L de agua diaria y evitar bebidas alcohólicas, con cafeína o muy azucaradas. 🔥💧",
+    "gancho": "¡Calor extremo causa 34 fallecimientos en Jujuy!",
+    "copy_instagram": "🔥 Ola de calor en Jujuy dejó 34 fallecimientos.\n🕒 Entre el 24 y el 27 de diciembre.\n👵 Adultos mayores con comorbilidades.\n💧 Beber al menos 2 L de agua al día.",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Calor",
+     "#Salud",
+     "#SAME",
+     "#ElNiño"
+    ],
+    "verificar": [
+     "No se especificaron localidades exactas dentro de la provincia donde se produjeron los fallecimientos"
+    ]
+   },
+   "fuente": "https://www.eldia.com/informacion-general/ola-de-calor-confirmaron-34-muertes-en-cuatro-dias-en-jujuy-informacion-general_1798554970"
+  },
+  "c47442a96a": {
+   "nota": {
+    "titulo": "Jujuy: postergan junta médica por muerte de Yamila Chávez en Alto Comedero",
+    "bajada": "El Ministerio Público de la Acusación suspendió la convocatoria prevista para la junta médica.",
+    "cuerpo": "El Ministerio Público de la Acusación suspendió la junta médica prevista, en el marco de la investigación por el fallecimiento de Yamila Chávez en la Maternidad \\\"Dra. Josefina Scaro\\\", de Alto Comedero. Las abogadas de la querella, representantes legales de la madre de la joven, pidieron postergar la medida para garantizar la participación del perito médico de control designado en la causa. La Fiscalía Especializada en Delitos contra la Propiedad e Integridad de las Personas, a cargo del fiscal Aldo Lozano, dejó sin efecto la convocatoria y estableció que la junta médica se realizará en una nueva oportunidad; la nueva fecha será fijada y comunicada oportunamente a las partes intervinientes. La medida pericial tendrá como objetivo analizar la documentación médica y las constancias incorporadas al expediente, aportando conclusiones técnicas sobre la atención brindada a la joven y las actuaciones profesionales bajo investigación.",
+    "seccion": "policiales",
+    "copy_facebook": "El Ministerio Público de la Acusación suspendió la junta médica sobre la muerte de Yamila Chávez en Alto Comedero. La Fiscalía fijará una nueva fecha para la pericia 🗓️⚖️.",
+    "gancho": "Junta médica sobre muerte de Yamila Chávez se pospone",
+    "copy_instagram": "Junta médica pospuesta\nCaso Yamila Chávez en Alto Comedero\nNueva fecha será comunicada\n🕒⚖️",
+    "hashtags": [
+     "#Jujuy",
+     "#AltoComedero",
+     "#YamilaChávez",
+     "#Policiales",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "hora exacta de la junta médica",
+     "cita textual de autoridades"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-9-42-0-postergaron-la-junta-medica-por-la-muerte-de-yamila-chavez-en-alto-comedero"
+  },
+  "8a0fbcfa50": {
+   "nota": {
+    "titulo": "Calor en San Salvador de Jujuy: máximas de 32° a 34°",
+    "bajada": "El Servicio Meteorológico Nacional pronostica temperaturas elevadas y tormentas aisladas para la jornada.",
+    "cuerpo": "El martes, el Servicio Meteorológico Nacional pronosticó una jornada calurosa en San Salvador de Jujuy, con una temperatura máxima de 32 °C. Se esperan tormentas aisladas durante el día y la noche. En la zona de Perico se espera una máxima de 31 °C y lluvias débiles por la tarde y noche. En San Pedro la temperatura máxima rondará los 34 °C. En Humahuaca se prevé un día agradable con 22 °C y probabilidad de precipitaciones. En La Quiaca la mañana comenzó a 10 °C y la máxima será de 19 °C, con lluvias después del mediodía.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Servicio Meteorológico Nacional informó que este martes San Salvador de Jujuy alcanzará los 32 °C, con tormentas aisladas. En San Pedro se esperan 34 °C. 🌡️☀️",
+    "gancho": "¡Calor llega a San Salvador de Jujuy este martes!",
+    "copy_instagram": "🔆 San Salvador de Jujuy: 32 °C y tormentas aisladas.\n🌧️ Perico: 31 °C, lluvias débiles.\n🔥 San Pedro: 34 °C.\n❄️ La Quiaca: 19 °C, lluvias después del mediodía.",
+    "hashtags": [
+     "#SanSalvadorDeJujuy",
+     "#Jujuy",
+     "#Clima",
+     "#Temperaturas",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Fecha exacta del martes no especificada",
+     "Hora de emisión no indicada"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88515112"
+  },
+  "d1c69dfbfb": {
+   "nota": {
+    "titulo": "Jujuy: se prorroga la prisión preventiva de la acusada en el caso Lautaro Flores",
+    "bajada": "El juez Marcos Espinassi confirmó la medida domiciliaria y fijó el inicio del juicio oral para el 5 de abril de 2027.",
+    "cuerpo": "En la audiencia de la causa del homicidio de Lautaro Flores, realizada en Jujuy, el juez Marcos Espinassi confirmó la prórroga de cuatro meses de la prisión preventiva domiciliaria de la imputada Micaela Rivadeneira. La Fiscalía, a cargo del fiscal Aldo Lozano, solicitó la medida y el magistrado la aceptó.\n\nLa defensa pidió que la medida se sustituyera por una detención en una unidad del Servicio Penitenciario, alegando un presunto incumplimiento. El juez rechazó el pedido al no acreditarse la violación de la medida y ordenó gestionar la colocación de una tobillera electrónica para reforzar el control.\n\nEl juicio oral quedó fijado para los días 5, 7, 9 y 13 de abril de 2027. Según El Tribuno de Jujuy, la madre de la víctima, Jorgelina Soto, manifestó su descontento con la decisión.",
+    "seccion": "policiales",
+    "copy_facebook": "El juez Marcos Espinassi confirmó la prisión preventiva domiciliaria de Micaela Rivadeneira y fijó el juicio oral para el 5 de abril de 2027. La defensa solicitó su traslado a una unidad penitenciaria, pero el magistrado lo rechazó. ⚖️🗓️",
+    "gancho": "¡Prisión domiciliaria confirmada y juicio en abril para el caso Lautaro Flores!",
+    "copy_instagram": "🗓️ Audiencia en Jujuy\nPrisión preventiva domiciliaria confirmada\nJuicio oral fijado para el 5 de abril de 2027\nFamilia de la víctima sigue esperando justicia",
+    "hashtags": [
+     "#Jujuy",
+     "#Policiales",
+     "#Justicia",
+     "#LautaroFlores",
+     "#Tribunal",
+     "#Argentina"
+    ],
+    "verificar": [
+     "no se indica la edad de Lautaro Flores",
+     "no se menciona la dirección exacta del juzgado"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-0-0-0-el-juicio-oral-por-el-crimen-de-lautaro-flores-sera-en-abril"
   }
  },
  "offset": 914302539,
@@ -18284,11 +18397,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
-  "comprar cuando deportes duki entradas palacio toca tucuman viene",
-  "abejas anos ataque hospitalizaron jujuy murio nene perro",
-  "caido habria hombre jujuy palpala pasa puente spinola urgente",
-  "2027 abril duki gira jujuy llegara nacional palpala presentara",
   "abejas ataco enjambre herido murio nino palpala perro termino vecinos",
   "abejas anos atacado empleado enjambre municipal murio tenia",
   "fin jujuy largo mil recorrieron semana turistas",
@@ -18683,7 +18791,12 @@
   "adultos calor cuatro dias informan jujuy mayores muertes ola tribuno",
   "argentino brujula calor dejo extremo muertos norte ola",
   "diferencias gobierno jujeno jujuy marco nacional pasa radicalismo reunio sadir",
-  "ano bono cuota fin hoy jujuy paga primera tribuno"
+  "ano bono cuota fin hoy jujuy paga primera tribuno",
+  "hace internacional javier jujuy juliana marino milei nos perder respeto tribuno",
+  "calor confirmaron cuatro dia diario dias jujuy muertes ola plata",
+  "alto chavez comedero junta medica muerte postergaron yamila",
+  "caluroso examedia jujuy martes salvador san",
+  "abril crimen flores juicio jujuy lautaro oral tribuno"
  ],
  "cola_redes": [],
  "manuales": {
