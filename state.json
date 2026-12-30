@@ -18212,7 +18212,7 @@
   "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 29,
   "assets/fondos/policiales/images (2).jpg": 11,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 35,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 36,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 12,
   "assets/fondos/policiales/images (6).jpg": 11,
@@ -18952,6 +18952,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20261230": {
+   "titulo": "El tiempo en Palpalá: miércoles 30 de diciembre",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2026-12-30-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 30 de diciembre:\n\n🌡️ Mínima 17° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, miércoles 30 de diciembre:\n\n🌡️ Mínima 17° · Máxima 29°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
