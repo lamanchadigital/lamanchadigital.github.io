@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:18411445347406769029",
-  "url:eltribunodejujuy.com/policiales/2026-11-7-0-0-0-tres-detenidos-y-una-moto-incautada-en-dos-operativos",
-  "tag:google.com,2013:googlealerts/feed:1142223210477093885",
-  "url:todojujuy.com/graves-incidentes-un-colegio-el-bananal-peleas-amenazas-y-presencia-policial-n298517",
-  "tag:google.com,2013:googlealerts/feed:16052284225525994078",
-  "url:quepasajujuy.com.ar/politica/murio-pablo-hernandez-procurador-municipal-de-palpala",
   "tag:google.com,2013:googlealerts/feed:15882931727835671698",
   "url:jujuyalmomento.com/animales/la-quiaca-buscan-la-familia-un-perro-n209647",
   "tag:google.com,2013:googlealerts/feed:13589661594611434981",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:5834255169527714977",
   "url:examedia.com.ar/portada/post/88515112",
   "tag:google.com,2013:googlealerts/feed:3422510930483380923",
-  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-el-juicio-oral-por-el-crimen-de-lautaro-flores-sera-en-abril"
+  "url:eltribunodejujuy.com/policiales/2026-12-29-0-0-0-el-juicio-oral-por-el-crimen-de-lautaro-flores-sera-en-abril",
+  "tag:google.com,2013:googlealerts/feed:3643718438990622944",
+  "url:quepasasalta.com.ar/tiro-libre/2026/12/30/sin-martos-ni-martel-quien-sera-el-dt-de-juventud-antoniana-397525.html",
+  "tag:google.com,2013:googlealerts/feed:7844698637179776345",
+  "url:prensa.jujuy.gob.ar/cultura-siete-dias/cultura-siete-dias-maimara-chaya-el-mojon-coplero-y-puesto-viejo-recibe-los-reyes-n126494",
+  "tag:google.com,2013:googlealerts/feed:1604495794829642685",
+  "url:catamarcaya.com.ar/ola-de-calor-en-jujuy-34-adultos-mayores-fallecidos-entre-el-24-y-el-27-de"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18221,6 +18221,73 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-0-0-0-el-juicio-oral-por-el-crimen-de-lautaro-flores-sera-en-abril"
+  },
+  "fcedd76417": {
+   "nota": {
+    "titulo": "Palpalá: sin Martos, ¿quién será el DT de Juventud Antoniana?",
+    "bajada": "La renovación de Martín Martos con Altos Hornos Zapla descarta su incorporación a Juventud Antoniana para 2027.",
+    "cuerpo": "En el cierre de 2026, la búsqueda del nuevo director técnico de Juventud Antoniana se complicó. Martín Martos renovó su vínculo con Altos Hornos Zapla para el Federal A 2027, descartando su incorporación al club de Palpalá. Martos explicó a Rumbo al Ascenso que informó al presidente de Juventud Antoniana su continuidad y negó haberle dicho que no al club. El técnico destacó que Juventud es un grande de la categoría y que varios entrenadores compiten por dirigirlo. De cara a 2027, anticipó que viajará con una lista de base y refuerzos para sentar la base, sin prometer ascensos inmediatos. Con la desvinculación de Sergio Maza, el club busca definir su cuerpo técnico y, según informó el periodista Benjamín Batista, es muy posible que el sucesor sea un técnico salteño. La información proviene de Que Pasa Salta.",
+    "seccion": "deportes",
+    "copy_facebook": "Martín Martos renovó con Altos Hornos Zapla y descartó dirigir a Juventud Antoniana para 2027. ⚽️ El técnico negó haber rechazado al club y señaló que seguirá trabajando con su equipo. 📅",
+    "gancho": "Martos se queda en Zapla y deja vacante el DT de Juventud Antoniana",
+    "copy_instagram": "Martín Martos se queda en Zapla para 2027.\nDescarta dirigir a Juventud Antoniana.\nEl técnico niega el rumor de rechazo.\n⚽️📅",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#JuventudAntoniana",
+     "#FederalA",
+     "#Salta",
+     "#AltosHornosZapla"
+    ],
+    "verificar": [
+     "Fecha exacta de la búsqueda del DT no especificada"
+    ]
+   },
+   "fuente": "https://www.quepasasalta.com.ar/tiro-libre/2026/12/30/sin-martos-ni-martel-quien-sera-el-dt-de-juventud-antoniana-397525.html"
+  },
+  "574b516132": {
+   "nota": {
+    "titulo": "Maimará, Palpalá y San Salvador de Jujuy: agenda cultural del 2 al 6 de enero",
+    "bajada": "Se programan conciertos, milongas y talleres en la zona durante la primera semana del año.",
+    "cuerpo": "El 2 al 6 de enero se desarrollan una serie de actividades culturales en Maimará, Palpalá y San Salvador de Jujuy, según la información publicada.\n\nEl 2 de enero a las 12:00 se realizó el 4.º Encuentro Chayada del Mojón Coplero en Maimará, en la calle General Arias esquina paso a nivel, con la \"Chaya de mojón\" y la agrupación Casastchock.\n\nEsa misma noche, el Pentágono Bar de Palpalá (av. Catalano 11) presentó el show exclusivo de El Judas con ingreso libre para mujeres hasta la medianoche; en la capital, en San Martín 647, se celebró una peña con Raúl Olarte y Daniela Salas a las 22:00.\n\nEl 3 de enero abrió la Milonga del Tizón a las 20:00 en Hipólito Yrigoyen 1302, a cargo del profesor Carlos Burgos, de forma gratuita. El 5 de enero El Judas volvió al Pentágono Bar a las 22:00 con el mismo ingreso libre. El 6 de enero, en la plazoleta de Puesto Viejo, se celebró la llegada de los Reyes Magos con música en vivo desde las 19:00, mientras el Centro Cultural Mirentxu, ubicado en la Casa Baca del barrio Los Perales, ofreció de 17:00 a 19:00 un taller de arte mix media con Marcela Fanzago, abierto a mayores de 14 años con costo.\n\nSe recomienda confirmar condiciones de acceso con cada organizador antes de asistir.",
+    "seccion": "cultura",
+    "copy_facebook": "Del 2 al 6 de enero la zona ofrece conciertos, milongas y talleres. Destacan el Encuentro Chayada del Mojón Coplero y la Milonga del Tizón. 🎶✨",
+    "gancho": "¡Agenda cultural de Palpalá y San Salvador del 2 al 6 de enero!",
+    "copy_instagram": "2‑6 ene: agenda cultural en Palpalá y San Salvador de Jujuy\n🎤 Encuentros, milongas y talleres gratuitos\n¡No te lo pierdas!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Cultura",
+     "#Agenda",
+     "#Eventos"
+    ],
+    "verificar": [
+     "Intendente de Palpalá (nombre completo) no proporcionado"
+    ]
+   },
+   "fuente": "https://prensa.jujuy.gob.ar/cultura-siete-dias/cultura-siete-dias-maimara-chaya-el-mojon-coplero-y-puesto-viejo-recibe-los-reyes-n126494"
+  },
+  "755287c1b6": {
+   "nota": {
+    "titulo": "Ola de calor deja 34 fallecidos y 123 siniestros viales en Jujuy, entre ellos Palpalá",
+    "bajada": "El Servicio de Asistencia Médica de Emergencia registró 34 muertes de adultos mayores y 123 accidentes de tránsito entre el 24 y 27 de diciembre.",
+    "cuerpo": "El Servicio de Asistencia Médica de Emergencia (SAME) de Jujuy registró 34 fallecimientos de adultos mayores y 123 siniestros viales entre el 24 y el 27 de diciembre, en medio de una ola de calor con alertas naranja y roja que superó los 40 °C en varias localidades, como San Pedro y Libertador General San Martín, y alcanzó a Palpalá. Según el SAME, la mayoría de los decesos se produjo en domicilios y estuvo vinculada a comorbilidades como diabetes, hipertensión y desnutrición, que se descompensaron por el estrés térmico, según indicó el director provincial del SAME, Pablo Jure. El mismo organismo contabilizó 123 accidentes de tránsito en el mismo período, frente a 43 del año anterior, y señaló que la mayor parte involucró motovehículos, lo que incrementó la carga de asistencias viales; en total se asistió a 184 personas. El Ministerio de Salud de la provincia reiteró las recomendaciones de hidratación, evitar la exposición al sol entre las 10 y las 16 h y vigilar a los grupos de riesgo, como adultos mayores y pacientes crónicos.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SAME confirmó 34 muertes de adultos mayores y 123 siniestros viales entre el 24 y 27 de diciembre en Jujuy. La ola de calor superó los 40 °C en varias localidades, entre ellas Palpalá. 🚑☀️",
+    "gancho": "Calor extremo causa 34 fallecimientos y 123 accidentes en Jujuy",
+    "copy_instagram": "🔥 Ola de calor en Jujuy\n🧓 34 adultos mayores fallecieron\n🚗 123 accidentes de tránsito registrados\nSeguí las recomendaciones del SAME",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#SAME",
+     "#Calor",
+     "#Salud",
+     "#Tránsito"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.catamarcaya.com.ar/ola-de-calor-en-jujuy-34-adultos-mayores-fallecidos-entre-el-24-y-el-27-de/"
   }
  },
  "offset": 914302543,
@@ -18337,9 +18404,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "abejas ataco enjambre herido murio nino palpala perro termino vecinos",
-  "abejas anos atacado empleado enjambre municipal murio tenia",
-  "fin jujuy largo mil recorrieron semana turistas",
   "autos creditos dos jujuy ninera nombre prendarios tiene tribuno",
   "alcohol contramano jujuy manejaba sangre tribuno",
   "cerca cuerpo grande hallan hombre jujuy rio tribuno",
@@ -18736,7 +18800,10 @@
   "calor confirmaron cuatro dia diario dias jujuy muertes ola plata",
   "alto chavez comedero junta medica muerte postergaron yamila",
   "caluroso examedia jujuy martes salvador san",
-  "abril crimen flores juicio jujuy lautaro oral tribuno"
+  "abril crimen flores juicio jujuy lautaro oral tribuno",
+  "antoniana juventud martel martos pasa quien salta",
+  "chaya coplero cultura dias maimara mojon puesto recibe reyes siete viejo",
+  "adultos calor diciembre fallecidos jujuy mayores ola same segun"
  ],
  "cola_redes": [],
  "manuales": {
