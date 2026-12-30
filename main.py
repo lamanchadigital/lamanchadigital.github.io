@@ -5,8 +5,17 @@ import feedparser
 import trafilatura
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 import redes
+try:
+    import redaccion
+except Exception as ex:
+    print('No se pudo cargar redaccion.py:', ex)
+    redaccion = None
 import manual
-
+try:
+    import redaccion
+except Exception as ex:
+    print('No se pudo cargar redaccion.py:', ex)
+    redaccion = None
 ESTADO = 'state.json'
 CHAT = os.environ.get('TELEGRAM_CHAT_ID', '')
 TG = 'https://api.telegram.org/bot' + os.environ.get('TELEGRAM_TOKEN', '')
