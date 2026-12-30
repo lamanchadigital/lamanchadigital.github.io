@@ -1,9 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:15882931727835671698",
-  "url:jujuyalmomento.com/animales/la-quiaca-buscan-la-familia-un-perro-n209647",
-  "tag:google.com,2013:googlealerts/feed:13589661594611434981",
-  "url:jujuyalmomento.com/seguridad/refuerzo-seguridad-y-mejoras-las-calles-las-necesidades-un-barrio-palpaleno-n209555",
   "tag:google.com,2013:googlealerts/feed:5396995541597607531",
   "url:jujuyalmomento.com/palpala/palpala-segura-y-acompanada-sigue-ser-aplicada-el-municipio-n209456",
   "tag:google.com,2013:googlealerts/feed:3853196230041606515",
@@ -1999,7 +1995,11 @@
   "tag:google.com,2013:googlealerts/feed:7844698637179776345",
   "url:prensa.jujuy.gob.ar/cultura-siete-dias/cultura-siete-dias-maimara-chaya-el-mojon-coplero-y-puesto-viejo-recibe-los-reyes-n126494",
   "tag:google.com,2013:googlealerts/feed:1604495794829642685",
-  "url:catamarcaya.com.ar/ola-de-calor-en-jujuy-34-adultos-mayores-fallecidos-entre-el-24-y-el-27-de"
+  "url:catamarcaya.com.ar/ola-de-calor-en-jujuy-34-adultos-mayores-fallecidos-entre-el-24-y-el-27-de",
+  "tag:google.com,2013:googlealerts/feed:17297804367834256360",
+  "url:diariohuarpe.com/nota/la-ola-de-calor-dejo-decenas-de-muertos-en-el-norte-argentino-20261230154300",
+  "tag:google.com,2013:googlealerts/feed:4418596227790338861",
+  "url:examedia.com.ar/portada/post/88521299"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18288,6 +18288,50 @@
     "verificar": []
    },
    "fuente": "https://www.catamarcaya.com.ar/ola-de-calor-en-jujuy-34-adultos-mayores-fallecidos-entre-el-24-y-el-27-de/"
+  },
+  "130562cc1b": {
+   "nota": {
+    "titulo": "Calor extremo deja 40 muertos en Palpalá, Jujuy y Salta",
+    "bajada": "La ola de calor registró sensaciones térmicas superiores a los 50 °C y provocó interrupciones en los servicios de energía y agua.",
+    "cuerpo": "La ola de calor que azotó el norte argentino dejó al menos 40 fallecidos en Jujuy y Salta, según la redacción.\nEn Jujuy se contabilizaron 34 muertos, entre ellos residentes de Libertador General San Martín, San Salvador de Jujuy, Palpalá y Perico.\nEn Salta se registraron seis fallecimientos, informó el ministro de Salud Federico Mangione.\n\nLas temperaturas alcanzaron sensaciones térmicas superiores a los 50 °C.\nEl calor extremo provocó cortes de energía eléctrica y de agua potable en varias localidades.\n\nAnte la falta de suministro, las autoridades trasladaron pacientes a hospitales equipados con generadores y organizaron la distribución de agua.\nEl titular del SAME provincial, Pablo Juré, indicó que los hospitales de la zona recibieron apoyo logístico.\n\nLos fallecidos fueron mayormente adultos mayores y miembros de la comunidad wichí, grupos vulnerables ante el calor intenso.\nLas autoridades reiteraron la necesidad de medidas preventivas para proteger a la población.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una ola de calor dejó 40 muertos en Jujuy y Salta, entre ellos en Palpalá. Las temperaturas superaron los 50 °C y se interrumpieron servicios básicos. 🚑🌡️",
+    "gancho": "Calor mortal deja 40 muertos en el norte",
+    "copy_instagram": "🔥 Ola de calor mortal en el norte argentino\n💔 40 fallecidos, 34 en Jujuy, 6 en Salta\n⚡ Cortes de luz y agua complicaron la emergencia\n🏥 Hospitales operaron con generadores",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Salta",
+     "#CalorExtremo",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "fecha exacta del episodio de calor",
+     "horario de los cortes de energía y agua"
+    ]
+   },
+   "fuente": "https://www.diariohuarpe.com/nota/la-ola-de-calor-dejo-decenas-de-muertos-en-el-norte-argentino-20261230154300"
+  },
+  "02244a7023": {
+   "nota": {
+    "titulo": "Palpalá extiende inscripción al 9° Concurso del Tamal hasta el 5 de enero",
+    "bajada": "El certamen se realizará el 8 de enero en la calle la África, barrio 9 de Julio, y la inscripción es gratuita",
+    "cuerpo": "El municipio de Palpalá anunció que la inscripción al 9° Concurso del Tamal se mantiene abierta hasta el martes 5 de enero de 2027.\n\nLa prórroga, que sustituyó la fecha límite del 30 de diciembre, se realizó por pedido del intendente Rubén Eduardo Rivarola para brindar más oportunidades a vecinos y cocineros de la provincia.\n\nLa inscripción es gratuita y se realiza de lunes a viernes, de 7.30 a 12.30, en la Coordinación de Adultos Mayores del ejecutivo, ubicada en el Centro Cívico (aulas de Mecatrónica). Los participantes deben presentar una fotocopia del DNI y el carnet de manipulación de alimentos en un folio.\n\nEl certamen se llevará a cabo el viernes 8 de enero, de 17.30 a 22, sobre la calle la África, en el barrio 9 de Julio. El público podrá disfrutar de presentaciones de grupos de baile y espectáculos musicales, en un ambiente festivo previo al Carnaval 2027.\n\nSegún Fernando Churquina, el evento busca fortalecer la integración de familias y adultos mayores y mantiene viva la tradición gastronómica de la región.",
+    "seccion": "cultura",
+    "copy_facebook": "El 9° Concurso del Tamal de Palpalá se celebrará el 8 de enero en la calle la África. La inscripción quedó abierta hasta el 5 de enero y es gratuita. 🎉👩‍🍳",
+    "gancho": "¡Inscripción extendida al 9° Concurso del Tamal en Palpalá!",
+    "copy_instagram": "📅 8 de enero – 9° Concurso del Tamal\n📍 Calle la África, barrio 9 de Julio\n🕔 17:30‑22:00 – abierto al público\nInscripciones gratuitas hasta el 5 de enero. 🎉",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#ConcursoDelTamal",
+     "#Festival",
+     "#Cultura",
+     "#RubénEduardoRivarola"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88521299"
   }
  },
  "offset": 914302544,
@@ -18404,8 +18448,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "autos creditos dos jujuy ninera nombre prendarios tiene tribuno",
-  "alcohol contramano jujuy manejaba sangre tribuno",
   "cerca cuerpo grande hallan hombre jujuy rio tribuno",
   "abandono auto jujuy pasajeras taxista tres tribuno volco",
   "barrio concurrencia gran jujuy momento movil palpala sanitario tipas",
@@ -18803,7 +18845,9 @@
   "abril crimen flores juicio jujuy lautaro oral tribuno",
   "antoniana juventud martel martos pasa quien salta",
   "chaya coplero cultura dias maimara mojon puesto recibe reyes siete viejo",
-  "adultos calor diciembre fallecidos jujuy mayores ola same segun"
+  "adultos calor diciembre fallecidos jujuy mayores ola same segun",
+  "argentino calor decenas dejo diario huarpe muertos norte ola",
+  "concurso examedia extienden inscripcion palpala tamal"
  ],
  "cola_redes": [],
  "manuales": {
