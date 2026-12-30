@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:4858781762782921246",
-  "url:elsubmarinojujuy.com.ar/silencio-de-radio-la-violencia-politica-que-jujuy-tolera",
   "tag:google.com,2013:googlealerts/feed:17655354428291984033",
   "url:lavozdejujuy.com/tapa/avanza-la-causa-por-el-atropello-de-peregrinos-en-la-ruta-66-la-fiscalia-prepara-la-acusacion",
   "tag:google.com,2013:googlealerts/feed:10429713757422138987",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:4100340939072525262",
   "url:examedia.com.ar/portada/post/88479011",
   "tag:google.com,2013:googlealerts/feed:17553290298452661604",
-  "url:eltribunodejujuy.com/policiales/2026-12-29-11-41-0-operativos-y-detenidos-por-drogas-en-jujuy"
+  "url:eltribunodejujuy.com/policiales/2026-12-29-11-41-0-operativos-y-detenidos-por-drogas-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:15344547085256324988",
+  "url:pregon.com.ar/nota/31546/2026/12/con-la-tercera-fecha-coronaron-a-los-campeones-del-torneo-humberto-benacchio"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18083,6 +18083,29 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-29-11-41-0-operativos-y-detenidos-por-drogas-en-jujuy"
+  },
+  "3f2d30a4e2": {
+   "nota": {
+    "titulo": "Palpalá coronó a los campeones del mini‑torneo ciclístico Humberto Benacchio",
+    "bajada": "En la tercera fecha del torneo homenaje a Humberto Benacchio, celebrado en Palpalá, se definieron los campeones de todas las categorías.",
+    "cuerpo": "El domingo pasado se realizó la tercera fecha del mini‑torneo “Humberto Benacchio”, organizada por Daniel Gómez y Julio Jiménez con el apoyo del municipio de Palpalá, que fungió como núcleo de la competencia (según Pregon.com.ar).\n\nLa prueba consistió en una carrera rutenera, al igual que la primera fecha, mientras que la segunda se disputó en circuito callejero por la Avenida Martijena para las categorías master.\n\nEn la categoría Élite, Máximo Gómez se impuso, seguido por Fabricio Gómez y Nicolás Duarte. En Master B ganó Benjamín Lizárraga, en Master C Julio Eduardo Jiménez, y en Master D Vicente Arroyo. También se coronaron los ganadores en Master E, Damas Libres, promocionales y Mountain Bike.\n\nParticiparon también atletas en categorías promocionales (Iván Capielo, Joaquín Garzón, Paul Puca) y en Mountain Bike José Lamas.\n\nCon este cierre, Palpalá se consolidó como escenario de la nueva temporada ciclista, ofreciendo recorridos exigentes que pusieron a prueba la resistencia de los deportistas y reforzaron la presencia del ciclismo en la provincia.",
+    "seccion": "deportes",
+    "copy_facebook": "El ciclismo volvió a brillar en Palpalá con la tercera fecha del mini‑torneo Humberto Benacchio. Se coronaron los campeones en Elite, Master y otras categorías. 🚴‍♂️🏆",
+    "copy_instagram": "Palpalá fue escenario del cierre del mini‑torneo Humberto Benacchio 🚴\nMáximo Gómez lideró la Elite y Benjamín Lizárraga en Master B 🏆\nGracias a los organizadores y al municipio por el apoyo. #Deporte",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#Ciclismo",
+     "#LaManchaDigital",
+     "#HumbertoBenacchio",
+     "#Argentina"
+    ],
+    "verificar": [
+     "fecha exacta del domingo pasado no especificada"
+    ]
+   },
+   "fuente": "https://www.pregon.com.ar/nota/31546/2026/12/con-la-tercera-fecha-coronaron-a-los-campeones-del-torneo-humberto-benacchio"
   }
  },
  "offset": 914302527,
@@ -18199,7 +18222,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "abejas alarma ataque internado jujuy murio nino perro termino",
   "detalles duki fechas gira inicia nacional provincias shows todas",
   "camioneta conduccion demorados dos palpala persecucion policial secuestrada",
   "comodoro duki gallegos llega patagonia presentara rio rivadavia",
@@ -18598,7 +18620,8 @@
   "banca contra exigir inundaciones jujuy momento obras palpala uso vecina",
   "comerciantes cortes indignados luz mercaderia palpala perdidas",
   "600 deportistas examedia locales palpala reconocera",
-  "detenidos drogas jujuy operativos"
+  "detenidos drogas jujuy operativos",
+  "benacchio campeones coronaron fecha humberto tercera torneo"
  ],
  "cola_redes": [],
  "manuales": {
