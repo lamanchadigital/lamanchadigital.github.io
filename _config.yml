@@ -43,6 +43,8 @@ exclude:
   - assets/fondos
   - extras.py
   - manual.py
+  - redaccion.py
+  - estilo.txt
 author: La Mancha Digital
 social:
   name: La Mancha Digital
