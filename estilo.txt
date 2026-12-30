@@ -1,0 +1,6 @@
+La ciudad se llama Palpalá y está en la provincia de Jujuy, Argentina.
+Escribir siempre Palpalá con tilde.
+El intendente de Palpalá es NOMBRE COMPLETO.
+Barrios de Palpalá: BARRIO UNO, BARRIO DOS, BARRIO TRES.
+Hospital: NOMBRE COMPLETO DEL HOSPITAL.
+Usar la expresión la Policía de la Provincia de Jujuy la primera vez y la Policía después.
