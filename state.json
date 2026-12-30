@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17655354428291984033",
-  "url:lavozdejujuy.com/tapa/avanza-la-causa-por-el-atropello-de-peregrinos-en-la-ruta-66-la-fiscalia-prepara-la-acusacion",
-  "tag:google.com,2013:googlealerts/feed:10429713757422138987",
-  "url:eltribunodejujuy.com/municipios/2026-11-7-0-0-0-hoy-identidades",
-  "tag:google.com,2013:googlealerts/feed:18081813794883347132",
-  "url:flipr.com.ar/buenos-aires/elteclado/kicillof-entrego-viviendas-en-san-pedro-%C2%93estamos-dando-una-senal-en-defensa-del-federalismo%C2%94",
-  "tag:google.com,2013:googlealerts/feed:9246901325690454761",
-  "url:las24horasdejujuy.com.ar/ezequiel-atauche-ser-jujeno-es-llevar-con-orgullo-nuestra-historia-tradiciones-y-raices-que-nos-hacen-unicos",
-  "tag:google.com,2013:googlealerts/feed:13444494806751646549",
-  "url:clarin.com/informacion-general/clima-hoy-san-salvador-jujuy-pronostico-tiempo-sabado-7-noviembre-2026_0_SgyCos98SN.html",
-  "tag:google.com,2013:googlealerts/feed:269525935205687542",
-  "url:eltribunodejujuy.com/nota/2026-11-7-0-0-0-cuatro-presos-jujenos-iran-a-juicio-por-extorsion-telefonica",
   "tag:google.com,2013:googlealerts/feed:988508119206336951",
   "url:eltribunodejujuy.com/nota/2026-11-7-0-0-0-lo-amenazaron-con-un-cuhillo-y-le-robaron-todo-el-sueldo",
   "tag:google.com,2013:googlealerts/feed:10316339130340693642",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:17553290298452661604",
   "url:eltribunodejujuy.com/policiales/2026-12-29-11-41-0-operativos-y-detenidos-por-drogas-en-jujuy",
   "tag:google.com,2013:googlealerts/feed:15344547085256324988",
-  "url:pregon.com.ar/nota/31546/2026/12/con-la-tercera-fecha-coronaron-a-los-campeones-del-torneo-humberto-benacchio"
+  "url:pregon.com.ar/nota/31546/2026/12/con-la-tercera-fecha-coronaron-a-los-campeones-del-torneo-humberto-benacchio",
+  "tag:google.com,2013:googlealerts/feed:11010244776954872705",
+  "url:jujuyalmomento.com/palpala/rodrigo-aban-deportista-del-ano-y-maximo-velazquez-recibio-una-distincion-historica-n211782",
+  "tag:google.com,2013:googlealerts/feed:15662688837750616906",
+  "url:elsubmarinojujuy.com.ar/la-legislatura-aprobo-el-presupuesto-2027-por-mas-de-4-billones",
+  "tag:google.com,2013:googlealerts/feed:4553730587320262054",
+  "url:eltribuno.com/nacionales/2026-12-29-22-51-0-ola-de-calor-en-jujuy-informan-34-muertes-de-adultos-mayores-en-cuatro-dias",
+  "tag:google.com,2013:googlealerts/feed:1119466145620927599",
+  "url:labrujula24.com/notas/2026/12/29/una-ola-de-calor-extremo-dejo-mas-de-30-muertos-en-el-norte-argentino-n537649",
+  "tag:google.com,2013:googlealerts/feed:1996008608748729797",
+  "url:quepasajujuy.com.ar/politica/2026/12/29/sadir-reunio-al-radicalismo-jujeno-y-marco-diferencias-con-el-gobierno-nacional-211817.html",
+  "tag:google.com,2013:googlealerts/feed:5240796225841664582",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-29-8-31-0-hoy-se-paga-la-primera-cuota-del-bono-de-fin-de-ano"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18106,6 +18106,130 @@
     ]
    },
    "fuente": "https://www.pregon.com.ar/nota/31546/2026/12/con-la-tercera-fecha-coronaron-a-los-campeones-del-torneo-humberto-benacchio"
+  },
+  "4bd96c910b": {
+   "nota": {
+    "titulo": "Palpalá celebra a Rodrigo Abán y Máximo Velázquez con distinciones históricas",
+    "bajada": "En la Fiesta del Deporte de Palpalá, el nadador paralímpico Rodrigo Abán fue nombrado Mejor Deportista del Año y el atleta de 95 años Máximo Velázquez recibió por primera vez el premio Leyenda Deportiva.",
+    "cuerpo": "La ciudad de Palpalá celebró la nueva edición de la Fiesta del Deporte, un encuentro para reconocer el esfuerzo y los logros de sus deportistas durante el año.\n\nEntre los galardonados, el nadador paralímpico Rodrigo Abán fue elegido Mejor Deportista del Año después de representar a Palpalá en el Mundial de Portugal, llevando el nombre de la localidad a la competencia internacional.\n\nTambién se destacó Máximo Velázquez, atleta de 95 años que sigue activo, al recibir por primera vez el premio Leyenda Deportiva, una distinción que reconoce trayectoria y vigencia.\n\nEn total, alrededor de 600 atletas fueron homenajeados en la ceremonia, que quedó marcada por la emoción y el orgullo de la comunidad deportiva.",
+    "seccion": "deportes",
+    "copy_facebook": "La Fiesta del Deporte de Palpalá entregó el título de Mejor Deportista del Año al nadador paralímpico Rodrigo Abán, quien compitió en el Mundial de Portugal. Además, el atleta de 95 años Máximo Velázquez recibió por primera vez el premio Leyenda Deportiva. 🎉🏊‍♂️",
+    "copy_instagram": "🏅 Rodrigo Abán, mejor deportista del año, tras brillar en Portugal.\n🏆 Máximo Velázquez, 95 años, se lleva la Leyenda Deportiva.\n¡Orgullo palpalense!",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Deportes",
+     "#LaManchaDigital",
+     "#FiestaDelDeporte",
+     "#RodrigoAbán",
+     "#MáximoVelázquez"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.jujuyalmomento.com/palpala/rodrigo-aban-deportista-del-ano-y-maximo-velazquez-recibio-una-distincion-historica-n211782"
+  },
+  "203e385136": {
+   "nota": {
+    "titulo": "Jujuy aprueba presupuesto 2027 de más de $4 billones",
+    "bajada": "La Legislatura sancionó el Presupuesto General de Gastos y Cálculo de Recursos para 2027, con un total de $4.045.932.631.010, según informó El Submarino Jujuy.",
+    "cuerpo": "En la provincia de Jujuy, la Legislatura aprobó en la cuarta sesión especial el Presupuesto General de Gastos y Cálculo de Recursos para 2027, con una cifra exacta de $4.045.932.631.010.\n\nEl proyecto contó con el respaldo del bloque oficialista, el Partido Justicialista y La Libertad Avanza, mientras que el Frente de Izquierda votó en contra, calificándolo de «el ajuste más grande de la historia». Además, se aprobaron el Código Fiscal, con modificaciones a la Ley 5791, y la Ley Impositiva que regirán el próximo ejercicio. Según el titular del bloque oficialista, Santiago Jubert, la sanción brinda al Ejecutivo provincial la herramienta necesaria para el último año de gestión.\n\nEl desglose indica que la administración central recibirá $3.370.526.699.903, de los cuales $3.024.435.729.633 son para gastos corrientes y $322.616.940.270 para gastos de capital; los organismos descentralizados dispondrán de $598.879.961.107.",
+    "seccion": "politica",
+    "copy_facebook": "La Legislatura de Jujuy aprobó el presupuesto 2027 por más de $4 billones, según informó El Submarino Jujuy. El proyecto contó con el voto mayoritario del oficialismo y el Partido Justicialista, mientras la izquierda lo calificó como el ajuste más grande de la historia. 📊💰",
+    "copy_instagram": "📌 Jujuy aprueba su presupuesto 2027 de $4,045,932,631,010.\n✅ Votado mayoritariamente por oficialismo y PJ.\n⚖️ La izquierda lo denunció como el mayor ajuste histórico.\n#Jujuy #Presupuesto2027",
+    "hashtags": [
+     "#Jujuy",
+     "#Presupuesto2027",
+     "#LaManchaDigital",
+     "#Economía",
+     "#Política"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://elsubmarinojujuy.com.ar/la-legislatura-aprobo-el-presupuesto-2027-por-mas-de-4-billones/"
+  },
+  "8abfdf3c6a": {
+   "nota": {
+    "titulo": "Jujuy registra 34 muertos entre adultos mayores por ola de calor",
+    "bajada": "Según El Tribuno, el SAME informó 34 fallecimientos de adultos mayores en cuatro días entre el 24 y 27 de diciembre, vinculados a la ola de calor provocada por El Niño.",
+    "cuerpo": "En la provincia de Jujuy, el Servicio de Asistencia Médica de Emergencia (SAME) notificó 34 muertes de personas mayores en apenas cuatro días, entre el 24 y el 27 de diciembre, en el marco de la actual ola de calor.\n\nEl director del SAME, Pablo Jure, señaló que la mayoría de las víctimas presentaba enfermedades crónicas como diabetes, hipertensión o desnutrición, lo que incrementa su riesgo ante temperaturas extremas. Comparado con años anteriores, cuando se registraban entre seis y diez fallecimientos en el mismo periodo, el incremento es notable. El Ministerio de Salud de Jujuy recomienda hidratarse constantemente y evitar alcohol y bebidas muy azucaradas para prevenir complicaciones.",
+    "seccion": "sociedad",
+    "copy_facebook": "El SAME de Jujuy comunicó 34 fallecimientos de adultos mayores en solo cuatro días por la ola de calor 🌡️. La mayoría padecía diabetes, hipertensión u otras enfermedades crónicas. Se recomienda hidratarse constantemente y evitar alcohol y bebidas azucaradas.",
+    "copy_instagram": "🔥 Ola de calor en Jujuy: 34 adultos mayores fallecieron en 4 días.\n👵🏽 Vulnerabilidad por enfermedades crónicas.\n💧 Hidratación constante y evitar alcohol son claves.",
+    "hashtags": [
+     "#Jujuy",
+     "#ElNiño",
+     "#Salud",
+     "#OlaDeCalor",
+     "#LaManchaDigital",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.eltribuno.com/nacionales/2026-12-29-22-51-0-ola-de-calor-en-jujuy-informan-34-muertes-de-adultos-mayores-en-cuatro-dias"
+  },
+  "ad37aa1dba": {
+   "nota": {
+    "titulo": "Jujuy registra 34 fallecimientos por ola de calor extremo",
+    "bajada": "Entre el 24 y 27 de diciembre, la intensa ola de calor provocó la muerte de 34 adultos mayores en la provincia.",
+    "cuerpo": "En la provincia de Jujuy, el director del Servicio de Asistencia Médica de Emergencia (SAME), Pablo Jure, informó que entre el 24 y el 27 de diciembre fallecieron 34 personas mayores de 60 años, cifra que supera ampliamente los seis fallecidos registrados en el mismo período del año anterior.\n\nLa ola de calor, que coincidió con las celebraciones navideñas, también afectó a Salta y Chaco, donde se contabilizaron dos y once muertes respectivamente. En localidades jujuyenses como San Salvador de Jujuy, Palpalá, Perico, San Pedro y Ledesma se registraron la mayoría de los decesos, y en Rivadiva y Orán se alcanzaron temperaturas de 47 °C y sensación térmica de 51 °C.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una ola de calor extremo dejó 34 muertos entre adultos mayores en Jujuy en apenas cuatro días. Las provincias vecinas de Salta y Chaco también reportaron fallecimientos vinculados al clima. 🌡️⚠️",
+    "copy_instagram": "🔥 Ola de calor en Jujuy: 34 fallecimientos en 4 días\n👵 Adultos mayores fueron los más afectados\n🗺️ Las localidades más golpeadas: San Salvador, Palpalá, Perico\n#CalorExtremo",
+    "hashtags": [
+     "#Jujuy",
+     "#CalorExtremo",
+     "#Salud",
+     "#LaManchaDigital",
+     "#Argentina",
+     "#Nordeargentino"
+    ],
+    "verificar": [
+     "Se necesita un balance unificado de fallecimientos en todo el norte argentino"
+    ]
+   },
+   "fuente": "https://www.labrujula24.com/notas/2026/12/29/una-ola-de-calor-extremo-dejo-mas-de-30-muertos-en-el-norte-argentino-n537649/"
+  },
+  "1e389ba245": {
+   "nota": {
+    "titulo": "Jujuy: Sadir reúne al radicalismo y señala diferencias con el Gobierno nacional",
+    "bajada": "En el cierre de año de la UCR, el gobernador destacó la continuidad de obras y la educación pública, mientras el intendente de la capital expresó su respaldo.",
+    "cuerpo": "En la capital, San Salvador de Jujuy, el gobernador Carlos Sadir encabezó la reunión de cierre de año de la Unión Cívica Radical en el Club Luján, junto a dirigentes, funcionarios y militantes del espacio.\n\nDurante su intervención, Sadir defendió la continuidad de obras de infraestructura, el vínculo con los empleados estatales y la educación pública, y subrayó que su gestión se diferencia del Gobierno nacional en la forma de priorizar a la gente sobre lo económico.\n\nEl intendente Raúl Jorge también asistió, reiteró su apoyo al gobernador y afirmó estar dispuesto a acompañarlo en lo que sea necesario, mientras Sadir llamó a una agenda compartida para impulsar el desarrollo de la provincia.",
+    "seccion": "politica",
+    "copy_facebook": "El gobernador Carlos Sadir cerró el año de la UCR en Jujuy defendiendo obras públicas y la educación, y marcó diferencias con la política nacional. El intendente Raúl Jorge respaldó su gestión y ofreció acompañamiento. #Jujuy #Política 🗳️",
+    "copy_instagram": "📍San Salvador de Jujuy\nGobernador Sadir destaca obras y educación pública\nIntendente Jorge reafirma su apoyo\n#Jujuy #UCR #Política",
+    "hashtags": [
+     "#Jujuy",
+     "#Política",
+     "#UCR",
+     "#CarlosSadir",
+     "#RaúlJorge",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "No se indicaron cifras de asistencia al evento"
+    ]
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/politica/2026/12/29/sadir-reunio-al-radicalismo-jujeno-y-marco-diferencias-con-el-gobierno-nacional-211817.html"
+  },
+  "fc87273bd2": {
+   "nota": {
+    "titulo": "Jujuy: se paga hoy la primera cuota del bono de fin de año",
+    "bajada": "El Gobierno provincial depositó la primera mitad del bono de 360 mil pesos para los empleados públicos, con montos variables según el sueldo.",
+    "cuerpo": "En la provincia de Jujuy, el gobierno provincial realizó hoy el pago de la primera cuota del bono de fin de año destinado a los trabajadores de la administración pública.\n\nEl bono total asciende a 360 mil pesos y se divide en dos pagos; la primera entrega corresponde a 200 mil pesos para quienes ganan hasta 1.600.000 pesos y 140 mil pesos para los que perciben más de ese monto.\n\nLa segunda cuota se abonará en febrero, junto al sueldo de enero, sumando los 160 mil pesos restantes para los primeros y 100 mil pesos para los segundos.",
+    "seccion": "economia",
+    "copy_facebook": "El gobierno de Jujuy pagó hoy la primera cuota del bono de fin de año: 200 mil o 140 mil pesos según el sueldo. 💰 La segunda parte se recibirá en febrero.",
+    "copy_instagram": "Llegó la primera cuota del bono de fin de año en Jujuy.\n200 mil o 140 mil pesos según tu salario.\nLa segunda parte llega en febrero. 📅💸",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#BonoFinDeAño",
+     "#SectorPúblico",
+     "#Economía",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-29-8-31-0-hoy-se-paga-la-primera-cuota-del-bono-de-fin-de-ano"
   }
  },
  "offset": 914302527,
@@ -18222,12 +18346,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "detalles duki fechas gira inicia nacional provincias shows todas",
-  "camioneta conduccion demorados dos palpala persecucion policial secuestrada",
-  "comodoro duki gallegos llega patagonia presentara rio rivadavia",
-  "alerta amarilla esperan fuertes jujuy noche rafagas tormentas viento",
-  "anuncia argentina duki gira historica noche otra shows",
-  "calle cambian circulacion iguazu jujuy obras paradas restringen voz",
   "conduccion demora jujuy palpala peligrosa rodado secuestro tribuno",
   "comprar cuando deportes duki entradas palacio toca tucuman viene",
   "abejas anos ataque hospitalizaron jujuy murio nene perro",
@@ -18621,7 +18739,13 @@
   "comerciantes cortes indignados luz mercaderia palpala perdidas",
   "600 deportistas examedia locales palpala reconocera",
   "detenidos drogas jujuy operativos",
-  "benacchio campeones coronaron fecha humberto tercera torneo"
+  "benacchio campeones coronaron fecha humberto tercera torneo",
+  "aban ano deportista distincion historica maximo recibio rodrigo velazquez",
+  "2027 aprobo billones jujuy legislatura presupuesto submarino",
+  "adultos calor cuatro dias informan jujuy mayores muertes ola tribuno",
+  "argentino brujula calor dejo extremo muertos norte ola",
+  "diferencias gobierno jujeno jujuy marco nacional pasa radicalismo reunio sadir",
+  "ano bono cuota fin hoy jujuy paga primera tribuno"
  ],
  "cola_redes": [],
  "manuales": {
