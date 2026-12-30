@@ -627,7 +627,7 @@ def buscar(e, franja=''):
         if it['alcance'] == 'jujuy' and n_jujuy >= tope_jujuy:
             continue
         try:
-            nota = redactar(it)
+            nota = redaccion.redactar(it, texto_fuente(it)) if redaccion else redactar(it)nota = redactar(it)
             nid = hashlib.md5(it['id'].encode()).hexdigest()[:10]
             e['pendientes'][nid] = {'nota': nota, 'fuente': it['link']}
             enviar_borrador(nid, nota, it['link'], it['alcance'], it['medios'])
