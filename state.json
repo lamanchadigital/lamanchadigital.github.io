@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:14859850984824413030",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-8-1-17-0-distinguieron-ayer-a-quince-representantes-de-jujuy",
   "tag:google.com,2013:googlealerts/feed:16160119569630786476",
   "url:eltribuno.com/espectaculos/2026-11-8-0-0-0-folcloreando-a-lo-grande-18-anos-al-lado-de-los-saltenos",
   "tag:google.com,2013:googlealerts/feed:13811245898092491968",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:16293966210170773775",
   "url:eltribunodejujuy.com/policiales/2026-12-31-0-0-0-delincuentes-armados-asaltaron-un-comercio",
   "tag:google.com,2013:googlealerts/feed:5108377010160924710",
-  "url:noticiasd.com/argentina/jujuy/palpala/palpala-extendio-la-inscripcion-para-el-concurso-del-tamal-como-y-donde-anotarse-201350518"
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-extendio-la-inscripcion-para-el-concurso-del-tamal-como-y-donde-anotarse-201350518",
+  "tag:google.com,2013:googlealerts/feed:8300854351951130595",
+  "url:jujuyalmomento.com/el-carmen/homenaje-velocidad-y-campeones-el-humberto-benacchio-n211869"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18330,6 +18330,29 @@
     "verificar": []
    },
    "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-extendio-la-inscripcion-para-el-concurso-del-tamal-como-y-donde-anotarse-201350518"
+  },
+  "7ffc3979d9": {
+   "nota": {
+    "titulo": "Ciclismo en Palpalá: homenaje a Benacchio, velocidad y nuevos campeones",
+    "bajada": "La tercera fecha del torneo reunió a ciclistas de Jujuy y Salta y coronó a Julio Giménez en la categoría Master C.",
+    "cuerpo": "El pasado fin de semana se realizó la tercera y última fecha del torneo de ciclismo en homenaje a Humberto Benacchio en Palpalá, Jujuy.\n\nParticiparon ciclistas de las provincias de Jujuy y Salta. Entre los ganadores se encontraban Máximo Gómez, Benjamín Lizárraga y Sofía García. Julio Giménez se consagró campeón de la categoría Master C.\n\nEl evento se desarrolló en la Mesa Deportiva de la ciudad. Daniel Gómez, organizador, destacó la gran convocatoria de ciclistas locales y de otras localidades. Los organizadores anunciaron la planificación de una temporada 2027 tras el éxito de la competencia.\n\nSe registró la participación de ciclistas de San Pedro, Ledesma, El Carmen, San Antonio y la capital, así como de Orán, Metán y Tucumán.\n\nEl homenaje a Humberto Benacchio buscó reactivar el ciclismo de ruta en la provincia. Los organizadores ya proyectan una segunda edición con fechas en San Pedro y Palpalá y la expansión a nuevos circuitos.",
+    "seccion": "deportes",
+    "copy_facebook": "El torneo de ciclismo en homenaje a Humberto Benacchio cerró su tercera fecha en Palpalá con la victoria de Julio Giménez en Master C. Participaron ciclistas de Jujuy, Salta y otras provincias, y los organizadores ya planifican una nueva edición. 🚴‍♂️🏆",
+    "gancho": "Ciclismo en Palpalá: homenaje a Benacchio y nuevos campeones",
+    "copy_instagram": "🏁 Última fecha del torneo en Palpalá\nJulio Giménez campeón Master C\nCiclistas de Jujuy, Salta y más compitieron\nSe proyecta una nueva edición en 2027 🚴‍♀️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Ciclismo",
+     "#Deporte",
+     "#Homenaje",
+     "#Benacchio"
+    ],
+    "verificar": [
+     "Fecha exacta del fin de semana del evento"
+    ]
+   },
+   "fuente": "https://www.jujuyalmomento.com/el-carmen/homenaje-velocidad-y-campeones-el-humberto-benacchio-n211869"
   }
  },
  "offset": 914302559,
@@ -18446,7 +18469,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "agenda anuncio duki gira jujuy pais todo",
   "2027 ano colegios etapa ingreso primer sobredemanda tercera",
   "abejas ataque casas miedo ninos palpala relato salen vecina",
   "centro choque jujeno jujuy moto pasa termino terrible vereda",
@@ -18845,7 +18867,8 @@
   "colectivos diciembre enero horarios jujuy terminal",
   "estacionamiento jujuy nuevas rigen tarifas tribuno viernes",
   "armados asaltaron comercio delincuentes jujuy tribuno",
-  "anotarse concurso donde extendio inscripcion palpala tamal"
+  "anotarse concurso donde extendio inscripcion palpala tamal",
+  "benacchio campeones homenaje humberto jujuy momento velocidad"
  ],
  "cola_redes": [],
  "manuales": {
