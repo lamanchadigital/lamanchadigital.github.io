@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:4072145712860602582",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-8-1-19-0-cta-autonoma-llevo-sus-planteos-al-gobierno",
   "tag:google.com,2013:googlealerts/feed:14859850984824413030",
   "url:eltribunodejujuy.com/informacion-general/2026-11-8-1-17-0-distinguieron-ayer-a-quince-representantes-de-jujuy",
   "tag:google.com,2013:googlealerts/feed:16160119569630786476",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:16047245335242461658",
   "url:eltribunodejujuy.com/informacion-general/2026-12-30-16-7-0-desde-el-viernes-rigen-las-nuevas-tarifas-del-estacionamiento",
   "tag:google.com,2013:googlealerts/feed:16293966210170773775",
-  "url:eltribunodejujuy.com/policiales/2026-12-31-0-0-0-delincuentes-armados-asaltaron-un-comercio"
+  "url:eltribunodejujuy.com/policiales/2026-12-31-0-0-0-delincuentes-armados-asaltaron-un-comercio",
+  "tag:google.com,2013:googlealerts/feed:5108377010160924710",
+  "url:noticiasd.com/argentina/jujuy/palpala/palpala-extendio-la-inscripcion-para-el-concurso-del-tamal-como-y-donde-anotarse-201350518"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18310,6 +18310,26 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-31-0-0-0-delincuentes-armados-asaltaron-un-comercio"
+  },
+  "d1cde1d836": {
+   "nota": {
+    "titulo": "Palpalá amplía plazo de inscripción al Concurso del Tamal hasta el 5 de enero",
+    "bajada": "El municipio permite anotarse hasta el 5 de enero en el Centro Cívico para el certamen del 8 de enero.",
+    "cuerpo": "El municipio de Palpalá amplió hasta el martes 5 de enero de 2027 la fecha límite de inscripción al Concurso del Tamal. El certamen se realizará el viernes 8 de enero, de 17:30 a 22:00, sobre la calle África, en el barrio 9 de Julio.\nLa prórroga fue solicitada por el intendente Rubén Eduardo Rivarola y busca ampliar la participación de vecinos y cocineros de otras localidades de la provincia.\nLa inscripción es gratuita, según informó Fernando Churquina, coordinador de Adultos Mayores del Ejecutivo. El registro se efectúa de lunes a viernes, de 7:30 a 12:30, en la Coordinación del Centro Cívico (aulas de Mecatrónica). Los participantes deben presentar fotocopia del DNI y carnet de manipulación de alimentos.\nEl programa incluirá presentaciones de grupos de baile y espectáculos musicales como anticipo del Carnaval 2027. El concurso combina la competencia culinaria con actividades culturales y recreativas, favoreciendo la integración familiar.\nSegún El Tribuno de Jujuy, la iniciativa forma parte del Festival y Concurso del Tamal, que celebra su novena edición.",
+    "seccion": "cultura",
+    "copy_facebook": "El municipio de Palpalá amplió hasta el 5 de enero la inscripción al Concurso del Tamal. La jornada será el 8 de enero en la calle África y la inscripción es gratuita. 🎉🥟",
+    "gancho": "¡Amplían la fecha límite del Concurso del Tamal en Palpalá!",
+    "copy_instagram": "Inscripciones al Concurso del Tamal hasta el 5 de enero. 📅\nEvento el 8 de enero en la calle África, barrio 9 de Julio. 🎶\nParticipá gratis presentando DNI y carnet de alimentos.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#ConcursoDelTamal",
+     "#Cultura",
+     "#Festival"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://noticiasd.com/argentina/jujuy/palpala/palpala-extendio-la-inscripcion-para-el-concurso-del-tamal-como-y-donde-anotarse-201350518"
   }
  },
  "offset": 914302559,
@@ -18426,7 +18446,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "argentina desafio duki jujuy llegara musica precedentes",
   "agenda anuncio duki gira jujuy pais todo",
   "2027 ano colegios etapa ingreso primer sobredemanda tercera",
   "abejas ataque casas miedo ninos palpala relato salen vecina",
@@ -18825,7 +18844,8 @@
   "busca camara construccion impulsar jujena plan sociales viviendas",
   "colectivos diciembre enero horarios jujuy terminal",
   "estacionamiento jujuy nuevas rigen tarifas tribuno viernes",
-  "armados asaltaron comercio delincuentes jujuy tribuno"
+  "armados asaltaron comercio delincuentes jujuy tribuno",
+  "anotarse concurso donde extendio inscripcion palpala tamal"
  ],
  "cola_redes": [],
  "manuales": {
