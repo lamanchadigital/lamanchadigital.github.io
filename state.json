@@ -18827,24 +18827,7 @@
   "estacionamiento jujuy nuevas rigen tarifas tribuno viernes",
   "armados asaltaron comercio delincuentes jujuy tribuno"
  ],
- "cola_redes": [
-  {
-   "titulo": "Jujuy: nuevas tarifas de estacionamiento vigentes desde el 1 de enero",
-   "url": "https://lamanchadigital.github.io/2026/12/31/jujuy-nuevas-tarifas-de-estacionamiento-vigentes-desde-el-1-8695.html",
-   "imagen": "/assets/placas/2026-12-31-jujuy-nuevas-tarifas-de-estacionamiento-vigentes-desde-el-1-8695.jpg",
-   "copy_facebook": "Desde el viernes 1 de enero de 2027 se aplican nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗. Los autos de zona 1 pagarán $1.360 y los de zona 2 $1.020; las motos $510 🏍️. El tarjetón virtual cuesta $149.600 para autos y $48.450 para motos.",
-   "copy_instagram": "Nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗\nAutos zona 1: $1.360; zona 2: $1.020\nMotos: $510 🏍️\nTarjetón virtual: $149.600 (autos) y $48.450 (motos)",
-   "hashtags": [
-    "#Jujuy",
-    "#Estacionamiento",
-    "#Tarifas",
-    "#Tránsito",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -19199,6 +19182,6 @@
  "resumen_redes": "2026-12-30",
  "ig_dia": {
   "fecha": "2026-12-31",
-  "n": 3
+  "n": 4
  }
 }
