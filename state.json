@@ -18287,26 +18287,6 @@
    },
    "fuente": "https://www.quepasajujuy.com.ar/deportes/2026/12/30/martin-martos-seguira-en-zapla-y-dirigira-el-federal-a-2027-211858.html"
   },
-  "973de7677a": {
-   "nota": {
-    "titulo": "Jujuy: nuevas tarifas de estacionamiento vigentes desde el 1 de enero",
-    "bajada": "Los valores se fijaron en 8 y 6 unidades tributarias para autos y 3 para motos, con tarjetones virtuales de $149.600 y $48.450.",
-    "cuerpo": "A partir del viernes 1 de enero de 2027 entrarán en vigor las nuevas tarifas del Estacionamiento Medido, de acuerdo con lo comunicado por la Secretaría de Servicios Públicos a través de la Dirección General de Tránsito y Transporte.\n\nEl nuevo esquema fija la Unidad Tributaria en $170. Los autos de la zona 1 pagarán 8 unidades, equivalentes a $1.360, y los de la zona 2, 6 unidades, equivalentes a $1.020. Las motocicletas y vehículos similares de ambas zonas abonarán 3 unidades, equivalentes a $510. El tarjetón virtual para autos costará $149.600 y el de motos $48.450.",
-    "seccion": "economia",
-    "copy_facebook": "Desde el viernes 1 de enero de 2027 se aplican nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗. Los autos de zona 1 pagarán $1.360 y los de zona 2 $1.020; las motos $510 🏍️. El tarjetón virtual cuesta $149.600 para autos y $48.450 para motos.",
-    "gancho": "Nuevas tarifas de estacionamiento en Jujuy a partir del 1 de enero",
-    "copy_instagram": "Nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗\nAutos zona 1: $1.360; zona 2: $1.020\nMotos: $510 🏍️\nTarjetón virtual: $149.600 (autos) y $48.450 (motos)",
-    "hashtags": [
-     "#Jujuy",
-     "#Estacionamiento",
-     "#Tarifas",
-     "#Tránsito",
-     "#LaManchaDigital"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-30-16-7-0-desde-el-viernes-rigen-las-nuevas-tarifas-del-estacionamiento"
-  },
   "440d581732": {
    "nota": {
     "titulo": "Jujuy: asalto armado a comercio en la avenida Hipólito Yrigoyen",
@@ -18332,7 +18312,7 @@
    "fuente": "https://eltribunodejujuy.com/policiales/2026-12-31-0-0-0-delincuentes-armados-asaltaron-un-comercio"
   }
  },
- "offset": 914302555,
+ "offset": 914302559,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18343,7 +18323,7 @@
   "assets/fondos/politica/politica4.jpg": 7,
   "assets/fondos/deportes/cancha2.jpg": 1,
   "assets/fondos/sociedad/calle4.jpg": 11,
-  "assets/fondos/economia/economía.jpg": 8,
+  "assets/fondos/economia/economía.jpg": 9,
   "assets/fondos/policiales/oscuro2.jpg": 3,
   "assets/fondos/sociedad/bus1.jpg": 1,
   "assets/fondos/cultura/musica3.jpg": 2,
@@ -18847,7 +18827,24 @@
   "estacionamiento jujuy nuevas rigen tarifas tribuno viernes",
   "armados asaltaron comercio delincuentes jujuy tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Jujuy: nuevas tarifas de estacionamiento vigentes desde el 1 de enero",
+   "url": "https://lamanchadigital.github.io/2026/12/31/jujuy-nuevas-tarifas-de-estacionamiento-vigentes-desde-el-1-8695.html",
+   "imagen": "/assets/placas/2026-12-31-jujuy-nuevas-tarifas-de-estacionamiento-vigentes-desde-el-1-8695.jpg",
+   "copy_facebook": "Desde el viernes 1 de enero de 2027 se aplican nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗. Los autos de zona 1 pagarán $1.360 y los de zona 2 $1.020; las motos $510 🏍️. El tarjetón virtual cuesta $149.600 para autos y $48.450 para motos.",
+   "copy_instagram": "Nuevas tarifas en el Estacionamiento Medido de Jujuy 🚗\nAutos zona 1: $1.360; zona 2: $1.020\nMotos: $510 🏍️\nTarjetón virtual: $149.600 (autos) y $48.450 (motos)",
+   "hashtags": [
+    "#Jujuy",
+    "#Estacionamiento",
+    "#Tarifas",
+    "#Tránsito",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
