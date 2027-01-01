@@ -18461,29 +18461,9 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
-  },
-  "31fe555be0": {
-   "nota": {
-    "titulo": "Encuentro de Pesebres reunirá a 15.000 niños, incluidos 200 de Palpalá, en San Salvador de Jujuy",
-    "bajada": "El evento religioso se celebrará el domingo 10 de enero en el centro de San Salvador de Jujuy.",
-    "cuerpo": "El tradicional Encuentro de Pesebres se realizará el domingo 10 de enero en las calles del centro de San Salvador de Jujuy.\nSe estima la participación de 15.000 niños, sus familias y músicos.\n\nEl padre Manuel Alfaro confirmó la fecha.\nExplicó que el cambio al segundo domingo de enero responde a cuestiones organizativas y a pedidos de los colaboradores.\nSolicitó a los responsables de cada pesebre informar la cantidad de participantes antes del 7 u 8 de enero.\n\nLa organización contabiliza niños, padres y músicos para preparar refrigerios y golosinas.\nEl pesebre de Palpalá reúne alrededor de 200 niños.\n\nEl recorrido iniciará en la avenida 19 de Abril.\nContinuará hacia la zona de la Legislatura y pasará frente a la Catedral para la adoración al Niño Jesús.\nLuego, los participantes ingresarán a los salones para recibir el refrigerio y las golosinas.\n\nLa Policía de la Provincia, la Policía Turística, el SAME y los Bomberos colaborarán para garantizar el desarrollo seguro del evento.",
-    "seccion": "cultura",
-    "copy_facebook": "El Encuentro de Pesebres se realizará el domingo 10 de enero en el centro de San Salvador de Jujuy. Participarán unos 15.000 niños, entre ellos 200 de Palpalá, y sus familias. La Policía y los Bomberos estarán presentes para garantizar la seguridad. 🎄👨‍👩‍👧‍👦",
-    "gancho": "¡15.000 niños celebrarán el Encuentro de Pesebres en Jujuy!",
-    "copy_instagram": "🕯️ Encuentro de Pesebres 10/01\n15.000 niños y familias en San Salvador de Jujuy\n200 niños de Palpalá participarán\nSeguridad a cargo de la Policía y Bomberos 🚒",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#EncuentroDePesebres",
-     "#Navidad",
-     "#LaManchaDigital"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.somosjujuy.com.ar/jujuy/unos-15-mil-ninos-participaran-tradicional-encuentro-pesebres-jujuy-n129500"
   }
  },
- "offset": 914302563,
+ "offset": 914302567,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18522,7 +18502,7 @@
   "assets/fondos/sociedad/plaza2.jpg": 2,
   "assets/fondos/sociedad/calle3.jpg": 2,
   "assets/fondos/cultura/cultura2.jpg": 3,
-  "assets/fondos/cultura/cultura.jpg": 3,
+  "assets/fondos/cultura/cultura.jpg": 4,
   "assets/fondos/policiales/oscura.jpg": 3,
   "assets/fondos/politica/politica6.jpg": 6,
   "assets/fondos/sociedad/escuela1.jpg": 2,
@@ -18998,7 +18978,24 @@
   "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra",
   "encuentro jujuy mil ninos participaran pesebres tradicional"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Encuentro de Pesebres reunirá a 15.000 niños, incluidos 200 de Palpalá, en San Salvador de Jujuy",
+   "url": "https://lamanchadigital.github.io/2027/01/01/encuentro-de-pesebres-reunira-a-15-000-ninos-incluidos-200-d-80f6.html",
+   "imagen": "/assets/placas/2027-01-01-encuentro-de-pesebres-reunira-a-15-000-ninos-incluidos-200-d-80f6.jpg",
+   "copy_facebook": "El Encuentro de Pesebres se realizará el domingo 10 de enero en el centro de San Salvador de Jujuy. Participarán unos 15.000 niños, entre ellos 200 de Palpalá, y sus familias. La Policía y los Bomberos estarán presentes para garantizar la seguridad. 🎄👨‍👩‍👧‍👦",
+   "copy_instagram": "🕯️ Encuentro de Pesebres 10/01\n15.000 niños y familias en San Salvador de Jujuy\n200 niños de Palpalá participarán\nSeguridad a cargo de la Policía y Bomberos 🚒",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#EncuentroDePesebres",
+    "#Navidad",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
