@@ -18353,31 +18353,9 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/el-carmen/homenaje-velocidad-y-campeones-el-humberto-benacchio-n211869"
-  },
-  "473ab16960": {
-   "nota": {
-    "titulo": "Agenda cultural del 31 de diciembre al 6 de enero en Palpalá y Jujuy",
-    "bajada": "Se programan peñas, milongas y talleres en distintos barrios y locales de la provincia.",
-    "cuerpo": "Del 31 de diciembre al 6 de enero se desarrollan actividades culturales en la provincia de Jujuy, entre Palpalá y la capital.\n\nEl 31 de diciembre a las 12:00 horas se realizó el 4.º Encuentro Chayada del Mojón Coplero en Maimará, en la esquina de la calle General Arias con el paso a nivel. A la misma hora se celebró la \"Chaya de mojón\" con la agrupación Casastchock. En San Salvador de Jujuy, a las 24:00 horas, Arde Roma recibió a La Ferro Band en la avenida Fascio 1076. A la medianoche, Vuma White propuso una edición especial en la ruta provincial 1, camino Río Blanco, con código de vestimenta blanco.\n\nEl sábado 2 de enero, a las 22:00 horas, el Encuentro organizó una peña con Raúl Olarte y Daniela Salas en San Martín 647. En la misma hora, el Pentágono Bar de Palpalá presentó el show exclusivo de El Judas, con ingreso libre para mujeres hasta la medianoche, en avenida Catalano 11.\n\nEl domingo 3 de enero, a las 20:00 horas, abrió la Milonga del Tizón, a cargo del profesor Carlos Burgos, en Hipólito Yrigoyen 1302. La actividad es libre y gratuita.\n\nEl martes 5 de enero, El Judas volvió al Pentágono Bar de Palpalá a las 22:00 horas, con ingreso libre para mujeres hasta la medianoche.\n\nEl miércoles 6 de enero, en Puesto Viejo, se celebró el festejo popular de los Reyes Magos a partir de las 19:00 horas. En San Salvador de Jujuy, el Centro Cultural Mirentxu, que funciona en la Casa Baca del barrio Los Perales, dictó de 17:00 a 19:00 horas el taller \"Arte mix media especial, láminas de seda\" con Marcela Fanzago; la actividad tiene costo y está abierta a partir de los 14 años.",
-    "seccion": "cultura",
-    "copy_facebook": "Del 31 de diciembre al 6 de enero se programan peñas, milongas y talleres en Palpalá y toda la provincia. La entrada es libre en varios eventos, como la milonga del Tizón. 🎶✨",
-    "gancho": "¡No te pierdas la agenda cultural de inicio de año en Palpalá y Jujuy!",
-    "copy_instagram": "31/12: Encuentro Chayada del Mojón en Maimará.\n02/01: El Judas en el Pentágono Bar (ingreso libre para mujeres).\n03/01: Milonga del Tizón, entrada gratuita.\n06/01: Taller de arte mix media en el Centro Cultural Mirentxu. 🎨",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#AgendaCultural",
-     "#Eventos",
-     "#Cultura"
-    ],
-    "verificar": [
-     "Costo del taller en el Centro Cultural Mirentxu no especificado"
-    ]
-   },
-   "fuente": "https://www.jujuyalmomento.com/agenda-cultural/imperdible-agenda-cultural-el-inicio-enero-jujuy-n211857"
   }
  },
- "offset": 914302559,
+ "offset": 914302561,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18455,7 +18433,7 @@
   "assets/fondos/politica/politica5.jpg": 7,
   "assets/fondos/politica/politica8.jpg": 7,
   "assets/fondos/deportes/images (5).jpg": 6,
-  "assets/fondos/cultura/1794528060383.jpg": 3,
+  "assets/fondos/cultura/1794528060383.jpg": 4,
   "assets/fondos/cultura/images (1).jpg": 4,
   "assets/fondos/deportes/images (2).jpg": 6,
   "assets/fondos/cultura/images (7).jpg": 4,
@@ -18892,7 +18870,24 @@
   "benacchio campeones homenaje humberto jujuy momento velocidad",
   "agenda cultural enero imperdible inicio jujuy"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Agenda cultural del 31 de diciembre al 6 de enero en Palpalá y Jujuy",
+   "url": "https://lamanchadigital.github.io/2027/01/01/agenda-cultural-del-31-de-diciembre-al-6-de-enero-en-palpala-6489.html",
+   "imagen": "/assets/placas/2027-01-01-agenda-cultural-del-31-de-diciembre-al-6-de-enero-en-palpala-6489.jpg",
+   "copy_facebook": "Del 31 de diciembre al 6 de enero se programan peñas, milongas y talleres en Palpalá y toda la provincia. La entrada es libre en varios eventos, como la milonga del Tizón. 🎶✨",
+   "copy_instagram": "31/12: Encuentro Chayada del Mojón en Maimará.\n02/01: El Judas en el Pentágono Bar (ingreso libre para mujeres).\n03/01: Milonga del Tizón, entrada gratuita.\n06/01: Taller de arte mix media en el Centro Cultural Mirentxu. 🎨",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#AgendaCultural",
+    "#Eventos",
+    "#Cultura"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
