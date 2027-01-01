@@ -18978,25 +18978,7 @@
   "antes atacada diario hijo mujer murio republica suicidarse",
   "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra"
  ],
- "cola_redes": [
-  {
-   "titulo": "El tiempo en Palpalá: viernes 1 de enero",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2027-01-01-clima.jpg",
-   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 1 de enero:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 83%",
-   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 1 de enero:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 83%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  }
- ],
+ "cola_redes": [],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -19334,6 +19316,6 @@
  "resumen_redes": "2027-01-01",
  "ig_dia": {
   "fecha": "2027-01-01",
-  "n": 1
+  "n": 2
  }
 }
