@@ -18459,7 +18459,7 @@
   "assets/fondos/policiales/images (1).jpg": 11,
   "assets/fondos/resumen/images.jpg": 31,
   "assets/fondos/policiales/images (2).jpg": 11,
-  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 36,
+  "assets/fondos/clima_lluvia/tiempo-inestable.webp": 37,
   "assets/fondos/deportes/images (7).jpg": 6,
   "assets/fondos/policiales/images (8).jpg": 12,
   "assets/fondos/policiales/images (6).jpg": 12,
@@ -18881,23 +18881,6 @@
   }
  },
  "pendientes_redes": {
-  "r20261218": {
-   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (viernes 18 de diciembre)",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/2026/12/18/resumen-del-dia.html",
-   "imagen": "/assets/placas/2026-12-18-resumen-redes.jpg",
-   "copy_facebook": "📋 Resumen del día: viernes 18 de diciembre\n\n• Detienen a hombre buscado por violencia de género en Palpalá, Jujuy\n• Elecciones del SEOM Palpalá: renovación y defensa salarial\n• Hallan cuerpo de hombre de 75 años en el centro de Libertador, Jujuy\n• La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína\n• Legislatura de Jujuy aprueba financiamiento de Travesía Urbana y nuevas leyes\n• Palpalá invita al Paseo Peatonal Navideño este viernes\n\nTodas las notas, en el enlace.",
-   "copy_instagram": "📋 Resumen del día: viernes 18 de diciembre\n\n• Detienen a hombre buscado por violencia de género en Palpalá, Jujuy\n• Elecciones del SEOM Palpalá: renovación y defensa salarial\n• Hallan cuerpo de hombre de 75 años en el centro de Libertador, Jujuy\n• La Quiaca, Jujuy: posible giro en la causa del torno con 500 kg de cocaína\n• Legislatura de Jujuy aprueba financiamiento de Travesía Urbana y nuevas leyes\n• Palpalá invita al Paseo Peatonal Navideño este viernes\n\nTodas las notas en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#Noticias",
-    "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
   "c20261219": {
    "titulo": "El tiempo en Palpalá: sábado 19 de diciembre",
    "tipo": "foto",
@@ -19216,6 +19199,23 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  },
+  "c20270101": {
+   "titulo": "El tiempo en Palpalá: viernes 1 de enero",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2027-01-01-clima.jpg",
+   "copy_facebook": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 1 de enero:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 83%",
+   "copy_instagram": "🌦️ Buenos días, Palpalá. Así viene el tiempo hoy, viernes 1 de enero:\n\n🌡️ Mínima 18° · Máxima 26°\nCielo con llovizna\n☔ Probabilidad de lluvia: 83%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
