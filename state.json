@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:13811245898092491968",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-8-1-14-0-creditos-para-acompanar-la-cosecha-tabacalera-2026",
-  "tag:google.com,2013:googlealerts/feed:6071973206125074154",
-  "url:eltribunodejujuy.com/policiales/2026-11-8-1-6-0-demoraron-a-un-hombre-con-elementos-sustraidos",
-  "tag:google.com,2013:googlealerts/feed:6245138133396296362",
-  "url:eltribunodejujuy.com/policiales/2026-11-8-1-5-0-choque-frontal-dejo-a-tres-personas-heridas-de-gravedad",
-  "tag:google.com,2013:googlealerts/feed:11070353510249142576",
-  "url:eltribuno.com/mineria/2026-11-7-23-16-0-lindero-acelero-la-produccion-aunque-con-costos-mas-caros",
-  "tag:google.com,2013:googlealerts/feed:204991977529695152",
-  "url:flipr.com.ar/buenos-aires/conurbano/berisso/elcorreografico/concejo-deliberante-de-berisso-un-vecino-frena-el-archivo-y-revela-5-claves",
   "tag:google.com,2013:googlealerts/feed:1901031998553714771",
   "url:jujuyalmomento.com/palpala/derrame-liquidos-cloacales-genera-olores-insoportables-palpala-n209518/amp",
   "tag:google.com,2013:googlealerts/feed:8831813463674302290",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:8300854351951130595",
   "url:jujuyalmomento.com/el-carmen/homenaje-velocidad-y-campeones-el-humberto-benacchio-n211869",
   "tag:google.com,2013:googlealerts/feed:7748947904610156514",
-  "url:jujuyalmomento.com/agenda-cultural/imperdible-agenda-cultural-el-inicio-enero-jujuy-n211857"
+  "url:jujuyalmomento.com/agenda-cultural/imperdible-agenda-cultural-el-inicio-enero-jujuy-n211857",
+  "tag:google.com,2013:googlealerts/feed:9383765537705505330",
+  "url:todobasquet.com.ar/articulo/2026/12/sadir-desplazo-a-dos-ministros-vinculados-a-gerardo-morales-y-profundizo-la-crisis-politica-en-jujuy.php",
+  "tag:google.com,2013:googlealerts/feed:16837025172589442615",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-31-17-35-0-manana-1-de-enero-funcionara-la-pileta-miguel-angel-lopez",
+  "tag:google.com,2013:googlealerts/feed:13897101232010744490",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-31-16-43-0-la-cena-de-fin-de-ano-mejor-bajo-techo-por-la-alerta-de-tormentas",
+  "tag:google.com,2013:googlealerts/feed:5933087371112376922",
+  "url:examedia.com.ar/portada/post/88533374",
+  "tag:google.com,2013:googlealerts/feed:10991129505276958879",
+  "url:eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18353,6 +18353,114 @@
     ]
    },
    "fuente": "https://www.jujuyalmomento.com/el-carmen/homenaje-velocidad-y-campeones-el-humberto-benacchio-n211869"
+  },
+  "08d3f38e34": {
+   "nota": {
+    "titulo": "Jujuy: Gobernador Sadir aceptó dimisiones de dos ministros vinculados a Morales",
+    "bajada": "Las dimisiones de Juan Carlos Abud Robles y Héctor Freddy Morales intensifican la pugna interna de la UCR jujeña.",
+    "cuerpo": "El gobernador de Jujuy, Carlos Sadir, aceptó la dimisión del ministro de Desarrollo Económico y Producción, Juan Carlos Abud Robles, y del jefe de Gabinete provincial, Héctor Freddy Morales, hermano del exgobernador Gerardo Morales. La medida se formalizó mediante el Decreto 6560‑G/2026, fechado el 28 de diciembre y publicado al día siguiente en el Boletín Oficial de Jujuy.\n\nA través de la misma norma, Sadir encomendó las funciones de jefe de Gabinete al actual ministro de Gobierno, Justicia, Derechos Humanos y Trabajo, Normando Álvarez García. Hasta el momento no se anunció quién ocupará el cargo de ministro de Desarrollo Económico. Agencia NA.\n\nLos cambios se producen en medio de la disputa entre Sadir y Morales por la conducción de la Unión Cívica Radical jujeña, que se ha intensificado tras críticas de Morales a la gestión provincial y su rechazo a un posible acuerdo electoral con La Libertad Avanza.",
+    "seccion": "política",
+    "copy_facebook": "El gobernador de Jujuy, Carlos Sadir, aceptó la dimisión de Juan Carlos Abud Robles y de Héctor Freddy Morales. Las dimisiones se dan en una disputa interna de la UCR. 🗳️📜",
+    "gancho": "Sadir acepta dimisiones de dos ministros vinculados a Morales",
+    "copy_instagram": "Jujuy: Sadir aceptó dos dimisiones 🏛️\nLos ministros vinculados a Gerardo Morales dejaron el gabinete.\nNormando Álvarez García asumirá como jefe de Gabinete.\nLa medida intensifica la pugna política.",
+    "hashtags": [
+     "#Jujuy",
+     "#Política",
+     "#UCR",
+     "#GobernadorSadir",
+     "#GerardoMorales",
+     "#Argentina"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.todobasquet.com.ar/articulo/2026/12/sadir-desplazo-a-dos-ministros-vinculados-a-gerardo-morales-y-profundizo-la-crisis-politica-en-jujuy.php"
+  },
+  "d83032b568": {
+   "nota": {
+    "titulo": "El natatorio municipal Miguel Ángel López operará el 1 de enero en Palpalá",
+    "bajada": "El natatorio municipal operará de 14 a 19 horas, todos los días del año.",
+    "cuerpo": "El natatorio municipal “Miguel Ángel López” atenderá el 1 de enero en Palpalá, provincia de Jujuy, en su horario habitual de 14 a 19 hs.\n\nLa pileta, ubicada en la avenida Almirante Brown esquina Oscar Orías, en el sector de los tradicionales ex Baños Públicos, sigue habilitada durante las celebraciones de fin de año. Vecinos y vecinas pueden usarla para refrescarse en familia y enfrentar las altas temperaturas sin salir de la ciudad.\n\nPara acceder es necesario realizar la revisión médica correspondiente y abonar el baño diario.",
+    "seccion": "sociedad",
+    "copy_facebook": "El natatorio municipal “Miguel Ángel López” operará el 1 de enero en Palpalá, de 14 a 19 hs 🏊‍♂️. La pileta está disponible todos los días y requiere revisión médica y pago del baño diario ☀️.",
+    "gancho": "¡La pileta abre en Palpalá este 1 de enero!",
+    "copy_instagram": "1/1, la pileta Miguel Ángel López abre en Palpalá.\nHorario: 14‑19 hs.\nRevisión médica y pago diario obligatorios.\n¡Disfrutá del verano! 🏊‍♀️☀️",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Verano",
+     "#Natatorio",
+     "#MiguelÁngelLópez",
+     "#Piscina",
+     "#Familia"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-17-35-0-manana-1-de-enero-funcionara-la-pileta-miguel-angel-lopez"
+  },
+  "2ff62db762": {
+   "nota": {
+    "titulo": "Alerta de tormentas en San Salvador de Jujuy: cena de fin de año bajo techo",
+    "bajada": "El Servicio Meteorológico Nacional mantiene alerta amarilla para el 31 de diciembre y el 1 de enero, recomendando celebrar en interiores.",
+    "cuerpo": "El Servicio Meteorológico Nacional mantiene alerta amarilla para el jueves 31 de diciembre y el viernes 1 de enero. En la Puna y la Cordillera se esperan tormentas aisladas, actividad eléctrica, posible granizo y ráfagas que pueden superar los 70 km/h. En San Salvador de Jujuy, aunque el panorama para la cena es más calmo, la inestabilidad de la tarde y el descenso de temperatura invitan a celebrar bajo techo. Mover platos, manteles y luces al interior evita interrupciones y permite disfrutar sin preocuparse por el clima. Para el 1 de enero, se aconseja mantener planes flexibles, consultar los partes oficiales y llevar un abrigo liviano al salir.",
+    "seccion": "sociedad",
+    "copy_facebook": "El Servicio Meteorológico Nacional emitió alerta amarilla para el 31/12 y 1/01 en San Salvador de Jujuy. Se esperan tormentas, granizo y vientos de hasta 70 km/h. Se recomienda celebrar la cena de fin de año bajo techo. 🌧️🎉",
+    "gancho": "¡Tormentas previstas para la cena de fin de año en Jujuy!",
+    "copy_instagram": "Alerta amarilla para el fin de año en San Salvador de Jujuy.\nTormentas, granizo y vientos de 70 km/h pronosticados.\nSe sugiere cenar bajo techo y mantener planes flexibles.\n🌩️🍽️",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#AlertaMeteorológica",
+     "#FinDeAño",
+     "#Tormentas"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-16-43-0-la-cena-de-fin-de-ano-mejor-bajo-techo-por-la-alerta-de-tormentas"
+  },
+  "207a5b6633": {
+   "nota": {
+    "titulo": "Jujuy: mujer de 74 años muere tras ser disparada por su hijo",
+    "bajada": "La víctima falleció en el Hospital Central “Dr. Ramón Carrillo” y la hipótesis apunta a un suicidio del hijo.",
+    "cuerpo": "El jueves 31 de diciembre una mujer de 74 años falleció en Jujuy tras recibir un disparo en la cabeza. El hecho ocurrió en la vivienda ubicada en la calle Maestro González 530, cerca de la esquina con Yapeyú.\n\nSegún la vocería policial, al llegar los efectivos encontraron al hijo de 38 años tendido sin vida y a la madre descompensada. La mujer fue asistida en el lugar por personal del Sempro y trasladada en ambulancia al Hospital Central “Dr. Ramón Carrillo”. Allí recibió atención médica, pero la gravedad de la herida provocó su fallecimiento cerca del mediodía.\n\nLa hipótesis principal indica que el joven de 38 años le disparó a su madre y luego se suicidó, según la investigación de la División de Homicidios. El caso está bajo la fiscalía del titular Francisco Ghaleb Assat Alí, quien determinará las circunstancias. La información proviene de fuentes oficiales.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer de 74 años murió en Jujuy tras recibir un disparo en la cabeza. Su hijo de 38 años también falleció y se presume suicidio. La policía investiga el caso. 🔍🚑",
+    "gancho": "¡Misterio en Jujuy: madre muere disparada y su hijo se suicida!",
+    "copy_instagram": "👩‍🦳 Mujer de 74 años muere tras disparo en Jujuy.\n👦 Hijo de 38 años hallado sin vida, posible suicidio.\n📍 Domicilio: Maestro González 530.\n🔎 Investigación en curso.",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Policía",
+     "#Homicidio",
+     "#Noticias",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "Nombre de la madre no especificado",
+     "Nombre del hijo no especificado",
+     "Hora exacta del fallecimiento no indicada"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88533374"
+  },
+  "65546e4aab": {
+   "nota": {
+    "titulo": "UOCRA Jujuy prevé mayor actividad y empleo para 2027",
+    "bajada": "El secretario general de la UOCRA Jujuy señaló que varios proyectos de obra pública y minera impulsarán la generación de puestos de trabajo en la provincia.",
+    "cuerpo": "Durante 2026, Ramón Neira, secretario general de la UOCRA Jujuy, señaló que esperan que 2027 sea un año de mayor actividad y generación de empleo en la provincia.\n\nDestacó la reactivación de la construcción tras la paralización de la obra pública nacional. En la Ruta Nacional 34, la empresa Panedile emplea entre 240 y 250 operarios, mientras que la obra a cargo de Chediack cuenta con alrededor de 220 trabajadores. En Alto Comedero se están construyendo 288 módulos habitacionales, lo que genera cerca de 300 puestos. En Humahuaca, obras sanitarias emplean entre 40 y 50 personas y avanzan un 60%.\n\nEn el sector minero, el proyecto EXAR, bajo el Régimen de Incentivo para Grandes Inversiones (RIGI), moviliza entre 200 y 230 operarios, y una nueva fase podría requerir unos 1.700 trabajadores. La UOCRA también impulsó cursos de formación y promovió la incorporación de mujeres en la construcción, proponiendo un cupo del 5 % de participación femenina en pliegos de obra pública. Según la UOCRA Jujuy, el objetivo es ampliar la capacitación y mejorar las condiciones laborales para 2027.",
+    "seccion": "economia",
+    "copy_facebook": "La UOCRA Jujuy anticipa que 2027 será un año de mayor actividad y empleo en la provincia. Se reactivan obras en la Ruta 34, Alto Comedero y proyectos mineros. 👷‍♂️🚧",
+    "gancho": "UOCRA Jujuy proyecta más empleo para 2027",
+    "copy_instagram": "UOCRA Jujuy ve 2027 con más obras y empleos.\nConstrucción y minería en expansión.\nCapacitación y mayor presencia femenina.\n#Empleo #Construcción",
+    "hashtags": [
+     "#Jujuy",
+     "#UOCRA",
+     "#Construcción",
+     "#Empleo",
+     "#Minería"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
   }
  },
  "offset": 914302561,
@@ -18469,11 +18577,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "abejas ataque casas miedo ninos palpala relato salen vecina",
-  "centro choque jujeno jujuy moto pasa termino terrible vereda",
-  "espindola gravemente hallazgo herido hombre investigan ocurrio puente",
-  "com elonce palpala",
-  "2027 aspirantes escuelas jujuy preinscripcion secundarias siete tienen vacantes",
   "cayo circunstancias espinola hombre investigan jujuy puente voz",
   "fiesta independiente jujuy mesa momento nueva recibio tenis",
   "abejas anos ataque diario hospital huarpe nino seis termino",
@@ -18868,7 +18971,12 @@
   "armados asaltaron comercio delincuentes jujuy tribuno",
   "anotarse concurso donde extendio inscripcion palpala tamal",
   "benacchio campeones homenaje humberto jujuy momento velocidad",
-  "agenda cultural enero imperdible inicio jujuy"
+  "agenda cultural enero imperdible inicio jujuy",
+  "crisis desplazo dos gerardo jujuy ministros morales politica profundizo sadir vinculados",
+  "angel enero funcionara jujuy lopez manana miguel pileta tribuno",
+  "alerta ano bajo cena fin jujuy mejor techo tormentas tribuno",
+  "antes atacada diario hijo mujer murio republica suicidarse",
+  "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra"
  ],
  "cola_redes": [],
  "manuales": {
