@@ -1,7 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:1901031998553714771",
-  "url:jujuyalmomento.com/palpala/derrame-liquidos-cloacales-genera-olores-insoportables-palpala-n209518/amp",
   "tag:google.com,2013:googlealerts/feed:8831813463674302290",
   "url:eltribunodejujuy.com/nacionales/2026-11-8-11-31-0-un-palpaleno-sera-voluntario-en-la-visita-del-papa-leon-xiv",
   "tag:google.com,2013:googlealerts/feed:11768444011813790466",
@@ -1999,7 +1997,9 @@
   "tag:google.com,2013:googlealerts/feed:5933087371112376922",
   "url:examedia.com.ar/portada/post/88533374",
   "tag:google.com,2013:googlealerts/feed:10991129505276958879",
-  "url:eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
+  "url:eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo",
+  "tag:google.com,2013:googlealerts/feed:17347785885497665767",
+  "url:somosjujuy.com.ar/jujuy/unos-15-mil-ninos-participaran-tradicional-encuentro-pesebres-jujuy-n129500"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18461,6 +18461,26 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
+  },
+  "31fe555be0": {
+   "nota": {
+    "titulo": "Encuentro de Pesebres reunirá a 15.000 niños, incluidos 200 de Palpalá, en San Salvador de Jujuy",
+    "bajada": "El evento religioso se celebrará el domingo 10 de enero en el centro de San Salvador de Jujuy.",
+    "cuerpo": "El tradicional Encuentro de Pesebres se realizará el domingo 10 de enero en las calles del centro de San Salvador de Jujuy.\nSe estima la participación de 15.000 niños, sus familias y músicos.\n\nEl padre Manuel Alfaro confirmó la fecha.\nExplicó que el cambio al segundo domingo de enero responde a cuestiones organizativas y a pedidos de los colaboradores.\nSolicitó a los responsables de cada pesebre informar la cantidad de participantes antes del 7 u 8 de enero.\n\nLa organización contabiliza niños, padres y músicos para preparar refrigerios y golosinas.\nEl pesebre de Palpalá reúne alrededor de 200 niños.\n\nEl recorrido iniciará en la avenida 19 de Abril.\nContinuará hacia la zona de la Legislatura y pasará frente a la Catedral para la adoración al Niño Jesús.\nLuego, los participantes ingresarán a los salones para recibir el refrigerio y las golosinas.\n\nLa Policía de la Provincia, la Policía Turística, el SAME y los Bomberos colaborarán para garantizar el desarrollo seguro del evento.",
+    "seccion": "cultura",
+    "copy_facebook": "El Encuentro de Pesebres se realizará el domingo 10 de enero en el centro de San Salvador de Jujuy. Participarán unos 15.000 niños, entre ellos 200 de Palpalá, y sus familias. La Policía y los Bomberos estarán presentes para garantizar la seguridad. 🎄👨‍👩‍👧‍👦",
+    "gancho": "¡15.000 niños celebrarán el Encuentro de Pesebres en Jujuy!",
+    "copy_instagram": "🕯️ Encuentro de Pesebres 10/01\n15.000 niños y familias en San Salvador de Jujuy\n200 niños de Palpalá participarán\nSeguridad a cargo de la Policía y Bomberos 🚒",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EncuentroDePesebres",
+     "#Navidad",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/unos-15-mil-ninos-participaran-tradicional-encuentro-pesebres-jujuy-n129500"
   }
  },
  "offset": 914302563,
@@ -18577,7 +18597,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "cayo circunstancias espinola hombre investigan jujuy puente voz",
   "fiesta independiente jujuy mesa momento nueva recibio tenis",
   "abejas anos ataque diario hospital huarpe nino seis termino",
   "abejas anos ataco enjambre horror jujuy murio nene perro",
@@ -18976,7 +18995,8 @@
   "angel enero funcionara jujuy lopez manana miguel pileta tribuno",
   "alerta ano bajo cena fin jujuy mejor techo tormentas tribuno",
   "antes atacada diario hijo mujer murio republica suicidarse",
-  "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra"
+  "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra",
+  "encuentro jujuy mil ninos participaran pesebres tradicional"
  ],
  "cola_redes": [],
  "manuales": {
