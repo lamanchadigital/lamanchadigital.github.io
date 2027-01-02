@@ -398,6 +398,19 @@ def crear_placa(titulo, seccion, ruta):
     img.save(ruta, quality=88)
 
 
+_crear_placa_clasica = crear_placa
+
+
+def crear_placa(titulo, seccion, ruta):
+    if imagenia and imagenia.disponible(seccion):
+        try:
+            imagenia.crear_placa(titulo, seccion, ruta)
+            return
+        except Exception as ex:
+            print('La imagen con IA falló, se usa la placa clásica:', ex)
+    _crear_placa_clasica(titulo, seccion, ruta)
+
+
 def publicar_sitio(nota, fuente_url):
     zona = datetime.timezone(datetime.timedelta(hours=-3))
     ahora = datetime.datetime.now(zona)
