@@ -5,7 +5,6 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 NL = chr(10)
 USAR_IA = True
 IRONIA = True
-TEXTO_EN_IMAGEN = True
 SECCIONES_SIN_IA = ('policiales', 'politica', 'resumen', 'clima')
 INTENSIDAD_IA = 0.3
 PASOS = 6
@@ -26,9 +25,7 @@ FUENTES = [
 ]
 LEYENDA = 'IMAGEN GENERADA CON IA · NO ES UNA FOTO DEL HECHO'
 SUFIJO = (', photorealistic documentary photograph, natural daylight, 35mm lens, shallow depth of field, '
-          'highly detailed, wide composition, no people, no logos')
-SUFIJO_CON_TEXTO = ', any text in the image must be short, in Spanish, and spelled exactly as quoted'
-SUFIJO_SIN_TEXTO = ', no text, no letters'
+          'highly detailed, wide composition, no people, no logos, no text, no letters, no numbers')
 
 TONO_IRONICO = ('- Tono: ironía visual suave, ingeniosa y respetuosa. Una escena cotidiana creíble con un detalle '
                 'inesperado o exagerado que comenta el tema con humor sutil (por ejemplo, una parada de colectivo '
@@ -36,23 +33,17 @@ TONO_IRONICO = ('- Tono: ironía visual suave, ingeniosa y respetuosa. Una escen
                 'víctimas ni autoridades identificables.')
 TONO_NEUTRAL = '- Tono: neutral. Una escena cotidiana creíble relacionada con el tema.'
 
-TEXTO_SI = ('- Texto en la imagen: opcional y corto. Si suma al humor o al tema, podés incluir un cartel, pizarra o '
-            'letrero con 1 a 4 palabras en español coloquial rioplatense (por ejemplo: ¡Ojo con el bache!), escritas '
-            'correctamente, sin insultos, sin nombres de personas ni de marcas. Escribí el texto exacto entre comillas '
-            'dentro del prompt en inglés. Si no hace falta, no pongas texto.')
-TEXTO_NO = '- No incluyas ningún texto ni letras en la imagen.'
-
 PEDIDO = '''Sos director de arte de un diario digital de Palpalá, Jujuy, Argentina. Tenés que decidir si una noticia admite una imagen generada con IA y, si la admite, escribir el prompt EN INGLÉS (máximo 80 palabras).
 
 PASO 1. Poné apta en false si la noticia trata sobre: muertes, accidentes, violencia, delitos, armas, salud o enfermedades, menores de edad, catástrofes o tragedias, suicidio, discriminación, política partidaria, o cualquier tema en el que una imagen con humor pueda herir, burlarse de alguien o desinformar. En ese caso explicá el motivo en una frase corta y dejá el prompt vacío.
 
 PASO 2. Si es apta, el prompt describe una fotografía realista y creíble que represente con precisión el tema de la noticia:
 - Tema: identificá el tema concreto del título (el objeto, la actividad, el servicio o el deporte) y mostralo con sus elementos característicos.
-- Deportes: si la sección es deportes, o el título nombra un deporte o una actividad física, identificá cuál es y mostralo con sus elementos propios (por ejemplo: una pelota de básquet y un aro, una bicicleta de ruta, zapatillas de running, un arco de fútbol, un ring). Si el título no nombra el deporte, elegí el más probable según el contexto; si no se puede saber, usá un escenario deportivo genérico.
+- Nombres propios: ignorá los nombres de personas, equipos, empresas e instituciones. La imagen se basa en el tema y la situación, no en quién es el protagonista.
+- Deportes: si la sección es deportes, o el título nombra un deporte o una actividad física, identificá cuál es y mostralo con sus elementos propios (por ejemplo: una pelota de básquet y un aro, una bicicleta de ruta, zapatillas de running, un arco de fútbol, un ring). Mostrá también la situación: campeonato o final (una copa sobre la cancha con papelitos), partido (la pelota en juego), entrenamiento (conos y pelotas), carrera (la línea de largada y el camino), etc. IGNORÁ por completo los nombres de equipos, clubes, jugadores, técnicos, torneos y patrocinantes: no los uses, ni sus colores, camisetas o escudos. Si el título no nombra el deporte, elegí el más probable según el contexto; si no se puede saber, usá un escenario deportivo genérico.
 - Ambiente: usá criterio. Si el tema se presta (una calle, una plaza, un río, un barrio, un paisaje), ambientá la escena en un lugar parecido a los de la provincia de Jujuy, Argentina (casas bajas, cerros marrones y verdes, vegetación subtropical), pero genérico, nunca un lugar reconocible. Si no se presta (un estadio, un salón, un mostrador, un tema general), usá el ambiente que mejor represente el tema, sin forzar el paisaje local.
 {tono}
-{texto}
-- Prohibido: personas o rostros, lugares o edificios reconocibles, monumentos, banderas, escudos, logos, marcas, patentes, armas y sangre.
+- Prohibido: personas o rostros, lugares o edificios reconocibles, monumentos, banderas, escudos, logos, marcas, patentes, armas y sangre. Prohibido también cualquier texto, letra o número: los carteles, pizarras, marcadores y camisetas aparecen sin palabras ni cifras.
 
 Sección de la noticia: {seccion}
 Título de la noticia: {titulo}
@@ -77,8 +68,7 @@ def disponible(seccion):
 def armar_prompt(titulo, seccion):
     cab = {'Authorization': 'Bearer ' + os.environ['GROQ_API_KEY']}
     tono = TONO_IRONICO if IRONIA else TONO_NEUTRAL
-    texto = TEXTO_SI if TEXTO_EN_IMAGEN else TEXTO_NO
-    pedido = PEDIDO.format(titulo=titulo, seccion=NOMBRES.get(seccion, seccion), tono=tono, texto=texto)
+    pedido = PEDIDO.format(titulo=titulo, seccion=NOMBRES.get(seccion, seccion), tono=tono)
     datos = {
         'model': MODELO_GROQ,
         'messages': [{'role': 'user', 'content': pedido}],
@@ -93,8 +83,7 @@ def armar_prompt(titulo, seccion):
     p = str(res.get('prompt', '')).strip()
     if not p:
         raise Exception('la IA no devolvió un prompt de imagen')
-    extra = SUFIJO_CON_TEXTO if TEXTO_EN_IMAGEN else SUFIJO_SIN_TEXTO
-    return p[:800] + SUFIJO + extra
+    return p[:800] + SUFIJO
 
 
 def generar_imagen(prompt):
