@@ -1,17 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:6259328267039414886",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-9-0-37-0-desafios-para-aplicar-el-nuevo-regimen-penal-juvenil",
-  "tag:google.com,2013:googlealerts/feed:6370330075488721729",
-  "url:eltribunodejujuy.com/policiales/2026-11-9-1-9-0-dos-hombres-detenidos-tras-sustraer-un-telefono-celular",
-  "tag:google.com,2013:googlealerts/feed:6918030873492125354",
-  "url:eltribunodejujuy.com/informacion-general/2026-11-9-0-55-0-adiunju-sostiene-protesta-y-parara-por-una-semana",
-  "tag:google.com,2013:googlealerts/feed:10819329897060499876",
-  "url:jujuyalmomento.com/palpala/palpala-vivira-una-nueva-edicion-del-festival-del-acero-n209687",
-  "tag:google.com,2013:googlealerts/feed:14163469665729680290",
-  "url:quepasajujuy.com.ar/politica/nos-tiene-que-reunir-como-argentinos-el-mensaje-de-milei-ante-el-papa-leon-xiv",
-  "tag:google.com,2013:googlealerts/feed:8707234456500143460",
-  "url:jujuyalmomento.com/basural/crecen-los-basurales-rio-blanco-vecinos-denuncian-abandono-n209616",
   "tag:google.com,2013:googlealerts/feed:13257782735872195924",
   "url:jujuyalmomento.com/palpala/palpala-buscan-unir-al-barrio-25-mayo-banderas-politicas-n209698/amp",
   "tag:google.com,2013:googlealerts/feed:1584603824810693040",
@@ -1999,7 +1987,19 @@
   "tag:google.com,2013:googlealerts/feed:2542085691765104083",
   "url:eltribunodejujuy.com/vida-y-tendencia/2027-1-1-16-29-0-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-en-nueva-york",
   "tag:google.com,2013:googlealerts/feed:1207696936219804779",
-  "url:examedia.com.ar/portada/post/88535009"
+  "url:examedia.com.ar/portada/post/88535009",
+  "tag:google.com,2013:googlealerts/feed:15642217926613188930",
+  "url:palpalainforma.com/san-salvador-jujuy-teatro-el-pasillo-pucho-gonzalez-emilia-danesi-marcos-rodriguez-enero-2027",
+  "tag:google.com,2013:googlealerts/feed:6199161943888564968",
+  "url:eltribunodejujuy.com/internacionales/2027-1-1-18-53-0-tragedia-en-ano-nuevo-con-una-victima-fatal-y-12-heridos",
+  "tag:google.com,2013:googlealerts/feed:9892583405256699389",
+  "url:eltribunodejujuy.com/policiales/2027-1-2-0-39-0-acribillaron-a-tiros-a-un-policia-para-robar-su-auto",
+  "tag:google.com,2013:googlealerts/feed:11946148241873280778",
+  "url:eltribunodejujuy.com/policiales/2027-1-2-0-37-0-ingresaron-a-robar-a-una-pintureria-a-punta-de-pistola",
+  "tag:google.com,2013:googlealerts/feed:17922029501243003927",
+  "url:eltribunodejujuy.com/policiales/2027-1-2-0-35-0-asisten-a-una-mujer-que-sufrio-la-picadura-y-quedo-inmovilizada",
+  "tag:google.com,2013:googlealerts/feed:14296105446281031955",
+  "url:examedia.com.ar/portada/post/88536729"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18544,6 +18544,150 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2027-1-1-21-12-0-lluvias-y-tormentas-marcaran-los-primeros-dias-de-enero-en-jujuy"
+  },
+  "7e5dd89555": {
+   "nota": {
+    "titulo": "San Salvador de Jujuy: dos noches de folklore y poesía en enero",
+    "bajada": "El sábado 9 de enero arranca el ciclo “Músicos en el Pasillo” en el Teatro El Pasillo de San Salvador de Jujuy, y el viernes 15 el escritor Marcos Rodríguez presentará su libro en la misma sede.",
+    "cuerpo": "El sábado 9 de enero arranca el ciclo “Músicos en el Pasillo” en el Teatro El Pasillo de San Salvador de Jujuy, con la cantante Emilia Danesi y el cantor “Pucho” González.\n\nEmilia Danesi, nacida en San Miguel de Tucumán y residente en Buenos Aires, combina folklore y tango y dirige el proyecto Tucumán Escondido.\n\n“Pucho” González integra Los de Jujuy, canta zambas y huaynos que evocan paisajes del campo jujeño y del chaco salteño.\n\nEl viernes 15 de enero, a las 21:00, el escritor Marcos Rodríguez presentará su libro “Universo, sos un verso: Textos y canciones al paladar” en el mismo teatro, acompañado por La Bandada Migrante y varios invitados.\n\nEn la primera función del 9 de enero no se informó el horario ni el precio de las entradas.\n\nEl espectáculo de Rodríguez, de aproximadamente una hora y media, incluirá los audiovisuales “Dónde Manda Mandarina” y “El Abrazo de las Aguas”.\n\nSegún PalpaláInforma, otras actividades de verano en la región incluyen el Enero Tilcareño, la inauguración del museo del Club Luján el 19 de enero y el Encuentro de Pesebres frente a la Catedral el 10 de enero.",
+    "seccion": "cultura",
+    "copy_facebook": "Este 9 de enero arranca el ciclo “Músicos en el Pasillo” con Emilia Danesi y “Pucho” González en el Teatro El Pasillo. El 15, Marcos Rodríguez presentará su libro acompañado de La Bandada Migrante. 🎶📚",
+    "gancho": "¡Dos noches de folklore y poesía en enero!",
+    "copy_instagram": "🎤 9/1 – “Músicos en el Pasillo” con Emilia Danesi y “Pucho” González.\n📖 15/1 – Marcos Rodríguez lanza su libro, con La Bandada Migrante.\nNo se informó horario ni precio de la primera función.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Cultura",
+     "#Folklore",
+     "#TeatroElPasillo",
+     "#MarcosRodríguez",
+     "#EmiliaDanesi"
+    ],
+    "verificar": [
+     "No se informó el horario ni el precio de la primera función del 9 de enero"
+    ]
+   },
+   "fuente": "https://palpalainforma.com/san-salvador-jujuy-teatro-el-pasillo-pucho-gonzalez-emilia-danesi-marcos-rodriguez-enero-2027/"
+  },
+  "66381d3ccd": {
+   "nota": {
+    "titulo": "Derrumbe en bar Blue Praia de Salvador de Bahía deja una víctima fatal y 12 heridos",
+    "bajada": "El viernes, dos plataformas de hormigón colapsaron en el local Blue Praia, provocando una muerte y doce lesionados.",
+    "cuerpo": "El viernes se registró el colapso de dos plataformas de hormigón en el bar Blue Praia, en la ciudad brasileña de Salvador de Bahía, durante una fiesta de Año Nuevo. Según la Defensa Civil de Salvador (Codesal), la falla se debió a corrosión en el hierro y a una sobrecarga de peso.\n\nLa víctima fue identificada como María Luisa Gama Andrade, médica de 27 años, quien sufrió un paro cardiorrespiratorio y falleció en el lugar. Doce personas resultaron heridas; ocho fueron trasladadas al Hospital General del Estado y cuatro al Hospital Cardiopulmonar.\n\nLas autoridades municipales ordenaron la clausura del establecimiento mientras se realizan inspecciones técnicas para determinar si podrá volver a operar.",
+    "seccion": "sociedad",
+    "copy_facebook": "Una plataforma de hormigón colapsó en el bar Blue Praia de Salvador de Bahía durante la fiesta de Año Nuevo, dejando una muerte y 12 heridos. 🚨",
+    "gancho": "¡Derrumbe en fiesta de Año Nuevo deja una muerte y 12 heridos!",
+    "copy_instagram": "Derrumbe en Salvador de Bahía\nUna muerte y 12 heridos\nPlataformas cayeron en Blue Praia\nClausura del local en curso 🚧",
+    "hashtags": [
+     "#SalvadorDeBahía",
+     "#Brasil",
+     "#Tragedia",
+     "#AñoNuevo",
+     "#BluePraia",
+     "#Accidente"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/internacionales/2027-1-1-18-53-0-tragedia-en-ano-nuevo-con-una-victima-fatal-y-12-heridos"
+  },
+  "6323317a80": {
+   "nota": {
+    "titulo": "La Matanza: asesinan a tiros a un policía de la Ciudad de Buenos Aires",
+    "bajada": "Un agente de 22 años fue baleado frente a su vivienda la noche del 31 de octubre mientras intentaba proteger su auto; la Policía detuvo a dos sospechosos.",
+    "cuerpo": "El martes 31 de octubre, a las 23:15, Federico Agustín Salazar, policía de la Ciudad de Buenos Aires de 22 años, fue asesinado a balazos frente a su casa en la intersección de las calles Parral y Montañeses, en La Matanza, provincia de Buenos Aires. El agente, que estaba franco de servicio, intentó defender su vehículo y recibió dos disparos que le causaron la muerte. Fue trasladado sin vida al hospital Paroissien.\n\nLa Policía de la Provincia de Buenos Aires rastreó el vehículo utilizado por los asaltantes y, horas después, detuvo a dos sospechosos, de 21 y 25 años, en La Tablada. En el allanamiento se incautaron una pistola Taurus, una Browning DM Rosario y dos teléfonos celulares. El Ministerio Público Fiscal confirmó la detención y el caso sigue bajo investigación, según El Tribuno de Jujuy.",
+    "seccion": "policiales",
+    "copy_facebook": "Un policía de la Ciudad de Buenos Aires perdió la vida en un asalto a su auto en La Matanza. La Policía detuvo a dos sospechosos y confiscó armas. 🚔🔍",
+    "gancho": "¡Policía asesinado en asalto a su auto!",
+    "copy_instagram": "Policía asesinado en La Matanza.\nDos sospechosos detenidos y armas incautadas.\nInvestigación en curso.\n🚔🔎",
+    "hashtags": [
+     "#Jujuy",
+     "#BuenosAires",
+     "#LaMatanza",
+     "#Policía",
+     "#Seguridad",
+     "#ElTribuno"
+    ],
+    "verificar": [
+     "No se indica ningún lugar de Jujuy, pese a la indicación de precisar la localidad en Jujuy",
+     "Inconsistencia en la edad del agente: el texto menciona 22 años y luego 27 años",
+     "Nombre del hospital \"Paroissien\" no se pudo confirmar"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2027-1-2-0-39-0-acribillaron-a-tiros-a-un-policia-para-robar-su-auto"
+  },
+  "54b7a83be7": {
+   "nota": {
+    "titulo": "Robo a mano armada en una pinturería de la avenida Hipólito Yrigoyen, Jujuy",
+    "bajada": "Una pinturería en la avenida Hipólito Yrigoyen 500 fue asaltada a mano armada; la Policía detuvo a un sospechoso y obtuvo información sobre otros jóvenes involucrados.",
+    "cuerpo": "El miércoles pasado, al menos cinco sujetos ingresaron con el rostro cubierto a una pinturería ubicada en la avenida Hipólito Yrigoyen 500, en la ciudad de Jujuy; uno de ellos empuñaba un arma de fuego y amenazó a dos empleados, a quienes arrebataron sus teléfonos móviles y la caja registradora, de la que se sustrajeron alrededor de 800.000 pesos y varios tachos de pintura.\n\nEl llamado de alerta activó al Grupo Especial Motorizado y a la Brigada de Investigaciones, que revisaron las cámaras de seguridad, identificaron a uno de los asaltantes y solicitaron al Juzgado de Control su detención. El detenido quedó a disposición de la Justicia y, con el transcurso de las horas, aportó datos que permitieron confirmar la identidad de al menos dos jóvenes más.\n\nHasta el momento, la Justicia jujeña tiene bajo investigación a cuatro jóvenes vinculados al robo. La investigación continúa para esclarecer los hechos y determinar responsabilidades.",
+    "seccion": "policiales",
+    "copy_facebook": "Una pinturería de la avenida Hipólito Yrigoyen 500 fue asaltada a mano armada el miércoles pasado. La Policía de la Provincia de Jujuy detuvo a un sospechoso y obtuvo datos que apuntan a otros dos jóvenes. 🚔🔍",
+    "gancho": "¡Robo a pistola en pinturería de Jujuy!",
+    "copy_instagram": "Robo a pistola en pinturería de Jujuy.\nCinco asaltantes se llevaron 800.000 pesos y pinturas.\nUn detenido colaboró con la investigación.\nLa Policía sigue buscando a los demás. 🔎🚓",
+    "hashtags": [
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Policía",
+     "#Robos",
+     "#Seguridad"
+    ],
+    "verificar": [
+     "fecha exacta del asalto"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2027-1-2-0-37-0-ingresaron-a-robar-a-una-pintureria-a-punta-de-pistola"
+  },
+  "4b4924469c": {
+   "nota": {
+    "titulo": "San Antonio: rescatan a mujer inmovilizada por picadura",
+    "bajada": "Una mujer de 50 años quedó inmovilizada tras una picadura en la pierna y fue atendida por el personal policial y equipos de emergencia en San Antonio.",
+    "cuerpo": "En horas de la tarde, una mujer de 50 años, residente de San Antonio, informó al personal policial a través del 911 que había sido picada en la pierna y que no podía moverse.\n\nLa Seccional 7º de San Antonio organizó una comitiva de rescate integrada por la División Lacustre y Fluvial, el SAME, Bomberos Voluntarios de San Antonio y Defensa Civil. Los efectivos se desplazaron hasta la finca Yampe, donde trasladaron a la víctima en angarillas a fuerza de brazos hasta un camino firme; allí el SAME la condujo al nosocomio local para recibir la asistencia médica correspondiente.\n\nUna fuente cercana informó que el estado de salud de la mujer va evolucionando, pero deberá permanecer alojada en la sala de observaciones y será sometida a una serie de estudios para establecer las circunstancias en que fue atada. Los efectivos de la Seccional 7º de San Antonio quedaron a cargo de las actuaciones complementarias por disposición del representante fiscal.",
+    "seccion": "policiales",
+    "copy_facebook": "Una mujer de 50 años quedó inmovilizada por una picadura y fue socorrida en San Antonio. El personal policial y equipos de emergencia la trasladaron al hospital local 🚑🏥",
+    "gancho": "¡Mujer inmovilizada por picadura recibe socorro en San Antonio!",
+    "copy_instagram": "Mujer de 50 años quedó inmovilizada por una picadura.\nEl personal policial y el SAME la rescataron en San Antonio.\nAhora está en observación en el hospital local 🚑",
+    "hashtags": [
+     "#SanAntonio",
+     "#Jujuy",
+     "#Policiales",
+     "#Emergencia",
+     "#LaManchaDigital"
+    ],
+    "verificar": [
+     "fecha exacta del hecho",
+     "hora exacta del llamado",
+     "nombre de la víctima",
+     "causa exacta de la picadura",
+     "nombre del nosocomio local",
+     "nombre del representante fiscal",
+     "ubicación precisa de la finca Yampe"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/policiales/2027-1-2-0-35-0-asisten-a-una-mujer-que-sufrio-la-picadura-y-quedo-inmovilizada"
+  },
+  "cf00f848f7": {
+   "nota": {
+    "titulo": "Jujuy: Congreso otorga reconocimiento a Fortunato Ramos",
+    "bajada": "El maestro humahuaqueño Fortunato Ramos recibió una Declaración de Interés de la Cámara de Diputados en el Centro Cultural Culturarte, con la entrega a cargo de la diputada María Inés Zigarán.",
+    "cuerpo": "El Congreso de la Nación, a través de la Cámara de Diputados, otorgó una Declaración de Interés a Fortunato Ramos en el Centro Cultural Culturarte, en Jujuy. La entrega la realizó la diputada nacional María Inés Zigarán.\n\nAl acto asistieron los hijos del maestro y autoridades provinciales de Cultura. La iniciativa fue aprobada por unanimidad en la Comisión de Cultura de la Cámara de Diputados, según explicó la diputada Zigarán.\n\nFortunato Ramos, nacido el 16 de octubre de 1947 en Coraya, Humahuaca, se destacó como músico, poeta, escritor y maestro rural, preservando la cultura de la Quebrada de Humahuaca y la identidad jujeña.",
+    "seccion": "cultura",
+    "copy_facebook": "El Congreso de la Nación entregó una Declaración de Interés a Fortunato Ramos en Jujuy. La ceremonia, a cargo de la diputada María Inés Zigarán, contó con la presencia de su familia y autoridades de Cultura. 🎶🇦🇷",
+    "gancho": "¡Reconocen la vida cultural de Fortunato Ramos en Jujuy!",
+    "copy_instagram": "Fortunato Ramos recibió reconocimiento del Congreso. 🎤\nEntrega a cargo de María Inés Zigarán en el Culturarte. 📜\nSu trayectoria musical y docente sigue inspirando a Jujuy.",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#Cultura",
+     "#FortunatoRamos",
+     "#Congreso",
+     "#Humahuaca"
+    ],
+    "verificar": [
+     "fecha del acto",
+     "hora del acto"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88536729"
   }
  },
  "offset": 914302595,
@@ -18660,12 +18804,6 @@
   "assets/fondos/cultura/images.jpg": 4
  },
  "titulos": [
-  "2027 ano ingreso jujuy primer resultados sorteo tercer",
-  "2027 ano asignaron escuelas ingreso jujuy momentos primer siete",
-  "ano castracion jornada jujuy momento palpala realiza ultima",
-  "blanca cena detalles jujuy momento palpala ultima",
-  "ante central detiene diario minutos norte pregon preparacion sumo zapla",
-  "bono burla cuotas dijeron jujuy momento municipales palpala",
   "ascenso buscan jugadores martos saltenos siete zapla",
   "canal egresados gran jujuy momento noche palpala tendran transmision",
   "amistoso asi central goles jujuy norte pasa salta zapla",
@@ -19059,7 +19197,13 @@
   "alison bebes jujuy olivia primeras",
   "2027 bajo bombardeos gaza israelies jujuy menos muertos recibio tribuno",
   "casamiento china icardi jujuy mauro nueva propuso suarez tribuno york",
-  "ano celebra chaya examedia maimara mojones nuevo"
+  "ano celebra chaya examedia maimara mojones nuevo",
+  "agendar canciones dos enero folklore jujuy noches palpalainforma poesia",
+  "ano fatal heridos jujuy nuevo tragedia tribuno victima",
+  "acribillaron auto jujuy policia robar tiros tribuno",
+  "ingresaron jujuy pintureria pistola punta robar tribuno",
+  "asisten inmovilizada jujuy mujer picadura quedo sufrio tribuno",
+  "congreso distinguio examedia fortunato ramos"
  ],
  "cola_redes": [],
  "manuales": {
