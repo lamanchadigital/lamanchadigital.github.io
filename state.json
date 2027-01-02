@@ -18608,29 +18608,9 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/municipios/2027-1-1-18-22-0-abren-las-inscripciones-para-las-colonias-de-vacaciones-de-adultos-mayores"
-  },
-  "0cff665cf1": {
-   "nota": {
-    "titulo": "Argentina: Senadores arrancan 2027 con dietas superiores a $13 millones",
-    "bajada": "Los senadores nacionales iniciaron 2027 con dietas que superan los $13 millones brutos mensuales, tras el último tramo del acuerdo paritario del Congreso.",
-    "cuerpo": "En 2027, los integrantes del Senado de la Nación perciben dietas superiores a $13 millones de pesos brutos mensuales. El incremento corresponde al tramo final del acuerdo paritario firmado en septiembre entre las autoridades del Congreso y los sindicatos UPCN, ATE y APL, que estableció una suba acumulada del 6,98 % distribuida en distintos tramos entre septiembre y diciembre de 2026.\n\nLos senadores que renuncian a la suba perciben alrededor de $8 millones netos, los que donan parte del aumento reciben $9,3 millones y los que aceptan la actualización total obtienen aproximadamente $9,4 millones netos. En contraste, los diputados nacionales ganan cerca de $6,9 millones brutos, cifra que puede alcanzar $7,9 millones con los adicionales por desarraigo y movilidad.",
-    "seccion": "politica",
-    "copy_facebook": "Los senadores nacionales iniciaron 2027 con dietas que superan los $13 millones brutos mensuales. El aumento proviene del último tramo del acuerdo paritario del Congreso. 👔💰",
-    "gancho": "¡Senadores con sueldos de $13 M en 2027!",
-    "copy_instagram": "Senadores arrancan 2027 con dietas > $13 M.\nAcuerdo paritario eleva la remuneración.\nAlgunos renuncian a la suba y cobran $8 M netos.\nOtros aceptan y perciben $9,4 M netos.",
-    "hashtags": [
-     "#Jujuy",
-     "#Argentina",
-     "#Política",
-     "#Senado",
-     "#Salarios"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://eltribunodejujuy.com/nacionales/2027-1-1-18-12-0-los-senadores-arrancan-2027-con-salarios-superiores-a-los-13-millones"
   }
  },
- "offset": 914302577,
+ "offset": 914302578,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -18671,7 +18651,7 @@
   "assets/fondos/cultura/cultura2.jpg": 3,
   "assets/fondos/cultura/cultura.jpg": 4,
   "assets/fondos/policiales/oscura.jpg": 3,
-  "assets/fondos/politica/politica6.jpg": 6,
+  "assets/fondos/politica/politica6.jpg": 7,
   "assets/fondos/sociedad/escuela1.jpg": 2,
   "assets/fondos/policiales/policía8.jpg": 11,
   "assets/fondos/sociedad/plaza4.jpg": 2,
@@ -19145,7 +19125,24 @@
   "adultos colonias inscriben jujuy mayores tribuno vacaciones",
   "2027 arrancan jujuy millones senadores sueldos tribuno"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Argentina: Senadores arrancan 2027 con dietas superiores a $13 millones",
+   "url": "https://lamanchadigital.github.io/2027/01/02/argentina-senadores-arrancan-2027-con-dietas-superiores-a-13-21f1.html",
+   "imagen": "/assets/placas/2027-01-02-argentina-senadores-arrancan-2027-con-dietas-superiores-a-13-21f1.jpg",
+   "copy_facebook": "Los senadores nacionales iniciaron 2027 con dietas que superan los $13 millones brutos mensuales. El aumento proviene del último tramo del acuerdo paritario del Congreso. 👔💰",
+   "copy_instagram": "Senadores arrancan 2027 con dietas > $13 M.\nAcuerdo paritario eleva la remuneración.\nAlgunos renuncian a la suba y cobran $8 M netos.\nOtros aceptan y perciben $9,4 M netos.",
+   "hashtags": [
+    "#Jujuy",
+    "#Argentina",
+    "#Política",
+    "#Senado",
+    "#Salarios"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
