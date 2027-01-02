@@ -18615,32 +18615,9 @@
     ]
    },
    "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2027-1-1-16-29-0-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-en-nueva-york"
-  },
-  "0ce02cd32f": {
-   "nota": {
-    "titulo": "Maimará celebra el año nuevo con la Chaya de los Mojones",
-    "bajada": "Jóvenes de distintas localidades llegan a Maimará para iniciar la celebración del carnaval con la tradicional Chaya de los Mojones, bajo control policial y municipal.",
-    "cuerpo": "El primer día del año, a la mediamañana, jóvenes de Humahuaca, San Salvador de Jujuy, El Carmen, Libertador, La Quiaca y Abra Pampa se congregaron en Maimará, Jujuy, para iniciar la Chaya de los Mojones. La Policía y la Municipalidad de Maimará desplegaron controles para garantizar el orden. En la avenida Belgrano circulan jóvenes con bebidas, conservadoras y gorros típicos, mientras una banda anima la plaza central.\nLos inspectores de tránsito, el personal del SAME, del hospital del pueblo y los bomberos vigilan cada esquina. La Ruta Nacional 9 mantiene el tránsito normal, pese a rumores de corte. El clima pasó de nublado y fresco a soleado con viento ligero.\nLas ceremonias en los mojones están previstas a partir de las 14:00 horas, según la organización carnavalesca. La celebración continuará hasta la noche y la madrugada.",
-    "seccion": "cultura",
-    "copy_facebook": "Jóvenes de varias ciudades llegan a Maimará para la Chaya de los Mojones y el inicio del carnaval. La Policía y la Municipalidad garantizan el orden. ☀️🚍",
-    "gancho": "¡Maimará vibra con la Chaya de los Mojones!",
-    "copy_instagram": "Jóvenes llegan a Maimará para la Chaya de los Mojones.\nCelebración inicia a la mediamañana.\nControl policial y municipal vigilan el evento.\n☀️🎉",
-    "hashtags": [
-     "#Maimará",
-     "#Jujuy",
-     "#LaManchaDigital",
-     "#Carnaval",
-     "#ChayaDeLosMojones"
-    ],
-    "verificar": [
-     "fecha exacta del inicio de la celebración",
-     "número de participantes"
-    ]
-   },
-   "fuente": "https://www.examedia.com.ar/portada/post/88535009"
   }
  },
- "offset": 914302587,
+ "offset": 914302588,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -19155,7 +19132,24 @@
   "casamiento china icardi jujuy mauro nueva propuso suarez tribuno york",
   "ano celebra chaya examedia maimara mojones nuevo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Maimará celebra el año nuevo con la Chaya de los Mojones",
+   "url": "https://lamanchadigital.github.io/2027/01/02/maimara-celebra-el-ano-nuevo-con-la-chaya-de-los-mojones-13ce.html",
+   "imagen": "/assets/placas/2027-01-02-maimara-celebra-el-ano-nuevo-con-la-chaya-de-los-mojones-13ce.jpg",
+   "copy_facebook": "Jóvenes de varias ciudades llegan a Maimará para la Chaya de los Mojones y el inicio del carnaval. La Policía y la Municipalidad garantizan el orden. ☀️🚍",
+   "copy_instagram": "Jóvenes llegan a Maimará para la Chaya de los Mojones.\nCelebración inicia a la mediamañana.\nControl policial y municipal vigilan el evento.\n☀️🎉",
+   "hashtags": [
+    "#Maimará",
+    "#Jujuy",
+    "#LaManchaDigital",
+    "#Carnaval",
+    "#ChayaDeLosMojones"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
