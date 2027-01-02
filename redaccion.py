@@ -29,8 +29,7 @@ ESTILO = '''MANUAL DE ESTILO:
 TITULO Y BAJADA:
 - El titulo tiene como máximo 90 caracteres y menciona el lugar (Palpalá, Jujuy u otra localidad) dentro de los primeros 60 caracteres.
 - Si la nota es de servicio (cortes, obras, clima, tránsito, trámites, eventos) y afecta a la gente hoy o en los próximos días, escribí el titulo con tono de utilidad y urgencia real. Nunca inventes urgencia ni exageres. Si no hay nada urgente, usá un titulo claro y concreto.
-- La bajada es una sola oración que completa el titulo sin repetirlo.
-
+- El titulo nombra el tema concreto de la nota: el objeto, el servicio o la actividad principal (por ejemplo colectivo, bache, feria, vacunación, corte de luz), y no frases genéricas. En Deportes incluí siempre el deporte o la actividad (por ejemplo fútbol, básquet, vóley, running, ciclismo, hockey, rugby, pelota paleta, natación, box), salvo que ya sea obvio por el nombre del club o de la competencia.
 TEXTOS PARA REDES (copy_facebook, gancho y copy_instagram):
 - No menciones medios de comunicación, sitios web ni la frase según seguida de un medio. Las redes no llevan la fuente. Sí podés atribuir un dato a autoridades o instituciones (por ejemplo: informó la Policía de Jujuy).
 - No incluyas enlaces ni hashtags dentro de estos textos (los hashtags van en su propia lista).
