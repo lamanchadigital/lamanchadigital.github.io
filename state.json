@@ -1,11 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:8831813463674302290",
-  "url:eltribunodejujuy.com/nacionales/2026-11-8-11-31-0-un-palpaleno-sera-voluntario-en-la-visita-del-papa-leon-xiv",
-  "tag:google.com,2013:googlealerts/feed:11768444011813790466",
-  "url:jujuyaldia.com.ar/2026/11/08/finalizacion-del-plan-integral-de-ascenso-y-curso-de-seguridad-privada-2026",
-  "tag:google.com,2013:googlealerts/feed:2064562542994782392",
-  "url:somosjujuy.com.ar/deportes/zapla-talleres-perico-empataron-1-1-ida-cuarta-fase-regional-amateur-n126852",
   "tag:google.com,2013:googlealerts/feed:6445386419312739628",
   "url:ascensodelinterior.com.ar/noticias/36971/altos-h.-zapla-(jujuy)-1---1-talleres-(perico,-jujuy)",
   "tag:google.com,2013:googlealerts/feed:2294057644880958386",
@@ -1999,7 +1993,13 @@
   "tag:google.com,2013:googlealerts/feed:10991129505276958879",
   "url:eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo",
   "tag:google.com,2013:googlealerts/feed:17347785885497665767",
-  "url:somosjujuy.com.ar/jujuy/unos-15-mil-ninos-participaran-tradicional-encuentro-pesebres-jujuy-n129500"
+  "url:somosjujuy.com.ar/jujuy/unos-15-mil-ninos-participaran-tradicional-encuentro-pesebres-jujuy-n129500",
+  "tag:google.com,2013:googlealerts/feed:12680741102511612378",
+  "url:somosjujuy.com.ar/jujuy/jujuy-registro-una-desocupacion-23-tercer-trimestre-2026-indec-n129508",
+  "tag:google.com,2013:googlealerts/feed:9957158076626044663",
+  "url:quepasajujuy.com.ar/jujuy/2027/1/1/los-pesebres-de-toda-la-provincia-se-reuniran-en-jujuy-esperan-una-multitud-de-ninos-211931.html",
+  "tag:google.com,2013:googlealerts/feed:4703354214498555937",
+  "url:somosjujuy.com.ar/palpala/un-gesto-solidaridad-palpala-caritas-entrega-ropa-gratis-familias-lo-necesitan-n129507"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18461,6 +18461,68 @@
     "verificar": []
    },
    "fuente": "https://eltribunodejujuy.com/informacion-general/2026-12-31-10-38-0-uocra-jujuy-esperan-que-2027-sea-un-ano-de-mayor-actividad-y-generacion-de-empleo"
+  },
+  "9f0e40f6c4": {
+   "nota": {
+    "titulo": "Jujuy-Palpalá registra 2,3% de desocupación en el tercer trimestre de 2026",
+    "bajada": "El indicador quedó por debajo del promedio de los 31 aglomerados urbanos del país.",
+    "cuerpo": "El Instituto Nacional de Estadística y Censos (INDEC) informó que la tasa de desocupación del aglomerado Jujuy‑Palpalá fue de 2,3% en el tercer trimestre de 2026.\n\nEl aglomerado cuenta con una población de referencia estimada en 366.000 personas, de las cuales 175.000 forman parte de la población económicamente activa. De ese total, 171.000 están ocupadas y alrededor de 4.000 se encuentran desocupadas.\n\nLa tasa de actividad fue del 47,8% y la de empleo del 46,7%, ligeramente inferior al 48,6% de actividad promedio de los 31 aglomerados, pero superior al 44,6% de empleo a nivel nacional.\n\nEl 20,6% de los ocupados (aprox. 36.000 personas) busca otro empleo, cifra superior al 16,2% del promedio de los aglomerados urbanos. La subocupación fue del 8%, equivalente a 14.000 trabajadores, por debajo del 11,5% nacional.\n\nEn comparación, Jujuy‑Palpalá quedó por debajo de Gran Tucumán‑Tafí Viejo (6,5%), Gran Catamarca (6,2%), Salta (4,5%) y La Rioja (3,7%), pero por encima de Santiago del Estero‑La Banda (0,8%). En empleo, alcanzó el 46,7%, similar al 46,8% de Gran Tucumán‑Tafí Viejo y superior a Gran Catamarca (43,7%), Salta (42,1%), La Rioja (44,2%) y Santiago del Estero‑La Banda (40,2%).",
+    "seccion": "economia",
+    "copy_facebook": "El INDEC registró una desocupación del 2,3% en Jujuy‑Palpalá durante el tercer trimestre de 2026. La tasa está muy por debajo del promedio de los 31 aglomerados urbanos (8,3%). 📊👥",
+    "gancho": "¡Desempleo bajo en Jujuy‑Palpalá!",
+    "copy_instagram": "Desempleo en Jujuy‑Palpalá: 2,3% en el 3T 2026\nTasa de empleo 46,7%, superior al promedio nacional\n36.000 ocupados buscan otro trabajo\n📈",
+    "hashtags": [
+     "#Jujuy",
+     "#Palpalá",
+     "#Desempleo",
+     "#INDEC",
+     "#Economía"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/jujuy/jujuy-registro-una-desocupacion-23-tercer-trimestre-2026-indec-n129508"
+  },
+  "2e70956a99": {
+   "nota": {
+    "titulo": "Encuentro de Pesebres reunirá a unos 15.000 niños en San Salvador de Jujuy",
+    "bajada": "Unos 15.000 niños de toda la provincia participarán el domingo 10 de enero en la capital",
+    "cuerpo": "El domingo 10 de enero se realizará el Encuentro de Pesebres en San Salvador de Jujuy, con la participación de aproximadamente 15.000 niños de la provincia, según informó el padre Manuel Alfaro.\n\nEl padre Manuel Alfaro confirmó la convocatoria y explicó que la fecha se trasladó al segundo domingo de enero por pedidos de quienes colaboran con la organización.\n\nLos pesebres se concentrarán en la avenida 19 de Abril y avanzarán hacia el sector de la Legislatura, donde cada grupo realizará la tradicional adoración al Niño Jesús frente a la Catedral.\n\nTras la adoración, los niños podrán acceder a salones preparados para recibir refrigerios y golosinas; la organización también contempla a los adultos y a las bandas musicales que acompañan la jornada.\n\nEntre los pesebres, el de Palpalá suele reunir alrededor de 200 niños.\n\nPara garantizar la seguridad, la Policía de la Provincia, la Policía Turística, el SAME y los Bomberos estarán presentes, y los responsables de cada pesebre deben informar su número de participantes antes del 7 u 8 de enero.",
+    "seccion": "cultura",
+    "copy_facebook": "Este domingo 10 de enero, más de 15.000 niños se reunirán en San Salvador de Jujuy para el Encuentro de Pesebres. El padre Manuel Alfaro confirmó la fecha y la logística del evento. La Policía y los Bomberos estarán presentes para garantizar la seguridad. 😊",
+    "gancho": "¡15.000 niños se juntan en Jujuy para el gran Encuentro de Pesebres!",
+    "copy_instagram": "🕊️ Domingo 10 de enero, 15.000 niños en el Encuentro de Pesebres.\n📍 Avenida 19 de Abril, San Salvador de Jujuy.\n🎶 Música y golosinas para grandes y chicos.\n👮‍♂️ Seguridad a cargo de la Policía y Bomberos.",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#EncuentroDePesebres",
+     "#Navidad",
+     "#Niños",
+     "#Cultura",
+     "#SanSalvadorDeJujuy"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.quepasajujuy.com.ar/jujuy/2027/1/1/los-pesebres-de-toda-la-provincia-se-reuniran-en-jujuy-esperan-una-multitud-de-ninos-211931.html"
+  },
+  "7575708d02": {
+   "nota": {
+    "titulo": "Un gesto de solidaridad en Palpalá: Cáritas entrega ropa gratis a familias que lo necesitan",
+    "bajada": "La campaña brinda indumentaria sin costo a niños, jóvenes y adultos en el salón San Cayetano.",
+    "cuerpo": "Cáritas Palpalá entrega ropa gratis a familias necesitadas en la ciudad de Palpalá, de lunes a viernes, de 10 a 13 horas.\nLa entrega se realiza en el salón de Cáritas San Cayetano, abierto a niños, jóvenes y adultos que soliciten prendas sin costo.\nLa iniciativa busca ayudar a quienes atraviesan dificultades y fomentar la solidaridad entre vecinos.\nDesde Cáritas destacaron la importancia de estos gestos de colaboración y recordaron que acompañar a quienes atraviesan momentos difíciles también es una manera de construir comunidad.",
+    "seccion": "sociedad",
+    "copy_facebook": "Cáritas Palpalá entrega ropa gratis a familias en situación de vulnerabilidad. La atención es de lunes a viernes, de 10 a 13, en el salón San Cayetano. 🤝👕",
+    "gancho": "¡Ropa gratis para familias en Palpalá!",
+    "copy_instagram": "Ropa gratis para niños, jóvenes y adultos.\n📍 Salón Cáritas San Cayetano, Palpalá.\n⏰ Lunes a viernes, 10‑13.\n🤲",
+    "hashtags": [
+     "#Palpalá",
+     "#Jujuy",
+     "#Cáritas",
+     "#Solidaridad",
+     "#RopaGratis"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://www.somosjujuy.com.ar/palpala/un-gesto-solidaridad-palpala-caritas-entrega-ropa-gratis-familias-lo-necesitan-n129507"
   }
  },
  "offset": 914302567,
@@ -18577,9 +18639,6 @@
   "assets/fondos/cultura/images.jpg": 3
  },
  "titulos": [
-  "fiesta independiente jujuy mesa momento nueva recibio tenis",
-  "abejas anos ataque diario hospital huarpe nino seis termino",
-  "abejas anos ataco enjambre horror jujuy murio nene perro",
   "escuelas jujuy secundarias sobredemanda voz",
   "destino integrante jujuy maimara onu premiado pueblo turistico visito",
   "auditoria avanza control interna isj medidas nuevas prestaciones",
@@ -18976,7 +19035,10 @@
   "alerta ano bajo cena fin jujuy mejor techo tormentas tribuno",
   "antes atacada diario hijo mujer murio republica suicidarse",
   "2027 actividad ano empleo esperan generacion jujuy mayor sea uocra",
-  "encuentro jujuy mil ninos participaran pesebres tradicional"
+  "encuentro jujuy mil ninos participaran pesebres tradicional",
+  "2026 desocupacion indec jujuy registro segun tercer trimestre",
+  "esperan jujuy multitud ninos pesebres provincia reuniran toda",
+  "caritas entrega familias gesto gratis necesitan palpala ropa solidaridad"
  ],
  "cola_redes": [],
  "manuales": {
