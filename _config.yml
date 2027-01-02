@@ -31,8 +31,6 @@ secciones:
 menu_extra:
   - nombre: Clima
     url: /clima/
-  - nombre: Servicios
-    url: /servicios/
 exclude:
   - main.py
   - redes.py
