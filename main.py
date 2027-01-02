@@ -6,6 +6,11 @@ import trafilatura
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 import redes
 try:
+    import imagenia
+except Exception as ex:
+    print('No se pudo cargar imagenia.py:', ex)
+    imagenia = None
+try:
     import redaccion
 except Exception as ex:
     print('No se pudo cargar redaccion.py:', ex)
