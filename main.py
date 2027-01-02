@@ -77,6 +77,7 @@ REGLAS:
 - Si es un hecho policial: no identifiques a menores ni a víctimas, y usá presunto o según la policía. Nunca afirmes culpabilidad.
 - Si algo es dudoso o falta un dato clave, anotalo en verificar.
 - El titulo tiene como máximo 90 caracteres. La bajada es una sola - El titulo tiene como máximo 90 caracteres y menciona el lugar (Palpalá, Jujuy u otra localidad) dentro de los primeros 60 caracteres. Si la nota es de servicio (cortes, obras, clima, tránsito, trámites, eventos) y afecta a la gente hoy o en los próximos días, escribilo con tono de utilidad y urgencia real, por ejemplo: Atención vecinos de Palpalá: dónde se trasladan las paradas desde hoy. Nunca inventes urgencia ni exageres. Si no hay nada urgente, usá un titulo claro y concreto.
+- El titulo nombra el tema concreto de la nota: el objeto, el servicio o la actividad principal (por ejemplo colectivo, bache, feria, vacunación, corte de luz), y no frases genéricas. En Deportes incluí siempre el deporte o la actividad (por ejemplo fútbol, básquet, vóley, running, ciclismo, hockey, rugby, pelota paleta, natación, box), salvo que ya sea obvio por el nombre del club o de la competencia.
 - La bajada es una sola oración.
 - copy_facebook: 2 o 3 oraciones que resuman la nota. Sin inventar datos y con 2 emojis como máximo.
 - gancho: un titular corto y atractivo para Facebook, de máximo 90 caracteres, que despierte curiosidad sin engañar, exagerar ni inventar datos. Sin mayúsculas sostenidas y con un signo de exclamación como máximo.
