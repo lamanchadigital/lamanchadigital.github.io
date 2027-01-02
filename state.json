@@ -18634,7 +18634,7 @@
   "assets/fondos/sociedad/images (6).jpg": 11,
   "assets/fondos/policiales/images (4).jpg": 11,
   "assets/fondos/deportes/images (6).jpg": 7,
-  "assets/fondos/resumen/images (1).jpg": 31,
+  "assets/fondos/resumen/images (1).jpg": 32,
   "assets/fondos/deportes/images (3).jpg": 6,
   "assets/fondos/deportes/images.jpg": 7,
   "assets/fondos/deportes/images (4).jpg": 7,
@@ -18648,7 +18648,7 @@
   "assets/fondos/sociedad/images (5).jpg": 11,
   "assets/fondos/sociedad/images (7).jpg": 11,
   "assets/fondos/policiales/images (1).jpg": 11,
-  "assets/fondos/resumen/images.jpg": 31,
+  "assets/fondos/resumen/images.jpg": 32,
   "assets/fondos/policiales/images (2).jpg": 11,
   "assets/fondos/clima_lluvia/tiempo-inestable.webp": 37,
   "assets/fondos/deportes/images (7).jpg": 6,
@@ -19394,9 +19394,26 @@
    ],
    "hecho": {},
    "intentos": 0
+  },
+  "r20270102": {
+   "titulo": "Resumen del día: noticias de Palpalá, Jujuy y Argentina (sábado 2 de enero)",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/2027/01/02/resumen-del-dia.html",
+   "imagen": "/assets/placas/2027-01-02-resumen-redes.jpg",
+   "copy_facebook": "📋 Resumen del día: sábado 2 de enero\n\n• Alerta amarilla por tormentas en Salta para el primer fin de semana de 2027\n• Argentina: Senadores arrancan 2027 con dietas superiores a $13 millones\n• Gaza inicia 2027 bajo bombardeos israelíes: al menos 14 muertos\n• Jujuy realizará el 29° Encuentro Provincial de Pesebres y Niños Adoradores\n• Jujuy registra los primeros nacimientos de 2027\n• Maimará celebra el año nuevo con la Chaya de los Mojones\n\nTodas las notas, en el enlace.",
+   "copy_instagram": "📋 Resumen del día: sábado 2 de enero\n\n• Alerta amarilla por tormentas en Salta para el primer fin de semana de 2027\n• Argentina: Senadores arrancan 2027 con dietas superiores a $13 millones\n• Gaza inicia 2027 bajo bombardeos israelíes: al menos 14 muertos\n• Jujuy realizará el 29° Encuentro Provincial de Pesebres y Niños Adoradores\n• Jujuy registra los primeros nacimientos de 2027\n• Maimará celebra el año nuevo con la Chaya de los Mojones\n\nTodas las notas en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#Noticias",
+    "#ResumenDelDía",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
   }
  },
- "resumen_redes": "2027-01-01",
+ "resumen_redes": "2027-01-02",
  "ig_dia": {
   "fecha": "2027-01-02",
   "n": 6
