@@ -1,15 +1,5 @@
 {
  "vistos": [
-  "tag:google.com,2013:googlealerts/feed:17274200752032600926",
-  "url:eltribunodejujuy.com/policiales/2026-11-9-1-13-0-interceptan-vehiculos-con-pedidos-de-secuestro",
-  "tag:google.com,2013:googlealerts/feed:15752598142348775817",
-  "url:eltribunodejujuy.com/policiales/2026-11-9-1-15-0-agredio-a-una-joven-pareja-a-la-salidad-del-colegio",
-  "tag:google.com,2013:googlealerts/feed:6401009812616242823",
-  "url:eltribunodejujuy.com/policiales/2026-11-9-1-18-0-detienen-a-un-joven-acusado-de-asesinar-a-su-propio-primo",
-  "tag:google.com,2013:googlealerts/feed:3693284555334293677",
-  "url:eltribunodejujuy.com/policiales/2026-11-9-1-8-0-eludio-un-control-choco-a-un-efectivo-y-provoco-su-muerte",
-  "tag:google.com,2013:googlealerts/feed:12435732489119049088",
-  "url:eltribunodejujuy.com/municipios/2026-11-9-0-39-0-participacion-ciudadana-acerca-informacion-a-vecinos",
   "tag:google.com,2013:googlealerts/feed:6259328267039414886",
   "url:eltribunodejujuy.com/informacion-general/2026-11-9-0-37-0-desafios-para-aplicar-el-nuevo-regimen-penal-juvenil",
   "tag:google.com,2013:googlealerts/feed:6370330075488721729",
@@ -1999,7 +1989,17 @@
   "tag:google.com,2013:googlealerts/feed:6820568183008560795",
   "url:eltribunodejujuy.com/municipios/2027-1-1-18-22-0-abren-las-inscripciones-para-las-colonias-de-vacaciones-de-adultos-mayores",
   "tag:google.com,2013:googlealerts/feed:12344220937523885099",
-  "url:eltribunodejujuy.com/nacionales/2027-1-1-18-12-0-los-senadores-arrancan-2027-con-salarios-superiores-a-los-13-millones"
+  "url:eltribunodejujuy.com/nacionales/2027-1-1-18-12-0-los-senadores-arrancan-2027-con-salarios-superiores-a-los-13-millones",
+  "tag:google.com,2013:googlealerts/feed:1430911220155853865",
+  "url:eltribunodejujuy.com/informacion-general/2027-1-1-21-12-0-lluvias-y-tormentas-marcaran-los-primeros-dias-de-enero-en-jujuy",
+  "tag:google.com,2013:googlealerts/feed:15019108475023725618",
+  "url:eltribunodejujuy.com/informacion-general/2027-1-2-0-3-0-alison-y-olivia-son-las-primeras-bebes-de-jujuy",
+  "tag:google.com,2013:googlealerts/feed:14775083235566608155",
+  "url:eltribunodejujuy.com/internacionales/2027-1-1-17-55-0-gaza-recibio-el-2027-bajo-bombardeos-israelies-al-menos-14-muertos",
+  "tag:google.com,2013:googlealerts/feed:2542085691765104083",
+  "url:eltribunodejujuy.com/vida-y-tendencia/2027-1-1-16-29-0-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-en-nueva-york",
+  "tag:google.com,2013:googlealerts/feed:1207696936219804779",
+  "url:examedia.com.ar/portada/post/88535009"
  ],
  "pendientes": {
   "a89a382273": {
@@ -18523,6 +18523,121 @@
     "verificar": []
    },
    "fuente": "https://www.somosjujuy.com.ar/palpala/un-gesto-solidaridad-palpala-caritas-entrega-ropa-gratis-familias-lo-necesitan-n129507"
+  },
+  "9b8b5d386c": {
+   "nota": {
+    "titulo": "Lluvias y tormentas llegan a San Salvador de Jujuy a inicios de enero",
+    "bajada": "El Servicio Meteorológico Nacional avisa lluvias y tormentas con alerta amarilla en San Salvador de Jujuy desde el 2 de enero.",
+    "cuerpo": "Se pronostican lluvias y tormentas en San Salvador de Jujuy a partir del sábado 2 de enero de 2027. El sábado se esperan precipitaciones intensas en la tarde y noche, con temperatura máxima de 24 °C y mínima de 16 °C. Rige alerta amarilla por tormentas, con granizo ocasional y ráfagas superiores a 70 km/h. El domingo 3 continuará la inestabilidad, con chaparrones y tormentas eléctricas, máxima de 26 °C y mínima de 16 °C. El lunes 4 se mantendrá la alerta amarilla, con máxima de 26 °C y mínima de 17 °C y probabilidad de tormentas. El martes 5 la máxima será de 28 °C, manteniéndose la inestabilidad. El miércoles 6 y el jueves 7 se esperan máximas de 29 °C, con posibilidad de nuevos chaparrones y tormentas. Se recomienda seguir las actualizaciones del pronóstico y las alertas meteorológicas oficiales.",
+    "seccion": "sociedad",
+    "copy_facebook": "Lluvias y tormentas llegan a San Salvador de Jujuy a partir del sábado 2 de enero 🌧️. Hay alerta amarilla por granizo y ráfagas de hasta 70 km/h; se aconseja seguir las actualizaciones oficiales ⚡.",
+    "gancho": "¡Alerta amarilla por tormentas en Jujuy!",
+    "copy_instagram": "⚠️ Alerta amarilla en San Salvador de Jujuy\nLluvias intensas y tormentas desde el 2 de enero\nTemperaturas entre 24 °C y 29 °C\nSeguí el pronóstico oficial",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#Clima",
+     "#Lluvias",
+     "#AlertaAmarilla",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2027-1-1-21-12-0-lluvias-y-tormentas-marcaran-los-primeros-dias-de-enero-en-jujuy"
+  },
+  "7c5f982b1d": {
+   "nota": {
+    "titulo": "Jujuy registra los primeros nacimientos de 2027",
+    "bajada": "Alison Amelia Vilca Cejas y Olivia Mamaní nacieron en la madrugada del 1 de enero en los hospitales de Alto Comedero y San Salvador de Jujuy, siendo las primeras bebés de la provincia en 2027.",
+    "cuerpo": "El 1 de enero de 2027, dos recién nacidos inauguraron el año en la provincia de Jujuy.\nAlison Amelia Vilca Cejas nació a las 00:57 en el hospital “Snopek” de Alto Comedero.\nSus padres, Estefani Vilca y Luis Cejas, viven en el barrio Progreso de Perico y la bebé se encuentra en buen estado de salud.\nA las 03:21, Olivia Mamaní nació en el Hospital Materno Infantil de San Salvador de Jujuy.\nSu madre, Agustina Jara, reside en el barrio Alberdi y su padre, Eric Mamaní, es trabajador independiente.\nLa recién nacida está en buen estado de salud, según informó la familia.\n\nAlison pesó aproximadamente 3,200 g y Olivia 3,620 g al nacer.\nAmbas familias describieron la experiencia como emotiva y esperan los controles médicos antes de regresar a sus hogares.\nSegún El Tribuno de Jujuy, los nacimientos marcaron el inicio de 2027 en la provincia.",
+    "seccion": "sociedad",
+    "copy_facebook": "Alison Amelia Vilca Cejas y Olivia Mamaní fueron las primeras bebés nacidas en Jujuy en 2027. Ambas llegaron en buen estado de salud en la madrugada del 1 de enero. 👶✨",
+    "gancho": "¡Las primeras bebés de 2027 llegan a Jujuy!",
+    "copy_instagram": "Alison y Olivia, las primeras bebés de 2027 en Jujuy.\nNacieron en la madrugada del 1 de enero.\nAmbas están sanas y felices.\n👶💙",
+    "hashtags": [
+     "#Jujuy",
+     "#SanSalvadorDeJujuy",
+     "#AltoComedero",
+     "#Nacimiento",
+     "#Sociedad",
+     "#LaManchaDigital"
+    ],
+    "verificar": []
+   },
+   "fuente": "https://eltribunodejujuy.com/informacion-general/2027-1-2-0-3-0-alison-y-olivia-son-las-primeras-bebes-de-jujuy"
+  },
+  "27f913dfa4": {
+   "nota": {
+    "titulo": "Gaza inicia 2027 bajo bombardeos israelíes: al menos 14 muertos",
+    "bajada": "Nuevos ataques aéreos israelíes sobre la Franja de Gaza dejaron al menos catorce muertos y varias decenas de heridos al comenzar el año.",
+    "cuerpo": "Al comienzo de 2027, nuevos bombardeos israelíes sobre la Franja de Gaza dejaron al menos 14 muertos, según fuentes médicas.\n\nEn el barrio de Al‑Tuffah, al este de la ciudad de Gaza, un bombardeo contra una vivienda mató a siete miembros de la familia al‑Khalili, entre ellos dos menores de 4 y 15 años. Los cuerpos fueron trasladados al Complejo Médico Al‑Shifa, donde también se atendieron otros heridos. Un dron impactó un vehículo cerca del campamento de Nuseirat, provocando tres fallecimientos. También se registraron víctimas en Deir al‑Balah y Jabalia.\n\nEl Ejército israelí afirmó que los ataques estaban dirigidos contra integrantes de Hamás y otros grupos armados. La ofensiva se produjo pese al alto fuego vigente desde octubre de 2025. Según el Ministerio de Salud de Gaza, más de 75.000 palestinos murieron desde octubre de 2023 y cerca de 2.000 desde la entrada en vigor de la tregua.",
+    "seccion": "sociedad",
+    "copy_facebook": "Nuevos bombardeos israelíes iniciaron 2027 en Gaza, dejando al menos 14 muertos. Entre los ataques, una vivienda en Al‑Tuffah fue alcanzada, matando a siete miembros de una familia. 🕊️⚠️",
+    "gancho": "Gaza arranca 2027 bajo bombardeos: al menos 14 muertos",
+    "copy_instagram": "Nuevos bombardeos en Gaza al iniciar 2027.\nAl menos 14 muertos, según fuentes médicas.\nFamilia al‑Khalili perdió siete integrantes.\n⚠️🕊️",
+    "hashtags": [
+     "#Gaza",
+     "#Israel",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Noticias",
+     "#Conflicto"
+    ],
+    "verificar": [
+     "fecha exacta de los bombardeos (solo se indica inicio de 2027)",
+     "hora de los ataques",
+     "nombres de autoridades que dieron declaraciones",
+     "cifras exactas de heridos por zona"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/internacionales/2027-1-1-17-55-0-gaza-recibio-el-2027-bajo-bombardeos-israelies-al-menos-14-muertos"
+  },
+  "0c3a24a1f4": {
+   "nota": {
+    "titulo": "Mauro Icardi propone matrimonio a la China Suárez en Nueva York",
+    "bajada": "El futbolista anunció su compromiso con la actriz durante su estadía en Nueva York.",
+    "cuerpo": "Durante su estadía en Nueva York a principios de 2027, Mauro Icardi confirmó su propuesta de matrimonio a Eugenia “la China” Suárez mediante un carrusel de fotos en sus redes sociales, donde mostró el anillo y escribió “SHE SAID YES!!!!!!!!!! 💍❤️🥺”. En la misma publicación deseó feliz año nuevo a sus seguidores. Dos semanas antes habían anunciado que esperan su primer hijo varón, sumando otra novedad a su vida personal.",
+    "seccion": "sociedad",
+    "copy_facebook": "Mauro Icardi confirmó su compromiso con la China Suárez desde Nueva York. La noticia se difundió en sus redes con el anillo y un emotivo mensaje. 🎉💍",
+    "gancho": "Mauro Icardi pide matrimonio a la China Suárez en Nueva York!",
+    "copy_instagram": "Mauro Icardi propone matrimonio a la China Suárez en Nueva York. 💍\nPublicó el anillo y el mensaje “SHE SAID YES”.\nLa pareja también anunció su primer hijo varón.\n¡Una gran semana para el espectáculo argentino!",
+    "hashtags": [
+     "#Jujuy",
+     "#Argentina",
+     "#MauroIcardi",
+     "#ChinaSuarez",
+     "#Espectáculo",
+     "#Sociedad"
+    ],
+    "verificar": [
+     "fecha exacta de la propuesta",
+     "lugar exacto de la propuesta en Nueva York"
+    ]
+   },
+   "fuente": "https://eltribunodejujuy.com/vida-y-tendencia/2027-1-1-16-29-0-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-en-nueva-york"
+  },
+  "0ce02cd32f": {
+   "nota": {
+    "titulo": "Maimará celebra el año nuevo con la Chaya de los Mojones",
+    "bajada": "Jóvenes de distintas localidades llegan a Maimará para iniciar la celebración del carnaval con la tradicional Chaya de los Mojones, bajo control policial y municipal.",
+    "cuerpo": "El primer día del año, a la mediamañana, jóvenes de Humahuaca, San Salvador de Jujuy, El Carmen, Libertador, La Quiaca y Abra Pampa se congregaron en Maimará, Jujuy, para iniciar la Chaya de los Mojones. La Policía y la Municipalidad de Maimará desplegaron controles para garantizar el orden. En la avenida Belgrano circulan jóvenes con bebidas, conservadoras y gorros típicos, mientras una banda anima la plaza central.\nLos inspectores de tránsito, el personal del SAME, del hospital del pueblo y los bomberos vigilan cada esquina. La Ruta Nacional 9 mantiene el tránsito normal, pese a rumores de corte. El clima pasó de nublado y fresco a soleado con viento ligero.\nLas ceremonias en los mojones están previstas a partir de las 14:00 horas, según la organización carnavalesca. La celebración continuará hasta la noche y la madrugada.",
+    "seccion": "cultura",
+    "copy_facebook": "Jóvenes de varias ciudades llegan a Maimará para la Chaya de los Mojones y el inicio del carnaval. La Policía y la Municipalidad garantizan el orden. ☀️🚍",
+    "gancho": "¡Maimará vibra con la Chaya de los Mojones!",
+    "copy_instagram": "Jóvenes llegan a Maimará para la Chaya de los Mojones.\nCelebración inicia a la mediamañana.\nControl policial y municipal vigilan el evento.\n☀️🎉",
+    "hashtags": [
+     "#Maimará",
+     "#Jujuy",
+     "#LaManchaDigital",
+     "#Carnaval",
+     "#ChayaDeLosMojones"
+    ],
+    "verificar": [
+     "fecha exacta del inicio de la celebración",
+     "número de participantes"
+    ]
+   },
+   "fuente": "https://www.examedia.com.ar/portada/post/88535009"
   }
  },
  "offset": 914302587,
@@ -18639,11 +18754,6 @@
   "assets/fondos/cultura/images.jpg": 4
  },
  "titulos": [
-  "agredido cabeza joven jujuy piedra robo tribuno",
-  "anses barrio jujuy llego momento movil palpala tipas",
-  "000 700 compras extraviada hicieron jujuy momento palpala tarjeta",
-  "avisamos camion incendio nadie palpala vecinos veian venir vino",
-  "ataco colmena denuncian enjambre mato nene peligrosa perro",
   "2027 ano ingreso jujuy primer resultados sorteo tercer",
   "2027 ano asignaron escuelas ingreso jujuy momentos primer siete",
   "ano castracion jornada jujuy momento palpala realiza ultima",
@@ -19038,7 +19148,12 @@
   "alerta amarilla ano clima durante fin primer salta semana tormentas",
   "celebrara encuentro jujuy pesebres",
   "adultos colonias inscriben jujuy mayores tribuno vacaciones",
-  "2027 arrancan jujuy millones senadores sueldos tribuno"
+  "2027 arrancan jujuy millones senadores sueldos tribuno",
+  "dias enero jujuy lluvias marcaran primeros tormentas",
+  "alison bebes jujuy olivia primeras",
+  "2027 bajo bombardeos gaza israelies jujuy menos muertos recibio tribuno",
+  "casamiento china icardi jujuy mauro nueva propuso suarez tribuno york",
+  "ano celebra chaya examedia maimara mojones nuevo"
  ],
  "cola_redes": [],
  "manuales": {
