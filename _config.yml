@@ -36,6 +36,7 @@ menu_extra:
 exclude:
   - main.py
   - redes.py
+  - imagenia.py
   - requirements.txt
   - state.json
   - fuentes.txt
