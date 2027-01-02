@@ -18634,29 +18634,9 @@
     ]
    },
    "fuente": "https://www.somosjujuy.com.ar/jujuy/extendieron-alerta-amarilla-fuertes-tormentas-lunes-jujuy-conoce-areas-alcanzadas-n129515"
-  },
-  "588c42c6f9": {
-   "nota": {
-    "titulo": "Martín Martos seguirá al mando de Altos Hornos Zapla en Palpalá",
-    "bajada": "El técnico Martín Martos fue ratificado como director técnico de Altos Hornos Zapla, club de Palpalá que vuelve al Torneo Federal A.",
-    "cuerpo": "El club de Palpalá confirmó que Martín Martos seguirá al mando del equipo.\n\nMartos llegó al club para disputar el Torneo Regional Amateur y logró el ascenso a la tercera categoría del fútbol argentino después de siete años.\n\nEn las últimas semanas fue sondeado por Juventud Antoniana, pero la directiva lo ratificó y mantendrá el proyecto deportivo.\n\nCon el cuerpo técnico ya confirmado, el conjunto de Palpalá buscará armar el plantel para afrontar el Torneo Federal A y consolidarse en la categoría.",
-    "seccion": "deportes",
-    "copy_facebook": "Altos Hornos Zapla confirmó que Martín Martos seguirá como director técnico. El club apunta a consolidarse en el Torneo Federal A la próxima temporada. ⚽️📅",
-    "gancho": "¡Martín Martos sigue al frente de Altos Hornos Zapla!",
-    "copy_instagram": "Martín Martos sigue al mando de Altos Hornos Zapla.\nEl equipo de Palpalá se prepara para el Federal A.\nObjetivo: mantenerse en la tercera categoría.\n⚽️🚀",
-    "hashtags": [
-     "#Palpalá",
-     "#Jujuy",
-     "#AltosHornosZapla",
-     "#Fútbol",
-     "#TorneoFederalA"
-    ],
-    "verificar": []
-   },
-   "fuente": "https://www.soloascenso.com.ar/notas/altos-hornos-zapla/martin-martos-continuara-al-mando-de-altos-hornos-zapla/235663"
   }
  },
- "offset": 914302601,
+ "offset": 914302605,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 12,
@@ -19171,7 +19151,24 @@
   "alerta amarilla conoce extendieron fuertes jujuy lunes tormentas",
   "altos continuara hornos mando martin martos zapla"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "Martín Martos seguirá al mando de Altos Hornos Zapla en Palpalá",
+   "url": "https://lamanchadigital.github.io/2027/01/02/martin-martos-seguira-al-mando-de-altos-hornos-zapla-en-palp-2d79.html",
+   "imagen": "/assets/placas/2027-01-02-martin-martos-seguira-al-mando-de-altos-hornos-zapla-en-palp-2d79.jpg",
+   "copy_facebook": "Altos Hornos Zapla confirmó que Martín Martos seguirá como director técnico. El club apunta a consolidarse en el Torneo Federal A la próxima temporada. ⚽️📅",
+   "copy_instagram": "Martín Martos sigue al mando de Altos Hornos Zapla.\nEl equipo de Palpalá se prepara para el Federal A.\nObjetivo: mantenerse en la tercera categoría.\n⚽️🚀",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#AltosHornosZapla",
+    "#Fútbol",
+    "#TorneoFederalA"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
