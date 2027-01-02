@@ -3,6 +3,8 @@ layout: default
 ---
 <article class='nota'>
   {% if page.seccion %}<span class='etiqueta'>{{ page.seccion_nombre }}</span>{% endif %}
+  {% assign ubicacion = page.title | append: ' ' | append: page.bajada %}
+  {% if ubicacion contains 'Palpalá' %}<span class='lugar'>📍 Palpalá</span>{% elsif ubicacion contains 'Jujuy' %}<span class='lugar'>📍 Jujuy</span>{% endif %}
   <h1>{{ page.title }}</h1>
   {% if page.bajada %}<p class='bajada'>{{ page.bajada }}</p>{% endif %}
   <p class='meta'><time datetime='{{ page.date | date_to_xmlschema }}'>{{ page.date | date: '%d/%m/%Y, %H:%M' }}</time> · Por La Mancha Digital · Palpalá, Jujuy</p>
@@ -15,19 +17,42 @@ layout: default
       {% assign texto = texto | replace_first: buscado, enlace %}
     {% endunless %}
   {% endfor %}
-  {% assign relacionadas = site.posts | where: 'seccion', page.seccion | where_exp: 'p', 'p.url != page.url' %}
+  {% assign cercanas = '' | split: '' %}
+  {% for p in site.posts limit: 40 %}
+    {% if p.seccion != 'clima' and p.seccion != 'resumen' and p.url != page.url %}
+      {% assign cercanas = cercanas | push: p %}
+    {% endif %}
+  {% endfor %}
   {% assign con_bloques = true %}
   {% if page.seccion == 'resumen' or page.seccion == 'clima' %}{% assign con_bloques = false %}{% endif %}
   {% assign partes = texto | split: '</p>' %}
+  {% if con_bloques and partes.size > 4 %}
+  <div class='esencial'>
+    <strong>Lo esencial en 10 segundos</strong>
+    <ul>
+      {% for parte in partes limit: 3 %}
+        {% assign frase = parte | strip_html | strip | split: '. ' | first | truncate: 120 %}
+        {% if frase != '' %}<li>{{ frase }}</li>{% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
   <div class='cuerpo'>
     {% for parte in partes %}{{ parte }}{% unless forloop.last %}</p>{% endunless %}
-      {% if con_bloques and forloop.index0 == 1 and partes.size > 4 and relacionadas[0] %}
-      <aside style='border-left:4px solid #D7263D;background:#F5F6F8;padding:10px 14px;margin:18px 0;font-size:17px'><strong>Leé también:</strong> <a href='{{ relacionadas[0].url | relative_url }}'>{{ relacionadas[0].title }}</a></aside>
-      {% endif %}
-      {% if con_bloques and forloop.index0 == 4 and partes.size > 7 and relacionadas[1] %}
-      <aside style='border-left:4px solid #D7263D;background:#F5F6F8;padding:10px 14px;margin:18px 0;font-size:17px'><strong>Leé también:</strong> <a href='{{ relacionadas[1].url | relative_url }}'>{{ relacionadas[1].title }}</a></aside>
+      {% if con_bloques and forloop.index0 == 2 and partes.size > 5 and cercanas.size > 0 %}
+      <aside class='leer-tambien'>
+        <strong>Leé también:</strong>
+        <ul>
+          {% for r in cercanas limit: 3 %}<li><a href='{{ r.url | relative_url }}'>{{ r.title }}</a></li>{% endfor %}
+        </ul>
+      </aside>
       {% endif %}
     {% endfor %}
+  </div>
+  <div class='seguinos-nota'>
+    <strong>Seguí a La Mancha Digital:</strong>
+    {% if site.facebook_url and site.facebook_url != '' %}<a href='{{ site.facebook_url }}'>Facebook</a>{% endif %}
+    {% if site.instagram_url and site.instagram_url != '' %}<a href='{{ site.instagram_url }}'>Instagram</a>{% endif %}
   </div>
   <div class='compartir'>
     Compartir:
@@ -35,16 +60,12 @@ layout: default
     <a href='https://www.facebook.com/sharer/sharer.php?u={{ page.url | absolute_url | url_encode }}'>Facebook</a>
   </div>
 </article>
-{% if relacionadas.size > 0 %}
+{% if cercanas.size > 0 %}
 <section style='max-width:760px;margin:28px auto 0'>
-  <h2 class='subtitulo'>Más de {{ page.seccion_nombre }}</h2>
+  <h2 class='subtitulo'>Más noticias de Palpalá y Jujuy</h2>
   <div class='grilla'>
-    {% assign n = 0 %}
-    {% for p in relacionadas %}
-      {% if n < 3 %}
-        {% include tarjeta.html p=p %}
-        {% assign n = n | plus: 1 %}
-      {% endif %}
+    {% for p in cercanas limit: 3 %}
+      {% include tarjeta.html p=p %}
     {% endfor %}
   </div>
 </section>
