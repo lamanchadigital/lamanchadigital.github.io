@@ -29,10 +29,10 @@ secciones:
   - nombre: Economía
     clave: economia
 menu_extra:
-  - nombre: Resumen del día
-    url: /seccion/resumen/
   - nombre: Clima
     url: /clima/
+  - nombre: Servicios
+    url: /servicios/
 exclude:
   - main.py
   - redes.py
