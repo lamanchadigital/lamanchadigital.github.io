@@ -6,6 +6,16 @@ on:
         description: 'Título de la nota de prueba'
         required: true
         default: 'Vecinos de Palpalá limpian el río tras las lluvias'
+      seccion:
+        description: 'Sección de la nota'
+        required: true
+        default: 'sociedad'
+        type: choice
+        options:
+          - sociedad
+          - deportes
+          - cultura
+          - economia
 permissions:
   contents: read
 jobs:
@@ -19,6 +29,7 @@ jobs:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       TITULO_PRUEBA: ${{ github.event.inputs.titulo }}
+      SECCION_PRUEBA: ${{ github.event.inputs.seccion }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
