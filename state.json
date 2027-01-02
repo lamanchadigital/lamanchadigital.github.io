@@ -18546,7 +18546,7 @@
    "fuente": "https://eltribunodejujuy.com/informacion-general/2027-1-1-21-12-0-lluvias-y-tormentas-marcaran-los-primeros-dias-de-enero-en-jujuy"
   }
  },
- "offset": 914302594,
+ "offset": 914302595,
  "fondos": {
   "assets/fondos/policiales/accidente3.jpg": 1,
   "assets/fondos/policiales/policía2.jpg": 11,
@@ -19061,7 +19061,25 @@
   "casamiento china icardi jujuy mauro nueva propuso suarez tribuno york",
   "ano celebra chaya examedia maimara mojones nuevo"
  ],
- "cola_redes": [],
+ "cola_redes": [
+  {
+   "titulo": "El tiempo en Palpalá: sábado 2 de enero",
+   "tipo": "foto",
+   "url": "https://lamanchadigital.github.io/clima/",
+   "imagen": "/assets/placas/2027-01-02-clima.jpg",
+   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 2 de enero:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
+   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 2 de enero:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
+   "hashtags": [
+    "#Palpalá",
+    "#Jujuy",
+    "#ElTiempo",
+    "#Clima",
+    "#LaManchaDigital"
+   ],
+   "hecho": {},
+   "intentos": 0
+  }
+ ],
  "manuales": {
   "876392e4": {
    "titulo": "⚽🏆 ¡ZAPLA ESTÁ EN LA FINAL DE LA ZONA NORTE!",
@@ -19390,23 +19408,6 @@
     "#Jujuy",
     "#Noticias",
     "#ResumenDelDía",
-    "#LaManchaDigital"
-   ],
-   "hecho": {},
-   "intentos": 0
-  },
-  "c20270102": {
-   "titulo": "El tiempo en Palpalá: sábado 2 de enero",
-   "tipo": "foto",
-   "url": "https://lamanchadigital.github.io/clima/",
-   "imagen": "/assets/placas/2027-01-02-clima.jpg",
-   "copy_facebook": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 2 de enero:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%",
-   "copy_instagram": "⛈️ Buenos días, Palpalá. Así viene el tiempo hoy, sábado 2 de enero:\n\n🌡️ Mínima 19° · Máxima 26°\nCielo con tormentas\n☔ Probabilidad de lluvia: 100%\n\nPronóstico de 7 días en nuestra web.",
-   "hashtags": [
-    "#Palpalá",
-    "#Jujuy",
-    "#ElTiempo",
-    "#Clima",
     "#LaManchaDigital"
    ],
    "hecho": {},
